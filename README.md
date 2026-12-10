@@ -2,7 +2,7 @@
 
 CofactorMech curates evidence-backed microbial coenzymes, prosthetic groups and metal ions. Ingredient role assignments are discovery candidates, not proof that an ingredient is itself a cofactor. Vitamin precursors and metal salts are distinguished from the active chemical species they can supply.
 
-The initial seed contains 14 cofactor entities, with 28 ingredient supply links and explicit dispositions for all 162 current-role MIM candidates. See [seed provenance and coverage](data/provenance/README.md) for source commits, chemical distinctions and limitations. Records link to the supplying MediaIngredientMech ingredients, PathwayMech pathways and ProteinTraitsMech requirements only when the target and relation have been verified. A missing match is an explicit research gap. MIM references remain provisional until the stable `MIM:` identifier migration is available.
+The corpus currently contains 115 curated microbial cofactor entities (expanded from the 14-record initial seed), with 39 ingredient supply links across 38 unique paths and explicit dispositions for all 162 current-role MIM candidates. See [provenance and coverage](data/provenance/README.md) for source commits, chemical distinctions and limitations. Records link to the supplying MediaIngredientMech ingredients, PathwayMech pathways and ProteinTraitsMech requirements only when the target and relation have been verified. A missing match is an explicit research gap. MIM references remain provisional until the stable `MIM:` identifier migration is available.
 
 ## Development
 

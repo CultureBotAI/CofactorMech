@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:pantetheine-4-phosphate",
+  "name": "pantetheine 4'-phosphate",
+  "chemical_id": "CHEBI:16858",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "pantetheine 4'-phosphate is represented by the precise ChEBI entity CHEBI:16858. 4'-Phosphopantetheine (covalently attached via a phosphodiester bond to a conserved serine residue) is the flexible thiol-bearing prosthetic group of microbial acyl carrier proteins (ACPs), peptidyl carrier proteins (PCPs) in NRPS/PKS megasynthases, and citrate lyase. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16858",
+      "title": "ChEBI CHEBI:16858",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:16858.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_16858",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/pantetheine-4-phosphate-chebi16858.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/pantetheine-4-phosphate-chebi16858.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/pantetheine-4-phosphate-chebi16858.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:6.2.1.69",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A0A0H2ZGB9 (Pseudomonas aeruginosa (strain UCBPP-PA14)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:47942. This link is restricted to that exemplar, not every member of EC:6.2.1.69. The UniProt cofactor annotation for Pseudomonas aeruginosa (strain UCBPP-PA14) cites experimental ECO:0000269 evidence (PMID 10555976). The annotated cofactor (CHEBI:47942) is a conjugate form distinct from CHEBI:16858.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/6-2-1-69-ec6-2-1-69.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/6-2-1-69-ec6-2-1-69.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/6-2-1-69-ec6-2-1-69.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A0A0H2ZGB9 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A0A0H2ZGB9.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Pseudomonas aeruginosa (strain UCBPP-PA14) cites experimental ECO:0000269 evidence (PMID 10555976).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16858",
+          "title": "ChEBI CHEBI:16858",
+          "claim": "ChEBI links CHEBI:16858 and CHEBI:47942 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:47942"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY-8383",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge myxochelin-edge-067 records UniProtKB:Q9F637 has_cofactor CHEBI:47942. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:47942, a distinct conjugate form of CHEBI:16858; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/myxochelin-a-and-b-biosynthesis.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/myxochelin-a-and-b-biosynthesis.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/myxochelin-a-and-b-biosynthesis.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge myxochelin-edge-067 records UniProtKB:Q9F637 has_cofactor CHEBI:47942. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/66",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16858",
+          "title": "ChEBI CHEBI:16858",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:16858 to CHEBI:47942.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:47942"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:33Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/pantetheine-4-phosphate/2026-12-10T053533Z-antigravity-curator-3c8f53.yaml"
+    }
+  ]
+}

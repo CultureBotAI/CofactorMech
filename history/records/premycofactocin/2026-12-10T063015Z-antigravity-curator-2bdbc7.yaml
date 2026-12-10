@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/premycofactocin.yaml",
+    "slug": "premycofactocin"
+  },
+  "session": {
+    "id": "2026-12-10T063015Z-antigravity-curator-2bdbc7",
+    "timestamp": "2026-12-10T06:30:15Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct premycofactocin structure description and add MftD A0QSB9 evidence (M4, M9)",
+      "details": "Fix M4 and M9 from independent adversarial review: replace erroneous AHDP substrate name with 5-(4-hydroxybenzyl)-4,4-dimethylpyrrolidine-2,3-dione (C13H15NO3) and add verified Mycolicibacterium smegmatis MftD (A0QSB9) UniProt evidence."
+    }
+  ]
+}

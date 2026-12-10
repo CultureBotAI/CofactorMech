@@ -1,0 +1,56 @@
+{
+  "id": "CofactorMech:cob-iii-alamin",
+  "name": "cob(III)alamin",
+  "chemical_id": "CHEBI:28911",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "cob(III)alamin is represented by the precise ChEBI entity CHEBI:28911. Cob(III)alamin is the oxidized Co(III) oxidation state of cobalamin, completing the catalytic Co(I)/Co(II)/Co(III) redox triad alongside cob(I)alamin (CHEBI:15982) and cob(II)alamin (CHEBI:16304) and undergoing reduction during microbial adenosylcobalamin cofactor regeneration (such as Salmonella typhimurium PduS in 1,2-propanediol microcompartments). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:28911",
+      "title": "ChEBI CHEBI:28911",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:28911.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q9XDM9.json",
+      "title": "UniProt bacterial cobalamin reductase function annotation (Q9XDM9)",
+      "claim": "UniProtKB:Q9XDM9 (Salmonella typhimurium PduS) function annotation documents conversion of cob(III)alamin to cob(II)alamin and cob(I)alamin during adenosylcobalamin cofactor regeneration with experimental ECO:0000269 evidence (PMIDs 15817784, 20656910) and ECO:0000305 curator inference (PMID 19933577).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:29:42Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate cob(III)alamin with verified ChEBI and UniProt Q9XDM9 PduS evidence",
+      "history_file": "history/records/cob-iii-alamin/2026-12-10T062942Z-antigravity-curator-34a93f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:55:19Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Harmonize cob(III)alamin category to PROSTHETIC_GROUP matching cob(I)/(II)alamin (R2-m2)",
+      "history_file": "history/records/cob-iii-alamin/2026-12-10T065519Z-antigravity-curator-12469f.yaml"
+    }
+  ]
+}

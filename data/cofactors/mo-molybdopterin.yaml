@@ -1,0 +1,347 @@
+{
+  "id": "CofactorMech:mo-molybdopterin",
+  "name": "Mo(VI)O2(OH)-molybdopterin cofactor",
+  "chemical_id": "CHEBI:71306",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Mo(VI)O2(OH)-molybdopterin cofactor is represented by the precise ChEBI entity CHEBI:71306. Mononuclear dioxo-hydroxo molybdopterin cofactor (MoCo) is the catalytic molybdenum prosthetic group of microbial sulfite oxidase and xanthine dehydrogenase/oxidase family enzymes. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+      "title": "ChEBI CHEBI:71306",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:71306.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:75215",
+      "relation": "PRECURSOR_SUPPLIED_BY",
+      "basis": "Sodium molybdate (CHEBI:75215) supplies molybdate (CHEBI:36264), an inorganic precursor incorporated into molybdopterin to form Mo(VI)O2(OH)-molybdopterin cofactor(4-) (CHEBI:71302) in PathwayMech MetaCyc:PWY-6823; molybdate is not itself the active pterin cofactor.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Na2moo4.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo4.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo4.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:75215; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:75215",
+          "title": "ChEBI CHEBI:75215",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:75215 to component CHEBI:36264.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech precursor consumption edge",
+          "claim": "The biosynthesis reaction consumes molybdate (CHEBI:36264) as an inorganic precursor.",
+          "locator": "JSON Pointer /mechanistic_edges/16",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech cofactor production edge",
+          "claim": "The same reaction produces the ionized molybdopterin cofactor conjugate form (CHEBI:71302); molybdate is a precursor, not the active cofactor.",
+          "locator": "JSON Pointer /mechanistic_edges/17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 to its conjugate base CHEBI:71302 produced by the biosynthesis reaction.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:75213",
+      "relation": "PRECURSOR_SUPPLIED_BY",
+      "basis": "Sodium molybdate dihydrate (CHEBI:75213) supplies anhydrous sodium molybdate (CHEBI:75215) and molybdate (CHEBI:36264), an inorganic precursor incorporated into molybdopterin in PathwayMech MetaCyc:PWY-6823; molybdate is not itself the active pterin cofactor.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Na2moo42h2o.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo42h2o.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo42h2o.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:75213; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:75213",
+          "title": "ChEBI CHEBI:75213",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:75213 to component CHEBI:75215.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:75215",
+          "title": "ChEBI CHEBI:75215",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:75215 to component CHEBI:36264.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech precursor consumption edge",
+          "claim": "The biosynthesis reaction consumes molybdate (CHEBI:36264) as an inorganic precursor.",
+          "locator": "JSON Pointer /mechanistic_edges/16",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech cofactor production edge",
+          "claim": "The same reaction produces the ionized molybdopterin cofactor conjugate form (CHEBI:71302); molybdate is a precursor, not the active cofactor.",
+          "locator": "JSON Pointer /mechanistic_edges/17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 to its conjugate base CHEBI:71302 produced by the biosynthesis reaction.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:75213",
+      "relation": "PRECURSOR_SUPPLIED_BY",
+      "basis": "Sodium molybdate dihydrate (CHEBI:75213) supplies anhydrous sodium molybdate (CHEBI:75215) and molybdate (CHEBI:36264), an inorganic precursor incorporated into molybdopterin in PathwayMech MetaCyc:PWY-6823; molybdate is not itself the active pterin cofactor.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Na2moo4_X_2_H2o.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo4_X_2_H2o.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo4_X_2_H2o.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:75213; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:75213",
+          "title": "ChEBI CHEBI:75213",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:75213 to component CHEBI:75215.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:75215",
+          "title": "ChEBI CHEBI:75215",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:75215 to component CHEBI:36264.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech precursor consumption edge",
+          "claim": "The biosynthesis reaction consumes molybdate (CHEBI:36264) as an inorganic precursor.",
+          "locator": "JSON Pointer /mechanistic_edges/16",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech cofactor production edge",
+          "claim": "The same reaction produces the ionized molybdopterin cofactor conjugate form (CHEBI:71302); molybdate is a precursor, not the active cofactor.",
+          "locator": "JSON Pointer /mechanistic_edges/17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 to its conjugate base CHEBI:71302 produced by the biosynthesis reaction.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:86473",
+      "relation": "PRECURSOR_SUPPLIED_BY",
+      "basis": "Sodium molybdate heptahydrate (CHEBI:86473) supplies anhydrous sodium molybdate (CHEBI:75215) and molybdate (CHEBI:36264), an inorganic precursor incorporated into molybdopterin in PathwayMech MetaCyc:PWY-6823; molybdate is not itself the active pterin cofactor.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Na2moo4_X_7_H2o.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo4_X_7_H2o.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Na2moo4_X_7_H2o.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:86473; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:86473",
+          "title": "ChEBI CHEBI:86473",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:86473 to component CHEBI:75215.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:75215",
+          "title": "ChEBI CHEBI:75215",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:75215 to component CHEBI:36264.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech precursor consumption edge",
+          "claim": "The biosynthesis reaction consumes molybdate (CHEBI:36264) as an inorganic precursor.",
+          "locator": "JSON Pointer /mechanistic_edges/16",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech cofactor production edge",
+          "claim": "The same reaction produces the ionized molybdopterin cofactor conjugate form (CHEBI:71302); molybdate is a precursor, not the active cofactor.",
+          "locator": "JSON Pointer /mechanistic_edges/17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 to its conjugate base CHEBI:71302 produced by the biosynthesis reaction.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:91249",
+      "relation": "PRECURSOR_SUPPLIED_BY",
+      "basis": "Diammonium molybdate (CHEBI:91249) supplies molybdate (CHEBI:36264), an inorganic precursor incorporated into molybdopterin to form Mo(VI)O2(OH)-molybdopterin cofactor(4-) (CHEBI:71302) in PathwayMech MetaCyc:PWY-6823; molybdate is not itself the active pterin cofactor.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Diammonium_molybdate.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Diammonium_molybdate.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Diammonium_molybdate.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:91249; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:91249",
+          "title": "ChEBI CHEBI:91249",
+          "claim": "ChEBI ontology relations link salt/hydrate CHEBI:91249 to component CHEBI:36264.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech precursor consumption edge",
+          "claim": "The biosynthesis reaction consumes molybdate (CHEBI:36264) as an inorganic precursor.",
+          "locator": "JSON Pointer /mechanistic_edges/16",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech cofactor production edge",
+          "claim": "The same reaction produces the ionized molybdopterin cofactor conjugate form (CHEBI:71302); molybdate is a precursor, not the active cofactor.",
+          "locator": "JSON Pointer /mechanistic_edges/17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 to its conjugate base CHEBI:71302 produced by the biosynthesis reaction.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.1.99.30",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q9R4Y1 (Proteus hauseri) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:71302. This link is restricted to that exemplar, not every member of EC:1.1.99.30. The UniProt cofactor annotation for Proteus hauseri cites experimental ECO:0000269 evidence (PMID 8026480). The annotated cofactor (CHEBI:71302) is a conjugate form distinct from CHEBI:71306.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-1-99-30-ec1-1-99-30.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-99-30-ec1-1-99-30.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-99-30-ec1-1-99-30.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:Q9R4Y1 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q9R4Y1.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Proteus hauseri cites experimental ECO:0000269 evidence (PMID 8026480).",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 and CHEBI:71302 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:71302"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY-6823",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge moco-edge-018 records RHEA:35048 produces CHEBI:71302. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:71302, a distinct conjugate form of CHEBI:71306; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/molybdenum-cofactor-biosynthesis.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge moco-edge-018 records RHEA:35048 produces CHEBI:71302. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/17",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:71306 to CHEBI:71302.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:71302"
+    }
+  ],
+  "research_gaps": [],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:53Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/mo-molybdopterin/2026-12-10T053353Z-antigravity-curator-40e3b7.yaml"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "CofactorMech:ferroheme-a",
+  "name": "ferroheme a",
+  "chemical_id": "CHEBI:36163",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "ferroheme a is represented by the precise ChEBI entity CHEBI:36163. Ferroheme a is the reduced Fe(II) oxidation state of farnesyl- and formyl-substituted heme a, paired with ferriheme a (CHEBI:36183) in microbial aa3-type cytochrome c oxidases (such as Paracoccus denitrificans CtaD and Saccharomyces cerevisiae Cox1). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36163",
+      "title": "ChEBI CHEBI:36163",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:36163.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P00401.json",
+      "title": "UniProt fungal cytochrome c oxidase Fe(II)-heme a binding site (P00401)",
+      "claim": "UniProtKB:P00401 (Saccharomyces cerevisiae Cox1) axial binding-site feature at His-378 annotates low-spin Fe(II)-heme a (CHEBI:61715) with experimental ECO:0000269 evidence (PMIDs 30598554, 30598556) and ECO:0007744 PDB structures.",
+      "locator": "JSON Pointer /features/37",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P98002.json",
+      "title": "UniProt bacterial cytochrome c oxidase Fe(II)-heme a binding site (P98002)",
+      "claim": "UniProtKB:P98002 (Paracoccus denitrificans cytochrome c oxidase subunit 1-beta) axial binding-site feature at His-94 annotates Fe(II)-heme a (CHEBI:61715) as an issuing-database annotation without explicit ECO code.",
+      "locator": "JSON Pointer /features/26",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36163",
+      "title": "ChEBI CHEBI:36163",
+      "claim": "ChEBI links CHEBI:36163 and CHEBI:61715 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:36163/CHEBI:61715 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; UniProt COFACTOR comments on cytochrome c oxidases annotate generic heme (CHEBI:30413) while Binding site features specify CHEBI:61715."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:28:41Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate ferroheme a with verified ChEBI and UniProt P00401 and P98002 binding-site evidence",
+      "history_file": "history/records/ferroheme-a/2026-12-10T062841Z-antigravity-curator-4e85d6.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cadmium.yaml",
+    "slug": "cadmium"
+  },
+  "session": {
+    "id": "2026-12-10T063036Z-antigravity-curator-637d10",
+    "timestamp": "2026-12-10T06:30:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Retain UniProt P0AF18 projection and align PathwayMech edge-020 pointer claim (M8)",
+      "details": "Fix M8 from independent adversarial review: retain UniProtKB:P0AF18 /comments/2 in seed_sources.json, move the NagA in vitro metal-efficiency caveat onto the UniProt EvidenceItem, and keep /mechanistic_edges/19 claim scoped to projected fields."
+    }
+  ]
+}

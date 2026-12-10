@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/dihydrogenvanadate.yaml",
+    "slug": "dihydrogenvanadate"
+  },
+  "session": {
+    "id": "2026-12-10T062953Z-antigravity-curator-5c289c",
+    "timestamp": "2026-12-10T06:29:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on P49053 cofactor citation (M2)",
+      "details": "Fix M2 from independent adversarial review: attribute PMIDs 8552646 and 9165086 to ECO:0000269 and PMID 7744081 to ECO:0000305 matching UniProtKB:P49053 /comments/2 verbatim."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ttq-cofactor.yaml",
+    "slug": "ttq-cofactor"
+  },
+  "session": {
+    "id": "2026-12-10T063052Z-antigravity-curator-f709e5",
+    "timestamp": "2026-12-10T06:30:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add UniProt P22619 TTQ cross-link evidence and disclose CHEBI:134061 vs CHEBI:20251 split (M9)",
+      "details": "Fix M9 from independent adversarial review: attach verified Paracoccus denitrificans MauA (P22619) experimental ECO:0000269 cross-link evidence (PMID 1409575) and transparently document the upstream CHEBI:134061 vs CHEBI:20251 ID split."
+    }
+  ]
+}

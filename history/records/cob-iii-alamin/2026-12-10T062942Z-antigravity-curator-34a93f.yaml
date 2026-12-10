@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cob-iii-alamin.yaml",
+    "slug": "cob-iii-alamin"
+  },
+  "session": {
+    "id": "2026-12-10T062942Z-antigravity-curator-34a93f",
+    "timestamp": "2026-12-10T06:29:42Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate cob(III)alamin with verified ChEBI and UniProt Q9XDM9 PduS evidence",
+      "details": "Add cob(III)alamin (CHEBI:28911) from recursive ChEBI is_a cofactor sweep completing the Co(I)/Co(II)/Co(III) cobalamin redox triad, backed by Salmonella typhimurium PduS evidence."
+    }
+  ]
+}

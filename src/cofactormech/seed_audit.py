@@ -119,7 +119,26 @@ def audit(records, index, queue):
                 if not link["relation"].startswith("CONJUGATE_FORM_"):
                     for entries in own.get("database_accessions", {}).values():
                         aliases |= {"MetaCyc:" + e["accession_number"] for e in entries if e.get("source_name") == "MetaCyc"}
-                _require(any(e["predicate"] in predicate and (e["subject"] if e["predicate"] == "consumes" else e["object"]) in aliases for e in edges), "selected pathway edge does not support relation")
+                matching_endpoints = {
+                    e["subject"] if e["predicate"] == "consumes" else e["object"]
+                    for e in edges
+                    if e["predicate"] in predicate
+                    and (e["subject"] if e["predicate"] == "consumes" else e["object"]) in aliases
+                }
+                _require(bool(matching_endpoints), "selected pathway edge does not support relation")
+                for ev, x in zip(link["evidence"], selected):
+                    if ev["reference"].startswith("https://www.ebi.ac.uk/chebi/") and ev["locator"].startswith("JSON Pointer /database_accessions"):
+                        xrefs = set()
+                        if isinstance(x, dict):
+                            for entries in x.values():
+                                if isinstance(entries, list):
+                                    xrefs |= {"MetaCyc:" + e["accession_number"] for e in entries if e.get("source_name") == "MetaCyc"}
+                        elif isinstance(x, list):
+                            xrefs |= {"MetaCyc:" + e["accession_number"] for e in x if isinstance(e, dict) and e.get("source_name") == "MetaCyc"}
+                        _require(
+                            not link["relation"].startswith("CONJUGATE_FORM_") and bool(matching_endpoints & xrefs),
+                            "ChEBI database_accessions citation does not match pathway chemical alias",
+                        )
             elif "canonical_examples" in target:
                 examples = {x["protein_id"] for x in target["canonical_examples"]}
                 matched = False

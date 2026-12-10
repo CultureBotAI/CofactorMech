@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/iron-sulfur-2fe-2s.yaml",
+    "slug": "iron-sulfur-2fe-2s"
+  },
+  "session": {
+    "id": "2026-12-10T062959Z-antigravity-curator-605b4d",
+    "timestamp": "2026-12-10T06:29:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on B5ZZ34 cofactor citation (M2)",
+      "details": "Fix M2 from independent adversarial review: attribute PMID 28574691 to ECO:0000269 and PMID 27102126 to ECO:0000305 matching UniProtKB:B5ZZ34 /comments/4 verbatim."
+    }
+  ]
+}

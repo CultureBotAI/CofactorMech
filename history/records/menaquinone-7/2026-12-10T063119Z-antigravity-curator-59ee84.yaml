@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/menaquinone-7.yaml",
+    "slug": "menaquinone-7"
+  },
+  "session": {
+    "id": "2026-12-10T063119Z-antigravity-curator-59ee84",
+    "timestamp": "2026-12-10T06:31:19Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental Bacillus subtilis ForC UniProt O34720 menaquinone-7 binding-site evidence (M9)",
+      "details": "Fix M9 from independent adversarial review: attach verified Bacillus subtilis ForC (O34720) /features/12 experimental ECO:0000269 (PMID 40855134, PDB 8RR0) binding-site evidence for exact CHEBI:44245."
+    }
+  ]
+}

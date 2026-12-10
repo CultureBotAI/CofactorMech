@@ -1,0 +1,94 @@
+{
+  "id": "CofactorMech:ferroheme-d1",
+  "name": "ferroheme d1",
+  "chemical_id": "CHEBI:61147",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "ferroheme d1 is represented by the precise ChEBI entity CHEBI:61147. Ferroheme d1 (a dioxoisobacteriochlorin iron complex) is the nitrite-reducing catalytic prosthetic group uniquely found in denitrifying bacterial cytochrome cd1 nitrite reductases (NirS). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:61147",
+      "title": "ChEBI CHEBI:61147",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:61147.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P24474.json",
+      "title": "UniProt bacterial NirS heme d1 binding site (P24474)",
+      "claim": "UniProtKB:P24474 (Pseudomonas aeruginosa cytochrome cd1 nitrite reductase NirS) proximal binding-site feature at His-207 annotates heme d1 (CHEBI:60549) with experimental ECO:0000269 evidence (PMID 9331415) and ECO:0007744 (PDB 1NIR).",
+      "locator": "JSON Pointer /features/11",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:61147",
+      "title": "ChEBI CHEBI:61147",
+      "claim": "ChEBI links CHEBI:61147 and CHEBI:60549 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:DENITRIFICATION-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge denitrification-edge-055 records UniProtKB:P24474 has_cofactor CHEBI:60549 referencing UniProtKB:P24474 /features/11. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The retained UniProtKB:P24474 (Pseudomonas aeruginosa NirS) /features/11 binding-site projection provides experimental ECO:0000269 (PMID 9331415) and ECO:0007744 (PDB 1NIR) evidence for heme d1 (CHEBI:60549) without asserting a fixed iron redox state throughout catalysis. The pathway chemical is CHEBI:60549, a distinct conjugate form of CHEBI:61147; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge denitrification-edge-055 records UniProtKB:P24474 has_cofactor CHEBI:60549 referencing UniProtKB:P24474 /features/11. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/54",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P24474.json",
+          "title": "UniProt bacterial NirS heme d1 binding site (P24474)",
+          "claim": "UniProtKB:P24474 (Pseudomonas aeruginosa NirS) /features/11 annotates proximal binding of heme d1 (CHEBI:60549) with experimental ECO:0000269 evidence (PMID 9331415) and ECO:0007744 (PDB 1NIR).",
+          "locator": "JSON Pointer /features/11",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:61147",
+          "title": "ChEBI CHEBI:61147",
+          "claim": "ChEBI links CHEBI:61147 and CHEBI:60549 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60549"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:09Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/ferroheme-d1/2026-12-10T053309Z-antigravity-curator-6e39d6.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:30:31Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Retain UniProt P24474 /features/11 projection and align PathwayMech pointer claim (M8, M9)",
+      "history_file": "history/records/ferroheme-d1/2026-12-10T063031Z-antigravity-curator-89436b.yaml"
+    }
+  ]
+}

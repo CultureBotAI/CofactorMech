@@ -1,13 +1,29 @@
-# Initial seed provenance
+# Provenance and curation accounting
 
-This seed contains 14 cofactor entities: six coenzymes, three prosthetic groups
-and five metal ions. There are 28 ingredient supply links, 12 pathway links,
-14 PTM requirement-concept links and three additional named enzyme-example links.
-Supply describes chemical composition or a documented precursor relationship;
-it does not establish uptake, bioavailability, physiological occupancy or a
-universal organism requirement.
+## Current corpus summary (2026-12-10)
 
-## Candidate accounting
+The repository currently contains **115 curated microbial cofactor entities**
+(14 initial seed records from 2026-11-08 plus 101 microbiology-domain records
+added on 2026-12-10; multi-label category counts: 76 `PROSTHETIC_GROUP`, 28
+`COENZYME`, and 16 `METAL_ION`), backed by **146** append-only history sidecars
+under `history/records/`. Across the pinned upstream corpora there are **39**
+MediaIngredientMech supplier/precursor links (across 38 unique candidate paths,
+with 124 of the 162 current-role candidates explicitly deferred), **54**
+PathwayMech links, and **147** ProteinTraitsMech links. `seed_sources.json`
+retains **633** selected factual source projections with exact original-source
+SHA-256 digests and `CC-BY-4.0` provenance. Supply describes chemical
+composition or a documented precursor relationship; it does not establish
+uptake, bioavailability, physiological occupancy or a universal organism
+requirement.
+
+## Initial seed baseline (2026-11-08)
+
+The initial 2026-11-08 seed contained 14 cofactor entities: six coenzymes, three
+prosthetic groups and five metal ions, with 28 ingredient supply links (134
+deferred candidates), 12 pathway links, 14 PTM requirement-concept links, three
+additional named enzyme-example links, and 232 selected source projections.
+
+### Initial baseline candidate accounting (2026-11-08)
 
 `curation/mim_candidates.tsv` inventories every record whose current
 `nutritional_roles` contains COFACTOR_PROVIDER, VITAMIN_SOURCE or TRACE_ELEMENT at
@@ -19,13 +35,16 @@ Historical TRACE_ELEMENT text in Kbr, Ki, Licl, Nabr and Naf was excluded becaus
 those records currently carry MINERAL_SOURCE. Role assignment alone was never
 used to establish cofactor activity.
 
-Twenty-eight candidates have curated supplier links. The remaining 134 are
-explicitly deferred: 30 formulations/mixtures, 38 vitamins or precursors,
+In the 2026-11-08 initial seed, 28 candidates had curated supplier links and 134
+were explicitly deferred (30 formulations/mixtures, 38 vitamins or precursors,
 53 metal/nonmetal candidates, 12 chemical identities and one cofactor chemistry
-case. These are research dispositions, not claims that the candidates lack
-biological activity. Haemin (CHEBI:50385) remains deferred: chloridoiron(III)
-chemistry is not substituted for ferroheme, ferriheme or an unspecified heme
-requirement. Generic cobalamin is not substituted for methyl/adenosylcobalamin.
+case); the 2026-12-10 microbiology expansion below promoted 10 additional unique
+paths (11 links, bringing totals to 39 supplier links across 38 unique paths and
+124 deferred candidates). These are research dispositions, not claims that the
+candidates lack biological activity. Haemin (CHEBI:50385) remains deferred:
+chloridoiron(III) chemistry is not substituted for ferroheme, ferriheme or an
+unspecified heme requirement. Generic cobalamin is not substituted for
+methyl/adenosylcobalamin.
 
 MIM issue 1265 was open and main still matched the cited revision when checked
 on 2026-11-08. Every MIM link is PROVISIONAL and retains the actual legacy ID plus
@@ -57,7 +76,8 @@ records; no MetaCyc database or literature text is redistributed.
 
 ## Evidence scope
 
-`seed_sources.json` retains 232 selected source projections with original source
+`seed_sources.json` originally retained 232 selected source projections in the
+2026-11-08 seed and now retains **633** projections with original source
 byte SHA-256, source URL, licence and either exact commit/path or retrieval time.
 For live databases, ChEBI `modified_on` and UniProt `entryAudit` preserve their
 reported versions. A projection omits fields; its original-source digest does
@@ -100,3 +120,161 @@ complete upstream search. CI runs this check and corruption tests through
 the TSV and source index are maintained provenance inputs, not hidden generated
 owners. Replacing a source projection requires rechecking every affected claim
 and preserving provenance. A future source release is a new curation task.
+
+## Microbiology-domain expansion (2026-12-10)
+
+A bounded microbiology-domain curation sweep (combining the three pinned corpora,
+reviewed Swiss-Prot cofactor annotations, direct ChEBI `has role` hierarchies,
+and a recursive ChEBI `is_a` inherited-role sweep to depth 2) added **101 new
+cofactor entities** (expanding the corpus from 14 to **115 curated microbial
+cofactors**):
+
+- **Metal ions (11 added; 16 total):** `magnesium`, `iron-ii`, `iron-iii`,
+  `potassium`, `calcium`, `sodium`, `copper-i`, `cobalt-iii`, `lanthanum`,
+  `cerium`, and `cadmium` (explicitly scoped to alternative in vitro bacterial
+  substitutions and marine diatom carbonic anhydrase context).
+- **Iron-sulfur, heterometallic, vanadate, and nickel-pincer clusters (13 added):**
+  `iron-sulfur-4fe-4s`, `iron-sulfur-2fe-2s`, `iron-sulfur-3fe-4s`,
+  `iron-sulfur-8fe-7s`, `iron-sulfur-oxygen-4fe-2o-2s`,
+  `nickel-iron-sulfur-nife4s4`, `nickel-iron-sulfur-nife4s5`,
+  `copper-sulfur-4cu-s`, `iron-molybdenum-cofactor`, `iron-vanadium-cofactor`,
+  `iron-iron-cofactor`, `nickel-pincer-nucleotide`, and `dihydrogenvanadate`.
+- **Heme, siroheme, porphinoid, and chlorophyll/bacteriochlorophyll tetrapyrroles (23 added):**
+  `ferroheme-b`, `ferriheme-b`, `ferroheme-c`, `siroheme`,
+  `fe-coproporphyrin-iii`, `ferriheme-a`, `ferroheme-a`, `ferroheme-o`,
+  `heme-d-cis-diol`, `heme-d-gamma-spirolactone`, `ferroheme-d1`,
+  `coenzyme-f430`, `chlorophyll-a`, `chlorophyll-a-prime`, `chlorophyll-b`,
+  `chlorophyll-c1`, `chlorophyll-c2`, `chlorophyll-d`, `chlorophyll-f`,
+  `divinyl-chlorophyll-a`, `divinyl-chlorophyll-b`, `bacteriochlorophyll-a`,
+  and `bacteriochlorophyll-b`.
+- **Molybdopterin and tungstopterin cofactors (8 added):** `mo-bis-mgd`,
+  `mo-molybdopterin`, `mo-molybdopterin-sulfurated`, `mo-mcd`, `mo-se-mcd`,
+  `mo-mgd`, `w-bis-mgd`, and `bis-molybdopterin-tungsten`.
+- **Specific corrinoid and cobalamin cofactors (6 added):** `adenosylcobalamin`,
+  `methylcobalamin`, `factor-iii-cobamide`, `cob-iii-alamin`, `cob-ii-alamin`,
+  and `cob-i-alamin`.
+- **Organic coenzymes, flavins, nicotinamides, vitamin B6, pterins, thiols, F420,
+  quinones, carotenoids, and modified-residue prosthetic groups (40 added):**
+  `nadp`, `nadph`, `nadh`, `fadh2`, `fmnh2`, `riboflavin` (specifically scoped
+  to bacterial enzymes binding unphosphorylated riboflavin directly, such as
+  *Vibrio cholerae* NqrB), `fmn-l-threonine`, `prenyl-fmn`, `prenyl-fmnh2`,
+  `6-hydroxy-fad`, `pyridoxamine-5-phosphate`, `r-lipoic-acid`,
+  `pantetheine-4-phosphate`, `dipyrromethane-cofactor`,
+  `s-adenosyl-l-methionine`, `tetrahydrofolate`,
+  `5-10-methylenetetrahydrofolate`, `tetrahydrobiopterin`,
+  `tetrahydromonapterin`, `pyrroloquinoline-quinone`, `pyrroloquinoline-quinol`,
+  `ttq-cofactor`, `l-topaquinone`, `mio-cofactor`, `pyruvoyl-cofactor`
+  (explicitly scoped to covalently bound autocatalytic pyruvoyl prosthetic
+  groups, not free cytosolic pyruvate), `coenzyme-b`, `coenzyme-f420`,
+  `fo-deazariboflavin`, `dmrl-cofactor`, `glutathione`, `mycothiol`,
+  `bacillithiol`, `l-ascorbic-acid` (explicitly qualifying bacterial
+  Fe(II)/2-oxoglutarate-dependent dioxygenase citations as in vitro assay
+  reactivation rather than endogenous bacterial biosynthesis),
+  `premycofactocin`, `menaquinone-7`, `phylloquinone`, `3-hydroxyechinenone`,
+  `echinenone`, `beta-carotene`, and `zeaxanthin`.
+
+### Bounded frontier scope and exclusion accounting
+
+The microbiology search frontier combined five bounded sources at the same
+pinned commits (`MIM 0529fc6b`, `PathwayMech 9584009d`, `PTM 8d08b33c`):
+
+1. All 287 `proteintraitsmech` `cofactor_requirement/chebi/*.yaml` concepts and
+   all 5,957 `enzymatic_activity/ec/*.yaml` records (13,493 unique UniProtKB
+   `canonical_examples` cross-matched against reviewed Bacteria, Archaea, and
+   Fungi Swiss-Prot cofactor annotations).
+2. All 282 `PathwayMech` pathways (1,073 `has_cofactor` edges plus cofactor
+   biosynthesis/regeneration `produces` and `consumes` edges).
+3. All 162 current-role `MediaIngredientMech` candidates in
+   `curation/mim_candidates.tsv`: 11 additional supplier/precursor links were
+   verified (`Fe(NH4)2(SO4)2 x 7 H2O` -> `iron-ii`; `CuCl` -> `copper-i`;
+   `L-ascorbic acid` and `Na-ascorbate` -> `l-ascorbic-acid`; `Vitamin K1` ->
+   `phylloquinone`; `Na2MoO4`, two dihydrate entries, heptahydrate, and
+   diammonium molybdate -> `mo-molybdopterin` as `PRECURSOR_SUPPLIED_BY` via
+   `MetaCyc:PWY-6823`; and `Riboflavin` -> `riboflavin` in addition to its
+   existing `PRECURSOR_SUPPLIED_BY` link on `fmn`), bringing total curated
+   supplier links from 28 to 39 across 38 unique candidate paths (124 deferred).
+4. ChEBI direct `has role` hierarchies for `CHEBI:23357` (cofactor),
+   `CHEBI:23354` (coenzyme), `CHEBI:26348` (prosthetic group), and
+   `CHEBI:24430` (group transfer coenzymes) plus a recursive `is_a` descendant
+   sweep (depth <= 2) over role-bearing cofactor classes (227 descendants, 138
+   initially uncovered). Exclusion policy across direct and inherited-role
+   ChEBI entries:
+   - **Non-cofactor redox-signaling alarmones:** `coenzyme F390-A`
+     (`CHEBI:62784`) and `coenzyme F390-G` (`CHEBI:62786`) are methanogenic
+     archaeal oxidative-stress signaling/storage derivatives of F420 with no
+     documented catalytic enzymatic coenzyme role (0 Swiss-Prot, 0 PathwayMech,
+     0 PTM EC hits) and are excluded.
+   - **Biosynthetic intermediates and precursors:** precorrins (`precorrin-1`
+     through `precorrin-8X`, `cobalt-precorrin-4` through `8`,
+     `hydrogenobyrinic acid`, `adenosylcobyric acid`, `adenosylcobinamide GDP`),
+     `chlorophyllide a/b`, `bacteriochlorophyllide a/c/d/e/f/g`,
+     `7(1)-hydroxychlorophyll a`, `geranylgeranyl-chlorophyll a`,
+     `12,18-didecarboxysirohaem`, `pyridoxine 5'-phosphate` (PNP), `L cluster`
+     (`CHEBI:85715`, NifB-co precursor), and `8-amino-/8-formyl-/8-carboxy-FMN`
+     (`CHEBI:140135`/`140156`/`140157`, roseoflavin antibiotic biosynthesis
+     intermediates).
+   - **Siderophores (44, `CHEBI:26672`), generic/Markush classes, transient
+     radicals, damaged byproducts, and isolated/synthetic salts:** generic
+     `NAD`/`NADP`/`NAD(P)H`/`heme a,b,o`/`Mo-molybdopterin`/`W-molybdopterin`/
+     `FeS` parent classes, Markush R-group alkyl-homologue families
+     `bacteriochlorophyll c` (`CHEBI:60197`, `is_r_group: true`, which forms
+     protein-free self-aggregates in chlorosomes while CsmA His-25 coordinates
+     BChl *a*) and `bacteriochlorophyll e` (`CHEBI:189438`), semiquinone/flavin radicals (`FADH(.)`, `FMNH(.)`, PQQ
+     semiquinone), damaged `2-hydro-/6-hydro-NAD(P)`, `hemin` (`CHEBI:50385`),
+     `hematin` (`CHEBI:36161`), `sulfitocobalamin`, `fodipir` (`CHEBI:749632`),
+     `W(VI)O2(OH)-molybdopterin` (`CHEBI:71307`, mono-W-MPT; native microbial
+     tungstoenzymes use `W-bis-MPT` `CHEBI:30402` or `W-bis-MGD` `CHEBI:61128`),
+     `NiFe3S4 cluster` (`CHEBI:61258`, in vitro reconstituted/sub-motif; native
+     CODH uses `[Ni-4Fe-4S]` `CHEBI:47739` / `[Ni-4Fe-5S]` `CHEBI:177874`),
+     `ferriheme a3` (`CHEBI:83281`, ChEBI `H62` saturated-tail formula artifact),
+     2-star unlinked cobamides (`CHEBI:157765`/`157767`) and Mo-MAD
+     (`CHEBI:231441`/`231442`), and `4-methylideneimidazole-5-one cofactor`
+     (`CHEBI:50997`, free-core sibling of curated `mio-cofactor`
+     `CHEBI:155971`).
+   - **Non-microbial or unlinked eukaryotic entries:** land-plant
+     `phytochromobilin` and amoebozoan microbial-eukaryote
+     `tetrahydrodictyopterin` (*Dictyostelium discoideum*, deferred due to zero
+     Swiss-Prot/PTM/PathwayMech cofactor links).
+5. All 122 distinct ChEBI cofactors annotated across all reviewed Swiss-Prot
+   proteins across all domains of life (84 covered by the 115 curated records).
+
+The remaining **38** uncovered Swiss-Prot cofactors partition cleanly into seven
+exact, disjoint categories (`14 + 8 + 2 + 3 + 1 + 1 + 9 = 38`):
+
+- **Generic unspecified parent classes (14):** `CHEBI:60240` (divalent metal
+  cation), `CHEBI:30413` (heme), `CHEBI:24875` (iron cation), `CHEBI:23378`
+  (copper cation), `CHEBI:30408` (iron-sulfur cluster), `CHEBI:25516` (nickel
+  cation), `CHEBI:25213` (metal cation), `CHEBI:60242` (monovalent inorganic
+  cation), `CHEBI:33913` (corrinoid), `CHEBI:60400` (nickel-iron-sulfur
+  cluster), `CHEBI:60531` (flavin(1-)), `CHEBI:38201` (bacteriochlorophyll),
+  `CHEBI:35172` (vanadium cation), and `CHEBI:16374` (menaquinone).
+- **Nonmetal anions, ammonium, and general nucleotide/allosteric effectors outside
+  the schema categories (8):** `CHEBI:28938` (ammonium), `CHEBI:17996`
+  (chloride), `CHEBI:30616` (ATP(4-)), `CHEBI:58130` (myo-inositol
+  hexakisphosphate(12-)), `CHEBI:17544` (hydrogencarbonate), `CHEBI:43474`
+  (hydrogenphosphate), `CHEBI:456215` (AMP(2-)), and `CHEBI:16189` (sulfate).
+- **Synthetic assay quinone analogs (2):** `CHEBI:72953` (decylplastoquinone)
+  and `CHEBI:52020` (6-decylubiquinone).
+- **Non-physiological in vitro metal substitutes (3):** `CHEBI:35104`
+  (`Sr(2+)`), `CHEBI:49807` (`Pb(2+)`), and `CHEBI:37136` (`Ba(2+)`).
+- **Metazoan-only cofactor (1):** `CHEBI:20489` (LTQ, animal lysyl oxidase).
+- **Upstream ChEBI ID sibling covered via cofactor-role entry (1):**
+  `CHEBI:20251` (tryptophan tryptophylquinone residue, lacking a ChEBI cofactor
+  role; covered by `CofactorMech:ttq-cofactor` `CHEBI:134061` with explicit ID
+  split disclosure).
+- **Upstream ChEBI role-gap microbial candidates (9):** entries currently
+  lacking `CHEBI:23357`/`23354`/`26348` roles required by
+  `cofactormech.seed_audit` (`binuclear copper ion` `CHEBI:47357`, `cysteine
+  tryptophylquinone residue` `CHEBI:20252`, `ubiquinones` `CHEBI:16389`,
+  `bacteriopheophytin` `CHEBI:60411`, `Nd(3+)` `CHEBI:229785`, `Pr(3+)`
+  `CHEBI:229784`, `Sm(3+)` `CHEBI:49890`, `Eu(3+)` `CHEBI:49591`, and `Mn(3+)`
+  `CHEBI:29041`). Additional literature microbial cofactors currently blocked by
+  the same upstream ChEBI role gap include `5,6,7,8-tetrahydromethanopterin`
+  (`CHEBI:17321`), `methanofuran` (`CHEBI:17448`), `methanophenazine`
+  (`CHEBI:29118`), `trypanothione` (`CHEBI:17842`), `phycocyanobilin`
+  (`CHEBI:48863`), and `(6R)-5,10-methenyltetrahydrofolic acid` (MTHF,
+  `CHEBI:15638`, photolyase/cryptochrome antenna cofactor).
+
+`seed_sources.json` now retains **633** selected factual source projections
+(with `organism.lineage` preserved across all retained UniProt projections) with
+exact raw-source SHA-256 digests and `CC-BY-4.0` provenance.

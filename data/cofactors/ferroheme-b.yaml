@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:ferroheme-b",
+  "name": "ferroheme b",
+  "chemical_id": "CHEBI:17627",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "ferroheme b is represented by the precise ChEBI entity CHEBI:17627. Ferroheme b (iron(II) protoporphyrin IX) is the non-covalently bound protoheme prosthetic group of microbial b-type cytochromes, catalases, peroxidases, globins, and cytochrome P450 monooxygenases; iron redox state cycles during catalysis. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17627",
+      "title": "ChEBI CHEBI:17627",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:17627.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_17627",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/ferroheme-b-chebi17627.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/ferroheme-b-chebi17627.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/ferroheme-b-chebi17627.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.14.15.42",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A0A224AU14 (Streptomyces atratus) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:60344. This link is restricted to that exemplar, not every member of EC:1.14.15.42. The UniProt cofactor annotation for Streptomyces atratus cites experimental ECO:0000269 evidence (PMIDs 37451485, 37555759, 40568218). The annotated cofactor (CHEBI:60344) is a conjugate form distinct from CHEBI:17627.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-14-15-42-ec1-14-15-42.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-15-42-ec1-14-15-42.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-15-42-ec1-14-15-42.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A0A224AU14 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A0A224AU14.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Streptomyces atratus cites experimental ECO:0000269 evidence (PMIDs 37451485, 37555759, 40568218).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17627",
+          "title": "ChEBI CHEBI:17627",
+          "claim": "ChEBI links CHEBI:17627 and CHEBI:60344 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60344"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:DENITRIFICATION-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge denitrification-edge-053 records UniProtKB:G3XD18 has_cofactor CHEBI:60344. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:60344, a distinct conjugate form of CHEBI:17627; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge denitrification-edge-053 records UniProtKB:G3XD18 has_cofactor CHEBI:60344. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/52",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17627",
+          "title": "ChEBI CHEBI:17627",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:17627 to CHEBI:60344.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60344"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:32:31Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/ferroheme-b/2026-12-10T053231Z-antigravity-curator-cb541d.yaml"
+    }
+  ]
+}

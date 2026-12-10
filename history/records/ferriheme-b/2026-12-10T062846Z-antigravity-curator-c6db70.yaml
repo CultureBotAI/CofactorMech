@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferriheme-b.yaml",
+    "slug": "ferriheme-b"
+  },
+  "session": {
+    "id": "2026-12-10T062846Z-antigravity-curator-c6db70",
+    "timestamp": "2026-12-10T06:28:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate ferriheme b with verified ChEBI cofactor role and explicit UniProt speciation gap",
+      "details": "Add ferriheme b (CHEBI:36144) from recursive ChEBI is_a cofactor sweep as the oxidized Fe(III) redox counterpart of ferroheme b (CHEBI:17627)."
+    }
+  ]
+}

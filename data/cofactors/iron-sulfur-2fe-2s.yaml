@@ -1,0 +1,87 @@
+{
+  "id": "CofactorMech:iron-sulfur-2fe-2s",
+  "name": "[2Fe-2S] cluster",
+  "chemical_id": "CHEBI:190135",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "[2Fe-2S] cluster is represented by the precise ChEBI entity CHEBI:190135. The rhombic [2Fe-2S] iron-sulfur cluster (di-mu-sulfido-diiron) serves as an electron-transfer and redox-sensing prosthetic group in microbial ferredoxins, Rieske dioxygenases, and respiratory complexes. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:190135",
+      "title": "ChEBI CHEBI:190135",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:190135.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.2.1.25",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:B5ZZ34 (Rhizobium leguminosarum bv. trifolii (strain WSM2304)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:190135. This link is restricted to that exemplar, not every member of EC:4.2.1.25. The UniProt cofactor annotation for Rhizobium leguminosarum bv. trifolii (strain WSM2304) cites experimental ECO:0000269 evidence (PMID 28574691) and curator-inference ECO:0000305 evidence (PMID 27102126).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-2-1-25-ec4-2-1-25.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-2-1-25-ec4-2-1-25.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-2-1-25-ec4-2-1-25.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:B5ZZ34 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/B5ZZ34.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Rhizobium leguminosarum bv. trifolii (strain WSM2304) cites experimental ECO:0000269 evidence (PMID 28574691) and curator-inference ECO:0000305 evidence (PMID 27102126).",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY0-1352",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge e067 records UniProtKB:P0AFD1 has_cofactor CHEBI:190135. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nitrate-reduction-viii.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-viii.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-viii.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge e067 records UniProtKB:P0AFD1 has_cofactor CHEBI:190135. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/66",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:31:24Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/iron-sulfur-2fe-2s/2026-12-10T053124Z-antigravity-curator-d3ff2c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:29:59Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on B5ZZ34 cofactor citation (M2)",
+      "history_file": "history/records/iron-sulfur-2fe-2s/2026-12-10T062959Z-antigravity-curator-605b4d.yaml"
+    }
+  ]
+}

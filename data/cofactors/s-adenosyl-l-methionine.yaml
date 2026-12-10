@@ -1,0 +1,99 @@
+{
+  "id": "CofactorMech:s-adenosyl-l-methionine",
+  "name": "S-adenosyl-L-methionine zwitterion",
+  "chemical_id": "CHEBI:59789",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "S-adenosyl-L-methionine zwitterion is represented by the precise ChEBI entity CHEBI:59789. S-Adenosyl-L-methionine (SAM) is a ubiquitous sulfonium coenzyme acting as a methyl, aminopropyl, and 5'-deoxyadenosyl radical donor across microbial methyltransferases and the radical SAM enzyme superfamily (represented by the physiological zwitterion CHEBI:59789 used in UniProt and PathwayMech). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:59789",
+      "title": "ChEBI CHEBI:59789",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:59789.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_59789",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/s-adenosyl-l-methionine-zwitterion-chebi59789.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/s-adenosyl-l-methionine-zwitterion-chebi59789.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/s-adenosyl-l-methionine-zwitterion-chebi59789.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.1.99.14",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:C9RZ55 (Geobacillus sp. (strain Y412MC61)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:59789. This link is restricted to that exemplar, not every member of EC:4.1.99.14. The UniProt cofactor annotation for Geobacillus sp. (strain Y412MC61) cites experimental ECO:0000269 evidence (PMID 16968710).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-1-99-14-ec4-1-99-14.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-99-14-ec4-1-99-14.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-99-14-ec4-1-99-14.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:C9RZ55 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/C9RZ55.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Geobacillus sp. (strain Y412MC61) cites experimental ECO:0000269 evidence (PMID 16968710).",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY-6151",
+      "relation": "PRODUCED_BY",
+      "basis": "PathwayMech edge sam-cycle-edge-004 records RHEA:21081 produces CHEBI:59789. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/s-adenosyl-l-methionine-cycle-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/s-adenosyl-l-methionine-cycle-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/s-adenosyl-l-methionine-cycle-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge sam-cycle-edge-004 records RHEA:21081 produces CHEBI:59789. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:44Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/s-adenosyl-l-methionine/2026-12-10T053544Z-antigravity-curator-b8fbfc.yaml"
+    }
+  ]
+}

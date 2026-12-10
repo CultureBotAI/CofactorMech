@@ -1,0 +1,127 @@
+{
+  "id": "CofactorMech:iron-ii",
+  "name": "iron(2+)",
+  "chemical_id": "CHEBI:29033",
+  "categories": [
+    "METAL_ION"
+  ],
+  "description": "iron(2+) is represented by the precise ChEBI entity CHEBI:29033. Ferrous iron(2+) serves as a mononuclear non-heme catalytic cofactor in microbial dioxygenases, superoxide dismutases, dehydratases, and hydrolases; redox cycling with Fe(3+) depends on enzyme active-site context. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:29033",
+      "title": "ChEBI CHEBI:29033",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:29033.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:131378",
+      "relation": "SUPPLIED_BY",
+      "basis": "The source is a chemically specified iron(II) double salt hydrate containing iron in the +2 oxidation state (ferrous ammonium sulfate heptahydrate); supply is chemical composition, not proof of uptake, cellular availability or enzyme occupancy.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Fe_Nh42_So42_X_7_H2o.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Fe_Nh42_So42_X_7_H2o.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Fe_Nh42_So42_X_7_H2o.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:131378; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:131378",
+          "title": "ChEBI CHEBI:131378",
+          "claim": "ChEBI ontology relations link CHEBI:131378 to its component/conjugate species CHEBI:76243.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:76243",
+          "title": "ChEBI CHEBI:76243",
+          "claim": "ChEBI ontology relations link CHEBI:76243 to CHEBI:29033 via composition or conjugate acid/base relation.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_29033",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/iron-2-chebi29033.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/iron-2-chebi29033.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/iron-2-chebi29033.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.14.11.49",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A0A0E3USC3 (Amycolatopsis sp) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:29033. This link is restricted to that exemplar, not every member of EC:1.14.11.49. The UniProt cofactor annotation for Amycolatopsis sp cites experimental ECO:0000269 evidence (PMID 25855790).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-14-11-49-ec1-14-11-49.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-11-49-ec1-14-11-49.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-11-49-ec1-14-11-49.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A0A0E3USC3 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A0A0E3USC3.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Amycolatopsis sp cites experimental ECO:0000269 evidence (PMID 25855790).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY-7255",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge ergothioneine-edge-046 records UniProtKB:A0R5N0 has_cofactor CHEBI:29033. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/ergothioneine-biosynthesis-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/ergothioneine-biosynthesis-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/ergothioneine-biosynthesis-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge ergothioneine-edge-046 records UniProtKB:A0R5N0 has_cofactor CHEBI:29033. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/45",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:30:24Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/iron-ii/2026-12-10T053024Z-antigravity-curator-8c70c4.yaml"
+    }
+  ]
+}

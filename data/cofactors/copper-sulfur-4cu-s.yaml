@@ -1,0 +1,80 @@
+{
+  "id": "CofactorMech:copper-sulfur-4cu-s",
+  "name": "[4Cu-S] CuZ cluster",
+  "chemical_id": "CHEBI:33730",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "[4Cu-S] CuZ cluster is represented by the precise ChEBI entity CHEBI:33730. The tetranuclear mu4-sulfido-quadro-tetracopper (CuZ) cluster is the catalytic active-site prosthetic group of bacterial nitrous-oxide reductase (NosZ) in denitrification. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:33730",
+      "title": "ChEBI CHEBI:33730",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:33730.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.7.2.4",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P94127 (Achromobacter cycloclastes) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:33730. This link is restricted to that exemplar, not every member of EC:1.7.2.4. The UniProt cofactor annotation for Achromobacter cycloclastes uses sequence-model rule ECO:0000255; no direct assay of this exemplar is claimed.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-7-2-4-ec1-7-2-4.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-7-2-4-ec1-7-2-4.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-7-2-4-ec1-7-2-4.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:P94127 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P94127.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Achromobacter cycloclastes uses sequence-model rule ECO:0000255; no direct assay of this exemplar is claimed.",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:DENITRIFICATION-PWY",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge denitrification-edge-060 records UniProtKB:Q9HYL2 has_cofactor CHEBI:33730. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge denitrification-edge-060 records UniProtKB:Q9HYL2 has_cofactor CHEBI:33730. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/59",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:31:57Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/copper-sulfur-4cu-s/2026-12-10T053157Z-antigravity-curator-547eb3.yaml"
+    }
+  ]
+}

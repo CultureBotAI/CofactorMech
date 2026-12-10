@@ -1,0 +1,80 @@
+{
+  "id": "CofactorMech:iron-sulfur-3fe-4s",
+  "name": "[3Fe-4S] cluster",
+  "chemical_id": "CHEBI:21137",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "[3Fe-4S] cluster is represented by the precise ChEBI entity CHEBI:21137. The trinuclear [3Fe-4S] iron-sulfur cluster (tri-mu-sulfido-mu3-sulfido-triiron) acts as an electron-transfer prosthetic group in microbial hydrogenases, succinate/fumarate reductases, and ferredoxins. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:21137",
+      "title": "ChEBI CHEBI:21137",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:21137.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.12.1.5",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:E7FHF8 (Pyrococcus furiosus (strain ATCC 43587 / DSM 3638 / JCM 8422 / Vc1)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:21137. This link is restricted to that exemplar, not every member of EC:1.12.1.5. The UniProt cofactor annotation for Pyrococcus furiosus (strain ATCC 43587 / DSM 3638 / JCM 8422 / Vc1) cites experimental ECO:0000269 evidence (PMID 10714990).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-12-1-5-ec1-12-1-5.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-12-1-5-ec1-12-1-5.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-12-1-5-ec1-12-1-5.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:E7FHF8 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/E7FHF8.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Pyrococcus furiosus (strain ATCC 43587 / DSM 3638 / JCM 8422 / Vc1) cites experimental ECO:0000269 evidence (PMID 10714990).",
+          "locator": "JSON Pointer /comments/5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:DENITRIFICATION-PWY",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge denitrification-edge-051 records UniProtKB:G3XD87 has_cofactor CHEBI:21137. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge denitrification-edge-051 records UniProtKB:G3XD87 has_cofactor CHEBI:21137. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/50",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:31:29Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/iron-sulfur-3fe-4s/2026-12-10T053129Z-antigravity-curator-a90d10.yaml"
+    }
+  ]
+}

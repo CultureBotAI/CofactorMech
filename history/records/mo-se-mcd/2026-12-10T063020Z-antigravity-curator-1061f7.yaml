@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-se-mcd.yaml",
+    "slug": "mo-se-mcd"
+  },
+  "session": {
+    "id": "2026-12-10T063020Z-antigravity-curator-1061f7",
+    "timestamp": "2026-12-10T06:30:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct Eubacterium barkeri subunit name from NdhS to NdhM/NdhL (M5)",
+      "details": "Fix M5 from independent adversarial review: NdhS is the [2Fe-2S] subunit, whereas Mo-Se-MCD binds between NdhM and NdhL as documented in linked exemplar UniProtKB:Q0QLF1."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/prenyl-fmnh2.yaml",
+    "slug": "prenyl-fmnh2"
+  },
+  "session": {
+    "id": "2026-12-10T062830Z-antigravity-curator-48e096",
+    "timestamp": "2026-12-10T06:28:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate prenyl-FMNH2 with verified ChEBI, UniProt P0AG03, and PTM concept links",
+      "details": "Add prenyl-FMNH2 (CHEBI:87531) from recursive ChEBI is_a cofactor sweep with PTM COFACTOR_REQ_CHEBI_87531 and E. coli UbiX UniProt evidence."
+    }
+  ]
+}

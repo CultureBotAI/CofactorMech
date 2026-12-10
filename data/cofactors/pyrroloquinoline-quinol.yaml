@@ -1,0 +1,49 @@
+{
+  "id": "CofactorMech:pyrroloquinoline-quinol",
+  "name": "pyrroloquinoline quinol",
+  "chemical_id": "CHEBI:18356",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "pyrroloquinoline quinol is represented by the precise ChEBI entity CHEBI:18356. Pyrroloquinoline quinol (PQQH2) is the two-electron-reduced quinol redox counterpart of pyrroloquinoline quinone (PQQ, CHEBI:18315) formed during catalysis by microbial quinoprotein alcohol and sugar dehydrogenases; current UniProt and PTM cofactor annotations record oxidized PQQ(3-) (CHEBI:58442) rather than CHEBI:18356. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18356",
+      "title": "ChEBI CHEBI:18356",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:18356.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:18356/CHEBI:58459/CHEBI:77660 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; UniProt annotates quinoprotein dehydrogenases under oxidized PQQ(3-) (CHEBI:58442)."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:29:37Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate pyrroloquinoline quinol with verified ChEBI cofactor role and explicit speciation gap",
+      "history_file": "history/records/pyrroloquinoline-quinol/2026-12-10T062937Z-antigravity-curator-aad9bc.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:55:13Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Harmonize pyrroloquinoline-quinol category to PROSTHETIC_GROUP matching PQQ (R2-m2)",
+      "history_file": "history/records/pyrroloquinoline-quinol/2026-12-10T065513Z-antigravity-curator-97a5fa.yaml"
+    }
+  ]
+}

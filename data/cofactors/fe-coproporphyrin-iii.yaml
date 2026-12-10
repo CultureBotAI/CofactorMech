@@ -1,0 +1,99 @@
+{
+  "id": "CofactorMech:fe-coproporphyrin-iii",
+  "name": "Fe-coproporphyrin III",
+  "chemical_id": "CHEBI:60454",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Fe-coproporphyrin III is represented by the precise ChEBI entity CHEBI:60454. Iron-coproporphyrin III (coproheme) acts transiently as both consumed substrate and self-processing redox cofactor in Gram-positive (Actinobacteria and Firmicutes) coproheme decarboxylases (ChdC), undergoing oxidative decarboxylation to ferroheme b; CHEBI:60454 represents Fe(II)-coproheme whereas resting ChdC binds Fe(III)-coproheme. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:60454",
+      "title": "ChEBI CHEBI:60454",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:60454.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_60454",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/fe-coproporphyrin-iii-chebi60454.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/fe-coproporphyrin-iii-chebi60454.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/fe-coproporphyrin-iii-chebi60454.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.3.98.5",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A0RLH0 (Bacillus thuringiensis (strain Al Hakam)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:68438. This link is restricted to that exemplar, not every member of EC:1.3.98.5. The UniProt cofactor annotation for Bacillus thuringiensis (strain Al Hakam) uses sequence-model rule ECO:0000255; no direct assay of this exemplar is claimed. UniProt notes that Fe-coproporphyrin III acts as both substrate and redox cofactor in this Gram-positive coproheme decarboxylase exemplar. The annotated cofactor (CHEBI:68438) is a conjugate form distinct from CHEBI:60454.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-3-98-5-ec1-3-98-5.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-3-98-5-ec1-3-98-5.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-3-98-5-ec1-3-98-5.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A0RLH0 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A0RLH0.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Bacillus thuringiensis (strain Al Hakam) uses sequence-model rule ECO:0000255; no direct assay of this exemplar is claimed. UniProt notes that Fe-coproporphyrin III acts as both substrate and redox cofactor in this Gram-positive coproheme decarboxylase exemplar.",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:60454",
+          "title": "ChEBI CHEBI:60454",
+          "claim": "ChEBI links CHEBI:60454 and CHEBI:68438 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:68438"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:32:47Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/fe-coproporphyrin-iii/2026-12-10T053247Z-antigravity-curator-f2f7b1.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:31:57Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Clarify dual substrate/cofactor mechanism and Fe(II)/Fe(III) state in description (m2)",
+      "history_file": "history/records/fe-coproporphyrin-iii/2026-12-10T063157Z-antigravity-curator-abde76.yaml"
+    }
+  ]
+}

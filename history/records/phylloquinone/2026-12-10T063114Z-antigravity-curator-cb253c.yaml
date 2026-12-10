@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/phylloquinone.yaml",
+    "slug": "phylloquinone"
+  },
+  "session": {
+    "id": "2026-12-10T063114Z-antigravity-curator-cb253c",
+    "timestamp": "2026-12-10T06:31:14Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental cyanobacterial Photosystem I UniProt P0A405 phylloquinone evidence (M9)",
+      "details": "Fix M9 from independent adversarial review: attach verified Thermosynechococcus vestitus BP-1 PsaA (P0A405) /features/28 and /comments/2 experimental ECO:0000269 evidence for phylloquinone (CHEBI:18067)."
+    }
+  ]
+}
