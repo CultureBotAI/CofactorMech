@@ -72,6 +72,95 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/cobalamin/2026-11-09T014227Z-cofactor-stream-c-b8087e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:54:59Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a cob(I)alamin adenosylation causal graph",
+      "history_file": "history/records/cobalamin/2026-12-10T085459Z-codex-f7cf78.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cobalamin-salmonella-pduo",
+      "title": "Adenosylation of cob(I)alamin and conditional growth supported by its product",
+      "organism": "Salmonella enterica serovar Typhimurium LT2 derivatives; recombinant PduO produced in Escherichia coli",
+      "context": "Separate experiments: anaerobic in vitro adenosylation using a partially purified PduO inclusion-body preparation, and AdoCbl supplementation of S. enterica BE121 (pduO cobA) on 1,2-propanediol minimal medium.",
+      "limitations": [
+        "CHEBI:30411 is an oxidation-unspecified class. The input assertion is restricted to its cob(I)alamin member (CHEBI:15982); it does not apply to every cobalamin or vitamin B12 derivative.",
+        "Adenosylcobalamin is a distinct product (CHEBI:18408), not an alternative name for the cobalamin anchor.",
+        "Cob(I)alamin was generated from hydroxocobalamin with titanium(III) citrate; ATP, magnesium and the PduO preparation were present under anaerobic conditions.",
+        "The growth experiment used separately supplied AdoCbl, not material transferred from the in vitro reaction.",
+        "AdoCbl supported mutant growth but did not restore the wild-type growth rate; no universal bacterial growth requirement is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "cobalamin",
+          "label": "Cobalamin class: assayed cob(I)alamin member (CHEBI:15982)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:30411"
+        },
+        {
+          "id": "adocbl",
+          "label": "Adenosylcobalamin (AdoCbl)",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:18408"
+        },
+        {
+          "id": "mutant-growth",
+          "label": "Growth of BE121 (pduO cobA) on 1,2-propanediol minimal medium",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pduo-adenosylation",
+          "subject": "cobalamin",
+          "relation": "CONVERTED_TO",
+          "object": "adocbl",
+          "statement": "The assayed cob(I)alamin member is converted to adenosylcobalamin by the PduO preparation in the presence of ATP under the reported reducing conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+              "title": "Functional genomic, biochemical, and genetic characterization of the Salmonella pduO gene, an ATP:cob(I)alamin adenosyltransferase gene.",
+              "claim": "Spectra before and after PduO addition, component-omission assays and product photolysis identify cob(I)alamin as substrate and AdoCbl as product.",
+              "locator": "Methods: ATP:cob(I)alamin adenosyltransferase assays; Results: The PduO protein has ATP:cob(I)alamin adenosyltransferase activity; Figure 5"
+            },
+            {
+              "reference": "https://www.ebi.ac.uk/chebi/CHEBI:30411",
+              "title": "ChEBI cobalamin class",
+              "claim": "Cob(I)alamin CHEBI:15982 is explicitly a member of cobalamin CHEBI:30411; this is identity scope, not experimental conversion evidence.",
+              "locator": "Ontology, incoming is-a relation from CHEBI:15982",
+              "source_license": "CC-BY-4.0"
+            },
+            {
+              "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18408",
+              "title": "ChEBI cobamamide",
+              "claim": "The separately identified cobamamide product has adenosylcobalamin names; it is not equated with CHEBI:30411.",
+              "locator": "Names and ontology",
+              "source_license": "CC-BY-4.0"
+            }
+          ]
+        },
+        {
+          "id": "adocbl-mutant-growth",
+          "subject": "adocbl",
+          "relation": "ENABLES",
+          "object": "mutant-growth",
+          "statement": "AdoCbl supplementation permits growth of the pduO cobA double mutant on 1,2-propanediol minimal medium, whereas cyanocobalamin does not under the tested conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+              "title": "Functional genomic, biochemical, and genetic characterization of the Salmonella pduO gene, an ATP:cob(I)alamin adenosyltransferase gene.",
+              "claim": "Growth curves show conditional rescue by the adenosylated product, with growth slower than wild type.",
+              "locator": "Results: AdoCbl corrects the phenotype of cobA pduO double mutants; Figure 3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

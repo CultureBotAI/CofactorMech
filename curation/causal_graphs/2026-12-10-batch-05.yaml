@@ -1,0 +1,41 @@
+{
+  "batch_id": "2026-12-10-cobalamin-05",
+  "scope": "Cobalamin class scoped to cob(I)alamin conversion, plus a separately measured product-supplementation phenotype.",
+  "curator": "codex",
+  "status": "curated_pending_independent_scientific_review",
+  "records": [
+    {
+      "path": "data/cofactors/cobalamin.yaml",
+      "graph_id": "cobalamin-salmonella-pduo",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+          "fulltext_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC95042/",
+          "inspected": "Full text through Tavily: assay methods, PduO activity results, growth results, Figures 3 and 5.",
+          "artifact_id": "source:valency:pubmed-11160088-json",
+          "artifact_sha256": "c7f5a08cc74de766e0df7297be2e47aa8ab99bf2aada9439d860f7e306b11dca",
+          "fulltext_extraction_sha256": "8c281d95e59d2d3a3cd680871ca8c7d752a60f3cbfda16b5e067261df3f37c49"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:30411",
+          "inspected": "Live ChEBI definition and incoming class relations."
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18408",
+          "inspected": "Live ChEBI chemical identity, names and ontology."
+        }
+      ]
+    }
+  ],
+  "scientific_limits": [
+    "CHEBI:30411 is an oxidation-unspecified class. The input assertion is restricted to its cob(I)alamin member (CHEBI:15982); it does not apply to every cobalamin or vitamin B12 derivative.",
+    "Adenosylcobalamin is a distinct product (CHEBI:18408), not an alternative name for the cobalamin anchor.",
+    "Cob(I)alamin was generated from hydroxocobalamin with titanium(III) citrate; ATP, magnesium and the PduO preparation were present under anaerobic conditions.",
+    "The growth experiment used separately supplied AdoCbl, not material transferred from the in vitro reaction.",
+    "AdoCbl supported mutant growth but did not restore the wild-type growth rate; no universal bacterial growth requirement is asserted."
+  ],
+  "access_limitations": [
+    "Publisher full text is retained privately; public metadata/abstract artifact registration follows the literature workflow.",
+    "Publication-pending receipts are not reported as shared."
+  ]
+}
