@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferroheme-a.yaml",
+    "slug": "ferroheme-a"
+  },
+  "session": {
+    "id": "2026-12-10T062841Z-antigravity-curator-4e85d6",
+    "timestamp": "2026-12-10T06:28:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate ferroheme a with verified ChEBI and UniProt P00401 and P98002 binding-site evidence",
+      "details": "Add ferroheme a (CHEBI:36163) from recursive ChEBI is_a cofactor sweep as the reduced Fe(II) heme a counterpart of ferriheme a, backed by yeast and Paracoccus cytochrome c oxidase binding-site annotations."
+    }
+  ]
+}

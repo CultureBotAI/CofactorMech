@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/bacteriochlorophyll-a.yaml",
+    "slug": "bacteriochlorophyll-a"
+  },
+  "session": {
+    "id": "2026-12-10T063047Z-antigravity-curator-239c36",
+    "timestamp": "2026-12-10T06:30:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add UniProt Q46393 bacteriochlorophyll a binding-site evidence and note CHEBI:38201 split (M9)",
+      "details": "Fix M9 from independent adversarial review: add verified Chlorobaculum tepidum FMO (Q46393) /features/2 CHEBI:61720 binding-site evidence with conjugate link to CHEBI:30033 and explicitly disclose the upstream UniProt CHEBI:38201 split."
+    }
+  ]
+}

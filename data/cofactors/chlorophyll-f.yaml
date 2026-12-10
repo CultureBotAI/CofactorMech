@@ -1,0 +1,49 @@
+{
+  "id": "CofactorMech:chlorophyll-f",
+  "name": "chlorophyll f",
+  "chemical_id": "CHEBI:61290",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "chlorophyll f is represented by the precise ChEBI entity CHEBI:61290. Chlorophyll f (2-formyl chlorophyll a) is a far-red-absorbing photosynthetic prosthetic group synthesized by light-dependent chlorophyll f synthase (ChlF) during far-red light photoacclimation in terrestrial and marine cyanobacteria (such as Chlorogloeopsis fritschii). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:61290",
+      "title": "ChEBI CHEBI:61290",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:61290.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0DOC9.json",
+      "title": "UniProt cyanobacterial chlorophyll f synthase function annotation (P0DOC9)",
+      "claim": "UniProtKB:P0DOC9 (Chlorogloeopsis fritschii PCC 9212 ChlF) function annotation documents far-red-light synthesis of chlorophyll f (707 nm absorption) extending harvested spectral range in terrestrial cyanobacteria with experimental ECO:0000269 evidence (PMID 27386923).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:29:17Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate chlorophyll f with verified ChEBI and UniProt P0DOC9 ChlF evidence",
+      "history_file": "history/records/chlorophyll-f/2026-12-10T062917Z-antigravity-curator-2839eb.yaml"
+    }
+  ]
+}

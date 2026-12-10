@@ -1,0 +1,83 @@
+{
+  "id": "CofactorMech:premycofactocin",
+  "name": "premycofactocin",
+  "chemical_id": "CHEBI:150862",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "premycofactocin is represented by the precise ChEBI entity CHEBI:150862. Premycofactocin (5-(4-hydroxybenzyl)-4,4-dimethylpyrrolidine-2,3-dione, C13H15NO3, an alpha-keto-lactam core synthesized by MftD via oxidative deamination of AHDP) is the redox-active core cofactor and precursor of glycosylated mycofactocins in Mycobacterium and other Actinobacteria. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:150862",
+      "title": "ChEBI CHEBI:150862",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:150862.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/A0QSB9.json",
+      "title": "UniProt bacterial MftD function annotation (A0QSB9)",
+      "claim": "UniProtKB:A0QSB9 (Mycolicibacterium smegmatis pre-mycofactocin synthase MftD) function annotation documents oxidative deamination of AHDP to the redox-active alpha-keto-amide pre-mycofactocin with experimental ECO:0000269 evidence (PMIDs 31113891, 31381312, 33014324).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/A0QSB9.json",
+      "title": "UniProt bacterial MftD catalytic activity (A0QSB9)",
+      "claim": "UniProtKB:A0QSB9 catalytic activity RHEA:65508 annotates synthesis of exact pre-mycofactocin (CHEBI:150862) from AHDP with experimental ECO:0000269 evidence (PMID 31381312).",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_150862",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/premycofactocin-chebi150862.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/premycofactocin-chebi150862.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/premycofactocin-chebi150862.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:37:27Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/premycofactocin/2026-12-10T053727Z-antigravity-curator-adf441.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:30:15Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Correct premycofactocin structure description and add MftD A0QSB9 evidence (M4, M9)",
+      "history_file": "history/records/premycofactocin/2026-12-10T063015Z-antigravity-curator-2bdbc7.yaml"
+    }
+  ]
+}

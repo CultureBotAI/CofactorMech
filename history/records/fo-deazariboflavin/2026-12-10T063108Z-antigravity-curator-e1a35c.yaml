@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/fo-deazariboflavin.yaml",
+    "slug": "fo-deazariboflavin"
+  },
+  "session": {
+    "id": "2026-12-10T063108Z-antigravity-curator-e1a35c",
+    "timestamp": "2026-12-10T06:31:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add archaeal FO synthase UniProt Q57888 evidence and clarify photolyase ID split (M9)",
+      "details": "Fix M9 from independent adversarial review: attach experimental Methanocaldococcus jannaschii CofG (Q57888) RHEA:55204 evidence (CHEBI:59904) with conjugate link to CHEBI:43034 and disclose the UniProt photolyase CHEBI:133980 annotation convention."
+    }
+  ]
+}

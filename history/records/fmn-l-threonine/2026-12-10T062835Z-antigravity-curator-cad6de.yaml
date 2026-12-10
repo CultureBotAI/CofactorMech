@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/fmn-l-threonine.yaml",
+    "slug": "fmn-l-threonine"
+  },
+  "session": {
+    "id": "2026-12-10T062835Z-antigravity-curator-cad6de",
+    "timestamp": "2026-12-10T06:28:35Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate FMN-L-threonine with verified ChEBI and UniProt A5F5Y7 NqrC evidence",
+      "details": "Add FMN-L-threonine (CHEBI:74347) from recursive ChEBI is_a cofactor sweep backed by experimental Vibrio cholerae NqrC phosphoester-FMN modification evidence."
+    }
+  ]
+}

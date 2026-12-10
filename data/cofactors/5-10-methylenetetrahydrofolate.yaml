@@ -1,0 +1,158 @@
+{
+  "id": "CofactorMech:5-10-methylenetetrahydrofolate",
+  "name": "(6R)-5,10-methylenetetrahydrofolic acid",
+  "chemical_id": "CHEBI:1989",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "(6R)-5,10-methylenetetrahydrofolic acid is represented by the precise ChEBI entity CHEBI:1989. (6R)-5,10-Methylenetetrahydrofolate serves as a one-carbon transfer coenzyme in microbial thymidylate synthase (ThyA), ketopantoate hydroxymethyltransferase (PanB), serine hydroxymethyltransferase, and Wood-Ljungdahl acetogenesis; it is chemically distinct from the oxidized photolyase/cryptochrome antenna cofactor 5,10-methenyltetrahydrofolate (MTHF, CHEBI:15638). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:1989",
+      "title": "ChEBI CHEBI:1989",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:1989.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0A884.json",
+      "title": "UniProt bacterial thymidylate synthase catalytic activity (P0A884)",
+      "claim": "UniProtKB:P0A884 (Escherichia coli K-12 ThyA) catalytic activity RHEA:12104 annotates (6R)-5,10-methylene-5,6,7,8-tetrahydrofolate(2-) (CHEBI:15636) with experimental ECO:0000269 evidence (PMIDs 2223754, 3286637, 9826509) and ECO:0000255 HAMAP-Rule MF_00008.",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0A884.json",
+      "title": "UniProt bacterial thymidylate synthase binding site (P0A884)",
+      "claim": "UniProtKB:P0A884 binding-site feature at residue 51 annotates CHEBI:15636 with ECO:0000305 (PMID 8312270) and ECO:0007744 (PDB 1TYS).",
+      "locator": "JSON Pointer /features/3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:1989",
+      "title": "ChEBI CHEBI:1989",
+      "claim": "ChEBI links CHEBI:1989 and CHEBI:15636 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_1989",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/6r-5-10-methylenetetrahydrofolic-acid-chebi1989.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6r-5-10-methylenetetrahydrofolic-acid-chebi1989.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6r-5-10-methylenetetrahydrofolic-acid-chebi1989.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "WikiPathways:WP5019",
+      "relation": "PRODUCED_BY",
+      "basis": "PathwayMech edge causal-review-4 records WikiPathways:WP5019/id192c7b4a produces CHEBI:1989. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/acetogenesis.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/acetogenesis.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/acetogenesis.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge causal-review-4 records WikiPathways:WP5019/id192c7b4a produces CHEBI:1989. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "WikiPathways:WP5019",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge causal-review-17 records CHEBI:1989 consumes WikiPathways:WP5019/ide2e37f0. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/acetogenesis.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/acetogenesis.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/acetogenesis.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge causal-review-17 records CHEBI:1989 consumes WikiPathways:WP5019/ide2e37f0. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/16",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PANTO-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge edge-003 records CHEBI:15636 consumes RHEA:11825. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:15636, a distinct conjugate form of CHEBI:1989; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/phosphopantothenate-biosynthesis-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/phosphopantothenate-biosynthesis-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/phosphopantothenate-biosynthesis-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge edge-003 records CHEBI:15636 consumes RHEA:11825. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:1989",
+          "title": "ChEBI CHEBI:1989",
+          "claim": "ChEBI links CHEBI:1989 and CHEBI:15636 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:15636"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers a cofactor-requirement concept only at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f. PTM EC:4.1.99.3 exemplar UniProtKB:A9CJC9 was intentionally excluded because UniProt assigns CHEBI:15636 while its own note specifies 5,10-methenyltetrahydrofolate (MTHF, CHEBI:15638), an upstream speciation mismatch."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:54Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/5-10-methylenetetrahydrofolate/2026-12-10T053554Z-antigravity-curator-4fe22a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:30:10Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remove MTHF photolyase conflation and add ThyA and PathwayMech one-carbon links (M3)",
+      "history_file": "history/records/5-10-methylenetetrahydrofolate/2026-12-10T063010Z-antigravity-curator-5a6e0a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:55:08Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Correct P0A884 /features/3 claim from Arg-51 to residue 51 (R2-M1)",
+      "history_file": "history/records/5-10-methylenetetrahydrofolate/2026-12-10T065508Z-antigravity-curator-a52444.yaml"
+    }
+  ]
+}

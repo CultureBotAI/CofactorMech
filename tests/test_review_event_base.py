@@ -189,3 +189,25 @@ def test_fetch_success_without_exact_commit_is_not_accepted(monkeypatch, tmp_pat
     monkeypatch.setattr(module, "git", fake_git)
     with pytest.raises(ValueError, match="exact requested commit"):
         module.verify_commit(tmp_path, "a" * 40, fetch=True)
+
+
+def test_prepare_sources_recovers_review_commit_outside_main_ancestry(committed_review, reviews, tmp_path):
+    upstream, source, _ = committed_review
+    checkout = tmp_path / "fresh-checkout"
+    checkout.mkdir()
+    git(checkout, "init")
+    git(checkout, "remote", "add", "origin", str(upstream))
+    shutil.copytree(upstream / "reviews", checkout / "reviews")
+    path, = reviews.review_paths(checkout)
+    with pytest.raises(reviews.ReviewError, match="source provenance unverified"):
+        reviews.read_review(checkout, path)
+
+    subprocess.run([sys.executable, str(ROOT / "scripts/prepare_review_sources.py")],
+                   cwd=checkout, check=True)
+    assert git(checkout, "rev-parse", source + "^{commit}") == source
+    assert reviews.read_review(checkout, path)["source"]["git_revision"] == source
+
+    # Once present, exact source revisions are usable offline.
+    git(checkout, "remote", "remove", "origin")
+    subprocess.run([sys.executable, str(ROOT / "scripts/prepare_review_sources.py")],
+                   cwd=checkout, check=True)

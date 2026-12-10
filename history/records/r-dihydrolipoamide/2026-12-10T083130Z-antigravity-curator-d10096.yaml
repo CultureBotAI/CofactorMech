@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/r-dihydrolipoamide.yaml",
+    "slug": "r-dihydrolipoamide"
+  },
+  "session": {
+    "id": "2026-12-10T083130Z-antigravity-curator-d10096",
+    "timestamp": "2026-12-10T08:31:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Disclose CHEBI:43711 vs CHEBI:83100 covalent-residue proxy split and tighten description scope (Major-2)",
+      "details": "Explicitly disclose that CHEBI:43711 is the free primary-amide ChEBI cofactor-role anchor while cited UniProt/Rhea reactions (P09622, P12695) cross-reference covalent lysyl residue CHEBI:83100 (lacking a ChEBI cofactor role), and remove uncited Mus musculus/OGDH/BCKDH/GCS scope claims."
+    }
+  ]
+}

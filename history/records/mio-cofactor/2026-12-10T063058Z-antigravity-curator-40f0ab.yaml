@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mio-cofactor.yaml",
+    "slug": "mio-cofactor"
+  },
+  "session": {
+    "id": "2026-12-10T063058Z-antigravity-curator-40f0ab",
+    "timestamp": "2026-12-10T06:30:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add UniProt P21310 MIO evidence and scope CHEBI:155971 to Ala-Ser-Gly motif (M9, m2)",
+      "details": "Fix M9 and m2 from independent adversarial review: attach experimental Pseudomonas putida HutH (P21310) MIO PTM evidence (PMID 10220322) and scope CHEBI:155971 to the canonical Ala-Ser-Gly motif while noting Thr-Ser-Gly/Cys-Ser-Gly variants."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/chlorophyll-d.yaml",
+    "slug": "chlorophyll-d"
+  },
+  "session": {
+    "id": "2026-12-10T224225Z-codex-reviewer-75dd82",
+    "timestamp": "2026-12-10T22:42:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Cite the chlorophyll d special pair in Acaryochloris photosystem I",
+      "details": "Verified the primary observations in PMID 33879791. Cite the chlorophyll d special pair in Acaryochloris photosystem I."
+    }
+  ]
+}

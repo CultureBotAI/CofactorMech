@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/l-ascorbic-acid.yaml",
+    "slug": "l-ascorbic-acid"
+  },
+  "session": {
+    "id": "2026-12-10T080912Z-antigravity-curator-869e48",
+    "timestamp": "2026-12-10T08:09:12Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add physiological Homo sapiens PLOD1 (Q02809) PTM EC:1.14.11.4 link for L-ascorbic acid",
+      "details": "Add verified PTM EC:1.14.11.4 CONJUGATE_FORM_REQUIRED_BY link via Homo sapiens procollagen-lysine 5-dioxygenase 1 (UniProtKB:Q02809, CHEBI:38290, experimental ECO:0000269 PMID 8621606) alongside the bacterial in vitro assay link, and update description."
+    }
+  ]
+}

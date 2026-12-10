@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-mcd.yaml",
+    "slug": "mo-mcd"
+  },
+  "session": {
+    "id": "2026-12-10T063042Z-antigravity-curator-cc0026",
+    "timestamp": "2026-12-10T06:30:42Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope PathwayMech nic-edge-096 EvidenceItem claim to projected fields (M8)",
+      "details": "Fix M8 from independent adversarial review: restrict /mechanistic_edges/95 EvidenceItem.claim strictly to projected fields while retaining the omitted upstream edge-description family-similarity caveat transparently in basis."
+    }
+  ]
+}

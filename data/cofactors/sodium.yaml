@@ -1,0 +1,83 @@
+{
+  "id": "CofactorMech:sodium",
+  "name": "sodium(1+)",
+  "chemical_id": "CHEBI:29101",
+  "categories": [
+    "METAL_ION"
+  ],
+  "description": "Sodium(1+) (CHEBI:29101) is a monovalent metal ion with a ChEBI cofactor role. In Thermoactinomyces vulgaris thermitase, crystallography shows sodium or potassium occupancy of a weak cation-binding site under low-calcium conditions. Calcium occupies the site at high calcium concentrations. These structures establish conditional binding.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:29101",
+      "title": "ChEBI CHEBI:29101",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:29101.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P04072.json",
+      "title": "UniProt microbial enzyme cofactor annotation",
+      "claim": "The UniProt cofactor annotation for Thermoactinomyces vulgaris cites experimental ECO:0000269 evidence (PMID 2688688). UniProt notes that this exemplar binds 2 Ca(2+) and 1 Na(+) at Ca(2+) concentrations up to 5 mM, switching to 3 Ca(2+) at 100 mM Ca(2+).",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1993669/",
+      "title": "Calcium binding to thermitase. Crystallographic studies of thermitase at 0, 5, and 100 mM calcium.",
+      "claim": "Thermitase crystal structures showed Na or K at a weak site under low-calcium conditions and Ca at high calcium.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_29101",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/sodium-1-chebi29101.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/sodium-1-chebi29101.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/sodium-1-chebi29101.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "ProteinTraitsMech EC:3.4.21.66 lists thermitase (UniProtKB:P04072) at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f. Crystal structures establish conditional occupancy by Na, K or Ca. Evidence for a sodium-specific functional requirement is missing for this exemplar."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:30:45Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/sodium/2026-12-10T053045Z-antigravity-curator-9eab16.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:44:43Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Scope thermitase sodium binding to the observed cation occupancy",
+      "history_file": "history/records/sodium/2026-12-10T224443Z-codex-423822.yaml"
+    }
+  ]
+}

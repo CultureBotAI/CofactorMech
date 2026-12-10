@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/iron-iii.yaml",
+    "slug": "iron-iii"
+  },
+  "session": {
+    "id": "2026-12-10T062948Z-antigravity-curator-518fd6",
+    "timestamp": "2026-12-10T06:29:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove spurious ChEBI database_accessions MetaCyc enzyme-complex citation (M1)",
+      "details": "Fix M1 from independent adversarial review: remove fabricated CHEBI:29034 /database_accessions evidence claiming CPLX-2842 (which is the enzyme subject on has_cofactor edge cat-032, not the iron(3+) chemical object)."
+    }
+  ]
+}

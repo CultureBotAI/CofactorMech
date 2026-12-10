@@ -1,0 +1,110 @@
+{
+  "id": "CofactorMech:mycothiol",
+  "name": "mycothiol",
+  "chemical_id": "CHEBI:16768",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "mycothiol is represented by the precise ChEBI entity CHEBI:16768. Mycothiol (1-D-myo-inosityl 2-(N-acetyl-L-cysteinyl)amido-2-deoxy-alpha-D-glucopyranoside) is a low-molecular-weight thiol coenzyme in Actinobacteria (such as Corynebacterium glutamicum maleylpyruvate isomerase and Mycobacterium tuberculosis mycothiol-dependent detoxification enzymes). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16768",
+      "title": "ChEBI CHEBI:16768",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:16768.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P9WJN1.json",
+      "title": "UniProt bacterial mycothiol S-conjugate amidase function (P9WJN1)",
+      "claim": "UniProtKB:P9WJN1 (Mycobacterium tuberculosis H37Rv mycothiol S-conjugate amidase) function annotation documents mycothiol-dependent detoxification and recycling with experimental ECO:0000269 evidence (PMIDs 10978158, 14556638).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_16768",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/mycothiol-chebi16768.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/mycothiol-chebi16768.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/mycothiol-chebi16768.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "Reactome:R-MTU-879299",
+      "relation": "PRODUCED_BY",
+      "basis": "PathwayMech edge causal-review-66 records Reactome:R-MTU-879248 produces CHEBI:16768. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/mycothiol-biosynthesis.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/mycothiol-biosynthesis.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/mycothiol-biosynthesis.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge causal-review-66 records Reactome:R-MTU-879248 produces CHEBI:16768. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/65",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY-6223",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge gentisate-024 records MetaCyc:G18NG-12642-MONOMER has_cofactor CHEBI:16768. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. Upstream PathwayMech edge description notes this cofactor assay used His-tagged Corynebacterium glutamicum ncgl2918 maleylpyruvate isomerase (PMID 16481315).",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/gentisate-degradation-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/gentisate-degradation-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/gentisate-degradation-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge gentisate-024 records MetaCyc:G18NG-12642-MONOMER has_cofactor CHEBI:16768. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/23",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:37:12Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/mycothiol/2026-12-10T053712Z-antigravity-curator-a7aeaa.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:31:24Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add PathwayMech PWY-6223 cofactor-use edge and M. tuberculosis P9WJN1 evidence (M9)",
+      "history_file": "history/records/mycothiol/2026-12-10T063124Z-antigravity-curator-b4b728.yaml"
+    }
+  ]
+}

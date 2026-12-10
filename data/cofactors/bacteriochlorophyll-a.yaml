@@ -1,0 +1,63 @@
+{
+  "id": "CofactorMech:bacteriochlorophyll-a",
+  "name": "bacteriochlorophyll a",
+  "chemical_id": "CHEBI:30033",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "bacteriochlorophyll a is represented by the precise ChEBI entity CHEBI:30033. Bacteriochlorophyll a is a magnesium-bacteriochlorin light-harvesting and reaction-center prosthetic group of anoxygenic phototrophic bacteria (such as the green sulfur bacterium Chlorobaculum tepidum FMO bacteriochlorophyll a protein). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:30033",
+      "title": "ChEBI CHEBI:30033",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:30033.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q46393.json",
+      "title": "UniProt bacterial FMO bacteriochlorophyll a binding site (Q46393)",
+      "claim": "UniProtKB:Q46393 (Chlorobaculum tepidum bacteriochlorophyll a protein) axial binding-site feature at His-111 annotates bacteriochlorophyll a(1-) (CHEBI:61720) as an issuing-database annotation without explicit ECO code.",
+      "locator": "JSON Pointer /features/2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:30033",
+      "title": "ChEBI CHEBI:30033",
+      "claim": "ChEBI links CHEBI:30033 and CHEBI:61720 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:30033/CHEBI:61720 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; upstream UniProt COFACTOR comments use generic bacteriochlorophyll (CHEBI:38201) while Binding site features resolve CHEBI:61720."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:42Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/bacteriochlorophyll-a/2026-12-10T053342Z-antigravity-curator-b4b211.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:30:47Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add UniProt Q46393 bacteriochlorophyll a binding-site evidence and note CHEBI:38201 split (M9)",
+      "history_file": "history/records/bacteriochlorophyll-a/2026-12-10T063047Z-antigravity-curator-239c36.yaml"
+    }
+  ]
+}

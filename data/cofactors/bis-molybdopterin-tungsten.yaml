@@ -1,0 +1,84 @@
+{
+  "id": "CofactorMech:bis-molybdopterin-tungsten",
+  "name": "bis(molybdopterin)tungsten cofactor",
+  "chemical_id": "CHEBI:30402",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "bis(molybdopterin)tungsten cofactor is represented by the precise ChEBI entity CHEBI:30402. The bis(molybdopterin)tungsten (tungstopterin) cofactor is the catalytic prosthetic group of hyperthermophilic archaeal and bacterial aldehyde:ferredoxin oxidoreductase (AOR) family enzymes such as Pyrococcus furiosus GAPOR and AOR. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:30402",
+      "title": "ChEBI CHEBI:30402",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:30402.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_30402",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/bis-molybdopterin-tungsten-cofactor-chebi30402.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/bis-molybdopterin-tungsten-cofactor-chebi30402.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/bis-molybdopterin-tungsten-cofactor-chebi30402.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.97.1.13",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:E7FHH1 (Pyrococcus furiosus (strain ATCC 43587 / DSM 3638 / JCM 8422 / Vc1)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:30402. This link is restricted to that exemplar, not every member of EC:1.97.1.13. The UniProt cofactor annotation for Pyrococcus furiosus (strain ATCC 43587 / DSM 3638 / JCM 8422 / Vc1) cites experimental ECO:0000269 evidence (PMIDs 16199576, 36269456).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-97-1-13-ec1-97-1-13.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-97-1-13-ec1-97-1-13.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-97-1-13-ec1-97-1-13.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:E7FHH1 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/E7FHH1.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Pyrococcus furiosus (strain ATCC 43587 / DSM 3638 / JCM 8422 / Vc1) cites experimental ECO:0000269 evidence (PMIDs 16199576, 36269456).",
+          "locator": "JSON Pointer /comments/8",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:34:21Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/bis-molybdopterin-tungsten/2026-12-10T053421Z-antigravity-curator-4ddf0c.yaml"
+    }
+  ]
+}

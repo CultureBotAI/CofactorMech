@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/heme-d-cis-diol.yaml",
+    "slug": "heme-d-cis-diol"
+  },
+  "session": {
+    "id": "2026-12-10T063203Z-antigravity-curator-a551ac",
+    "timestamp": "2026-12-10T06:32:03Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish heme d cis-diol (CHEBI:62811) from gamma-spirolactone (CHEBI:47459) (m2)",
+      "details": "Fix m2 from independent adversarial review: remove blurred spirolactone/diol phrasing and separate heme d cis-diol (CHEBI:62811) from cis-heme d hydroxychlorin gamma-spirolactone (CHEBI:47459)."
+    }
+  ]
+}

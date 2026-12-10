@@ -1,0 +1,96 @@
+{
+  "id": "CofactorMech:mo-bis-mgd",
+  "name": "Mo(=O)-bis(molybdopterin guanine dinucleotide)",
+  "chemical_id": "CHEBI:22894",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Mo(=O)-bis(molybdopterin guanine dinucleotide) is represented by the precise ChEBI entity CHEBI:22894. Bis(molybdopterin guanine dinucleotide) molybdenum cofactor (Mo-bis-MGD) is the catalytic prosthetic group of prokaryotic DMSO reductase family enzymes including respiratory nitrate reductases, formate dehydrogenases, and TMAO/DMSO reductases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:22894",
+      "title": "ChEBI CHEBI:22894",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:22894.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.17.5.-",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:O34720 (Bacillus subtilis (strain 168)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:60539. This link is restricted to that exemplar, not every member of EC:1.17.5.-. The UniProt cofactor annotation for Bacillus subtilis (strain 168) cites experimental ECO:0000269 evidence (PMIDs 34748728, 40855134). The annotated cofactor (CHEBI:60539) is a conjugate form distinct from CHEBI:22894.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-17-5-ec1-17-5--.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-17-5-ec1-17-5--.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-17-5-ec1-17-5--.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:O34720 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/O34720.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Bacillus subtilis (strain 168) cites experimental ECO:0000269 evidence (PMIDs 34748728, 40855134).",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:22894",
+          "title": "ChEBI CHEBI:22894",
+          "claim": "ChEBI links CHEBI:22894 and CHEBI:60539 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60539"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:DENITRIFICATION-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge denitrification-edge-049 records UniProtKB:G3XCX1 has_cofactor CHEBI:60539. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:60539, a distinct conjugate form of CHEBI:22894; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nitrate-reduction-i-denitrification.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge denitrification-edge-049 records UniProtKB:G3XCX1 has_cofactor CHEBI:60539. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/48",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:22894",
+          "title": "ChEBI CHEBI:22894",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:22894 to CHEBI:60539.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60539"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:47Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/mo-bis-mgd/2026-12-10T053347Z-antigravity-curator-7dcaf2.yaml"
+    }
+  ]
+}

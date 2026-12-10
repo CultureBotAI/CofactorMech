@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:dipyrromethane-cofactor",
+  "name": "dipyrromethane cofactor",
+  "chemical_id": "CHEBI:42121",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "dipyrromethane cofactor is represented by the precise ChEBI entity CHEBI:42121. The dipyrromethane cofactor is a covalently cysteine-linked bipyrrole primer prosthetic group assembled de novo in microbial and eukaryotic porphobilinogen deaminases (HemC) during tetrapyrrole biosynthesis. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:42121",
+      "title": "ChEBI CHEBI:42121",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:42121.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_42121",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/dipyrromethane-cofactor-chebi42121.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/dipyrromethane-cofactor-chebi42121.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/dipyrromethane-cofactor-chebi42121.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:2.5.1.61",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q82E76 (Streptomyces avermitilis (strain ATCC 31267 / DSM 46492 / JCM 5070 / NBRC 14893 / NCIMB 12804 / NRRL 8165 / MA-4680)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:60342. This link is restricted to that exemplar, not every member of EC:2.5.1.61. The UniProt cofactor annotation for Streptomyces avermitilis (strain ATCC 31267 / DSM 46492 / JCM 5070 / NBRC 14893 / NCIMB 12804 / NRRL 8165 / MA-4680) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed. The annotated cofactor (CHEBI:60342) is a conjugate form distinct from CHEBI:42121.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/2-5-1-61-ec2-5-1-61.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/2-5-1-61-ec2-5-1-61.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/2-5-1-61-ec2-5-1-61.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:Q82E76 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q82E76.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Streptomyces avermitilis (strain ATCC 31267 / DSM 46492 / JCM 5070 / NBRC 14893 / NCIMB 12804 / NRRL 8165 / MA-4680) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed.",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:42121",
+          "title": "ChEBI CHEBI:42121",
+          "claim": "ChEBI links CHEBI:42121 and CHEBI:60342 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60342"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "gomodel:YeastPathways_PWY3O-50",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge cofactor-738009d7534e records SGD:S000002364 has_cofactor CHEBI:60342. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:60342, a distinct conjugate form of CHEBI:42121; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/tetrapyrrole-biosynthesis.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/tetrapyrrole-biosynthesis.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/tetrapyrrole-biosynthesis.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge cofactor-738009d7534e records SGD:S000002364 has_cofactor CHEBI:60342. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/30",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:42121",
+          "title": "ChEBI CHEBI:42121",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:42121 to CHEBI:60342.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60342"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:38Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/dipyrromethane-cofactor/2026-12-10T053538Z-antigravity-curator-12c3b1.yaml"
+    }
+  ]
+}

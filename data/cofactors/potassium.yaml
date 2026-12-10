@@ -1,0 +1,99 @@
+{
+  "id": "CofactorMech:potassium",
+  "name": "potassium(1+)",
+  "chemical_id": "CHEBI:29103",
+  "categories": [
+    "METAL_ION"
+  ],
+  "description": "potassium(1+) is represented by the precise ChEBI entity CHEBI:29103. Monovalent potassium(1+) activates microbial enzymes such as pyruvate kinase, diol dehydratase, S-adenosylmethionine synthetase, and tryptophanase via structural or catalytic coordination. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:29103",
+      "title": "ChEBI CHEBI:29103",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:29103.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_29103",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/potassium-1-chebi29103.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/potassium-1-chebi29103.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/potassium-1-chebi29103.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.1.1.136",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:G3XD94 (Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:29103. This link is restricted to that exemplar, not every member of EC:1.1.1.136. The UniProt cofactor annotation for Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) cites experimental ECO:0000269 evidence (PMID 15226302). UniProt notes that either NH4(+) or K(+) is effective as a monovalent activating cation for this exemplar.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-1-1-136-ec1-1-1-136.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-1-136-ec1-1-1-136.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-1-136-ec1-1-1-136.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:G3XD94 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/G3XD94.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) cites experimental ECO:0000269 evidence (PMID 15226302). UniProt notes that either NH4(+) or K(+) is effective as a monovalent activating cation for this exemplar.",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "GO:0043427",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge threehp-edge-102 records UniProtKB:Q8VRG6 has_cofactor CHEBI:29103. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/carbon-fixation-by-3-hydroxypropionate-cycle.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/carbon-fixation-by-3-hydroxypropionate-cycle.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/carbon-fixation-by-3-hydroxypropionate-cycle.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge threehp-edge-102 records UniProtKB:Q8VRG6 has_cofactor CHEBI:29103. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/101",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:30:35Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/potassium/2026-12-10T053035Z-antigravity-curator-3e5642.yaml"
+    }
+  ]
+}

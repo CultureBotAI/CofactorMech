@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/tetrahydrodictyopterin.yaml",
+    "slug": "tetrahydrodictyopterin"
+  },
+  "session": {
+    "id": "2026-12-10T080854Z-antigravity-curator-68be73",
+    "timestamp": "2026-12-10T08:08:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Dictyostelium discoideum tetrahydrodictyopterin cofactor with ChEBI, UniProt Q54XS1, and PTM links",
+      "details": "Create CofactorMech:tetrahydrodictyopterin (CHEBI:52447, D-threo-tetrahydrobiopterin / DH4) with experimental UniProt Q54XS1 (Dictyostelium discoideum PAH) ECO:0000269 PMID:18835579 FUNCTION evidence and PTM COFACTOR_REQ_CHEBI_52447 link."
+    }
+  ]
+}

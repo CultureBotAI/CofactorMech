@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/6-hydroxy-fad.yaml",
+    "slug": "6-hydroxy-fad"
+  },
+  "session": {
+    "id": "2026-12-10T063026Z-antigravity-curator-f30461",
+    "timestamp": "2026-12-10T06:30:26Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove erroneous 6HDNO/glycolate claim and specify human Q9BRQ8 similarity basis (M6)",
+      "details": "Fix M6 from independent adversarial review: remove inaccurate 6-hydroxy-D-nicotine oxidase and glycolate oxidase reference and explicitly state that A0A142C7A5 ECO:0000250 is transferred from human UniProtKB:Q9BRQ8."
+    }
+  ]
+}

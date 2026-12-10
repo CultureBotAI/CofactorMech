@@ -1,0 +1,69 @@
+{
+  "id": "CofactorMech:chlorophyll-b",
+  "name": "chlorophyll b",
+  "chemical_id": "CHEBI:27888",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "chlorophyll b is represented by the precise ChEBI entity CHEBI:27888. Chlorophyll b serves as an accessory light-harvesting magnesium-chlorin prosthetic group in chlorophyll b-containing cyanobacteria (prochlorophytes such as Prochloron and Prochlorothrix). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:27888",
+      "title": "ChEBI CHEBI:27888",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:27888.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q6Q972.json",
+      "title": "UniProt microbial cofactor annotation (Q6Q972)",
+      "claim": "The UniProt cofactor annotation for Prochloron didemni cites experimental ECO:0000269 evidence (PMID 12837938). UniProt annotates conjugate form CHEBI:61721.",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_27888",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/chlorophyll-b-chebi27888.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/chlorophyll-b-chebi27888.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/chlorophyll-b-chebi27888.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:26Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/chlorophyll-b/2026-12-10T053326Z-antigravity-curator-d32909.yaml"
+    }
+  ]
+}

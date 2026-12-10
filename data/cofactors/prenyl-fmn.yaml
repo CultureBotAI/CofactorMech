@@ -1,0 +1,106 @@
+{
+  "id": "CofactorMech:prenyl-fmn",
+  "name": "prenyl-FMN",
+  "chemical_id": "CHEBI:87749",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Prenyl-FMN is a tetracyclic flavin. Prenylation and cyclization add a fourth ring to the flavin scaffold. The conjugate base CHEBI:87746 is a prosthetic group in the Aspergillus niger decarboxylase Fdc1 (UniProtKB:A2QHE5).",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:87749",
+      "title": "ChEBI CHEBI:87749",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:87749.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:87749",
+      "title": "ChEBI classification of the prenyl-FMN ring system",
+      "claim": "ChEBI classifies prenyl-FMN as an organic heterotetracyclic compound (CHEBI:38163).",
+      "locator": "JSON Pointer /ontology_relations/outgoing_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_87749",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/prenyl-fmn-chebi87749.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/prenyl-fmn-chebi87749.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/prenyl-fmn-chebi87749.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.1.1.102",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A2QHE5 (Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:87746. This link is restricted to that exemplar, not every member of EC:4.1.1.102. The UniProt cofactor annotation for Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513) cites experimental ECO:0000269 evidence (PMIDs 26083743, 26083754). The annotated cofactor (CHEBI:87746) is a conjugate form distinct from CHEBI:87749.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-1-1-102-ec4-1-1-102.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-1-102-ec4-1-1-102.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-1-102-ec4-1-1-102.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A2QHE5 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A2QHE5.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513) cites experimental ECO:0000269 evidence (PMIDs 26083743, 26083754).",
+          "locator": "JSON Pointer /comments/5",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:87749",
+          "title": "ChEBI CHEBI:87749",
+          "claim": "ChEBI links CHEBI:87749 and CHEBI:87746 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:87746"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:16Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/prenyl-fmn/2026-12-10T053516Z-antigravity-curator-03fe0b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:38:47Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Correct the prenyl-FMN ring count and cite the ChEBI classification",
+      "history_file": "history/records/prenyl-fmn/2026-12-10T223847Z-codex-reviewer-7c670d.yaml"
+    }
+  ]
+}

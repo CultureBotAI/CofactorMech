@@ -1,0 +1,73 @@
+{
+  "id": "CofactorMech:ferroheme-o",
+  "name": "ferroheme o",
+  "chemical_id": "CHEBI:36301",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "ferroheme o is represented by the precise ChEBI entity CHEBI:36301. Ferroheme o (hydroxyfarnesylethyl-substituted protoheme) is the high-spin catalytic heme prosthetic group of bacterial bo3-type ubiquinol oxidases (such as Escherichia coli CyoB). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36301",
+      "title": "ChEBI CHEBI:36301",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:36301.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:7.1.1.3",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P57543 (Buchnera aphidicola subsp. Acyrthosiphon pisum (strain APS)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:60530. This link is restricted to that exemplar, not every member of EC:7.1.1.3. The UniProt cofactor annotation for Buchnera aphidicola subsp. Acyrthosiphon pisum (strain APS) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed. The annotated cofactor (CHEBI:60530) is a conjugate form distinct from CHEBI:36301.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/7-1-1-3-ec7-1-1-3.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/7-1-1-3-ec7-1-1-3.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/7-1-1-3-ec7-1-1-3.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:P57543 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P57543.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Buchnera aphidicola subsp. Acyrthosiphon pisum (strain APS) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed.",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36301",
+          "title": "ChEBI CHEBI:36301",
+          "claim": "ChEBI links CHEBI:36301 and CHEBI:60530 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60530"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:32:58Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/ferroheme-o/2026-12-10T053258Z-antigravity-curator-2fe3f2.yaml"
+    }
+  ]
+}

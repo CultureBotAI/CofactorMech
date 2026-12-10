@@ -1,0 +1,73 @@
+{
+  "id": "CofactorMech:w-bis-mgd",
+  "name": "oxotungsten-bis(molybdopterin guanine dinucleotide)",
+  "chemical_id": "CHEBI:61128",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "oxotungsten-bis(molybdopterin guanine dinucleotide) is represented by the precise ChEBI entity CHEBI:61128. Oxotungsten-bis(molybdopterin guanine dinucleotide) (W-bis-MGD) is a tungsten-substituted bis-MGD prosthetic group found in anaerobic bacterial tungsten-dependent formate dehydrogenases (such as Moorella thermoacetica FdhA). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:61128",
+      "title": "ChEBI CHEBI:61128",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:61128.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.17.1.10",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P77908 (Neomoorella thermoacetica) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:60537. This link is restricted to that exemplar, not every member of EC:1.17.1.10. The UniProt cofactor annotation for Neomoorella thermoacetica uses curator inference ECO:0000305 (PMIDs 1132514, 6311213, 6822536). The accompanying cofactor note cites experimental ECO:0000269 evidence (PMIDs 6311213, 6822536). UniProt notes that tungsten is preferred over molybdenum (PMID 6822536), although molybdenum can substitute with lower efficiency (PMID 6311213). The annotated cofactor (CHEBI:60537) is a conjugate form distinct from CHEBI:61128.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-17-1-10-ec1-17-1-10.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-17-1-10-ec1-17-1-10.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-17-1-10-ec1-17-1-10.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:P77908 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P77908.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Neomoorella thermoacetica uses curator inference ECO:0000305 (PMIDs 1132514, 6311213, 6822536). The accompanying cofactor note cites experimental ECO:0000269 evidence (PMIDs 6311213, 6822536). UniProt notes that tungsten is preferred over molybdenum (PMID 6822536), although molybdenum can substitute with lower efficiency (PMID 6311213).",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:61128",
+          "title": "ChEBI CHEBI:61128",
+          "claim": "ChEBI links CHEBI:61128 and CHEBI:60537 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60537"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:34:16Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/w-bis-mgd/2026-12-10T053416Z-antigravity-curator-9888a7.yaml"
+    }
+  ]
+}

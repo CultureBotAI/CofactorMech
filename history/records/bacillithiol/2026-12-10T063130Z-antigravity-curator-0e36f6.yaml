@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/bacillithiol.yaml",
+    "slug": "bacillithiol"
+  },
+  "session": {
+    "id": "2026-12-10T063130Z-antigravity-curator-0e36f6",
+    "timestamp": "2026-12-10T06:31:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental Bacillus subtilis BrxC UniProt P39914 evidence and tighten description (M9)",
+      "details": "Fix M9 from independent adversarial review: attach verified Bacillus subtilis BrxC (P39914) experimental ECO:0000269 function evidence (PMID 33722570) and align description strictly to supported thiol-redox biology."
+    }
+  ]
+}

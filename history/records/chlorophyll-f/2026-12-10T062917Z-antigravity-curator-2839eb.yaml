@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/chlorophyll-f.yaml",
+    "slug": "chlorophyll-f"
+  },
+  "session": {
+    "id": "2026-12-10T062917Z-antigravity-curator-2839eb",
+    "timestamp": "2026-12-10T06:29:17Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate chlorophyll f with verified ChEBI and UniProt P0DOC9 ChlF evidence",
+      "details": "Add chlorophyll f (CHEBI:61290) from recursive ChEBI is_a cofactor sweep backed by experimental Chlorogloeopsis fritschii ChlF far-red light harvesting evidence."
+    }
+  ]
+}

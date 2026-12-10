@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-molybdopterin-sulfurated.yaml",
+    "slug": "mo-molybdopterin-sulfurated"
+  },
+  "session": {
+    "id": "2026-12-10T062932Z-antigravity-curator-09243b",
+    "timestamp": "2026-12-10T06:29:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate sulfurated Mo-molybdopterin cofactor with verified ChEBI and UniProt Q9UV64 evidence",
+      "details": "Add Mo(VI)(=O)(=S)(OH)-molybdopterin cofactor (CHEBI:83233) from recursive ChEBI is_a cofactor sweep backed by experimental Aspergillus nidulans molybdenum cofactor sulfurase evidence."
+    }
+  ]
+}

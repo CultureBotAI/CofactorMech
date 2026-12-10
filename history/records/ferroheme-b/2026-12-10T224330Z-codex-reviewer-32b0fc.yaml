@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferroheme-b.yaml",
+    "slug": "ferroheme-b"
+  },
+  "session": {
+    "id": "2026-12-10T224330Z-codex-reviewer-32b0fc",
+    "timestamp": "2026-12-10T22:43:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Limit ferroheme b to its ferrous identity and the cited protein annotation",
+      "details": "Compared the annotated protein and ChEBI chemical states. Limit ferroheme b to its ferrous identity and the cited protein annotation."
+    }
+  ]
+}

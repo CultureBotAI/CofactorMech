@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferroheme-d1.yaml",
+    "slug": "ferroheme-d1"
+  },
+  "session": {
+    "id": "2026-12-10T063031Z-antigravity-curator-89436b",
+    "timestamp": "2026-12-10T06:30:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Retain UniProt P24474 /features/11 projection and align PathwayMech pointer claim (M8, M9)",
+      "details": "Fix M8 and M9 from independent adversarial review: retain UniProtKB:P24474 with /features/11 in seed_sources.json, move ECO:0000269/PMID 9331415 claims onto the UniProt EvidenceItem, and scope PathwayMech /mechanistic_edges/54 claim strictly to projected fields."
+    }
+  ]
+}

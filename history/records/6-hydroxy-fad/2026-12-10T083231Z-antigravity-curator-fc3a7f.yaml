@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/6-hydroxy-fad.yaml",
+    "slug": "6-hydroxy-fad"
+  },
+  "session": {
+    "id": "2026-12-10T083231Z-antigravity-curator-fc3a7f",
+    "timestamp": "2026-12-10T08:32:31Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove uncited bacterial ETF mention from description (Note-5)",
+      "details": "Scope description strictly to retained Homo sapiens AIFM2/FSP1 (Q9BRQ8, ECO:0000269) and Penicillium herquei PhnG (A0A142C7A5, ECO:0000250) evidence."
+    }
+  ]
+}

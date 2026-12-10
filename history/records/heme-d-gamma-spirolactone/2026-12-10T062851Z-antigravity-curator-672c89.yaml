@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+    "slug": "heme-d-gamma-spirolactone"
+  },
+  "session": {
+    "id": "2026-12-10T062851Z-antigravity-curator-672c89",
+    "timestamp": "2026-12-10T06:28:51Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate cis-heme d hydroxychlorin gamma-spirolactone with verified ChEBI cofactor role",
+      "details": "Add cis-heme d hydroxychlorin gamma-spirolactone (CHEBI:47459) from recursive ChEBI is_a cofactor sweep, explicitly distinguished from heme d cis-diol (CHEBI:62811)."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:dmrl-cofactor",
+  "name": "6,7-dimethyl-8-(1-D-ribityl)lumazine (DMRL)",
+  "chemical_id": "CHEBI:17601",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "6,7-dimethyl-8-(1-D-ribityl)lumazine (DMRL) is represented by the precise ChEBI entity CHEBI:17601. 6,7-Dimethyl-8-(1-D-ribityl)lumazine (DMRL) serves as a non-covalently bound light-harvesting antenna prosthetic group in bacterial (6-4) DNA photolyases (such as Agrobacterium fabrum PhrB), in addition to its role as the penultimate riboflavin biosynthesis intermediate. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17601",
+      "title": "ChEBI CHEBI:17601",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:17601.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_17601",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/6-7-dimethyl-8-1-d-ribityl-lumazine-chebi17601.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6-7-dimethyl-8-1-d-ribityl-lumazine-chebi17601.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6-7-dimethyl-8-1-d-ribityl-lumazine-chebi17601.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.1.99.13",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A9CH39 (Agrobacterium fabrum (strain C58 / ATCC 33970)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:58201. This link is restricted to that exemplar, not every member of EC:4.1.99.13. The UniProt cofactor annotation for Agrobacterium fabrum (strain C58 / ATCC 33970) cites experimental ECO:0000269 evidence (PMID 23589886). The annotated cofactor (CHEBI:58201) is a conjugate form distinct from CHEBI:17601.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-1-99-13-ec4-1-99-13.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-99-13-ec4-1-99-13.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-99-13-ec4-1-99-13.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A9CH39 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A9CH39.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Agrobacterium fabrum (strain C58 / ATCC 33970) cites experimental ECO:0000269 evidence (PMID 23589886).",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17601",
+          "title": "ChEBI CHEBI:17601",
+          "claim": "ChEBI links CHEBI:17601 and CHEBI:58201 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58201"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:RIBOSYN2-PWY",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge edge-030 records RHEA:26153 produces CHEBI:58201. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:58201, a distinct conjugate form of CHEBI:17601; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/flavin-biosynthesis-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/flavin-biosynthesis-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/flavin-biosynthesis-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge edge-030 records RHEA:26153 produces CHEBI:58201. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/29",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17601",
+          "title": "ChEBI CHEBI:17601",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:17601 to CHEBI:58201.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58201"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:37:01Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/dmrl-cofactor/2026-12-10T053701Z-antigravity-curator-353a51.yaml"
+    }
+  ]
+}

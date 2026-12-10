@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/5-10-methylenetetrahydrofolate.yaml",
+    "slug": "5-10-methylenetetrahydrofolate"
+  },
+  "session": {
+    "id": "2026-12-10T065508Z-antigravity-curator-a52444",
+    "timestamp": "2026-12-10T06:55:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct P0A884 /features/3 claim from Arg-51 to residue 51 (R2-M1)",
+      "details": "Fix R2-M1 from Round-2 independent adversarial re-review: position 51 of Escherichia coli K-12 ThyA (P0A884) is His-51, not Arg-51, and /features/3 records numeric position 51 without an amino-acid label."
+    }
+  ]
+}

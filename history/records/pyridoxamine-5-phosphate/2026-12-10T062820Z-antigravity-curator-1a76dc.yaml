@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pyridoxamine-5-phosphate.yaml",
+    "slug": "pyridoxamine-5-phosphate"
+  },
+  "session": {
+    "id": "2026-12-10T062820Z-antigravity-curator-1a76dc",
+    "timestamp": "2026-12-10T06:28:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate pyridoxamine 5'-phosphate with verified ChEBI, UniProt P0AFI7, and PathwayMech PLPSAL-PWY links",
+      "details": "Add pyridoxamine 5'-phosphate (CHEBI:18335) from recursive ChEBI is_a cofactor sweep with conjugate-form PathwayMech salvage edges and E. coli PdxH UniProt evidence."
+    }
+  ]
+}

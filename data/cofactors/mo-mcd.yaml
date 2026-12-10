@@ -1,0 +1,87 @@
+{
+  "id": "CofactorMech:mo-mcd",
+  "name": "Mo(VI)-molybdopterin cytosine dinucleotide",
+  "chemical_id": "CHEBI:71353",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Molybdopterin cytosine dinucleotide coordinates molybdenum in bacterial oxidoreductases. UniProt annotates the conjugate base CHEBI:71308 for Thauera aromatica 4-hydroxybenzoyl-CoA reductase (UniProtKB:O33819).",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71353",
+      "title": "ChEBI CHEBI:71353",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:71353.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.1.7.1",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:O33819 (Thauera aromatica) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:71308. This link is restricted to that exemplar, not every member of EC:1.1.7.1. The UniProt cofactor annotation for Thauera aromatica cites experimental ECO:0000269 evidence (PMIDs 11602591, 15576037). The annotated cofactor (CHEBI:71308) is a conjugate form distinct from CHEBI:71353.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-1-7-1-ec1-1-7-1.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-7-1-ec1-1-7-1.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-7-1-ec1-1-7-1.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:O33819 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/O33819.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Thauera aromatica cites experimental ECO:0000269 evidence (PMIDs 11602591, 15576037).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71353",
+          "title": "ChEBI CHEBI:71353",
+          "claim": "ChEBI links CHEBI:71353 and CHEBI:71308 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:71308"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "Edge nic-edge-096 in MetaCyc:PWY-6993 preserves MetaCyc:CPD0-1882 for a proposed SpmABC cofactor. PMID 24204321 infers Mo-MCD from family similarity. The source flags a formula/charge discrepancy with the ChEBI cross-reference, leaving exact CHEBI:71353 use unresolved. Pinned source: https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nicotine-degradation-ii.yaml"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:59Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/mo-mcd/2026-12-10T053359Z-antigravity-curator-1f19c7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:30:42Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Scope PathwayMech nic-edge-096 EvidenceItem claim to projected fields (M8)",
+      "history_file": "history/records/mo-mcd/2026-12-10T063042Z-antigravity-curator-cc0026.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:24Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Move the proposed Mo-MCD pathway assignment to a research gap",
+      "history_file": "history/records/mo-mcd/2026-12-10T224324Z-codex-reviewer-59c3f3.yaml"
+    }
+  ]
+}

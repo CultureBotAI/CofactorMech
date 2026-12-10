@@ -1,0 +1,113 @@
+{
+  "id": "CofactorMech:cadmium",
+  "name": "cadmium(2+)",
+  "chemical_id": "CHEBI:48775",
+  "categories": [
+    "METAL_ION"
+  ],
+  "description": "cadmium(2+) is represented by the precise ChEBI entity CHEBI:48775. Divalent cadmium(2+) is documented as an alternative in vitro metal cofactor replacing Mn(2+), Zn(2+), or Fe(2+) in several bacterial enzymes (including aldolases and deacetylases) and as a physiological carbonic anhydrase cofactor in marine diatoms; bacterial annotations do not establish physiological cadmium dependence. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:48775",
+      "title": "ChEBI CHEBI:48775",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:48775.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_48775",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/cadmium-2-chebi48775.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/cadmium-2-chebi48775.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/cadmium-2-chebi48775.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.1.3.43",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P51015 (Paraburkholderia xenovorans (strain LB400)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:48775. This link is restricted to that exemplar, not every member of EC:4.1.3.43. The UniProt cofactor annotation for Paraburkholderia xenovorans (strain LB400) cites experimental ECO:0000269 evidence (PMID 19476337). UniProt notes highest activity with Mn(2+), with Cd(2+) (0.01-0.1 mM) or Co(2+) functioning as lower-efficiency in vitro substitutes; this does not establish physiological cadmium dependence.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-1-3-43-ec4-1-3-43.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-3-43-ec4-1-3-43.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-3-43-ec4-1-3-43.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:P51015 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P51015.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Paraburkholderia xenovorans (strain LB400) cites experimental ECO:0000269 evidence (PMID 19476337). UniProt notes highest activity with Mn(2+), with Cd(2+) (0.01-0.1 mM) or Co(2+) functioning as lower-efficiency in vitro substitutes; this does not establish physiological cadmium dependence.",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:GLUAMCAT-PWY",
+      "relation": "USED_BY",
+      "basis": "PathwayMech edge edge-020 records UniProtKB:P0AF18 has_cofactor CHEBI:48775. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. In retained UniProtKB:P0AF18 (Escherichia coli K-12 NagA) /comments/2, Zn(2+) and Co(2+) show the highest catalytic efficiency followed by Mn(2+), Cd(2+), Fe(2+) and Ni(2+), so Cd(2+) is an alternative in vitro divalent metal substitute rather than proof of physiological cadmium dependence.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/n-acetylglucosamine-degradation-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/n-acetylglucosamine-degradation-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/n-acetylglucosamine-degradation-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge edge-020 records UniProtKB:P0AF18 has_cofactor CHEBI:48775. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/19",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P0AF18.json",
+          "title": "UniProt bacterial NagA divalent metal cofactor annotation (P0AF18)",
+          "claim": "UniProtKB:P0AF18 (Escherichia coli K-12 NagA) /comments/2 annotates Cd(2+) (CHEBI:48775) with experimental ECO:0000269 evidence (PMIDs 16630633, 17567047, 17567048) and notes Zn(2+) and Co(2+) are the most efficient metals, followed by Mn(2+), Cd(2+), Fe(2+), and Ni(2+).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:31:13Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/cadmium/2026-12-10T053113Z-antigravity-curator-b25549.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:30:36Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Retain UniProt P0AF18 projection and align PathwayMech edge-020 pointer claim (M8)",
+      "history_file": "history/records/cadmium/2026-12-10T063036Z-antigravity-curator-637d10.yaml"
+    }
+  ]
+}

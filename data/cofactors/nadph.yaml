@@ -1,0 +1,130 @@
+{
+  "id": "CofactorMech:nadph",
+  "name": "NADPH",
+  "chemical_id": "CHEBI:16474",
+  "categories": [
+    "COENZYME",
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "NADPH is a reduced pyridine nucleotide coenzyme. Amycolatopsis methanolica methanol oxidoreductase (UniProtKB:Q9RCG0, EC:1.1.99.37) carries a bound NADP(H) cofactor. UniProt records the reduced form as CHEBI:57783, the conjugate base of CHEBI:16474.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16474",
+      "title": "ChEBI CHEBI:16474",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:16474.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_16474",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/nadph-chebi16474.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/nadph-chebi16474.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/nadph-chebi16474.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.1.99.37",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q9RCG0 (Amycolatopsis methanolica) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:57783. This link is restricted to that exemplar, not every member of EC:1.1.99.37. The UniProt cofactor annotation for Amycolatopsis methanolica cites experimental ECO:0000269 evidence (PMID 8449887). The annotated cofactor (CHEBI:57783) is a conjugate form distinct from CHEBI:16474.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-1-99-37-ec1-1-99-37.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-99-37-ec1-1-99-37.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-99-37-ec1-1-99-37.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:Q9RCG0 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q9RCG0.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Amycolatopsis methanolica cites experimental ECO:0000269 evidence (PMID 8449887).",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16474",
+          "title": "ChEBI CHEBI:16474",
+          "claim": "ChEBI links CHEBI:16474 and CHEBI:57783 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:57783"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:NADPHOS-DEPHOS-PWY",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge nad-014 records RHEA:47994 produces CHEBI:57783. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:57783, a distinct conjugate form of CHEBI:16474; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nad-phosphorylation-and-dephosphorylation.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nad-phosphorylation-and-dephosphorylation.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nad-phosphorylation-and-dephosphorylation.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge nad-014 records RHEA:47994 produces CHEBI:57783. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/13",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16474",
+          "title": "ChEBI CHEBI:16474",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:16474 to CHEBI:57783.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:57783"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:00Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/nadph/2026-12-10T053500Z-antigravity-curator-3788d7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:31:52Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add PROSTHETIC_GROUP category to NADPH matching tightly bound microbial roles (m2)",
+      "history_file": "history/records/nadph/2026-12-10T063152Z-antigravity-curator-e2e589.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:40:54Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Scope the bound NADPH example to the experimentally annotated oxidoreductase",
+      "history_file": "history/records/nadph/2026-12-10T224054Z-codex-reviewer-820475.yaml"
+    }
+  ]
+}

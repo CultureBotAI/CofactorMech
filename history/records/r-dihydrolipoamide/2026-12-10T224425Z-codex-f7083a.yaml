@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/r-dihydrolipoamide.yaml",
+    "slug": "r-dihydrolipoamide"
+  },
+  "session": {
+    "id": "2026-12-10T224425Z-codex-f7083a",
+    "timestamp": "2026-12-10T22:44:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Identify the lysyl-residue redox pair and distinguish the free chemical anchors",
+      "details": "Checked ChEBI 43711 and 30314 and the Rhea 15045 reaction cited by P09622. Assigned redox cycling to CHEBI:83100 and CHEBI:83099."
+    }
+  ]
+}

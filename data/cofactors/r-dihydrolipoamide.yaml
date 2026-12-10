@@ -1,0 +1,77 @@
+{
+  "id": "CofactorMech:r-dihydrolipoamide",
+  "name": "(R)-dihydrolipoamide",
+  "chemical_id": "CHEBI:43711",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "(R)-Dihydrolipoamide (CHEBI:43711, C8H17NOS2) is the free primary amide. ChEBI classifies it as a cofactor. The corresponding lipoyl group in the mitochondrial enzyme complexes is amide-linked to a protein lysine. The protein-bound reduced dithiol (CHEBI:83100) and oxidized disulfide (CHEBI:83099) form the physiological redox pair. UniProt annotates the reduced lysyl residue in the reactions of yeast LAT1 (P12695) and human DLD (P09622). The separate (R)-lipoic acid record (CHEBI:30314) denotes the free carboxylic acid.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:43711",
+      "title": "ChEBI CHEBI:43711",
+      "claim": "ChEBI assigns a cofactor role (CHEBI:23357) to CHEBI:43711 ((R)-dihydrolipoamide).",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P09622.json",
+      "title": "UniProt human DLD catalytic activity (P09622)",
+      "claim": "UniProtKB:P09622 (Homo sapiens mitochondrial dihydrolipoyl dehydrogenase, EC:1.8.1.4) /comments/1 CATALYTIC ACTIVITY (RHEA:15045) documents NAD(+)-dependent oxidation of partner-subunit protein-bound N(6)-[(R)-dihydrolipoyl]-L-lysyl (annotated via covalent residue CHEBI:83100, which lacks a ChEBI cofactor role; free primary amide CHEBI:43711 serves as the ChEBI cofactor-role anchor) to N(6)-[(R)-lipoyl]-L-lysyl (CHEBI:83099) with experimental ECO:0000269 evidence (PMIDs 15712224, 16442803, 16770810, 17404228, 20160912, 20385101).",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P12695.json",
+      "title": "UniProt yeast LAT1 PDH E2 catalytic activity (P12695)",
+      "claim": "UniProtKB:P12695 (Saccharomyces cerevisiae mitochondrial PDH E2 subunit LAT1, EC:2.3.1.12) /comments/1 CATALYTIC ACTIVITY (RHEA:17017) documents acetyl transfer on covalently attached N(6)-[(R)-dihydrolipoyl]-L-lysyl (annotated via covalent residue CHEBI:83100, which lacks a ChEBI cofactor role; free primary amide CHEBI:43711 serves as the ChEBI cofactor-role anchor) with experimental ECO:0000269 evidence (PMID 7030741).",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P12695.json",
+      "title": "UniProt yeast LAT1 covalent lipoyl cofactor note (P12695)",
+      "claim": "UniProtKB:P12695 (Saccharomyces cerevisiae LAT1) /comments/2 COFACTOR note documents covalent binding of 1 lipoyl cofactor (annotated as oxidized (R)-lipoate CHEBI:83088) with experimental ECO:0000269 evidence (PMID 3050999).",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; the lipoyl prosthetic group is covalently assembled on target E2/H-protein lysines in vivo and racemic alpha-lipoic acid in MIM is deferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "At pinned ProteinTraitsMech commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f, proteintraitsmech:COFACTOR_REQ_CHEBI_17694 targets stereochemically unspecified dihydrolipoamide (CHEBI:17694) rather than the (R)-configured free amide CHEBI:43711 and is not substituted. UniProt COFACTOR comments on PDH E2 subunits annotate oxidized (R)-lipoate (CHEBI:83088), while P09622 and P12695 CATALYTIC ACTIVITY reactions cross-reference covalent residue CHEBI:83100 (which lacks a ChEBI cofactor role) rather than free primary-amide anchor CHEBI:43711."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "At pinned PathwayMech commit 9584009d49579267233124f4a1057b9425a007d9, pathway has_cofactor edges for lipoyl-dependent enzymes (such as gomodel:YeastPathways_PWY3O-697 and gomodel:YeastPathways_PYRUVDEHYD-PWY) annotate oxidized (R)-lipoate (CHEBI:83088, linked on CofactorMech:r-lipoic-acid) rather than CHEBI:43711."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T08:09:00Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate (R)-dihydrolipoamide prosthetic-group reduced redox state with ChEBI and UniProt P09622/P12695 evidence",
+      "history_file": "history/records/r-dihydrolipoamide/2026-12-10T080900Z-antigravity-curator-e8e303.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:31:30Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Disclose CHEBI:43711 vs CHEBI:83100 covalent-residue proxy split and tighten description scope (Major-2)",
+      "history_file": "history/records/r-dihydrolipoamide/2026-12-10T083130Z-antigravity-curator-d10096.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:44:25Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Identify the lysyl-residue redox pair and distinguish the free chemical anchors",
+      "history_file": "history/records/r-dihydrolipoamide/2026-12-10T224425Z-codex-f7083a.yaml"
+    }
+  ]
+}

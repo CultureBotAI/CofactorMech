@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/fe-coproporphyrin-iii.yaml",
+    "slug": "fe-coproporphyrin-iii"
+  },
+  "session": {
+    "id": "2026-12-10T063157Z-antigravity-curator-abde76",
+    "timestamp": "2026-12-10T06:31:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Clarify dual substrate/cofactor mechanism and Fe(II)/Fe(III) state in description (m2)",
+      "details": "Fix m2 from independent adversarial review: explicitly state transient substrate/redox-cofactor role in ChdC and Fe(II) vs Fe(III) speciation caveat."
+    }
+  ]
+}

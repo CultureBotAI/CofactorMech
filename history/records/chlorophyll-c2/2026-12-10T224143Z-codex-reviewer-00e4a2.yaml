@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/chlorophyll-c2.yaml",
+    "slug": "chlorophyll-c2"
+  },
+  "session": {
+    "id": "2026-12-10T224143Z-codex-reviewer-00e4a2",
+    "timestamp": "2026-12-10T22:41:43Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Cite isomer-resolved chlorophyll c2 in diatom antenna complexes",
+      "details": "Verified the primary observations in PMID 16664694. Cite isomer-resolved chlorophyll c2 in diatom antenna complexes."
+    }
+  ]
+}

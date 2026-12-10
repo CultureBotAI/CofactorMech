@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mio-cofactor.yaml",
+    "slug": "mio-cofactor"
+  },
+  "session": {
+    "id": "2026-12-10T080930Z-antigravity-curator-da7b37",
+    "timestamp": "2026-12-10T08:09:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add Homo sapiens HAL (P42357) eukaryotic MIO PTM evidence",
+      "details": "Add UniProtKB:P42357 (Homo sapiens histidine ammonia-lyase, HAL, /comments/5 PTM, ECO:0000250) documenting autocatalytic Ala-Ser-Gly MIO formation in metazoa and update description to cover metazoan, amoebozoan, fungal, and bacterial MIO enzymes."
+    }
+  ]
+}

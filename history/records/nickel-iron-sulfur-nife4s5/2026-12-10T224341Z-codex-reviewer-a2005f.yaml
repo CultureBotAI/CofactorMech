@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nickel-iron-sulfur-nife4s5.yaml",
+    "slug": "nickel-iron-sulfur-nife4s5"
+  },
+  "session": {
+    "id": "2026-12-10T224341Z-codex-reviewer-a2005f",
+    "timestamp": "2026-12-10T22:43:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Restrict the five-sulfur cluster to the observed CODH structure",
+      "details": "PMID 11509720 identifies the five-sulfur form in a Carboxydothermus hydrogenoformans crystal structure. Other C-cluster structures differ at the bridging ligand (DOI 10.1021/bi900574h)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/5-10-methylenetetrahydrofolate.yaml",
+    "slug": "5-10-methylenetetrahydrofolate"
+  },
+  "session": {
+    "id": "2026-12-10T063010Z-antigravity-curator-5a6e0a",
+    "timestamp": "2026-12-10T06:30:10Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove MTHF photolyase conflation and add ThyA and PathwayMech one-carbon links (M3)",
+      "details": "Fix M3 from independent adversarial review: remove PROSTHETIC_GROUP, photolyase antenna description, and misgrounded EC:4.1.99.3/A9CJC9 link; add verified E. coli ThyA (P0A884) evidence and PathwayMech acetogenesis (WP5019) and phosphopantothenate-biosynthesis-i (PANTO-PWY) links."
+    }
+  ]
+}

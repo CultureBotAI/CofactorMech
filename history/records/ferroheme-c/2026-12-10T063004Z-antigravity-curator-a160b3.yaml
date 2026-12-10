@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferroheme-c.yaml",
+    "slug": "ferroheme-c"
+  },
+  "session": {
+    "id": "2026-12-10T063004Z-antigravity-curator-a160b3",
+    "timestamp": "2026-12-10T06:30:04Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on B0CN28 heme c citation (M2)",
+      "details": "Fix M2 from independent adversarial review: attribute PMID 34163669 to ECO:0000269 and PMID 22187429 to ECO:0000305 on the CHEBI:61717 heme c entry matching UniProtKB:B0CN28 /comments/2 verbatim."
+    }
+  ]
+}

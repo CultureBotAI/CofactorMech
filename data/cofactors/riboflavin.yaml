@@ -1,0 +1,137 @@
+{
+  "id": "CofactorMech:riboflavin",
+  "name": "riboflavin",
+  "chemical_id": "CHEBI:17015",
+  "categories": [
+    "PROSTHETIC_GROUP",
+    "COENZYME"
+  ],
+  "description": "riboflavin is represented by the precise ChEBI entity CHEBI:17015. Although riboflavin primarily serves as the vitamin B2 precursor of FMN (CHEBI:17621) and FAD (CHEBI:16238), unphosphorylated riboflavin itself acts as a verified enzyme-bound cofactor in specialized bacterial enzymes including the Na(+)-translocating NADH:quinone oxidoreductase subunit NqrB (e.g., Vibrio cholerae) and certain Streptomyces flavin-dependent monooxygenases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17015",
+      "title": "ChEBI CHEBI:17015",
+      "claim": "ChEBI assigns a cofactor role to CHEBI:17015.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/A5F5X0.json",
+      "title": "UniProt microbial cofactor annotation (A5F5X0)",
+      "claim": "The UniProt cofactor annotation for Vibrio cholerae NqrB cites experimental ECO:0000269 evidence (PMID 20558724) for bound riboflavin (conjugate form CHEBI:57986).",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:17015",
+      "relation": "SUPPLIED_BY",
+      "basis": "The current MIM ontology mapping exactly matches riboflavin CHEBI:17015. Note that in most microbes riboflavin acts as a precursor to FMN/FAD rather than a direct cofactor; this direct supply link applies specifically to the specialized bacterial enzymes that bind unphosphorylated riboflavin itself and does not establish bioavailability.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Riboflavin.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Riboflavin.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Riboflavin.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:17015; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_17015",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/riboflavin-chebi17015.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/riboflavin-chebi17015.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/riboflavin-chebi17015.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.14.13.215",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:D7P5V0 (Streptomyces nodosus subsp. asukaensis) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:57986 alongside FMN and FAD. This link is restricted to that exemplar, not every member of EC:1.14.13.215. The UniProt cofactor annotation cites experimental ECO:0000269 evidence (PMID 23890006), noting that riboflavin is one of three alternative flavins (FMN, FAD, or riboflavin) supporting activity in vitro. The annotated cofactor (CHEBI:57986) is a conjugate form distinct from CHEBI:17015.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-14-13-215-ec1-14-13-215.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-13-215-ec1-14-13-215.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-13-215-ec1-14-13-215.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:D7P5V0 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/D7P5V0.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Streptomyces nodosus subsp. asukaensis cites experimental ECO:0000269 evidence (PMID 23890006) listing FMN, FAD, and riboflavin.",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17015",
+          "title": "ChEBI CHEBI:17015",
+          "claim": "ChEBI links CHEBI:17015 and CHEBI:57986 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:57986"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:RIBOSYN2-PWY",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge edge-034 records RHEA:20773 produces CHEBI:57986. This is a cross-reference to the source-scoped reaction annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:57986, a distinct conjugate form of CHEBI:17015; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/flavin-biosynthesis-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/flavin-biosynthesis-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/flavin-biosynthesis-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge edge-034 records RHEA:20773 produces CHEBI:57986. This is a cross-reference to the source-scoped reaction annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/33",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17015",
+          "title": "ChEBI CHEBI:17015",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:17015 to CHEBI:57986.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:57986"
+    }
+  ],
+  "research_gaps": [],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:40:42Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor riboflavin discovered in exhaustion audit",
+      "history_file": "history/records/riboflavin/2026-12-10T054042Z-antigravity-curator-ca5717.yaml"
+    }
+  ]
+}

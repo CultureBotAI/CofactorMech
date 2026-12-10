@@ -1,0 +1,56 @@
+{
+  "id": "CofactorMech:chlorophyll-a-prime",
+  "name": "chlorophyll a'",
+  "chemical_id": "CHEBI:189419",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "chlorophyll a' is represented by the precise ChEBI entity CHEBI:189419. Chlorophyll a' (the C13(2)-epimer of chlorophyll a, CHEBI:18230) forms the heterodimeric P700 primary electron donor with chlorophyll a in cyanobacterial and eukaryotic Photosystem I reaction centers. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:189419",
+      "title": "ChEBI CHEBI:189419",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:189419.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0A405.json",
+      "title": "UniProt cyanobacterial Photosystem I chlorophyll a' binding site (P0A405)",
+      "claim": "UniProtKB:P0A405 (Thermosynechococcus vestitus BP-1 Photosystem I PsaA) axial binding-site feature at His-680 annotates chlorophyll a' (CHEBI:189419) with experimental ECO:0000269 evidence (PMID 11418848).",
+      "locator": "JSON Pointer /features/25",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0A405.json",
+      "title": "UniProt cyanobacterial Photosystem I cofactor note (P0A405)",
+      "claim": "UniProtKB:P0A405 cofactor note documents the P700 chlorophyll a/chlorophyll a' dimer with experimental ECO:0000269 evidence (PMIDs 8901876, 10066799, 10066800, 11418848).",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:29:06Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate chlorophyll a' with verified ChEBI and UniProt P0A405 Photosystem I evidence",
+      "history_file": "history/records/chlorophyll-a-prime/2026-12-10T062906Z-antigravity-curator-515456.yaml"
+    }
+  ]
+}

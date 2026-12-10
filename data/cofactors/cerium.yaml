@@ -1,0 +1,84 @@
+{
+  "id": "CofactorMech:cerium",
+  "name": "cerium(3+)",
+  "chemical_id": "CHEBI:48782",
+  "categories": [
+    "METAL_ION"
+  ],
+  "description": "cerium(3+) is represented by the precise ChEBI entity CHEBI:48782. Trivalent cerium(3+) serves as a physiological light-lanthanide cofactor in bacterial XoxF-type methanol dehydrogenases and PedH alcohol dehydrogenases (such as Methylacidiphilum fumariolicum SolV and Pseudomonas putida). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:48782",
+      "title": "ChEBI CHEBI:48782",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:48782.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_48782",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/cerium-3-chebi48782.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/cerium-3-chebi48782.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/cerium-3-chebi48782.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.1.2.10",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:I0JWN7 (Methylacidiphilum fumariolicum (strain SolV)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:48782. This link is restricted to that exemplar, not every member of EC:1.1.2.10. The UniProt cofactor annotation for Methylacidiphilum fumariolicum (strain SolV) uses curator inference ECO:0000305 (PMID 24034209). The accompanying cofactor note cites experimental ECO:0000269 evidence (PMIDs 24034209, 29524328). UniProt notes that this lanthanide-dependent methanol dehydrogenase binds and uses multiple light lanthanides (La(3+), Ce(3+), Pr(3+), Nd(3+), Eu(3+)).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-1-2-10-ec1-1-2-10.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-2-10-ec1-1-2-10.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-2-10-ec1-1-2-10.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:I0JWN7 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/I0JWN7.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Methylacidiphilum fumariolicum (strain SolV) uses curator inference ECO:0000305 (PMID 24034209). The accompanying cofactor note cites experimental ECO:0000269 evidence (PMIDs 24034209, 29524328). UniProt notes that this lanthanide-dependent methanol dehydrogenase binds and uses multiple light lanthanides (La(3+), Ce(3+), Pr(3+), Nd(3+), Eu(3+)).",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:31:08Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/cerium/2026-12-10T053108Z-antigravity-curator-8c65b6.yaml"
+    }
+  ]
+}
