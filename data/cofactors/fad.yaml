@@ -124,6 +124,58 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/fad/2026-11-09T014227Z-cofactor-stream-c-2368e9.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:53:49Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/fad/2026-12-10T085349Z-codex-0ccb3b.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "fad-pcepacia-salicylate-hydroxylase",
+      "title": "FAD reconstitution restores bacterial salicylate hydroxylase activity",
+      "organism": "Pseudomonas cepacia, as named in the primary study",
+      "context": "Purified salicylate hydroxylase apoenzyme prepared by dialysis; FAD-binding and hydroxylase-activity recovery measurements at 6 and 23 degrees C.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "FAD is the supplied oxidized cofactor; no fixed redox state throughout turnover is implied.",
+        "NADH and the other hydroxylase assay components are required; FAD alone is not asserted sufficient.",
+        "The slower conformational transition proposed after initial binding is not asserted to be necessary for activity."
+      ],
+      "nodes": [
+        {
+          "id": "fad",
+          "label": "FAD supplied for apoenzyme reconstitution (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16238"
+        },
+        {
+          "id": "activity",
+          "label": "Recovery of salicylate hydroxylase activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "fad-dependent-recovery",
+          "subject": "fad",
+          "relation": "ENABLES",
+          "object": "activity",
+          "statement": "FAD addition to the apoenzyme restores hydroxylase activity; activity recovery tracks FAD binding under the tested conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/6693380/",
+              "title": "Apoenzyme of Pseudomonas cepacia salicylate hydroxylase. Preparation, fluorescence property, and nature of flavin binding.",
+              "claim": "The study measures one FAD bound per monomer and correlates binding with recovery of catalytic activity.",
+              "locator": "Abstract, FAD stoichiometry and activity recovery at 6 and 23 degrees C"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

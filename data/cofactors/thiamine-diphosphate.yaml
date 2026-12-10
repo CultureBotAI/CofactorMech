@@ -145,6 +145,58 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/thiamine-diphosphate/2026-11-09T014228Z-cofactor-stream-c-160f55.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:53:03Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/thiamine-diphosphate/2026-12-10T085303Z-codex-84547c.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "thdp-zymomonas-reactivation",
+      "title": "Thiamine diphosphate and magnesium restore bacterial pyruvate decarboxylase activity",
+      "organism": "Zymomonas mobilis",
+      "context": "Purified pyruvate decarboxylase stripped of cofactors by dipicolinic-acid dialysis, then reconstituted with thiamine diphosphate and Mg2+.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "ThDP addition is conditional on magnesium and the studied apoenzyme; it is not sufficient alone.",
+        "The two alternative binding pathways are the authors' kinetic model and are not encoded as directly observed elementary steps.",
+        "This graph covers biochemical reactivation, not cellular ethanol production or a growth requirement."
+      ],
+      "nodes": [
+        {
+          "id": "thdp",
+          "label": "Thiamine diphosphate supplied for reconstitution (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:9532"
+        },
+        {
+          "id": "pdc-activity",
+          "label": "Recovery of pyruvate decarboxylase activity with Mg2+",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "conditional-reactivation",
+          "subject": "thdp",
+          "relation": "ENABLES",
+          "object": "pdc-activity",
+          "statement": "Adding thiamine diphosphate together with Mg2+ reactivates the cofactor-depleted Z. mobilis enzyme.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/2049073/",
+              "title": "Pyruvate decarboxylase from Zymomonas mobilis. Structure and re-activation of apoenzyme by the cofactors thiamin diphosphate and magnesium ion.",
+              "claim": "Cofactor reconstitution, binding measurements and stoichiometry support recovery of active holoenzyme.",
+              "locator": "Abstract, apoenzyme preparation and cofactor-dependent reactivation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

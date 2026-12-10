@@ -94,6 +94,79 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/coenzyme-m/2026-11-09T014227Z-cofactor-stream-c-96728d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:54:13Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/coenzyme-m/2026-12-10T085413Z-codex-5b4afc.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "com-mbarkeri-methylation",
+      "title": "Coenzyme M accepts a methyl group in an archaeal methyltransferase assay",
+      "organism": "Methanosarcina barkeri MT2-A and MT2-M isozymes",
+      "context": "Biochemical characterization of the two methylcobamide:coenzyme M methyltransferases with methylcobalamin as methyl donor.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "Coenzyme M is the methyl acceptor; methyl-coenzyme M and methylcobalamin are distinct molecules.",
+        "The proposed zinc-coordination geometry is not encoded as a directly observed binding step.",
+        "These methyl-transfer assays do not demonstrate methane production or a complete methanogenesis pathway."
+      ],
+      "nodes": [
+        {
+          "id": "com",
+          "label": "Coenzyme M supplied as the thiol methyl acceptor (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17905"
+        },
+        {
+          "id": "methylation",
+          "label": "MT2-catalyzed S-methylation of coenzyme M",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "methyl-com",
+          "label": "S-methyl-coenzyme M",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "com-acceptor",
+          "subject": "com",
+          "relation": "ENABLES",
+          "object": "methylation",
+          "statement": "Coenzyme M serves as the methyl acceptor for both MT2 isozymes when methylcobalamin is supplied.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+              "title": "Methylcobamide:coenzyme M methyltransferase isozymes from Methanosarcina barkeri. Physicochemical characterization, cloning, sequence analysis, and heterologous gene expression.",
+              "claim": "The enzymes show coenzyme-M-dependent activity and measured apparent Km values for this substrate.",
+              "locator": "Abstract, S-methylation and coenzyme M kinetic constants"
+            }
+          ]
+        },
+        {
+          "id": "methyl-com-formation",
+          "subject": "methylation",
+          "relation": "PRODUCES",
+          "object": "methyl-com",
+          "statement": "The enzyme-catalyzed reaction S-methylates coenzyme M, forming methyl-coenzyme M.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+              "title": "Methylcobamide:coenzyme M methyltransferase isozymes from Methanosarcina barkeri. Physicochemical characterization, cloning, sequence analysis, and heterologous gene expression.",
+              "claim": "Both isozymes catalyze S-methylation; cob(I)alamin is identified as the donor-side product.",
+              "locator": "Abstract, methylation and cob(I)alamin product"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

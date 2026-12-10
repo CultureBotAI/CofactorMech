@@ -95,6 +95,78 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/pyridoxal-phosphate/2026-11-09T014228Z-cofactor-stream-c-6a26b2.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:53:24Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/pyridoxal-phosphate/2026-12-10T085324Z-codex-3b7fb7.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "plp-bstearothermophilus-alanine-racemase",
+      "title": "PLP-dependent alanine racemization by a bacterial enzyme",
+      "organism": "Bacillus stearothermophilus enzyme expressed in Escherichia coli C600",
+      "context": "Purified recombinant alanine racemase; PLP resolution/reconstitution and D- to L-alanine activity assays, with maximal reported activity at 50 degrees C.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "The graph does not equate free PLP with an enzyme-bound covalent intermediate.",
+        "The represented direction is D- to L-alanine in the assay; no cellular peptidoglycan or growth phenotype is inferred."
+      ],
+      "nodes": [
+        {
+          "id": "plp",
+          "label": "Pyridoxal 5'-phosphate supplied for reconstitution (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18405"
+        },
+        {
+          "id": "racemization",
+          "label": "D- to L-alanine racemization by the purified enzyme",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "l-alanine",
+          "label": "L-alanine product",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "plp-dependent-activity",
+          "subject": "plp",
+          "relation": "ENABLES",
+          "object": "racemization",
+          "statement": "Resolution and reconstitution of the purified enzyme establish PLP-dependent alanine racemase activity.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/3015202/",
+              "title": "Thermostable alanine racemase from Bacillus stearothermophilus: molecular cloning of the gene, enzyme purification, and characterization.",
+              "claim": "Reconstitution experiments and the absorption spectrum identify PLP as the functional cofactor.",
+              "locator": "Abstract, final sentence"
+            }
+          ]
+        },
+        {
+          "id": "l-alanine-formation",
+          "subject": "racemization",
+          "relation": "PRODUCES",
+          "object": "l-alanine",
+          "statement": "The assayed D- to L-alanine reaction forms L-alanine, detected with a coupled L-alanine dehydrogenase assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/3015202/",
+              "title": "Thermostable alanine racemase from Bacillus stearothermophilus: molecular cloning of the gene, enzyme purification, and characterization.",
+              "claim": "The assay and reported D- to L-alanine Vmax specify the product direction.",
+              "locator": "Abstract, coupled assay and specific activity"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

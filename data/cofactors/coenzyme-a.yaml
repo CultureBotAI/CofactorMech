@@ -95,6 +95,79 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/coenzyme-a/2026-11-09T014227Z-cofactor-stream-c-d4488e.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:54:26Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/coenzyme-a/2026-12-10T085426Z-codex-86e836.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "coa-mthermophila-acetyl-transfer",
+      "title": "Coenzyme A participates in archaeal phosphotransacetylase chemistry",
+      "organism": "Methanosarcina thermophila enzyme produced in Escherichia coli",
+      "context": "Kinetic characterization of recombinant phosphotransacetylase and site-specific variants; the graph represents the unaltered enzyme reaction in the acetyl-CoA-forming direction.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "CoASH and acetyl-CoA are distinct molecules; the graph requires acetyl phosphate and active phosphotransacetylase.",
+        "The assayed reaction is reversible; the graph does not infer its net direction in cells.",
+        "The cysteine-general-base proposal from an earlier clostridial study is not asserted for this archaeal enzyme."
+      ],
+      "nodes": [
+        {
+          "id": "coa",
+          "label": "CoASH supplied as acetyl acceptor (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:15346"
+        },
+        {
+          "id": "acetyl-transfer",
+          "label": "Phosphotransacetylase-mediated transfer from acetyl phosphate",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "acetyl-coa",
+          "label": "Acetyl-CoA",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "coa-acceptor",
+          "subject": "coa",
+          "relation": "ENABLES",
+          "object": "acetyl-transfer",
+          "statement": "CoASH participates as the acetyl acceptor in the phosphotransacetylase reaction with acetyl phosphate.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9401029/",
+              "title": "Identification of cysteine and arginine residues essential for the phosphotransacetylase from Methanosarcina thermophila.",
+              "claim": "The defined reversible reaction and enzyme kinetic characterization establish coenzyme A participation.",
+              "locator": "Abstract, reaction equation and recombinant-enzyme kinetics"
+            }
+          ]
+        },
+        {
+          "id": "acetyl-coa-product",
+          "subject": "acetyl-transfer",
+          "relation": "PRODUCES",
+          "object": "acetyl-coa",
+          "statement": "Transfer of the acetyl group from acetyl phosphate to CoASH forms acetyl-CoA and inorganic phosphate.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9401029/",
+              "title": "Identification of cysteine and arginine residues essential for the phosphotransacetylase from Methanosarcina thermophila.",
+              "claim": "The primary study specifies acetyl-CoA as the acyl-transfer product.",
+              "locator": "Abstract, reaction equation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -145,6 +145,79 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/fmn/2026-11-09T014227Z-cofactor-stream-c-79f79f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:54:01Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/fmn/2026-12-10T085401Z-codex-bfadfe.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "fmn-ecoli-nfsa-product-scope",
+      "title": "FMN-supported nitroreduction stops at hydroxylamine in the tested NfsA assays",
+      "organism": "Escherichia coli NfsA",
+      "context": "Purified NfsA reconstituted with native FMN or redox-tuned variants; the graph represents the native-FMN condition with 4-nitroacetophenone.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "NADPH supplies reducing equivalents in the enzyme assay; the FMN anchor is not asserted to remain oxidized throughout turnover.",
+        "Modified FMN variants are distinct chemicals and are not substituted for the native cofactor node.",
+        "No amine product was detected under the tested conditions; no organism-wide product or resistance phenotype is inferred."
+      ],
+      "nodes": [
+        {
+          "id": "fmn",
+          "label": "Native FMN used to reconstitute NfsA (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17621"
+        },
+        {
+          "id": "nitroreduction",
+          "label": "NfsA-dependent reduction of 4-nitroacetophenone",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "hydroxylamine",
+          "label": "4-Hydroxylaminoacetophenone",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "fmn-supported-turnover",
+          "subject": "fmn",
+          "relation": "ENABLES",
+          "object": "nitroreduction",
+          "statement": "Native-FMN-reconstituted NfsA turns over 4-nitroacetophenone in the reducing assay system.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/41779958/",
+              "title": "The Reductive Power of Flavin Mononucleotide Does Not Dictate the Product Profile of the Nitroreductase, NfsA.",
+              "claim": "Native-FMN activity is the measured comparator in the reconstitution and turnover experiments.",
+              "locator": "Abstract, native-FMN kinetic comparison"
+            }
+          ]
+        },
+        {
+          "id": "hydroxylamine-product",
+          "subject": "nitroreduction",
+          "relation": "PRODUCES",
+          "object": "hydroxylamine",
+          "statement": "The tested NfsA reactions yield the hydroxylamine product; an amine product is not detected.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/41779958/",
+              "title": "The Reductive Power of Flavin Mononucleotide Does Not Dictate the Product Profile of the Nitroreductase, NfsA.",
+              "claim": "Product profiling includes 4-nitroacetophenone and reports hydroxylamine-only products across tested conditions.",
+              "locator": "Abstract, four-substrate product profiles"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
