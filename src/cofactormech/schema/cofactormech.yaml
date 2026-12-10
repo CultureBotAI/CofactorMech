@@ -13,6 +13,32 @@ imports:
   - mech_shared
   - history
 enums:
+  CausalNodeKind:
+    permissible_values:
+      COFACTOR:
+      CHEMICAL:
+      PROTEIN:
+      PROCESS:
+  CausalRelation:
+    permissible_values:
+      ENABLES:
+        description: Contributes to a process in the stated conditions; does not imply sufficiency.
+      BINDS:
+        description: Chemical association with a protein in the stated conditions.
+      CATALYZES:
+        description: A protein catalyzes the target biochemical process.
+      PRODUCES:
+        description: A process generates the target chemical species.
+      CONVERTED_TO:
+        description: Chemical conversion, with required partners and conditions in the statement.
+      INHIBITS:
+        description: Reduces the target process under the stated conditions.
+  CausalEvidenceType:
+    permissible_values:
+      DIRECT_EXPERIMENT:
+        description: The cited experiment tests the stated relation in the graph's context.
+      AUTHOR_INTERPRETATION:
+        description: Mechanistic interpretation of the cited results, explicitly qualified in the statement.
   CofactorCategory:
     permissible_values:
       COENZYME:
@@ -75,6 +101,12 @@ classes:
         range: CofactorCrossCorpusLink
         multivalued: true
         inlined_as_list: true
+      causal_graphs:
+        description: Directed, evidence-backed microbial mechanisms; each graph has its own experimental scope.
+        range: CofactorCausalGraph
+        multivalued: true
+        minimum_cardinality: 1
+        inlined_as_list: true
       research_gaps:
         range: ResearchGap
         multivalued: true
@@ -99,6 +131,75 @@ classes:
         required: true
       source_license:
         description: Licence verified for the cited source; omit if not established.
+  CofactorCausalGraph:
+    attributes:
+      id:
+        required: true
+        pattern: '^[a-z][a-z0-9-]*$'
+      title:
+        required: true
+      organism:
+        description: Organism and strain when reported; preserve source nomenclature where needed.
+        required: true
+      context:
+        description: Experimental system, conditions and scope shared by all edges.
+        required: true
+      limitations:
+        description: Chemical speciation, interpretation and generalization limits.
+        required: true
+        multivalued: true
+        minimum_cardinality: 1
+      nodes:
+        range: CofactorCausalNode
+        required: true
+        multivalued: true
+        minimum_cardinality: 2
+        inlined_as_list: true
+      edges:
+        range: CofactorCausalEdge
+        required: true
+        multivalued: true
+        minimum_cardinality: 1
+        inlined_as_list: true
+  CofactorCausalNode:
+    attributes:
+      id:
+        required: true
+        pattern: '^[a-z][a-z0-9-]*$'
+      label:
+        required: true
+      kind:
+        range: CausalNodeKind
+        required: true
+      chemical_id:
+        description: Exact ChEBI species when established; required for the record's cofactor anchor.
+        pattern: '^CHEBI:[0-9]+$'
+  CofactorCausalEdge:
+    attributes:
+      id:
+        required: true
+        pattern: '^[a-z][a-z0-9-]*$'
+      subject:
+        description: Local node ID; the causal direction runs from subject to object.
+        required: true
+      relation:
+        range: CausalRelation
+        required: true
+      object:
+        description: Local node ID.
+        required: true
+      statement:
+        description: Bounded causal assertion, including partners, conditions or interpretation where needed.
+        required: true
+      evidence_type:
+        range: CausalEvidenceType
+        required: true
+      evidence:
+        range: EvidenceItem
+        required: true
+        multivalued: true
+        minimum_cardinality: 1
+        inlined_as_list: true
   CofactorCrossCorpusLink:
     is_a: CrossCorpusLink
     description: A curator-verified target at an immutable revision, plus evidence for the relation.

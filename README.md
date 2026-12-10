@@ -39,6 +39,11 @@ Shared `kg_microbe_write.dump_record` intentionally refuses this corpus while it
 
 ## Static catalogue
 
+Records can retain [scoped causal mechanisms](docs/causal-graphs.md) with
+directed edges, experimental context and evidence for each relation. The
+catalogue presents their nodes, edges and limitations alongside the existing
+cross-corpus links.
+
 Run `just build-site` and `just check-site` to produce the complete catalogue and
 record pages in `build/site/`. Open it through a local HTTP server. No JavaScript
 is needed to read records; search and category filters progressively enhance the

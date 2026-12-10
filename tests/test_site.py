@@ -3,6 +3,7 @@ import hashlib
 import json
 import shutil
 import subprocess
+from html import unescape
 from pathlib import Path
 
 import pytest
@@ -46,6 +47,15 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
         assert record["id"] in detail
         for link in record.get("related_records", []):
             assert link["status"] in detail and link["source_version"] in detail
+        for graph in record.get("causal_graphs", []):
+            readable = unescape(detail)
+            assert graph["organism"] in readable
+            for edge in graph["edges"]:
+                assert edge["statement"] in readable
+                for item in edge["evidence"]:
+                    assert item["reference"] in readable
+            for limitation in graph["limitations"]:
+                assert limitation in readable
     build(root)
     assert bytes_tree(output) == first
 
