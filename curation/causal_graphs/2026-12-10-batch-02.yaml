@@ -1,0 +1,25 @@
+batch_id: 2026-12-10-zinc-mechanism-02
+scope: Native causal graph for zinc; existing identity and cross-corpus links retained.
+input_revision: fef44e5369b2427c5454ce9af8a2dc62ee9cac90
+curator: codex
+status: curated_pending_independent_scientific_review
+records:
+  - path: data/cofactors/zinc.yaml
+    graph_id: zinc-vibrio-carbonic-anhydrase
+    scientific_scope: Recombinant Vibrio cholerae beta-carbonic anhydrase, protein-bound zinc and in vitro carbon dioxide hydration.
+    sources:
+      - reference: https://doi.org/10.1107/S1399004715018635
+        inspected: Full text sections 2.1, 2.3, 3.1 and 3.2, Figure 3 and Table 2; abstract and metadata through CBORG Valency and PubMed web search.
+        fulltext_source: https://flore.unifi.it/retrieve/e398c37a-8d70-179a-e053-3705fe0a4cff/2015_Ferraroni%2C%20ActaD.pdf
+        fulltext_sha256: 48186b78f01f04f6c6cfa90fcb4f7d9f01078f66a6c9bc88124b901c13385350
+        fulltext_retention: Private staging only; publisher copyright notice does not establish permission to redistribute the PDF.
+        supports: Catalytic-site zinc coordination; purified-enzyme catalysis and bicarbonate-forming reaction.
+        artifact_id: source:valency:pubmed-26627652-json
+        artifact_sha256: 65e079e298d53cfa2b93c4a118fc103561049d95b95f1eaaf704bd45034d0a10
+access_limitations:
+  - Shared-literature DOI and PMID catalog checks returned no local match; retrieval failed during the observed Drive-transfer contention.
+  - Publisher DOI extraction with Tavily failed. Web search located the authors institutional-repository reprint, which was downloaded privately and validated by title, DOI and PDF content.
+  - The public metadata/abstract artifact was ingested durably; Drive publication remains pending (exit 2). The full PDF was not registered for publication.
+scientific_limits:
+  - The closed crystallographic coordination state is distinct from the proposed active solution conformation.
+  - No zinc-supplementation, growth, virulence or antimicrobial claim was inferred from the enzyme assay.
