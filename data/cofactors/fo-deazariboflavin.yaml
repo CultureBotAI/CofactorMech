@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "7,8-didemethyl-8-hydroxy-5-deazariboflavin (FO) is represented by the precise ChEBI entity CHEBI:43034. 7,8-Didemethyl-8-hydroxy-5-deazariboflavin (FO) is a 5-deazaflavin chromophore synthesized by radical SAM FO synthases (such as Methanocaldococcus jannaschii CofG) as the core precursor of coenzyme F420 and serving as a light-harvesting antenna cofactor in microbial DNA photolyases (note that UniProt annotates cyanobacterial photolyase P05327 with polyglutamylated F420 CHEBI:133980 rather than CHEBI:43034). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Fo (7,8-didemethyl-8-hydroxy-5-deazariboflavin, CHEBI:43034) is the deazaflavin core precursor of coenzyme F420. Mass spectrometry detected Fo and reduced FAD in Synechocystis sp. PCC 6803 DNA photolyase PhrA. Fo serves as the light-harvesting antenna. UniProt annotates PhrA (Q55081) with polyglutamylated F420 (CHEBI:133980).",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:43034",
@@ -27,6 +27,20 @@
       "claim": "ChEBI links CHEBI:43034 and CHEBI:59904 in the same conjugate acid/base series.",
       "locator": "JSON Pointer /ontology_relations",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q55081.json",
+      "title": "UniProt microbial cofactor annotation (Q55081)",
+      "claim": "UniProt annotates Q55081 with polyglutamylated F420 (CHEBI:133980) and cites PMID 10896222. The experimental paper identifies Fo.",
+      "locator": "JSON Pointer /comments/3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+      "title": "PhrA, the major photoreactivating factor in the cyanobacterium Synechocystis sp. strain PCC 6803 codes for a cyclobutane-pyrimidine-dimer-specific DNA photolyase.",
+      "claim": "The mass spectrometry result in the abstract identifies 8-hydroxy-5-deazariboflavin (Fo) and reduced FAD in PhrA purified from Synechocystis sp. PCC 6803.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
     }
   ],
   "related_records": [
@@ -78,6 +92,13 @@
       "action": "EDIT",
       "summary": "Add archaeal FO synthase UniProt Q57888 evidence and clarify photolyase ID split (M9)",
       "history_file": "history/records/fo-deazariboflavin/2026-12-10T063108Z-antigravity-curator-e1a35c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:41:16Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Ground the cyanobacterial antenna assignment in PhrA mass spectrometry",
+      "history_file": "history/records/fo-deazariboflavin/2026-12-10T224116Z-codex-reviewer-d66c9a.yaml"
     }
   ]
 }

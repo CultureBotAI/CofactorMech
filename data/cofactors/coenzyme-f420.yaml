@@ -5,7 +5,7 @@
   "categories": [
     "COENZYME"
   ],
-  "description": "coenzyme F420 is represented by the precise ChEBI entity CHEBI:133980. Coenzyme F420 (represented by the oxidised F420-(gamma-Glu)n polyanion CHEBI:133980; biological chain length varies from F420-2 in methanogens to F420-5/6 in mycobacteria) is an obligate two-electron-transferring 5-deazaflavin coenzyme in methanogenic archaea, actinobacteria, and cyanobacterial photolyases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Oxidized coenzyme F420-(γ-Glu)n (CHEBI:133980) accepts hydride in the reversible reaction of Methanopyrus kandleri methylenetetrahydromethanopterin dehydrogenase. UniProt assigns this polyglutamylated species to cyanobacterial PhrA (Q55081). Mass spectrometry on that protein identified the antenna chromophore as Fo (CHEBI:43034).",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:133980",
@@ -17,9 +17,23 @@
     {
       "reference": "https://rest.uniprot.org/uniprotkb/Q55081.json",
       "title": "UniProt microbial cofactor annotation (Q55081)",
-      "claim": "The UniProt cofactor annotation for Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa) cites experimental ECO:0000269 evidence (PMID 10896222).",
+      "claim": "UniProt annotates Q55081 with CHEBI:133980 and cites PMID 10896222. The paper identifies Fo by mass spectrometry, so this database assignment is retained as a discrepancy.",
       "locator": "JSON Pointer /comments/3",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19761261/",
+      "title": "Structural basis of the hydride transfer mechanism in F(420)-dependent methylenetetrahydromethanopterin dehydrogenase.",
+      "claim": "The enzymology and structure results in the abstract identify F420 as the hydride carrier of Methanopyrus kandleri methylenetetrahydromethanopterin dehydrogenase (Mtd).",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+      "title": "PhrA, the major photoreactivating factor in the cyanobacterium Synechocystis sp. strain PCC 6803 codes for a cyclobutane-pyrimidine-dimer-specific DNA photolyase.",
+      "claim": "The mass spectrometry result in the abstract identifies 8-hydroxy-5-deazariboflavin (Fo) and reduced FAD in PhrA purified from Synechocystis sp. PCC 6803.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
     }
   ],
   "related_records": [
@@ -64,6 +78,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/coenzyme-f420/2026-12-10T053641Z-antigravity-curator-274a18.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:41:02Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Ground F420 hydride transfer in archaeal Mtd and qualify its PhrA annotation",
+      "history_file": "history/records/coenzyme-f420/2026-12-10T224102Z-codex-reviewer-5c5733.yaml"
     }
   ]
 }

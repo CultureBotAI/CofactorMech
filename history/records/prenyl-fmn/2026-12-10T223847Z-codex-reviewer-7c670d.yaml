@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/prenyl-fmn.yaml",
+    "slug": "prenyl-fmn"
+  },
+  "session": {
+    "id": "2026-12-10T223847Z-codex-reviewer-7c670d",
+    "timestamp": "2026-12-10T22:38:47Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct the prenyl-FMN ring count and cite the ChEBI classification",
+      "details": "ChEBI annotates prenyl-FMN as an organic heterotetracyclic compound. The linked fungal decarboxylase annotation cites the UbiX/UbiD structural studies (PMIDs 26083743 and 26083754)."
+    }
+  ]
+}

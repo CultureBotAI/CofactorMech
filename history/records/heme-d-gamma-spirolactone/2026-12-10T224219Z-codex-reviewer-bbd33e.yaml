@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+    "slug": "heme-d-gamma-spirolactone"
+  },
+  "session": {
+    "id": "2026-12-10T224219Z-codex-reviewer-bbd33e",
+    "timestamp": "2026-12-10T22:42:19Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Cite crystallographic identification of the heme d spirolactone in catalases",
+      "details": "PMID 8621527 resolves the heme d stereochemistry in Escherichia coli HPII and Penicillium vitale catalase."
+    }
+  ]
+}

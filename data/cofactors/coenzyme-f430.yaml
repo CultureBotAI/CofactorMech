@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "coenzyme F430 is represented by the precise ChEBI entity CHEBI:28265. Coenzyme F430 is a nickel-containing hydrocorphinoid prosthetic group unique to archaeal methyl-coenzyme M reductase (MCR), catalyzing the final methane-forming step of methanogenesis and anaerobic methane oxidation. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Coenzyme F430 (CHEBI:28265) is the nickel-containing prosthetic group of archaeal methyl-coenzyme M reductase. The enzyme forms methane in the final step of methanogenesis. In the reverse direction it activates methane to form methyl-coenzyme M, the initial reaction of anaerobic methane oxidation through reverse methanogenesis.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:28265",
@@ -13,6 +13,13 @@
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:28265.",
       "locator": "JSON Pointer /roles_classification",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20520712/",
+      "title": "The key nickel enzyme of methanogenesis catalyses the anaerobic oxidation of methane.",
+      "claim": "The enzyme experiment in the abstract shows purified Methanothermobacter marburgensis methyl-coenzyme M reductase converting methane to methyl-coenzyme M in the reverse direction.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
     }
   ],
   "related_records": [
@@ -87,6 +94,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/coenzyme-f430/2026-12-10T053315Z-antigravity-curator-bc1852.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:42:49Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Distinguish methane formation from methane activation by F430-containing MCR",
+      "history_file": "history/records/coenzyme-f430/2026-12-10T224249Z-codex-reviewer-362c48.yaml"
     }
   ]
 }

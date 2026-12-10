@@ -5,7 +5,7 @@
   "categories": [
     "COENZYME"
   ],
-  "description": "S-adenosyl-L-methionine zwitterion is represented by the precise ChEBI entity CHEBI:59789. S-Adenosyl-L-methionine (SAM) is a ubiquitous sulfonium coenzyme acting as a methyl, aminopropyl, and 5'-deoxyadenosyl radical donor across microbial methyltransferases and the radical SAM enzyme superfamily (represented by the physiological zwitterion CHEBI:59789 used in UniProt and PathwayMech). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "S-adenosyl-L-methionine (SAM, CHEBI:59789) serves as a methyl donor and can undergo reductive cleavage in radical SAM enzymes. In polyamine biosynthesis SAM is first decarboxylated. Decarboxylated SAM supplies the aminopropyl group in the spermidine synthase reaction.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:59789",
@@ -13,6 +13,13 @@
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:59789.",
       "locator": "JSON Pointer /roles_classification",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17585781/",
+      "title": "Structure and mechanism of spermidine synthases.",
+      "claim": "Spermidine synthase transfers an aminopropyl group from decarboxylated S-adenosylmethionine to an amine acceptor.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
     }
   ],
   "related_records": [
@@ -39,7 +46,7 @@
       "corpus": "proteintraitsmech",
       "identifier": "EC:4.1.99.14",
       "relation": "REQUIRED_BY",
-      "basis": "The PTM enzyme-class record retains UniProtKB:C9RZ55 (Geobacillus sp. (strain Y412MC61)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:59789. This link is restricted to that exemplar, not every member of EC:4.1.99.14. The UniProt cofactor annotation for Geobacillus sp. (strain Y412MC61) cites experimental ECO:0000269 evidence (PMID 16968710).",
+      "basis": "ProteinTraitsMech lists UniProtKB:C9RZ55 from Geobacillus sp. Y412MC61 as an EC:4.1.99.14 exemplar. UniProt assigns SAM as a cofactor and cites PMID 16968710. The paper tested spore photoproduct lyase from strain 10 (DSM 13240); the link to Y412MC61 rests on the UniProt annotation.",
       "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
       "source_path": "data/traits/function/enzymatic_activity/ec/4-1-99-14-ec4-1-99-14.yaml",
       "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-99-14-ec4-1-99-14.yaml",
@@ -55,9 +62,16 @@
         {
           "reference": "https://rest.uniprot.org/uniprotkb/C9RZ55.json",
           "title": "UniProt microbial enzyme cofactor annotation",
-          "claim": "The UniProt cofactor annotation for Geobacillus sp. (strain Y412MC61) cites experimental ECO:0000269 evidence (PMID 16968710).",
+          "claim": "UniProtKB:C9RZ55 from Geobacillus sp. Y412MC61 annotates SAM with ECO:0000269 and cites PMID 16968710.",
           "locator": "JSON Pointer /comments/3",
           "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/16968710/",
+          "title": "Characterization of a new thermophilic spore photoproduct lyase from Geobacillus stearothermophilus (SplG) with defined lesion containing DNA substrates.",
+          "claim": "The study characterized spore photoproduct lyase from Geobacillus stearothermophilus. The authors identify strain 10 (DSM 13240) in the experimental procedures.",
+          "locator": "JSON Pointer /curator_summary",
+          "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
         }
       ]
     },
@@ -94,6 +108,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/s-adenosyl-l-methionine/2026-12-10T053544Z-antigravity-curator-b8fbfc.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:44:07Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Correct aminopropyl donor chemistry and SAM exemplar strain attribution",
+      "history_file": "history/records/s-adenosyl-l-methionine/2026-12-10T224407Z-codex-f02bb4.yaml"
     }
   ]
 }

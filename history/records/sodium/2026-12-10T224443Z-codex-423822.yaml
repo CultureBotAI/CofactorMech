@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/sodium.yaml",
+    "slug": "sodium"
+  },
+  "session": {
+    "id": "2026-12-10T224443Z-codex-423822",
+    "timestamp": "2026-12-10T22:44:43Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope thermitase sodium binding to the observed cation occupancy",
+      "details": "Checked P04072 and PMID 1993669. Retained the PTM class concept, removed the unsupported enzyme requirement, and recorded the outstanding functional question."
+    }
+  ]
+}

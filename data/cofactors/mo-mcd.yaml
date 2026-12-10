@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "Mo(VI)-molybdopterin cytosine dinucleotide is represented by the precise ChEBI entity CHEBI:71353. Molybdopterin cytosine dinucleotide (Mo-MCD) is a bacterial molybdenum cofactor variant used by xanthine oxidase family enzymes such as aerobic CO dehydrogenase (CoxL) and aldehyde oxidoreductases (PaoC). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Molybdopterin cytosine dinucleotide coordinates molybdenum in bacterial oxidoreductases. UniProt annotates the conjugate base CHEBI:71308 for Thauera aromatica 4-hydroxybenzoyl-CoA reductase (UniProtKB:O33819).",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71353",
@@ -49,38 +49,16 @@
         }
       ],
       "target_chemical_id": "CHEBI:71308"
-    },
-    {
-      "corpus": "pathwaymech",
-      "identifier": "MetaCyc:PWY-6993",
-      "relation": "USED_BY",
-      "basis": "PathwayMech edge nic-edge-096 records MetaCyc:CPLX-8991 has_cofactor MetaCyc:CPD0-1882. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. Provenance caveat from the upstream PathwayMech edge description (omitted from the compact factual projection): PathwayMech flags this MetaCyc:CPD0-1882 link as a proposed Mo-MCD association from family similarity rather than a purified cofactor determination, preserving the native identifier without asserting formula/charge equivalence.",
-      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
-      "source_path": "data/pathways/nicotine-degradation-ii.yaml",
-      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nicotine-degradation-ii.yaml",
-      "status": "VERIFIED",
-      "evidence": [
-        {
-          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nicotine-degradation-ii.yaml",
-          "title": "PathwayMech reaction or cofactor edge",
-          "claim": "PathwayMech edge nic-edge-096 records MetaCyc:CPLX-8991 has_cofactor MetaCyc:CPD0-1882. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
-          "locator": "JSON Pointer /mechanistic_edges/95",
-          "source_license": "CC-BY-4.0"
-        },
-        {
-          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71353",
-          "title": "ChEBI CHEBI:71353",
-          "claim": "The issuing ChEBI record cross-references native MetaCyc identifier CPD0-1882.",
-          "locator": "JSON Pointer /database_accessions",
-          "source_license": "CC-BY-4.0"
-        }
-      ]
     }
   ],
   "research_gaps": [
     {
       "corpus": "mediaingredientmech",
       "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "Edge nic-edge-096 in MetaCyc:PWY-6993 preserves MetaCyc:CPD0-1882 for a proposed SpmABC cofactor. PMID 24204321 infers Mo-MCD from family similarity. The source flags a formula/charge discrepancy with the ChEBI cross-reference, leaving exact CHEBI:71353 use unresolved. Pinned source: https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nicotine-degradation-ii.yaml"
     }
   ],
   "curation_history": [
@@ -97,6 +75,13 @@
       "action": "EDIT",
       "summary": "Scope PathwayMech nic-edge-096 EvidenceItem claim to projected fields (M8)",
       "history_file": "history/records/mo-mcd/2026-12-10T063042Z-antigravity-curator-cc0026.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:24Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Move the proposed Mo-MCD pathway assignment to a research gap",
+      "history_file": "history/records/mo-mcd/2026-12-10T224324Z-codex-reviewer-59c3f3.yaml"
     }
   ]
 }

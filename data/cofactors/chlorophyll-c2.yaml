@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "chlorophyll c2 is represented by the precise ChEBI entity CHEBI:38203. Chlorophyll c2 is a divinyl porphyrin-type accessory light-harvesting chlorophyll prosthetic group (lacking a phytol tail) found in eukaryotic marine microalgae (such as haptophytes, diatoms, and dinoflagellates); UniProt light-harvesting complex entries annotate chlorophyll c generically without resolving c2 versus c1. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Chlorophyll c2 (CHEBI:38203) is an accessory pigment of the marine diatom Phaeodactylum tricornutum. Pigment analysis resolved chlorophylls c1 and c2 in its purified light-harvesting complexes.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:38203",
@@ -20,6 +20,13 @@
       "claim": "UniProtKB:Q39709 (Isochrysis galbana fucoxanthin-chlorophyll a-c binding protein, Haptophyta) function annotation documents excitation-energy transfer from chlorophyll c to chlorophyll a and photosynthetic reaction centers (issuing-database annotation; chlorophyll c variants c1/c2 are not separated in UniProt).",
       "locator": "JSON Pointer /comments/0",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16664694/",
+      "title": "Light-Harvesting Function in the Diatom Phaeodactylum tricornutum: I. Isolation and Characterization of Pigment-Protein Complexes.",
+      "claim": "The pigment analysis in the abstract identifies chlorophylls c1 and c2 in purified Phaeodactylum tricornutum antenna complexes and reports transfer of absorbed energy to chlorophyll a.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
     }
   ],
   "related_records": [],
@@ -44,6 +51,13 @@
       "action": "CREATE",
       "summary": "Curate chlorophyll c2 with verified ChEBI and UniProt Q39709 microalgal LHC evidence",
       "history_file": "history/records/chlorophyll-c2/2026-12-10T062927Z-antigravity-curator-3c98f9.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:41:43Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Cite isomer-resolved chlorophyll c2 in diatom antenna complexes",
+      "history_file": "history/records/chlorophyll-c2/2026-12-10T224143Z-codex-reviewer-00e4a2.yaml"
     }
   ]
 }

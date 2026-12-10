@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pantetheine-4-phosphate.yaml",
+    "slug": "pantetheine-4-phosphate"
+  },
+  "session": {
+    "id": "2026-12-10T224030Z-codex-reviewer-9a7a8f",
+    "timestamp": "2026-12-10T22:40:30Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Limit the phosphopantetheine assignment to supported carrier domains",
+      "details": "Reviewed the named UniProt enzyme and the carrier-protein cofactor in the pinned myxochelin pathway. PMID 10924139 distinguishes the phosphoribosyl-dephospho-CoA group of citrate lyase."
+    }
+  ]
+}

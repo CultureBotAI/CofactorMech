@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferriheme-b.yaml",
+    "slug": "ferriheme-b"
+  },
+  "session": {
+    "id": "2026-12-10T224311Z-codex-reviewer-308694",
+    "timestamp": "2026-12-10T22:43:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Document ferric resting catalase and the oxoferryl compound I intermediate",
+      "details": "Verified the primary observations in PMID 14646074, 9479449. Document ferric resting catalase and the oxoferryl compound I intermediate."
+    }
+  ]
+}

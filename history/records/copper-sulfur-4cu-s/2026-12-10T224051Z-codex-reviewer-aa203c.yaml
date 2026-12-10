@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/copper-sulfur-4cu-s.yaml",
+    "slug": "copper-sulfur-4cu-s"
+  },
+  "session": {
+    "id": "2026-12-10T224051Z-codex-reviewer-aa203c",
+    "timestamp": "2026-12-10T22:40:51Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish the CuZ* and CuZ sulfide stoichiometries",
+      "details": "Verified the primary observations in PMID 24364717. Distinguish the CuZ* and CuZ sulfide stoichiometries."
+    }
+  ]
+}

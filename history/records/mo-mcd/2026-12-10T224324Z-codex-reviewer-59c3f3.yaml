@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-mcd.yaml",
+    "slug": "mo-mcd"
+  },
+  "session": {
+    "id": "2026-12-10T224324Z-codex-reviewer-59c3f3",
+    "timestamp": "2026-12-10T22:43:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Move the proposed Mo-MCD pathway assignment to a research gap",
+      "details": "PathwayMech PWY-6993 edge nic-edge-096 retains MetaCyc CPD0-1882 with a different formula or charge. The primary paper proposes the cofactor by family similarity."
+    }
+  ]
+}

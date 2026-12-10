@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/tetrahydrodictyopterin.yaml",
+    "slug": "tetrahydrodictyopterin"
+  },
+  "session": {
+    "id": "2026-12-10T224246Z-codex-04a7af",
+    "timestamp": "2026-12-10T22:42:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope D. discoideum DH4 activity to the enzyme assay",
+      "details": "Compared PMID 18835579 and PMID 21871890. Added evidence for purified-enzyme utilization and the physiological pterin preference in Ax2."
+    }
+  ]
+}

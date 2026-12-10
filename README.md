@@ -16,6 +16,8 @@ just check-vendored
 
 `just check` is the same native lint, schema, data, history, source-projection, and test gate used by CI. `just check-vendored` verifies every governed file against the immutable claw commit in `scripts/.vendored_canon_ref`; it requires public GitHub access. Both run in the required `validate-strict` CI job, including merge groups.
 
+Historical review bundles can cite pre-squash commits. The native test and CI gates run `just prepare-review-sources` to fetch any missing revision by its full SHA from `origin`. Run the same recipe before invoking the standalone review checker in a new clone.
+
 Records live at `data/cofactors/<slug>.yaml`. The installed LinkML schema is `src/cofactormech/schema/cofactormech.yaml`. JSON Schema is generated directly from LinkML at validation time, with unknown fields rejected at every object level. Semantic checks enforce evidence coverage, link provenance and history target matching. These structural checks do not establish scientific truth; curators must read the cited sources.
 
 For a new or updated record, prepare a YAML input outside `data/` and use:

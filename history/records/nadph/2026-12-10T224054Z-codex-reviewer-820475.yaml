@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nadph.yaml",
+    "slug": "nadph"
+  },
+  "session": {
+    "id": "2026-12-10T224054Z-codex-reviewer-820475",
+    "timestamp": "2026-12-10T22:40:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope the bound NADPH example to the experimentally annotated oxidoreductase",
+      "details": "The UniProt entry for Amycolatopsis methanolica Q9RCG0 cites PMID 8449887. Removed the unsupported assignment of NADPH as the tightly bound cofactor of type-II isopentenyl diphosphate isomerase."
+    }
+  ]
+}

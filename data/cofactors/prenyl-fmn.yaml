@@ -5,13 +5,20 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "prenyl-FMN is represented by the precise ChEBI entity CHEBI:87749. Prenylated flavin mononucleotide (prenyl-FMN, synthesized by UbiX/Pad1) is a modified tricyclic flavin prosthetic group required by bacterial and fungal UbiD-family reversible aromatic and aliphatic decarboxylases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Prenyl-FMN is a tetracyclic flavin. Prenylation and cyclization add a fourth ring to the flavin scaffold. The conjugate base CHEBI:87746 is a prosthetic group in the Aspergillus niger decarboxylase Fdc1 (UniProtKB:A2QHE5).",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:87749",
       "title": "ChEBI CHEBI:87749",
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:87749.",
       "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:87749",
+      "title": "ChEBI classification of the prenyl-FMN ring system",
+      "claim": "ChEBI classifies prenyl-FMN as an organic heterotetracyclic compound (CHEBI:38163).",
+      "locator": "JSON Pointer /ontology_relations/outgoing_relations",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -87,6 +94,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/prenyl-fmn/2026-12-10T053516Z-antigravity-curator-03fe0b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:38:47Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Correct the prenyl-FMN ring count and cite the ChEBI classification",
+      "history_file": "history/records/prenyl-fmn/2026-12-10T223847Z-codex-reviewer-7c670d.yaml"
     }
   ]
 }

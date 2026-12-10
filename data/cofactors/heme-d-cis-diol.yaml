@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "heme d cis-diol is represented by the precise ChEBI entity CHEBI:62811. Heme d cis-diol (5,6-dihydroxy-chlorin iron complex, chemically distinct from the intramolecular cis-heme d hydroxychlorin gamma-spirolactone CHEBI:47459) is an oxygen-binding catalytic heme d prosthetic group annotated in bacterial cytochrome bd ubiquinol oxidases (CydA). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "The open heme d cis-diol (CHEBI:62811) is distinct from the heme d gamma-spirolactone (CHEBI:47459). UniProt annotates a conjugate form of the cis-diol (CHEBI:62814) for Escherichia coli cytochrome bd ubiquinol oxidase subunit CydA (UniProtKB:P0ABK0).",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:62811",
@@ -68,38 +68,16 @@
         }
       ],
       "target_chemical_id": "CHEBI:62814"
-    },
-    {
-      "corpus": "pathwaymech",
-      "identifier": "MetaCyc:PWY-7545",
-      "relation": "USED_BY",
-      "basis": "PathwayMech edge e046 records UniProtKB:P0ABJ9 has_cofactor MetaCyc:HEME_D. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
-      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
-      "source_path": "data/pathways/pyruvate-to-cytochrome-bd-oxidase-electron-transfer.yaml",
-      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyruvate-to-cytochrome-bd-oxidase-electron-transfer.yaml",
-      "status": "VERIFIED",
-      "evidence": [
-        {
-          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyruvate-to-cytochrome-bd-oxidase-electron-transfer.yaml",
-          "title": "PathwayMech reaction or cofactor edge",
-          "claim": "PathwayMech edge e046 records UniProtKB:P0ABJ9 has_cofactor MetaCyc:HEME_D. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
-          "locator": "JSON Pointer /mechanistic_edges/45",
-          "source_license": "CC-BY-4.0"
-        },
-        {
-          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:62811",
-          "title": "ChEBI CHEBI:62811",
-          "claim": "The issuing ChEBI record cross-references native MetaCyc identifier HEME_D.",
-          "locator": "JSON Pointer /database_accessions",
-          "source_license": "CC-BY-4.0"
-        }
-      ]
     }
   ],
   "research_gaps": [
     {
       "corpus": "mediaingredientmech",
       "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "Edge e046 in MetaCyc:PWY-7545 records the class MetaCyc:HEME_D for CydA. The source identifies an unresolved stereochemical conflict and leaves the iron state unspecified. Assignment to the specific cis-diol CHEBI:62811 requires further evidence. Pinned source: https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyruvate-to-cytochrome-bd-oxidase-electron-transfer.yaml"
     }
   ],
   "curation_history": [
@@ -116,6 +94,13 @@
       "action": "EDIT",
       "summary": "Distinguish heme d cis-diol (CHEBI:62811) from gamma-spirolactone (CHEBI:47459) (m2)",
       "history_file": "history/records/heme-d-cis-diol/2026-12-10T063203Z-antigravity-curator-a551ac.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:04Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Move the class-level heme d pathway edge to a research gap",
+      "history_file": "history/records/heme-d-cis-diol/2026-12-10T224304Z-codex-reviewer-97ec7c.yaml"
     }
   ]
 }

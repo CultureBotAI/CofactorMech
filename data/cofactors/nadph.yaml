@@ -6,7 +6,7 @@
     "COENZYME",
     "PROSTHETIC_GROUP"
   ],
-  "description": "NADPH is represented by the precise ChEBI entity CHEBI:16474. Reduced nicotinamide adenine dinucleotide phosphate (NADPH) serves both as a redox co-substrate and as a tightly bound protective or catalytic cofactor in microbial monofunctional catalases and type-2 isopentenyl-diphosphate delta-isomerases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "NADPH is a reduced pyridine nucleotide coenzyme. Amycolatopsis methanolica methanol oxidoreductase (UniProtKB:Q9RCG0, EC:1.1.99.37) carries a bound NADP(H) cofactor. UniProt records the reduced form as CHEBI:57783, the conjugate base of CHEBI:16474.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16474",
@@ -118,6 +118,13 @@
       "action": "EDIT",
       "summary": "Add PROSTHETIC_GROUP category to NADPH matching tightly bound microbial roles (m2)",
       "history_file": "history/records/nadph/2026-12-10T063152Z-antigravity-curator-e2e589.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:40:54Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Scope the bound NADPH example to the experimentally annotated oxidoreductase",
+      "history_file": "history/records/nadph/2026-12-10T224054Z-codex-reviewer-820475.yaml"
     }
   ]
 }

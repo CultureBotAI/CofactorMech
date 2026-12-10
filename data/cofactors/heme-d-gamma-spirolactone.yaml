@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "cis-heme d hydroxychlorin gamma-spirolactone is represented by the precise ChEBI entity CHEBI:47459. This intramolecular gamma-spirolactone form of heme d (distinct from the open 5,6-dihydroxy heme d cis-diol represented by CHEBI:62811) is a metallochlorin prosthetic group associated with microbial large-subunit monofunctional catalases (such as HPII); current UniProt catalase entries annotate generic heme (CHEBI:30413) rather than CHEBI:47459. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Structures of Escherichia coli hydroperoxidase II (HPII) and Penicillium vitale catalase identify the heme d prosthetic group as a cis-hydroxychlorin gamma-spirolactone (CHEBI:47459).",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:47459",
@@ -13,6 +13,13 @@
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:47459.",
       "locator": "JSON Pointer /roles_classification",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8621527/",
+      "title": "Structure of the heme d of Penicillium vitale and Escherichia coli catalases",
+      "claim": "Abstract, opening structural observations. X-ray structures of Escherichia coli hydroperoxidase II and Penicillium vitale catalase identify their heme d as the cis-hydroxychlorin gamma-spirolactone.",
+      "locator": "JSON Pointer /observation",
+      "source_license": "CC BY (Europe PMC metadata; version unspecified)"
     }
   ],
   "related_records": [],
@@ -37,6 +44,13 @@
       "action": "CREATE",
       "summary": "Curate cis-heme d hydroxychlorin gamma-spirolactone with verified ChEBI cofactor role",
       "history_file": "history/records/heme-d-gamma-spirolactone/2026-12-10T062851Z-antigravity-curator-672c89.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:42:19Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Cite crystallographic identification of the heme d spirolactone in catalases",
+      "history_file": "history/records/heme-d-gamma-spirolactone/2026-12-10T224219Z-codex-reviewer-bbd33e.yaml"
     }
   ]
 }

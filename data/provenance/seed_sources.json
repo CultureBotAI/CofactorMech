@@ -101669,6 +101669,317 @@
           null
         ]
       }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10508152/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A10508152+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-10T22:36:48Z",
+      "source_sha256": "35fd2c303e53549a672217d8029a114e129c6946419de75d656ff06335ef661a",
+      "source_license": "NOASSERTION",
+      "projection_note": "Curator paraphrase of the primary paper's abstract, retrieved in Europe PMC MED core JSON. Digest covers the original response bytes. The source license applies to the original material; the observation is an independently worded curation statement.",
+      "data": {
+        "pmid": "10508152",
+        "doi": "10.1093/emboj/18.19.5187",
+        "title": "Structure and mechanism of soluble quinoprotein glucose dehydrogenase",
+        "source_locator": "Abstract, comparison of the two structures",
+        "observation": "The 1.9 \u00c5 crystal structure of soluble glucose dehydrogenase contains glucose and reduced PQQ."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A10896222+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:25Z",
+      "source_sha256": "0375ecfcfb8121fdd8403ad0f8d96a1c271f79c956ef98c464d7940af8dc34b3",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "10896222",
+              "source": "MED",
+              "title": "PhrA, the major photoreactivating factor in the cyanobacterium Synechocystis sp. strain PCC 6803 codes for a cyclobutane-pyrimidine-dimer-specific DNA photolyase.",
+              "doi": "10.1007/s002030000164",
+              "abstract_finding": "The mass spectrometry result in the abstract identifies 8-hydroxy-5-deazariboflavin (Fo) and reduced FAD in PhrA purified from Synechocystis sp. PCC 6803."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/14646074/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A14646074+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:47Z",
+      "source_sha256": "c966c0bef1ba557f499b9130f61cc0faaee6a3ea9c529f221e3f1db185dcad46",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "14646074",
+              "source": "MED",
+              "title": "Structural studies of Proteus mirabilis catalase in its ground state, oxidized state and in complex with formic acid.",
+              "doi": "10.1107/s0907444903019620",
+              "abstract_finding": "The native and oxidized structures and ligand observations in the abstract identify ferric Proteus mirabilis catalase and distinguish it from compound I."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16086587/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/16086587/unicode",
+      "retrieved_at": "2026-12-10T22:39:21Z",
+      "source_sha256": "0819f35f37669053af8fe486618cab040f579e8c1fa0bf4790fc23679403128f",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched abstract response.",
+      "data": {
+        "pmid": "16086587",
+        "title": "Aggregates of the chlorophyll-binding protein IsiA (CP43') dissipate energy in cyanobacteria.",
+        "publication_locator": "Abstract",
+        "curator_summary": "Isolated Synechocystis IsiA aggregates exhibited rapid excitation decay. The measured dissipation was a property of the aggregate."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16141067/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A16141067+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-10T22:37:17Z",
+      "source_sha256": "7375600fb288e1020c76b31f5537aa77de5c006df76fbe75a392bf9b7a566a3e",
+      "source_license": "NOASSERTION",
+      "projection_note": "Curator paraphrase of the primary paper's abstract, retrieved in Europe PMC MED core JSON. Digest covers the original response bytes. The source license applies to the original material; the observation is an independently worded curation statement.",
+      "data": {
+        "pmid": "16141067",
+        "doi": "10.1126/science.1113150",
+        "title": "Inositol hexakisphosphate is bound in the ADAR2 core and required for RNA editing",
+        "source_locator": "Abstract, human ADAR2 crystal structure and yeast ADAT1 activity experiments",
+        "observation": "The human ADAR2 deaminase domain contains buried IP6. The yeast enzyme ADAT1 requires IP6 for tRNA adenosine-37 deamination."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16664694/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A16664694+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:27Z",
+      "source_sha256": "4a90181041a0e1606c95c3602661ba900d0e83f18608496d58c54d20de213b87",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "16664694",
+              "source": "MED",
+              "title": "Light-Harvesting Function in the Diatom Phaeodactylum tricornutum: I. Isolation and Characterization of Pigment-Protein Complexes.",
+              "doi": "10.1104/pp.80.3.732",
+              "abstract_finding": "The pigment analysis in the abstract identifies chlorophylls c1 and c2 in purified Phaeodactylum tricornutum antenna complexes and reports transfer of absorbed energy to chlorophyll a."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16968710/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/16968710/unicode",
+      "retrieved_at": "2026-12-10T22:39:21Z",
+      "source_sha256": "df5f854f5d150d7d269f9168f12e2127a721c59c6a1eef18ea8cac0e28d322c6",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched abstract response. Strain designation checked separately in the publisher methods (doi:10.1074/jbc.M607053200); the abstract identifies the species.",
+      "data": {
+        "pmid": "16968710",
+        "title": "Characterization of a new thermophilic spore photoproduct lyase from Geobacillus stearothermophilus (SplG) with defined lesion containing DNA substrates.",
+        "publication_locator": "Experimental Procedures, Bacterial Strains and Growth Conditions",
+        "curator_summary": "The study characterized spore photoproduct lyase from Geobacillus stearothermophilus. The authors identify strain 10 (DSM 13240) in the experimental procedures."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17585781/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/17585781/unicode",
+      "retrieved_at": "2026-12-10T22:39:21Z",
+      "source_sha256": "1950fade865135bb3b0f9acc3ac950c0d6a2e5e3b916225ca88d2645e8cf04d8",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched abstract response.",
+      "data": {
+        "pmid": "17585781",
+        "title": "Structure and mechanism of spermidine synthases.",
+        "publication_locator": "Abstract",
+        "curator_summary": "Spermidine synthase transfers an aminopropyl group from decarboxylated S-adenosylmethionine to an amine acceptor."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18835579/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/18835579/unicode",
+      "retrieved_at": "2026-12-10T22:39:21Z",
+      "source_sha256": "981e8edca85864f752f6a74a285b221730e0fa0e8d468fb2bd32669f07607628",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched abstract response.",
+      "data": {
+        "pmid": "18835579",
+        "title": "The phylogeny of the aromatic amino acid hydroxylases revisited by characterizing phenylalanine hydroxylase from Dictyostelium discoideum.",
+        "publication_locator": "Abstract",
+        "curator_summary": "Purified Dictyostelium PAH activity was greater with DH4 than BH4 in the reported experiments."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19289052/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2717300/",
+      "retrieved_at": "2026-12-10T22:38:24Z",
+      "source_sha256": "71b5f70ff6dd6b9e5f76fa8376796289fbf38ce13a5864976b0ffa3d64197578",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched fulltext response.",
+      "data": {
+        "pmid": "19289052",
+        "title": "A Mechanism of Energy Dissipation in Cyanobacteria",
+        "publication_locator": "Discussion of the candidate quenching carotenoid following Figure 3",
+        "curator_summary": "Spectroscopy implicated a carotenoid in energy dissipation by IsiA aggregates. The authors proposed echinenone as a candidate and left the pigment assignment open."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19761261/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19761261+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:36:57Z",
+      "source_sha256": "ed4b5cc45b8b0c51ec6642afd187d956b889ebcb1452e6dcbc452d7b88e5775b",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "19761261",
+              "source": "MED",
+              "title": "Structural basis of the hydride transfer mechanism in F(420)-dependent methylenetetrahydromethanopterin dehydrogenase.",
+              "doi": "10.1021/bi901104d",
+              "abstract_finding": "The enzymology and structure results in the abstract identify F420 as the hydride carrier of Methanopyrus kandleri methylenetetrahydromethanopterin dehydrogenase (Mtd)."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1993669/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/1993669/unicode",
+      "retrieved_at": "2026-12-10T22:39:21Z",
+      "source_sha256": "4a2b4928518e2ce33c9c29ed64841785caa8cdd93c501f7445368017eb25d540",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched abstract response.",
+      "data": {
+        "pmid": "1993669",
+        "title": "Calcium binding to thermitase. Crystallographic studies of thermitase at 0, 5, and 100 mM calcium.",
+        "publication_locator": "Abstract",
+        "curator_summary": "Thermitase crystal structures showed Na or K at a weak site under low-calcium conditions and Ca at high calcium."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20520712/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20520712+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:37Z",
+      "source_sha256": "0db510f77d3fb0960894e08f20362c5ec8b708b100930842dd95b51837e7993b",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "20520712",
+              "source": "MED",
+              "title": "The key nickel enzyme of methanogenesis catalyses the anaerobic oxidation of methane.",
+              "doi": "10.1038/nature09015",
+              "abstract_finding": "The enzyme experiment in the abstract shows purified Methanothermobacter marburgensis methyl-coenzyme M reductase converting methane to methyl-coenzyme M in the reverse direction."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/21871890/",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pubmed.cgi/BioC_json/21871890/unicode",
+      "retrieved_at": "2026-12-10T22:39:21Z",
+      "source_sha256": "545b8be778de6f3a466e5ce265ae152c48fd05f940ef2340dbf95ddd53460040",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with PMID and title from NCBI. Digest covers the fetched abstract response.",
+      "data": {
+        "pmid": "21871890",
+        "title": "Tetrahydrobiopterin is functionally distinguishable from tetrahydrodictyopterin in Dictyostelium discoideum Ax2.",
+        "publication_locator": "Abstract",
+        "curator_summary": "Genetic and pteridine measurements in Dictyostelium discoideum Ax2 suggest that BH4 is the preferred PAH cofactor in vivo and DH4 has primarily an antioxidant role."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24364717/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A24364717+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:24Z",
+      "source_sha256": "5259acb6b4404cb72cb1b6312fedbf0e57da4b854b940a4490434487a96c2d4b",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "24364717",
+              "source": "MED",
+              "title": "Determination of the active form of the tetranuclear copper sulfur cluster in nitrous oxide reductase.",
+              "doi": "10.1021/ja411500p",
+              "abstract_finding": "The spectroscopy and turnover results in the abstract distinguish the one-sulfide CuZ* site from the two-sulfide CuZ site in nitrous oxide reductase."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/33879791/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A33879791+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:42Z",
+      "source_sha256": "1c2a57710e0063ad049e3ca8aa18d847080b352c007a1f57218459da82efe4e5",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "33879791",
+              "source": "MED",
+              "title": "Structure of the far-red light utilizing photosystem I of Acaryochloris marina.",
+              "doi": "10.1038/s41467-021-22502-8",
+              "abstract_finding": "The cryo-EM result in the abstract identifies chlorophyll d and its epimer chlorophyll d\u2032 in the P740 special pair of Acaryochloris marina photosystem I."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8621527/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8621527+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-10T22:36:47Z",
+      "source_sha256": "7c0076f5e035fe16434f67b2d56e8452197e3e470f793e0fae976f95aad86860",
+      "source_license": "CC BY (Europe PMC metadata; version unspecified)",
+      "projection_note": "Curator paraphrase of the primary paper's abstract, retrieved in Europe PMC MED core JSON. Digest covers the original response bytes. The source license applies to the original material; the observation is an independently worded curation statement.",
+      "data": {
+        "pmid": "8621527",
+        "doi": "10.1074/jbc.271.15.8863",
+        "title": "Structure of the heme d of Penicillium vitale and Escherichia coli catalases",
+        "source_locator": "Abstract, opening structural observations",
+        "observation": "X-ray structures of Escherichia coli hydroperoxidase II and Penicillium vitale catalase identify their heme d as the cis-hydroxychlorin gamma-spirolactone."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9479449/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A9479449+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-10T22:37:52Z",
+      "source_sha256": "315364645a77cff22cc63cd82fa60cb818dac37a85209696767167f677fea688",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "9479449",
+              "source": "MED",
+              "title": "Structural analysis of compound I in hemoproteins: study on Proteus mirabilis catalase.",
+              "doi": "10.1016/s0300-9084(97)83500-6",
+              "abstract_finding": "The time-resolved diffraction and absorption results in the abstract identify an oxoferryl heme in compound I of Proteus mirabilis catalase."
+            }
+          ]
+        }
+      }
     }
   ],
   "inventory": {

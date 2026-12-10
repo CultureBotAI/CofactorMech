@@ -5,7 +5,7 @@
   "categories": [
     "METAL_ION"
   ],
-  "description": "sodium(1+) is represented by the precise ChEBI entity CHEBI:29101. Monovalent sodium(1+) acts as a specific activating cation cofactor in microbial enzymes such as sodium-dependent decarboxylases, certain proteases, and halophilic enzymes. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Sodium(1+) (CHEBI:29101) is a monovalent metal ion with a ChEBI cofactor role. In Thermoactinomyces vulgaris thermitase, crystallography shows sodium or potassium occupancy of a weak cation-binding site under low-calcium conditions. Calcium occupies the site at high calcium concentrations. These structures establish conditional binding.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:29101",
@@ -13,6 +13,20 @@
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:29101.",
       "locator": "JSON Pointer /roles_classification",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P04072.json",
+      "title": "UniProt microbial enzyme cofactor annotation",
+      "claim": "The UniProt cofactor annotation for Thermoactinomyces vulgaris cites experimental ECO:0000269 evidence (PMID 2688688). UniProt notes that this exemplar binds 2 Ca(2+) and 1 Na(+) at Ca(2+) concentrations up to 5 mM, switching to 3 Ca(2+) at 100 mM Ca(2+).",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1993669/",
+      "title": "Calcium binding to thermitase. Crystallographic studies of thermitase at 0, 5, and 100 mM calcium.",
+      "claim": "Thermitase crystal structures showed Na or K at a weak site under low-calcium conditions and Ca at high calcium.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
     }
   ],
   "related_records": [
@@ -34,32 +48,6 @@
           "source_license": "CC-BY-4.0"
         }
       ]
-    },
-    {
-      "corpus": "proteintraitsmech",
-      "identifier": "EC:3.4.21.66",
-      "relation": "REQUIRED_BY",
-      "basis": "The PTM enzyme-class record retains UniProtKB:P04072 (Thermoactinomyces vulgaris) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:29101. This link is restricted to that exemplar, not every member of EC:3.4.21.66. The UniProt cofactor annotation for Thermoactinomyces vulgaris cites experimental ECO:0000269 evidence (PMID 2688688). UniProt notes that this exemplar binds 2 Ca(2+) and 1 Na(+) at Ca(2+) concentrations up to 5 mM, switching to 3 Ca(2+) at 100 mM Ca(2+).",
-      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
-      "source_path": "data/traits/function/enzymatic_activity/ec/3-4-21-66-ec3-4-21-66.yaml",
-      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/3-4-21-66-ec3-4-21-66.yaml",
-      "status": "VERIFIED",
-      "evidence": [
-        {
-          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/3-4-21-66-ec3-4-21-66.yaml",
-          "title": "PTM named enzyme exemplar",
-          "claim": "The exact named microbial exemplar UniProtKB:P04072 is retained in canonical_examples.",
-          "locator": "JSON Pointer /canonical_examples/0",
-          "source_license": "CC-BY-4.0"
-        },
-        {
-          "reference": "https://rest.uniprot.org/uniprotkb/P04072.json",
-          "title": "UniProt microbial enzyme cofactor annotation",
-          "claim": "The UniProt cofactor annotation for Thermoactinomyces vulgaris cites experimental ECO:0000269 evidence (PMID 2688688). UniProt notes that this exemplar binds 2 Ca(2+) and 1 Na(+) at Ca(2+) concentrations up to 5 mM, switching to 3 Ca(2+) at 100 mM Ca(2+).",
-          "locator": "JSON Pointer /comments/1",
-          "source_license": "CC-BY-4.0"
-        }
-      ]
     }
   ],
   "research_gaps": [
@@ -70,6 +58,10 @@
     {
       "corpus": "pathwaymech",
       "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "ProteinTraitsMech EC:3.4.21.66 lists thermitase (UniProtKB:P04072) at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f. Crystal structures establish conditional occupancy by Na, K or Ca. Evidence for a sodium-specific functional requirement is missing for this exemplar."
     }
   ],
   "curation_history": [
@@ -79,6 +71,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/sodium/2026-12-10T053045Z-antigravity-curator-9eab16.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:44:43Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Scope thermitase sodium binding to the observed cation occupancy",
+      "history_file": "history/records/sodium/2026-12-10T224443Z-codex-423822.yaml"
     }
   ]
 }

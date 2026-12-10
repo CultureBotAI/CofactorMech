@@ -44,6 +44,18 @@ def _require(condition, message):
         raise ValueError(message)
 
 
+def _metacyc_aliases(accessions):
+    """Accept the accession map, a source group, or one selected entry."""
+    if isinstance(accessions, dict):
+        if "source_name" in accessions:
+            accessions = [accessions]
+        else:
+            accessions = [entry for group in accessions.values() if isinstance(group, list)
+                          for entry in group]
+    return {"MetaCyc:" + entry["accession_number"] for entry in accessions
+            if isinstance(entry, dict) and entry.get("source_name") == "MetaCyc"}
+
+
 def audit(records, index, queue):
     """Audit in-memory inputs, including drafts before repository publication."""
     _require(index.get("format_version") == 1, "unsupported projection format")
@@ -88,7 +100,8 @@ def audit(records, index, queue):
         rid, chem = record["id"], record["chemical_id"]
         _require(rid not in ids, "duplicate seed ID")
         ids.add(rid)
-        own = sources.get("https://www.ebi.ac.uk/chebi/" + chem, {}).get("data", {})
+        chemical_ref = "https://www.ebi.ac.uk/chebi/" + chem
+        own = sources.get(chemical_ref, {}).get("data", {})
         _require(own.get("chebi_accession") == chem, f"chemical identity differs: {rid}")
         role_ids = {r["chebi_accession"] for r in own.get("roles_classification") or []}
         _require(role_ids & {"CHEBI:23357", "CHEBI:23354", "CHEBI:26348"}, f"missing cofactor role: {rid}")
@@ -117,8 +130,7 @@ def audit(records, index, queue):
                 # Native aliases can collapse protonation states (e.g. BIOTIN).
                 # Conjugate links must match the declared exact CHEBI endpoint.
                 if not link["relation"].startswith("CONJUGATE_FORM_"):
-                    for entries in own.get("database_accessions", {}).values():
-                        aliases |= {"MetaCyc:" + e["accession_number"] for e in entries if e.get("source_name") == "MetaCyc"}
+                    aliases.update(_metacyc_aliases(own.get("database_accessions", {})))
                 matching_endpoints = {
                     e["subject"] if e["predicate"] == "consumes" else e["object"]
                     for e in edges
@@ -127,18 +139,20 @@ def audit(records, index, queue):
                 }
                 _require(bool(matching_endpoints), "selected pathway edge does not support relation")
                 for ev, x in zip(link["evidence"], selected):
-                    if ev["reference"].startswith("https://www.ebi.ac.uk/chebi/") and ev["locator"].startswith("JSON Pointer /database_accessions"):
-                        xrefs = set()
-                        if isinstance(x, dict):
-                            for entries in x.values():
-                                if isinstance(entries, list):
-                                    xrefs |= {"MetaCyc:" + e["accession_number"] for e in entries if e.get("source_name") == "MetaCyc"}
-                        elif isinstance(x, list):
-                            xrefs |= {"MetaCyc:" + e["accession_number"] for e in x if isinstance(e, dict) and e.get("source_name") == "MetaCyc"}
-                        _require(
-                            not link["relation"].startswith("CONJUGATE_FORM_") and bool(matching_endpoints & xrefs),
-                            "ChEBI database_accessions citation does not match pathway chemical alias",
-                        )
+                    locator = ev["locator"]
+                    if not ev["reference"].startswith("https://www.ebi.ac.uk/chebi/"):
+                        continue
+                    accession_root = "JSON Pointer /database_accessions"
+                    if locator != accession_root and not locator.startswith(accession_root + "/"):
+                        continue
+                    if locator.endswith("/accession_number"):
+                        x = pointer(sources[ev["reference"]]["data"], locator.rsplit("/", 1)[0])
+                    xrefs = _metacyc_aliases(x) if isinstance(x, (list, dict)) else set()
+                    _require(
+                        ev["reference"] == chemical_ref
+                        and bool(matching_endpoints & xrefs),
+                        "ChEBI database_accessions citation does not match pathway chemical alias",
+                    )
             elif "canonical_examples" in target:
                 examples = {x["protein_id"] for x in target["canonical_examples"]}
                 matched = False

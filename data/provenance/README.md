@@ -7,17 +7,17 @@ microbiology and non-plant eukaryotic model organisms (14 initial seed records
 from 2026-11-08, 101 microbiology-domain additions on 2026-12-10, and 3
 eukaryotic model-organism/cross-domain additions on 2026-12-10; multi-label
 category counts: 78 `PROSTHETIC_GROUP`, 29 `COENZYME`, and 16 `METAL_ION`),
-backed by **161** append-only history sidecars under `history/records/`. Across
+backed by **184** append-only history sidecars under `history/records/`. Across
 the pinned upstream corpora there are **39** MediaIngredientMech
 supplier/precursor links (across 38 unique candidate paths, with 124 of the 162
-current-role candidates explicitly deferred), **54** PathwayMech links (across
-39 unique pathway files), and **155** ProteinTraitsMech links (89 conceptual
-`COFACTOR_REQ` links and 66 named EC exemplar links). `seed_sources.json`
-retains **655** selected factual source projections with exact original-source
-SHA-256 digests and `CC-BY-4.0` provenance. Supply describes chemical
-composition or a documented precursor relationship; it does not establish
-uptake, bioavailability, physiological occupancy or a universal organism
-requirement.
+current-role candidates explicitly deferred), **52** PathwayMech links (across
+37 unique pathway files), and **154** ProteinTraitsMech links (89 conceptual
+`COFACTOR_REQ` links and 65 named EC exemplar links). `seed_sources.json`
+retains **673** source projections with the SHA-256 digests of their original
+responses or files. The 18 primary publication entries include bibliographic
+facts and curator summaries with source-specific rights information. A supplier
+link documents chemical composition or a known precursor relationship. Uptake,
+bioavailability and organism-specific requirements need separate evidence.
 
 ## Initial seed baseline (2026-11-08)
 
@@ -80,7 +80,7 @@ records; no MetaCyc database or literature text is redistributed.
 ## Evidence scope
 
 `seed_sources.json` originally retained 232 selected source projections in the
-2026-11-08 seed and now retains **655** projections with original source
+2026-11-08 seed and now retains **673** projections with original source
 byte SHA-256, source URL, licence and either exact commit/path or retrieval time.
 For live databases, ChEBI `modified_on` and UniProt `entryAudit` preserve their
 reported versions. A projection omits fields; its original-source digest does
@@ -91,7 +91,10 @@ original positions. Omitted narrative is not silently reconstructed.
 
 The bounded pathway search covered all 282 YAMLs under `data/pathways` at the
 cited commit; the untruncated GitHub tree SHA is recorded in the source index.
-Only linked pathways are projected. Copper's exact Cu(2+) occurrences were not
+The initial seed projected its linked pathways. The expanded index retains the
+sources for two links moved to research gaps. The Mo-MCD endpoint in PWY-6993
+is a proposed family assignment, and PWY-7545 describes its heme d endpoint
+at the chemical-class level. Copper's exact Cu(2+) occurrences were not
 cofactor dependencies; the broader copper-cation SOD1 annotation was not treated
 as identity. No exact cobalamin pathway endpoint was asserted. Several pathways
 use a different conjugate form from the ingredient and seed: those links name
@@ -99,7 +102,7 @@ use a different conjugate form from the ingredient and seed: those links name
 conjugate edges. CoM's native MetaCyc ID uses ChEBI's explicit cross-reference.
 
 PTM requirement concepts are conceptual coverage, not organism measurements.
-Three enzyme links are restricted to a named canonical exemplar in an actual
+Three initial seed enzyme links are restricted to a named canonical exemplar in an actual
 PTM enzyme-class record, corroborated by that protein's UniProt annotation:
 
 | Seed | Exemplar | Evidence level retained |
@@ -227,8 +230,9 @@ pinned commits (`MIM 0529fc6b`, `PathwayMech 9584009d`, `PTM 8d08b33c`):
      `hematin` (`CHEBI:36161`), `sulfitocobalamin`, `fodipir` (`CHEBI:749632`),
      `W(VI)O2(OH)-molybdopterin` (`CHEBI:71307`, mono-W-MPT; native microbial
      tungstoenzymes use `W-bis-MPT` `CHEBI:30402` or `W-bis-MGD` `CHEBI:61128`),
-     `NiFe3S4 cluster` (`CHEBI:61258`, in vitro reconstituted/sub-motif; native
-     CODH uses `[Ni-4Fe-4S]` `CHEBI:47739` / `[Ni-4Fe-5S]` `CHEBI:177874`),
+     `NiFe3S4 cluster` (`CHEBI:61258`, in vitro reconstituted/sub-motif; reported
+     CODH structures include `[Ni-4Fe-4S]` `CHEBI:47739` and `[Ni-4Fe-5S]`
+     `CHEBI:177874`),
      `ferriheme a3` (`CHEBI:83281`, ChEBI `H62` saturated-tail formula artifact),
      2-star unlinked cobamides (`CHEBI:157765`/`157767`) and Mo-MAD
      (`CHEBI:231441`/`231442`), and `4-methylideneimidazole-5-one cofactor`
@@ -259,8 +263,10 @@ partition cleanly into seven exact, disjoint categories
   (sulfate).
 - **Synthetic assay quinone analogs (2):** `CHEBI:72953` (decylplastoquinone)
   and `CHEBI:52020` (6-decylubiquinone).
-- **Non-physiological in vitro metal substitutes (3):** `CHEBI:35104`
-  (`Sr(2+)`), `CHEBI:49807` (`Pb(2+)`), and `CHEBI:37136` (`Ba(2+)`).
+- **Experimental metal substitutes (3):** `CHEBI:35104` (`Sr(2+)`),
+  `CHEBI:49807` (`Pb(2+)`), and `CHEBI:37136` (`Ba(2+)`). The screen
+  did not establish native requirements for these metals. The strontium
+  experiments include biosynthetic substitution in living cells, as detailed below.
 - **Upstream ChEBI role-gap metazoan cofactor (1):** `CHEBI:20489` (LTQ,
   `5'-(N(6)-L-lysine)-L-tyrosylquinone residue`, 26 Swiss-Prot metazoan lysyl
   oxidases; lacks `CHEBI:23357`/`23354`/`26348` roles in ChEBI and is blocked
@@ -330,27 +336,27 @@ discovery checks:
 - **3 new cofactor records added (`115 -> 118`):**
   - `myo-inositol-hexakisphosphate` (`CHEBI:17401`, fully deprotonated 12-
     conjugate base `CHEBI:58130` used by UniProt/Rhea, `PROSTHETIC_GROUP`):
-    buried structural and catalytic prosthetic group of eukaryotic RNA-editing
-    adenosine deaminases (*Homo sapiens* ADAR2 `P78563`, experimental
-    `ECO:0000269` `PMID:16141067`) and tRNA adenosine(37) deaminases
-    (*Saccharomyces cerevisiae* TAD1 `P53065`, experimental `ECO:0000269`
-    `PMID:16141067`; *Drosophila melanogaster* ADAT1 `Q9V3R6` via PTM
-    `EC:3.5.4.34`), plus PTM `COFACTOR_REQ_CHEBI_17401` and
-    `COFACTOR_REQ_CHEBI_58130`.
+    the human ADAR2 structure (`P78563`) resolved buried IP6, and activity
+    experiments showed an IP6 requirement for yeast TAD1 (`P53065`).
+    The fly ADAT1 assignment (`Q9V3R6` in PTM `EC:3.5.4.34`) is by similarity.
+    PTM also has the conceptual traits `COFACTOR_REQ_CHEBI_17401` and
+    `COFACTOR_REQ_CHEBI_58130`. [Primary study](https://pubmed.ncbi.nlm.nih.gov/16141067/)
   - `tetrahydrodictyopterin` (`CHEBI:52447`, `D-threo-tetrahydrobiopterin` /
     `DH4`, `COENZYME`, specifying the `(1'R,2'R)` `D-threo` side chain with C6
-    unspecified in ChEBI): pterin redox coenzyme of *Dictyostelium discoideum*
-    phenylalanine-4-hydroxylase (`Q54XS1`, experimental `ECO:0000269`
-    `PMID:18835579` `FUNCTION` annotation) and PTM `COFACTOR_REQ_CHEBI_52447`,
-    stereochemically distinct in its side chain from metazoan
-    `tetrahydrobiopterin` (`CHEBI:59560`).
+    unspecified in ChEBI): the purified *Dictyostelium discoideum*
+    phenylalanine-4-hydroxylase (`Q54XS1`) uses DH4 in vitro. Studies of
+    *D. discoideum* Ax2 suggest that BH4 is the preferred cofactor in vivo
+    and that DH4 serves mainly as an antioxidant. PTM defines the requirement
+    concept `COFACTOR_REQ_CHEBI_52447`.
+    [Purified enzyme](https://pubmed.ncbi.nlm.nih.gov/18835579/),
+    [Ax2 study](https://pubmed.ncbi.nlm.nih.gov/21871890/).
   - `r-dihydrolipoamide` (`CHEBI:43711`, `PROSTHETIC_GROUP`): free primary-amide
-    ChEBI cofactor-role anchor for the reduced dithiol amide redox partner of
-    oxidized `r-lipoic-acid` (`CHEBI:30314`), verified through experimental
-    `ECO:0000269` `CATALYTIC ACTIVITY` annotations on *Homo sapiens*
-    mitochondrial dihydrolipoyl dehydrogenase (`P09622`) and *Saccharomyces
-    cerevisiae* mitochondrial PDH E2 (`P12695`) with explicit disclosure of the
-    covalent lysyl residue proxy (`CHEBI:83100`, lacking a ChEBI cofactor role).
+    ChEBI cofactor-role anchor. In the enzyme complexes the lipoyl group
+    remains attached to lysine. The reduced (`CHEBI:83100`) and oxidized
+    (`CHEBI:83099`) lysyl residues constitute the physiological redox pair
+    identified in the human mitochondrial DLD (`P09622`) reaction. The yeast
+    PDH E2 (`P12695`) reaction also involves the reduced lysyl residue. The
+    separate `r-lipoic-acid` record (`CHEBI:30314`) denotes a free carboxylic acid.
 - **5 existing non-seed records enriched with verified eukaryotic model-organism
   evidence (14 initial seed records untouched):**
   - `6-hydroxy-fad` (`CHEBI:40260`): added PTM `EC:1.6.5.-` via *Homo sapiens*
@@ -405,11 +411,14 @@ discovery checks:
     synthetic reconstituted model), and defined-tail F420 oligomers
     (`CHEBI:16848`/`59536`/`59537`/`63314`, covered by `coenzyme-f420`
     `CHEBI:133980`).
-  - *Non-physiological divalent metal assay surrogates:* `Sr(2+)`
+  - *Divalent metal substitutes:* the screened annotations include `Sr(2+)`
     (`CHEBI:35104`, 2 bacterial/archaeal partial in vitro replacements),
     `Ba(2+)` (`CHEBI:37136`, 1 *E. coli* MobA in vitro replacement), and
-    `Pb(2+)` (`CHEBI:49807`, 1 *Shigella* in vitro activation assay); zero
-    eukaryotic or physiological metalloenzyme roles exist.
+    `Pb(2+)` (`CHEBI:49807`, 1 *Shigella* in vitro activation assay).
+    In a separate experiment, living *Thermosynechococcus elongatus* cells
+    incorporated strontium into functional photosystem II in place of calcium.
+    A natural strontium requirement remains unestablished in this screen.
+    [Boussac et al.](https://pubmed.ncbi.nlm.nih.gov/14990562/)
   - *Plant exclusion:* `phytochromobilin` (`CHEBI:26116`/`15619`/`146182`).
 - **Major eukaryotic model-organism cofactors blocked by upstream ChEBI role
   gaps (each verified to lack `CHEBI:23357`, `CHEBI:23354`, and `CHEBI:26348`
@@ -443,6 +452,8 @@ discovery checks:
   - **8-formyl-FAD** (experimentally observed in human ETF and *Aspergillus*
     formate oxidase): no ChEBI entity currently exists.
 
-`seed_sources.json` now retains **655** selected factual source projections
-(with `organism.lineage` preserved across all retained UniProt projections) with
-exact raw-source SHA-256 digests and `CC-BY-4.0` provenance.
+The 655 corpus and database projections preserve upstream attribution, including
+`organism.lineage` in the UniProt projections. The PR review added 18 primary
+publication entries. Each records its retrieval URL, payload digest, rights
+information and a locator for the curator’s account of the observation. The
+cited publications retain their original rights.

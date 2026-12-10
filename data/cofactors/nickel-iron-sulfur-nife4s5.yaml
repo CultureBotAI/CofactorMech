@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "[Ni-4Fe-5S] cluster is represented by the precise ChEBI entity CHEBI:177874. The [Ni-4Fe-5S] C-cluster serves as the catalytic center of anaerobic microbial Ni-dependent carbon monoxide dehydrogenases (such as Methanosarcina mazei CooS). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "A crystal structure of Carboxydothermus hydrogenoformans carbon monoxide dehydrogenase II (UniProtKB:Q9F8A8) resolves a [Ni-4Fe-5S] C-cluster. This assignment describes the observed five-sulfur configuration.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:177874",
@@ -17,7 +17,7 @@
     {
       "reference": "https://rest.uniprot.org/uniprotkb/Q9F8A8.json",
       "title": "UniProt microbial cofactor annotation (Q9F8A8)",
-      "claim": "The UniProt cofactor annotation for Carboxydothermus hydrogenoformans (strain ATCC BAA-161 / DSM 6008 / Z-2901) cites experimental ECO:0000269 evidence (PMIDs 11509720, 15113209, 18048691).",
+      "claim": "UniProtKB:Q9F8A8 identifies the [Ni-4Fe-5S] cluster in carbon monoxide dehydrogenase II and cites the experimental structure in PMID 11509720.",
       "locator": "JSON Pointer /comments/3",
       "source_license": "CC-BY-4.0"
     }
@@ -64,6 +64,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-10T053151Z-antigravity-curator-68422f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:41Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Restrict the five-sulfur cluster to the observed CODH structure",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-10T224341Z-codex-reviewer-a2005f.yaml"
     }
   ]
 }

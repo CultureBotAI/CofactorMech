@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "pyrroloquinoline quinol is represented by the precise ChEBI entity CHEBI:18356. Pyrroloquinoline quinol (PQQH2) is the two-electron-reduced quinol redox counterpart of pyrroloquinoline quinone (PQQ, CHEBI:18315) formed during catalysis by microbial quinoprotein alcohol and sugar dehydrogenases; current UniProt and PTM cofactor annotations record oxidized PQQ(3-) (CHEBI:58442) rather than CHEBI:18356. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Pyrroloquinoline quinol (PQQH2) is the reduced form of pyrroloquinoline quinone. The 1.9 Å structure of soluble glucose dehydrogenase contains glucose and reduced PQQ at the active site.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18356",
@@ -13,6 +13,13 @@
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:18356.",
       "locator": "JSON Pointer /roles_classification",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10508152/",
+      "title": "Structure and mechanism of soluble quinoprotein glucose dehydrogenase",
+      "claim": "Abstract, comparison of the two structures. The 1.9 Å crystal structure of soluble glucose dehydrogenase contains glucose and reduced PQQ.",
+      "locator": "JSON Pointer /observation",
+      "source_license": "NOASSERTION"
     }
   ],
   "related_records": [],
@@ -44,6 +51,13 @@
       "action": "EDIT",
       "summary": "Harmonize pyrroloquinoline-quinol category to PROSTHETIC_GROUP matching PQQ (R2-m2)",
       "history_file": "history/records/pyrroloquinoline-quinol/2026-12-10T065513Z-antigravity-curator-97a5fa.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:42:43Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Cite the reduced PQQ structure in soluble glucose dehydrogenase",
+      "history_file": "history/records/pyrroloquinoline-quinol/2026-12-10T224243Z-codex-reviewer-743ba7.yaml"
     }
   ]
 }

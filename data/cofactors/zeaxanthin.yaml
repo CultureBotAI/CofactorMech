@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "zeaxanthin is represented by the precise ChEBI entity CHEBI:27547. All-trans-zeaxanthin is a xanthophyll carotenoid prosthetic group bound in cyanobacterial IsiA light-harvesting complexes for photoprotective energy dissipation. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "All-trans-zeaxanthin (CHEBI:27547) is a xanthophyll pigment associated with the IsiA light-harvesting protein of Synechocystis sp. PCC 6803. Isolated IsiA aggregates dissipate excitation energy. The identity of the quenching pigment remains unresolved.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:27547",
@@ -17,9 +17,23 @@
     {
       "reference": "https://rest.uniprot.org/uniprotkb/Q55274.json",
       "title": "UniProt microbial cofactor annotation (Q55274)",
-      "claim": "The UniProt cofactor annotation for Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa) cites experimental ECO:0000269 evidence (PMID 16086587).",
+      "claim": "UniProtKB:Q55274 lists zeaxanthin among the pigments associated with IsiA of Synechocystis sp. PCC 6803 (PMID 16086587).",
       "locator": "JSON Pointer /comments/4",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16086587/",
+      "title": "Aggregates of the chlorophyll-binding protein IsiA (CP43') dissipate energy in cyanobacteria.",
+      "claim": "Isolated Synechocystis IsiA aggregates exhibited rapid excitation decay. The measured dissipation was a property of the aggregate.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19289052/",
+      "title": "A Mechanism of Energy Dissipation in Cyanobacteria",
+      "claim": "Spectroscopy implicated a carotenoid in energy dissipation by IsiA aggregates. The authors proposed echinenone as a candidate and left the pigment assignment open.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
     }
   ],
   "related_records": [
@@ -64,6 +78,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/zeaxanthin/2026-12-10T053757Z-antigravity-curator-65f0c0.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:52Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Separate IsiA pigment association from the quenching mechanism",
+      "history_file": "history/records/zeaxanthin/2026-12-10T224352Z-codex-89c8d1.yaml"
     }
   ]
 }

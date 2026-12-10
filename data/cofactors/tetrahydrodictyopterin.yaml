@@ -5,7 +5,7 @@
   "categories": [
     "COENZYME"
   ],
-  "description": "tetrahydrodictyopterin (D-threo-tetrahydrobiopterin, DH4; also referred to as D-threo-tetrahydrodictyopterin in UniProtKB:Q54XS1) is represented by the precise ChEBI entity CHEBI:52447, which encodes the (1'R,2'R) D-threo side-chain diastereomer while leaving the pterin C6 stereocenter unspecified in ChEBI. Stereochemically distinct in its side chain from metazoan (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin (CHEBI:59560), tetrahydrodictyopterin serves as the pterin redox coenzyme of phenylalanine-4-hydroxylase (UniProtKB:Q54XS1) in the amoebozoan model organism Dictyostelium discoideum, supporting hydroxylation of L-phenylalanine and L-tryptophan. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Tetrahydrodictyopterin (DH4, D-threo-tetrahydrobiopterin) has the (1'R,2'R) side chain; CHEBI:52447 leaves the pterin C6 configuration unspecified. Purified Dictyostelium discoideum phenylalanine-4-hydroxylase (Q54XS1) used DH4 in vitro. Measurements in D. discoideum Ax2 suggest that tetrahydrobiopterin (BH4) is the preferred cofactor in vivo and DH4 serves mainly as an antioxidant.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:52447",
@@ -17,9 +17,23 @@
     {
       "reference": "https://rest.uniprot.org/uniprotkb/Q54XS1.json",
       "title": "UniProt Dictyostelium discoideum PAH function annotation (Q54XS1)",
-      "claim": "UniProtKB:Q54XS1 (Dictyostelium discoideum phenylalanine-4-hydroxylase) /comments/0 FUNCTION text documents use of D-threo-tetrahydrodictyopterin (DH4) as a cofactor for L-phenylalanine and L-tryptophan hydroxylation with experimental ECO:0000269 evidence (PMID 18835579).",
+      "claim": "UniProtKB:Q54XS1 lists phenylalanine and tryptophan hydroxylation and cites the recombinant-enzyme study (PMID 18835579) for its DH4 annotation.",
       "locator": "JSON Pointer /comments/0",
       "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18835579/",
+      "title": "The phylogeny of the aromatic amino acid hydroxylases revisited by characterizing phenylalanine hydroxylase from Dictyostelium discoideum.",
+      "claim": "Purified Dictyostelium PAH activity was greater with DH4 than BH4 in the reported experiments.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/21871890/",
+      "title": "Tetrahydrobiopterin is functionally distinguishable from tetrahydrodictyopterin in Dictyostelium discoideum Ax2.",
+      "claim": "Genetic and pteridine measurements in Dictyostelium discoideum Ax2 suggest that BH4 is the preferred PAH cofactor in vivo and DH4 has primarily an antioxidant role.",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
     }
   ],
   "related_records": [
@@ -71,6 +85,13 @@
       "action": "EDIT",
       "summary": "Disclose unspecified pterin C6 stereocenter in CHEBI:52447 and align naming (Minor-3)",
       "history_file": "history/records/tetrahydrodictyopterin/2026-12-10T083148Z-antigravity-curator-05c6d3.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:42:46Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Scope D. discoideum DH4 activity to the enzyme assay",
+      "history_file": "history/records/tetrahydrodictyopterin/2026-12-10T224246Z-codex-04a7af.yaml"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/s-adenosyl-l-methionine.yaml",
+    "slug": "s-adenosyl-l-methionine"
+  },
+  "session": {
+    "id": "2026-12-10T224407Z-codex-f02bb4",
+    "timestamp": "2026-12-10T22:44:07Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct aminopropyl donor chemistry and SAM exemplar strain attribution",
+      "details": "Verified the decarboxylated donor in PMID 17585781. Distinguished the Y412MC61 UniProt annotation from strain 10 in the primary methods of PMID 16968710."
+    }
+  ]
+}

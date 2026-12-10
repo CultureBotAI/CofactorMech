@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "pantetheine 4'-phosphate is represented by the precise ChEBI entity CHEBI:16858. 4'-Phosphopantetheine (covalently attached via a phosphodiester bond to a conserved serine residue) is the flexible thiol-bearing prosthetic group of microbial acyl carrier proteins (ACPs), peptidyl carrier proteins (PCPs) in NRPS/PKS megasynthases, and citrate lyase. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "The thiol-bearing 4′-phosphopantetheine arm carries intermediates on microbial nonribosomal peptide synthetase carrier domains. The myxochelin biosynthesis record identifies a covalently attached phosphopantetheine group on UniProtKB:Q9F637.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16858",
@@ -110,6 +110,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/pantetheine-4-phosphate/2026-12-10T053533Z-antigravity-curator-3c8f53.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:40:30Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Limit the phosphopantetheine assignment to supported carrier domains",
+      "history_file": "history/records/pantetheine-4-phosphate/2026-12-10T224030Z-codex-reviewer-9a7a8f.yaml"
     }
   ]
 }

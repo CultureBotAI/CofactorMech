@@ -5,13 +5,27 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "ferroheme b is represented by the precise ChEBI entity CHEBI:17627. Ferroheme b (iron(II) protoporphyrin IX) is the non-covalently bound protoheme prosthetic group of microbial b-type cytochromes, catalases, peroxidases, globins, and cytochrome P450 monooxygenases; iron redox state cycles during catalysis. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Ferroheme b (CHEBI:17627) is iron(II) protoporphyrin IX. UniProt annotates the Streptomyces atratus enzyme A0A224AU14 with its dianionic form (CHEBI:60344). The annotation identifies the heme b cofactor and does not determine the oxidation state during each catalytic step.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17627",
       "title": "ChEBI CHEBI:17627",
       "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:17627.",
       "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/A0A224AU14.json",
+      "title": "UniProt microbial enzyme cofactor annotation",
+      "claim": "The UniProt cofactor annotation for Streptomyces atratus cites experimental ECO:0000269 evidence (PMIDs 37451485, 37555759, 40568218).",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17627",
+      "title": "ChEBI CHEBI:17627",
+      "claim": "ChEBI links CHEBI:17627 and CHEBI:60344 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -110,6 +124,13 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/ferroheme-b/2026-12-10T053231Z-antigravity-curator-cb541d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:30Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Limit ferroheme b to its ferrous identity and the cited protein annotation",
+      "history_file": "history/records/ferroheme-b/2026-12-10T224330Z-codex-reviewer-32b0fc.yaml"
     }
   ]
 }
