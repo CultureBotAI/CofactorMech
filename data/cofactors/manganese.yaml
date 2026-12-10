@@ -292,6 +292,78 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/manganese/2026-11-09T014227Z-cofactor-stream-c-80520b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:42:00Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add manganese-dependent bacterial SOD causal graph",
+      "history_file": "history/records/manganese/2026-12-10T084200Z-codex-62c87d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "manganese-ecoli-sod",
+      "title": "Manganese loading restores bacterial superoxide dismutase activity",
+      "organism": "Escherichia coli; recombinant SodA produced in BW25113 delta-sodA cells",
+      "context": "Purified wild-type apo-MnSOD reconstituted with Mn(II), with complementary metal-uptake measurements in the expression strain.",
+      "limitations": [
+        "Mn(II) denotes the supplied metal; this graph does not assign a fixed oxidation state throughout catalysis.",
+        "The proposed requirement for subunit dissociation during uptake is not represented as an established causal step.",
+        "The graph does not establish a universal manganese requirement or a measured cellular protection phenotype."
+      ],
+      "nodes": [
+        {
+          "id": "manganese",
+          "label": "manganese(2+)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29035"
+        },
+        {
+          "id": "soda",
+          "label": "E. coli manganese superoxide dismutase (SodA)",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "dismutation",
+          "label": "Superoxide dismutation activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "manganese-binding",
+          "subject": "manganese",
+          "relation": "BINDS",
+          "object": "soda",
+          "statement": "Manganese supplied as MnCl2 enters the apoenzyme; reconstituted wild-type protein contained approximately one manganese per active site.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/21044611/",
+              "title": "Subunit dissociation and metal binding by Escherichia coli apo-manganese superoxide dismutase.",
+              "claim": "Metal-uptake experiments and analysis of reconstituted enzyme establish incorporation.",
+              "locator": "Full text sections 3.2.1 and 3.5; Figure 4"
+            }
+          ]
+        },
+        {
+          "id": "soda-catalysis",
+          "subject": "soda",
+          "relation": "CATALYZES",
+          "object": "dismutation",
+          "statement": "Manganese-reconstituted apo-SodA recovers high superoxide dismutase activity, comparable to enzyme isolated in the metallated form.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/21044611/",
+              "title": "Subunit dissociation and metal binding by Escherichia coli apo-manganese superoxide dismutase.",
+              "claim": "Activity of the reconstituted enzyme was measured by the xanthine oxidase/cytochrome c assay.",
+              "locator": "Full text sections 2.18 and 3.5, final paragraph"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

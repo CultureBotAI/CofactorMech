@@ -145,6 +145,78 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/copper/2026-11-09T014227Z-cofactor-stream-c-447118.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:42:41Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add copper-supported bacterial CuZn-SOD causal graph",
+      "history_file": "history/records/copper/2026-12-10T084241Z-codex-58e206.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "copper-ecoli-cuznsod",
+      "title": "Copper-supported activity of bacterial Cu,Zn superoxide dismutase",
+      "organism": "Escherichia coli",
+      "context": "Separate studies of the E. coli periplasmic Cu,Zn-SOD: chemical inactivation/reactivation assays and crystallography of the functional monomeric enzyme.",
+      "limitations": [
+        "Cu(II) is the reconstitution reagent and the ion described in the crystal; no fixed oxidation state is assigned throughout turnover.",
+        "Zinc is a co-component of this enzyme. Copper addition is not asserted to activate arbitrary metal-free SOD preparations.",
+        "Periplasmic localization and enzyme activity do not establish a measured cellular survival benefit."
+      ],
+      "nodes": [
+        {
+          "id": "copper",
+          "label": "copper(2+)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29036"
+        },
+        {
+          "id": "cuznsod",
+          "label": "E. coli monomeric Cu,Zn superoxide dismutase",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "dismutation",
+          "label": "Superoxide dismutase activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "copper-coordination",
+          "subject": "copper",
+          "relation": "BINDS",
+          "object": "cuznsod",
+          "statement": "The crystal structure identifies Cu(II) in the enzyme active site, including coordination involving His61.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9405149/",
+              "title": "Unique structural features of the monomeric Cu,Zn superoxide dismutase from Escherichia coli, revealed by X-ray crystallography.",
+              "claim": "The functional monomeric enzyme structure locates its active-site Cu2+ ion.",
+              "locator": "Abstract, active-site copper coordination"
+            }
+          ]
+        },
+        {
+          "id": "cuznsod-catalysis",
+          "subject": "cuznsod",
+          "relation": "CATALYZES",
+          "object": "dismutation",
+          "statement": "Cu(II) addition restores activity to diethyldithiocarbamate-inactivated E. coli Cu,Zn-SOD; the reconstituted enzyme retains cyanide sensitivity.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7929223/",
+              "title": "Escherichia coli expresses a copper- and zinc-containing superoxide dismutase.",
+              "claim": "Copper reconstitution reverses the chemical inactivation of the assayed bacterial SOD.",
+              "locator": "Abstract, diethyldithiocarbamate inactivation and Cu(II) reactivation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

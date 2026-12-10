@@ -1,0 +1,40 @@
+batch_id: 2026-12-10-superoxide-dismutases-03
+scope: Native causal graphs for manganese and copper; existing links and chemical identity retained.
+input_revision: ccead6ac3a9dcdb394a2baeaea19422e8f76133e
+curator: codex
+status: curated_pending_independent_scientific_review
+records:
+  - path: data/cofactors/manganese.yaml
+    graph_id: manganese-ecoli-sod
+    scientific_scope: Reconstitution of recombinant wild-type E. coli MnSOD and measured enzyme activity.
+    sources:
+      - reference: https://pubmed.ncbi.nlm.nih.gov/21044611/
+        fulltext_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3018548/
+        inspected: Full text through Tavily; sections 2.18, 3.2.1 and 3.5, Figure 4. Abstract/identity through Valency and PubMed web search.
+        fulltext_extraction_sha256: fa4a35d849b95e27ff0eff9fdfbb0d71d94985a049c64656299f18d1d3d74733
+        supports: Metal incorporation and activity restored after manganese reconstitution.
+        artifact_id: source:valency:pubmed-21044611-json
+        artifact_sha256: 07dc94e6855b42366bdbf868a65c9abffa6c165f04fbfdb28a87c5a042637f03
+  - path: data/cofactors/copper.yaml
+    graph_id: copper-ecoli-cuznsod
+    scientific_scope: E. coli Cu,Zn-SOD structural coordination and chemical inactivation/reactivation observations from separate studies.
+    sources:
+      - reference: https://pubmed.ncbi.nlm.nih.gov/9405149/
+        inspected: Primary-study abstract through CBORG Valency.
+        supports: Cu(II) coordination in the functional monomeric enzyme structure.
+        artifact_id: source:valency:pubmed-9405149-json
+        artifact_sha256: 72b8023e67c8ba139230bf4831f32bd66a5eb508a73d0ae63ddfd95f6e0c1550
+      - reference: https://pubmed.ncbi.nlm.nih.gov/7929223/
+        inspected: Primary-study abstract through CBORG Valency.
+        supports: Copper addition restores activity of chemically inactivated E. coli SOD.
+        artifact_id: source:valency:pubmed-7929223-json
+        artifact_sha256: 33dd4e81f4b77d9b2be3525751ca62375dcff1a955f3a873659ed3fff9ba299d
+scientific_limits:
+  - Metal reconstitution and catalytic activity are scoped to the studied enzyme preparations.
+  - No universal metal requirement or measured cellular protection phenotype is inferred.
+  - The proposed subunit-dissociation requirement in the manganese study is not asserted as established.
+  - Copper-study support is limited to the observations explicitly reported in the inspected abstracts.
+access_limitations:
+  - Shared-literature catalog checks found no local selected-source match. Retrieval attempts failed; an earlier diagnostic identified concurrent-transfer contention.
+  - Selected metadata/abstract artifacts are registered through the literature workflow; publication receipts are retained privately and pending status is not called shared.
+  - The manganese full-text extraction remains private; publisher full text is not committed.

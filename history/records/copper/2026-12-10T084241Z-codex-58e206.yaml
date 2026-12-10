@@ -1,0 +1,27 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/copper.yaml",
+    "slug": "copper"
+  },
+  "session": {
+    "id": "2026-12-10T084241Z-codex-58e206",
+    "timestamp": "2026-12-10T08:42:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add copper-supported bacterial CuZn-SOD causal graph",
+      "details": "Read primary-study abstracts PMID 9405149 and 7929223 through CBORG Valency. Curate active-site Cu(II) coordination and recovery of chemically inactivated enzyme activity; retain zinc co-component and experimental-context limits."
+    }
+  ]
+}

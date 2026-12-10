@@ -1,0 +1,27 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/manganese.yaml",
+    "slug": "manganese"
+  },
+  "session": {
+    "id": "2026-12-10T084200Z-codex-62c87d",
+    "timestamp": "2026-12-10T08:42:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add manganese-dependent bacterial SOD causal graph",
+      "details": "Read PMID 21044611 full text via Tavily PMC3018548, sections 2.18, 3.2.1 and 3.5 and Figure 4. Curate measured metal incorporation and recovery of enzyme activity; omit speculative dissociation requirement and cellular protection claims."
+    }
+  ]
+}
