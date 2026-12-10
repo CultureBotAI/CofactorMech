@@ -160,6 +160,94 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/cobalt/2026-11-09T014227Z-cofactor-stream-c-74be1c.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:33:39Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add in vitro cobalt-supported MetAP causal graph",
+      "history_file": "history/records/cobalt/2026-12-10T083339Z-codex-fe2e26.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cobalt-metap-in-vitro",
+      "title": "Cobalt-supported methionyl aminopeptidase activity in vitro",
+      "organism": "Escherichia coli",
+      "context": "Purified E. coli methionyl aminopeptidase (MetAP): divalent-metal binding titrations and separate anaerobic activity assays. Co(II) is supplied experimentally to metal-depleted enzyme.",
+      "limitations": [
+        "These experiments establish an in vitro cobalt-supported enzyme, not a physiological cobalt requirement. The 1999 study instead supports Fe(II) as the likely cellular metal.",
+        "Metal loading and oxygen exposure affect activity. The reported cobalt-supported activity required anaerobic handling, and oxidation eliminated activity.",
+        "Maximum activity after one added equivalent does not establish identical occupancy at both crystallographic metal sites; the second site binds cobalt much more weakly."
+      ],
+      "nodes": [
+        {
+          "id": "cobalt",
+          "label": "cobalt(2+)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:48828"
+        },
+        {
+          "id": "metap",
+          "label": "E. coli methionyl aminopeptidase",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "peptide-cleavage",
+          "label": "N-terminal methionine cleavage in the MetAP peptide assay",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cobalt-binding",
+          "subject": "cobalt",
+          "relation": "BINDS",
+          "object": "metap",
+          "statement": "Co(II) binds purified MetAP. Metal titration gave maximal activity after one equivalent, while spectroscopy identified a substantially weaker second cobalt-binding site.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10736182/",
+              "title": "Divalent metal binding properties of the methionyl aminopeptidase from Escherichia coli.",
+              "claim": "Catalytic titration and spectroscopy distinguish the first and second cobalt-binding events in purified E. coli MetAP.",
+              "locator": "Abstract, activity titration and electronic absorption binding measurements"
+            }
+          ]
+        },
+        {
+          "id": "metap-cleavage",
+          "subject": "metap",
+          "relation": "CATALYZES",
+          "object": "peptide-cleavage",
+          "statement": "Co(II)-reconstituted MetAP catalyzes peptide cleavage under anaerobic assay conditions, including the Met-Gly-Met-Met substrate used for kinetic characterization.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10460163/",
+              "title": "The methionyl aminopeptidase from Escherichia coli can function as an iron(II) enzyme.",
+              "claim": "Cobalt restored activity to inactive purified MetAP in anaerobic assays; substrate kinetics were measured with Met-Gly-Met-Met.",
+              "locator": "Abstract, metal-reconstitution assays and substrate kinetic constants"
+            }
+          ]
+        },
+        {
+          "id": "excess-cobalt-inhibition",
+          "subject": "cobalt",
+          "relation": "INHIBITS",
+          "object": "peptide-cleavage",
+          "statement": "In the purified-enzyme titration, excess divalent metal above 50 equivalents reduced MetAP activity by approximately half; increasing cobalt loading is therefore not monotonically activating.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10736182/",
+              "title": "Divalent metal binding properties of the methionyl aminopeptidase from Escherichia coli.",
+              "claim": "Excess metal inhibited the catalytic activity measured during Co(II)/Fe(II) titrations.",
+              "locator": "Abstract, inhibition above 50 equivalents of added metal"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

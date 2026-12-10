@@ -167,6 +167,84 @@
       "action": "EDIT",
       "summary": "Correct nickel supplier evidence locators after independent review",
       "history_file": "history/records/nickel/2026-11-09T014939Z-cofactor-stream-c-a8160b.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:33:24Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add scoped nickel-dependent urease causal graph",
+      "history_file": "history/records/nickel/2026-12-10T083324Z-codex-000e33.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nickel-urease-activation",
+      "title": "Nickel loading and conditional activation of bacterial urease",
+      "organism": "Klebsiella aerogenes (source nomenclature)",
+      "context": "Purified urease and UreD-urease apoprotein preparations; in vitro nickel loading and activation experiments with and without carbon dioxide.",
+      "limitations": [
+        "Nickel occupancy does not establish an active enzyme: loading without CO2 can trap inactive nickel-containing protein.",
+        "Activation with Ni(II) and CO2 was partial. This graph does not assert that extracellular nickel supply alone gives cellular urease activity.",
+        "The graph describes the studied bacterial enzyme preparations, not all ureases or all nickel-requiring organisms."
+      ],
+      "nodes": [
+        {
+          "id": "nickel",
+          "label": "nickel(2+)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:49786"
+        },
+        {
+          "id": "urease",
+          "label": "K. aerogenes urease protein, including nickel-loaded preparations",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "urea-hydrolysis",
+          "label": "Urease-catalyzed urea hydrolysis",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "nickel-binding",
+          "subject": "nickel",
+          "relation": "BINDS",
+          "object": "urease",
+          "statement": "Ni(II) binds urease apoprotein; even the inactive species formed without CO2 contained two nickel ions per alpha-beta-gamma unit. Binding alone is insufficient for activation.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8611523/",
+              "title": "Metal ion interaction with urease and UreD-urease apoproteins.",
+              "claim": "Nickel binding was measured in inactive urease preparations, separating metal occupancy from catalytic activation.",
+              "locator": "Abstract, nickel content and Ni-only inhibition experiments"
+            }
+          ]
+        },
+        {
+          "id": "activated-urease-catalysis",
+          "subject": "urease",
+          "relation": "CATALYZES",
+          "object": "urea-hydrolysis",
+          "statement": "The fraction of urease activated by incubation with both Ni(II) and CO2 catalyzes urea hydrolysis; Ni-only loading does not produce the same active preparation.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7855593/",
+              "title": "Requirement of carbon dioxide for in vitro assembly of the urease nickel metallocenter.",
+              "claim": "Purified urease apoprotein gained activity when nickel and carbon dioxide were supplied together.",
+              "locator": "Abstract, in vitro activation and carbon dioxide dependence"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8611523/",
+              "title": "Metal ion interaction with urease and UreD-urease apoproteins.",
+              "claim": "Ni/CO2-treated urease preparations had measurable urease activity, whereas Ni-only treatment yielded inactive protein.",
+              "locator": "Abstract, activation comparison and Ni-activated enzyme activity"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
