@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/myo-inositol-hexakisphosphate.yaml",
+    "slug": "myo-inositol-hexakisphosphate"
+  },
+  "session": {
+    "id": "2026-12-10T080848Z-antigravity-curator-85be24",
+    "timestamp": "2026-12-10T08:08:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate eukaryotic myo-inositol hexakisphosphate (IP6) cofactor with ChEBI, UniProt, and PTM links",
+      "details": "Create CofactorMech:myo-inositol-hexakisphosphate (CHEBI:17401, conjugate CHEBI:58130) with experimental UniProt ADAR2 (P78563, Homo sapiens) and TAD1 (P53065, Saccharomyces cerevisiae) ECO:0000269 PMID:16141067 evidence, PTM COFACTOR_REQ_CHEBI_17401/58130, and PTM EC:3.5.4.34 (Drosophila melanogaster Q9V3R6) links."
+    }
+  ]
+}

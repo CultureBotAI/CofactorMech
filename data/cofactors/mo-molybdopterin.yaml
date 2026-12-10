@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "Mo(VI)O2(OH)-molybdopterin cofactor is represented by the precise ChEBI entity CHEBI:71306. Mononuclear dioxo-hydroxo molybdopterin cofactor (MoCo) is the catalytic molybdenum prosthetic group of microbial sulfite oxidase and xanthine dehydrogenase/oxidase family enzymes. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "Mo(VI)O2(OH)-molybdopterin cofactor is represented by the precise ChEBI entity CHEBI:71306. Mononuclear dioxo-hydroxo molybdopterin cofactor (MoCo, conjugate base CHEBI:71302) is the catalytic molybdenum prosthetic group documented in vertebrate sulfite oxidase (Gallus gallus SUOX, UniProtKB:P07850, EC:1.8.3.1) and bacterial Mo-molybdopterin oxidoreductases (such as EC:1.1.99.30), and is biosynthesized via PathwayMech MetaCyc:PWY-6823. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
@@ -332,6 +332,40 @@
         }
       ],
       "target_chemical_id": "CHEBI:71302"
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.8.3.1",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P07850 (Gallus gallus sulfite oxidase, SUOX) as a named vertebrate model-organism exemplar. Its independently retrieved UniProt entry /comments/4 annotates Mo-molybdopterin (CHEBI:71302) with experimental ECO:0000269 evidence (PMID 9428520), noting binding of 1 Mo-molybdopterin cofactor per subunit. This link is restricted to that named exemplar, not every member of EC:1.8.3.1. CHEBI:71302 is a conjugate base distinct from CHEBI:71306.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-8-3-1-ec1-8-3-1.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-8-3-1-ec1-8-3-1.yaml",
+      "status": "VERIFIED",
+      "target_chemical_id": "CHEBI:71302",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-8-3-1-ec1-8-3-1.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named Gallus gallus exemplar UniProtKB:P07850 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P07850.json",
+          "title": "UniProt Gallus gallus SUOX Mo-molybdopterin cofactor annotation (P07850)",
+          "claim": "UniProtKB:P07850 (Gallus gallus sulfite oxidase) /comments/4 annotates Mo-molybdopterin (CHEBI:71302) with experimental ECO:0000269 evidence (PMID 9428520) and notes binding of 1 Mo-molybdopterin cofactor per subunit.",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+          "title": "ChEBI CHEBI:71306",
+          "claim": "ChEBI links CHEBI:71306 and CHEBI:71302 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
     }
   ],
   "research_gaps": [],
@@ -342,6 +376,20 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/mo-molybdopterin/2026-12-10T053353Z-antigravity-curator-40e3b7.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:09:24Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add experimental Gallus gallus SUOX (P07850) PTM EC:1.8.3.1 link for Mo-molybdopterin",
+      "history_file": "history/records/mo-molybdopterin/2026-12-10T080924Z-antigravity-curator-dd0f6a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:32:09Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remove uncited human SUOX and Cys-thiolate ligand claims from description (Major-3)",
+      "history_file": "history/records/mo-molybdopterin/2026-12-10T083209Z-antigravity-curator-9c3af5.yaml"
     }
   ]
 }

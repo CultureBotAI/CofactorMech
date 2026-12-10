@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "4-methylideneimidazole-5-one (MIO) cofactor is represented by the precise ChEBI entity CHEBI:155971. CHEBI:155971 represents the canonical autocatalytically cyclized Ala-Ser-Gly tripeptide 4-methylideneimidazole-5-one (MIO) electrophilic prosthetic group found in bacterial and fungal aromatic amino-acid ammonia-lyases and aminomutases (such as Pseudomonas putida histidine ammonia-lyase HutH); other X-Ser-Gly precursor motifs (such as Thr-Ser-Gly or Cys-Ser-Gly) occur in some microbial MIO enzymes. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "4-methylideneimidazole-5-one (MIO) cofactor is represented by the precise ChEBI entity CHEBI:155971. CHEBI:155971 represents the canonical autocatalytically cyclized Ala-Ser-Gly tripeptide 4-methylideneimidazole-5-one (MIO) electrophilic prosthetic group documented experimentally in bacterial Pseudomonas putida histidine ammonia-lyase HutH (UniProtKB:P21310, ECO:0000269) and annotated by sequence similarity in metazoan Homo sapiens histidine ammonia-lyase HAL (UniProtKB:P42357, ECO:0000250). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:155971",
@@ -19,6 +19,13 @@
       "title": "UniProt bacterial HutH autocatalytic MIO PTM annotation (P21310)",
       "claim": "UniProtKB:P21310 (Pseudomonas putida histidine ammonia-lyase) PTM annotation documents active-site 4-methylidene-imidazol-5-one (MIO) formed autocatalytically from Ala-Ser-Gly with experimental ECO:0000269 evidence (PMID 10220322).",
       "locator": "JSON Pointer /comments/8",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P42357.json",
+      "title": "UniProt human HAL autocatalytic MIO PTM annotation (P42357)",
+      "claim": "UniProtKB:P42357 (Homo sapiens histidine ammonia-lyase, HAL) /comments/5 PTM annotation documents active-site 4-methylidene-imidazol-5-one (MIO) formed autocatalytically from Ala-Ser-Gly under ECO:0000250 sequence similarity.",
+      "locator": "JSON Pointer /comments/5",
       "source_license": "CC-BY-4.0"
     }
   ],
@@ -50,7 +57,7 @@
     },
     {
       "corpus": "proteintraitsmech",
-      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+      "reason": "The curated PTM link covers a cofactor-requirement concept (CHEBI:155971) only. Although ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f contains EC:4.3.1.3 histidine ammonia-lyase, UniProt encodes MIO as a PTM/Cross-link annotation rather than a structured COFACTOR ChEBI cross-reference required by seed_audit.py, so no named microbial or eukaryotic EC canonical_example can be linked via COFACTOR."
     },
     {
       "corpus": "pathwaymech",
@@ -71,6 +78,20 @@
       "action": "EDIT",
       "summary": "Add UniProt P21310 MIO evidence and scope CHEBI:155971 to Ala-Ser-Gly motif (M9, m2)",
       "history_file": "history/records/mio-cofactor/2026-12-10T063058Z-antigravity-curator-40f0ab.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:09:30Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add Homo sapiens HAL (P42357) eukaryotic MIO PTM evidence",
+      "history_file": "history/records/mio-cofactor/2026-12-10T080930Z-antigravity-curator-da7b37.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:31:58Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remove uncited taxa/motifs from description and update PTM research gap (Major-3)",
+      "history_file": "history/records/mio-cofactor/2026-12-10T083158Z-antigravity-curator-8faa76.yaml"
     }
   ]
 }

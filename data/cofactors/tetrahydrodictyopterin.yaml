@@ -1,0 +1,76 @@
+{
+  "id": "CofactorMech:tetrahydrodictyopterin",
+  "name": "tetrahydrodictyopterin",
+  "chemical_id": "CHEBI:52447",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "tetrahydrodictyopterin (D-threo-tetrahydrobiopterin, DH4; also referred to as D-threo-tetrahydrodictyopterin in UniProtKB:Q54XS1) is represented by the precise ChEBI entity CHEBI:52447, which encodes the (1'R,2'R) D-threo side-chain diastereomer while leaving the pterin C6 stereocenter unspecified in ChEBI. Stereochemically distinct in its side chain from metazoan (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin (CHEBI:59560), tetrahydrodictyopterin serves as the pterin redox coenzyme of phenylalanine-4-hydroxylase (UniProtKB:Q54XS1) in the amoebozoan model organism Dictyostelium discoideum, supporting hydroxylation of L-phenylalanine and L-tryptophan. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:52447",
+      "title": "ChEBI CHEBI:52447",
+      "claim": "ChEBI assigns coenzyme (CHEBI:23354) and prosthetic group (CHEBI:26348) roles to CHEBI:52447.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q54XS1.json",
+      "title": "UniProt Dictyostelium discoideum PAH function annotation (Q54XS1)",
+      "claim": "UniProtKB:Q54XS1 (Dictyostelium discoideum phenylalanine-4-hydroxylase) /comments/0 FUNCTION text documents use of D-threo-tetrahydrodictyopterin (DH4) as a cofactor for L-phenylalanine and L-tryptophan hydroxylation with experimental ECO:0000269 evidence (PMID 18835579).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_52447",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the exact ChEBI chemical CHEBI:52447. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/tetrahydrodictyopterin-chebi52447.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/tetrahydrodictyopterin-chebi52447.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/tetrahydrodictyopterin-chebi52447.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to CHEBI:52447, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized pterins are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers the cofactor-requirement concept CHEBI:52447 only. Although EC:1.14.16.4 at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f retains Dictyostelium discoideum UniProtKB:Q54XS1 in canonical_examples, UniProt documents tetrahydrodictyopterin (DH4) in Q54XS1 /comments/0 FUNCTION text (retained in top-level evidence) rather than a structured COFACTOR ChEBI cross-reference."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T08:08:54Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate Dictyostelium discoideum tetrahydrodictyopterin cofactor with ChEBI, UniProt Q54XS1, and PTM links",
+      "history_file": "history/records/tetrahydrodictyopterin/2026-12-10T080854Z-antigravity-curator-68be73.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:31:48Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Disclose unspecified pterin C6 stereocenter in CHEBI:52447 and align naming (Minor-3)",
+      "history_file": "history/records/tetrahydrodictyopterin/2026-12-10T083148Z-antigravity-curator-05c6d3.yaml"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "CofactorMech:myo-inositol-hexakisphosphate",
+  "name": "myo-inositol hexakisphosphate (IP6)",
+  "chemical_id": "CHEBI:17401",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "myo-inositol hexakisphosphate (IP6, phytic acid) is represented by the precise ChEBI entity CHEBI:17401 (fully deprotonated 12- conjugate base CHEBI:58130 used by UniProt/Rhea). In non-plant eukaryotes represented by Homo sapiens ADAR2 (UniProtKB:P78563), Saccharomyces cerevisiae TAD1 (UniProtKB:P53065), and Drosophila melanogaster ADAT1 (UniProtKB:Q9V3R6, ECO:0000250), IP6 is a buried structural and catalytic prosthetic group within the deaminase core of RNA-editing adenosine deaminases and tRNA adenosine(37) deaminases (EC:3.5.4.34). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17401",
+      "title": "ChEBI CHEBI:17401",
+      "claim": "ChEBI assigns a cofactor role (CHEBI:23357) to CHEBI:17401 (myo-inositol hexakisphosphate).",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P78563.json",
+      "title": "UniProt human ADAR2 IP6 cofactor annotation (P78563)",
+      "claim": "UniProtKB:P78563 (Homo sapiens double-stranded RNA-specific editase 1, ADAR2) /comments/4 annotates 1D-myo-inositol hexakisphosphate (CHEBI:58130) with experimental ECO:0000269 evidence (PMID 16141067) and notes binding of 1 IP6 per subunit.",
+      "locator": "JSON Pointer /comments/4",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P53065.json",
+      "title": "UniProt yeast TAD1 IP6 cofactor annotation (P53065)",
+      "claim": "UniProtKB:P53065 (Saccharomyces cerevisiae tRNA-specific adenosine deaminase 1, TAD1) /comments/2 annotates 1D-myo-inositol hexakisphosphate (CHEBI:58130) with experimental ECO:0000269 evidence (PMID 16141067) and notes binding of 1 IP6 per subunit.",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17401",
+      "title": "ChEBI CHEBI:17401",
+      "claim": "ChEBI links CHEBI:17401 and CHEBI:58130 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_17401",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the exact ChEBI chemical CHEBI:17401. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/myo-inositol-hexakisphosphate-chebi17401.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/myo-inositol-hexakisphosphate-chebi17401.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/myo-inositol-hexakisphosphate-chebi17401.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to CHEBI:17401, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_58130",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for CHEBI:58130, the 12- conjugate base of CHEBI:17401 verified via ChEBI ontology relations. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/myo-inositol-hexakisphosphate-12-chebi58130.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/myo-inositol-hexakisphosphate-12-chebi58130.yaml",
+      "status": "VERIFIED",
+      "target_chemical_id": "CHEBI:58130",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/myo-inositol-hexakisphosphate-12-chebi58130.yaml",
+          "title": "PTM cofactor-requirement concept (conjugate base)",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to conjugate anion CHEBI:58130.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17401",
+          "title": "ChEBI CHEBI:17401",
+          "claim": "ChEBI links CHEBI:17401 and CHEBI:58130 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:3.5.4.34",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q9V3R6 (Drosophila melanogaster ADAT1) as a named eukaryotic model-organism exemplar. Its independently retrieved UniProt entry /comments/2 annotates CHEBI:58130 via ECO:0000250 sequence similarity (binding 1 IP6 per subunit); direct experimental ECO:0000269 evidence (PMID 16141067) for Saccharomyces cerevisiae TAD1 (EC:3.5.4.34, P53065) and Homo sapiens ADAR2 (P78563) is retained in top-level evidence. This link is restricted to the named exemplar, not every member of EC:3.5.4.34. CHEBI:58130 is a conjugate base distinct from CHEBI:17401.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/3-5-4-34-ec3-5-4-34.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/3-5-4-34-ec3-5-4-34.yaml",
+      "status": "VERIFIED",
+      "target_chemical_id": "CHEBI:58130",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/3-5-4-34-ec3-5-4-34.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named Drosophila melanogaster exemplar UniProtKB:Q9V3R6 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q9V3R6.json",
+          "title": "UniProt Drosophila ADAT1 IP6 cofactor annotation (Q9V3R6)",
+          "claim": "UniProtKB:Q9V3R6 (Drosophila melanogaster ADAT1) /comments/2 annotates CHEBI:58130 via ECO:0000250 sequence similarity and notes binding of 1 IP6 per subunit.",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17401",
+          "title": "ChEBI CHEBI:17401",
+          "claim": "ChEBI links CHEBI:17401 and CHEBI:58130 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or single-reaction precursor link in the 162-record MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; unphosphorylated myo-inositol (CHEBI:17268) is present in MIM as a deferred vitamin-source candidate and requires multi-step phosphorylation not represented as a single precursor-to-IP6 reaction in pinned PathwayMech."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "At pinned PathwayMech commit 9584009d49579267233124f4a1057b9425a007d9, gomodel:YeastPathways_PWY3O-402 (data/pathways/inositol-phosphate-biosynthesis.yaml) encodes CHEBI:58130 via GO-CAM has_output/has_input edges (for example gomodel:RXN-7163 has_output CHEBI:58130) rather than produces/consumes/has_cofactor edges audited by seed_audit.py; no produces/consumes/has_cofactor edge was found."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T08:08:48Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate eukaryotic myo-inositol hexakisphosphate (IP6) cofactor with ChEBI, UniProt, and PTM links",
+      "history_file": "history/records/myo-inositol-hexakisphosphate/2026-12-10T080848Z-antigravity-curator-85be24.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:31:39Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Scope description strictly to retained exemplars and clarify CHEBI:58130 protonation wording (Major-3, Minor-4)",
+      "history_file": "history/records/myo-inositol-hexakisphosphate/2026-12-10T083139Z-antigravity-curator-2dec8e.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-molybdopterin.yaml",
+    "slug": "mo-molybdopterin"
+  },
+  "session": {
+    "id": "2026-12-10T083209Z-antigravity-curator-9c3af5",
+    "timestamp": "2026-12-10T08:32:09Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove uncited human SUOX and Cys-thiolate ligand claims from description (Major-3)",
+      "details": "Scope description strictly to retained Gallus gallus SUOX (P07850, EC:1.8.3.1), bacterial EC:1.1.99.30, and PathwayMech MetaCyc:PWY-6823 evidence."
+    }
+  ]
+}

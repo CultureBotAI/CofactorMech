@@ -2,15 +2,18 @@
 
 ## Current corpus summary (2026-12-10)
 
-The repository currently contains **115 curated microbial cofactor entities**
-(14 initial seed records from 2026-11-08 plus 101 microbiology-domain records
-added on 2026-12-10; multi-label category counts: 76 `PROSTHETIC_GROUP`, 28
-`COENZYME`, and 16 `METAL_ION`), backed by **146** append-only history sidecars
-under `history/records/`. Across the pinned upstream corpora there are **39**
-MediaIngredientMech supplier/precursor links (across 38 unique candidate paths,
-with 124 of the 162 current-role candidates explicitly deferred), **54**
-PathwayMech links, and **147** ProteinTraitsMech links. `seed_sources.json`
-retains **633** selected factual source projections with exact original-source
+The repository currently contains **118 curated cofactor entities** covering
+microbiology and non-plant eukaryotic model organisms (14 initial seed records
+from 2026-11-08, 101 microbiology-domain additions on 2026-12-10, and 3
+eukaryotic model-organism/cross-domain additions on 2026-12-10; multi-label
+category counts: 78 `PROSTHETIC_GROUP`, 29 `COENZYME`, and 16 `METAL_ION`),
+backed by **161** append-only history sidecars under `history/records/`. Across
+the pinned upstream corpora there are **39** MediaIngredientMech
+supplier/precursor links (across 38 unique candidate paths, with 124 of the 162
+current-role candidates explicitly deferred), **54** PathwayMech links (across
+39 unique pathway files), and **155** ProteinTraitsMech links (89 conceptual
+`COFACTOR_REQ` links and 66 named EC exemplar links). `seed_sources.json`
+retains **655** selected factual source projections with exact original-source
 SHA-256 digests and `CC-BY-4.0` provenance. Supply describes chemical
 composition or a documented precursor relationship; it does not establish
 uptake, bioavailability, physiological occupancy or a universal organism
@@ -77,7 +80,7 @@ records; no MetaCyc database or literature text is redistributed.
 ## Evidence scope
 
 `seed_sources.json` originally retained 232 selected source projections in the
-2026-11-08 seed and now retains **633** projections with original source
+2026-11-08 seed and now retains **655** projections with original source
 byte SHA-256, source URL, licence and either exact commit/path or retrieval time.
 For live databases, ChEBI `modified_on` and UniProt `entryAudit` preserve their
 reported versions. A projection omits fields; its original-source digest does
@@ -231,15 +234,16 @@ pinned commits (`MIM 0529fc6b`, `PathwayMech 9584009d`, `PTM 8d08b33c`):
      (`CHEBI:231441`/`231442`), and `4-methylideneimidazole-5-one cofactor`
      (`CHEBI:50997`, free-core sibling of curated `mio-cofactor`
      `CHEBI:155971`).
-   - **Non-microbial or unlinked eukaryotic entries:** land-plant
-     `phytochromobilin` and amoebozoan microbial-eukaryote
-     `tetrahydrodictyopterin` (*Dictyostelium discoideum*, deferred due to zero
-     Swiss-Prot/PTM/PathwayMech cofactor links).
+   - **Plant exclusion (Viridiplantae/Embryophyta):** land-plant
+     `phytochromobilin` (`CHEBI:26116`, `CHEBI:15619`, `CHEBI:146182`) is
+     explicitly excluded from scope.
 5. All 122 distinct ChEBI cofactors annotated across all reviewed Swiss-Prot
-   proteins across all domains of life (84 covered by the 115 curated records).
+   proteins across all domains of life (85 covered by the 118 curated records
+   after the eukaryotic model-organism expansion below).
 
-The remaining **38** uncovered Swiss-Prot cofactors partition cleanly into seven
-exact, disjoint categories (`14 + 8 + 2 + 3 + 1 + 1 + 9 = 38`):
+The remaining **37** uncovered Swiss-Prot cofactors across all domains of life
+partition cleanly into seven exact, disjoint categories
+(`14 + 7 + 2 + 3 + 1 + 1 + 9 = 37`):
 
 - **Generic unspecified parent classes (14):** `CHEBI:60240` (divalent metal
   cation), `CHEBI:30413` (heme), `CHEBI:24875` (iron cation), `CHEBI:23378`
@@ -249,15 +253,18 @@ exact, disjoint categories (`14 + 8 + 2 + 3 + 1 + 1 + 9 = 38`):
   cluster), `CHEBI:60531` (flavin(1-)), `CHEBI:38201` (bacteriochlorophyll),
   `CHEBI:35172` (vanadium cation), and `CHEBI:16374` (menaquinone).
 - **Nonmetal anions, ammonium, and general nucleotide/allosteric effectors outside
-  the schema categories (8):** `CHEBI:28938` (ammonium), `CHEBI:17996`
-  (chloride), `CHEBI:30616` (ATP(4-)), `CHEBI:58130` (myo-inositol
-  hexakisphosphate(12-)), `CHEBI:17544` (hydrogencarbonate), `CHEBI:43474`
-  (hydrogenphosphate), `CHEBI:456215` (AMP(2-)), and `CHEBI:16189` (sulfate).
+  the schema categories (7):** `CHEBI:28938` (ammonium), `CHEBI:17996`
+  (chloride), `CHEBI:30616` (ATP(4-)), `CHEBI:17544` (hydrogencarbonate),
+  `CHEBI:43474` (hydrogenphosphate), `CHEBI:456215` (AMP(2-)), and `CHEBI:16189`
+  (sulfate).
 - **Synthetic assay quinone analogs (2):** `CHEBI:72953` (decylplastoquinone)
   and `CHEBI:52020` (6-decylubiquinone).
 - **Non-physiological in vitro metal substitutes (3):** `CHEBI:35104`
   (`Sr(2+)`), `CHEBI:49807` (`Pb(2+)`), and `CHEBI:37136` (`Ba(2+)`).
-- **Metazoan-only cofactor (1):** `CHEBI:20489` (LTQ, animal lysyl oxidase).
+- **Upstream ChEBI role-gap metazoan cofactor (1):** `CHEBI:20489` (LTQ,
+  `5'-(N(6)-L-lysine)-L-tyrosylquinone residue`, 26 Swiss-Prot metazoan lysyl
+  oxidases; lacks `CHEBI:23357`/`23354`/`26348` roles in ChEBI and is blocked
+  by the `seed_audit.py` role gate).
 - **Upstream ChEBI ID sibling covered via cofactor-role entry (1):**
   `CHEBI:20251` (tryptophan tryptophylquinone residue, lacking a ChEBI cofactor
   role; covered by `CofactorMech:ttq-cofactor` `CHEBI:134061` with explicit ID
@@ -275,6 +282,167 @@ exact, disjoint categories (`14 + 8 + 2 + 3 + 1 + 1 + 9 = 38`):
   (`CHEBI:48863`), and `(6R)-5,10-methenyltetrahydrofolic acid` (MTHF,
   `CHEBI:15638`, photolyase/cryptochrome antenna cofactor).
 
-`seed_sources.json` now retains **633** selected factual source projections
+## Eukaryotic model-organism expansion excluding plants (2026-12-10)
+
+A follow-up sweep extending scope to **eukaryotic model organisms excluding
+plants** (Metazoa including *Homo sapiens*, *Mus musculus*, *Rattus norvegicus*,
+*Danio rerio*, *Drosophila melanogaster*, *Caenorhabditis elegans*, *Xenopus
+tropicalis*, *Gallus gallus*, *Bos taurus*; Fungi including *Saccharomyces
+cerevisiae*, *Schizosaccharomyces pombe*, *Neurospora crassa*, *Aspergillus
+nidulans*; Amoebozoa including *Dictyostelium discoideum*; and non-plant
+protists, strictly excluding Viridiplantae/Embryophyta) combined four exhaustive
+discovery checks:
+
+1. **UniProt Swiss-Prot Eukaryota excluding Viridiplantae (`taxon:2759`,
+   `NOT taxon:33090`) `COFACTOR` and `Binding_Site_Annotation` sweeps:** 59
+   distinct Swiss-Prot `COFACTOR` ChEBI entities were identified; **45** are now
+   covered by the 118 curated records, and the remaining **14** consist strictly
+   of 9 generic parent classes (`CHEBI:30413`, `23378`, `60240`, `24875`,
+   `60242`, `25213`, `30408`, `25516`, `60531`), 4 nonmetal anions/nucleotides/
+   ammonium (`CHEBI:17996` chloride, `CHEBI:30616` ATP(4-), `CHEBI:28938`
+   ammonium, `CHEBI:17544` hydrogencarbonate), and 1 upstream ChEBI role-gap
+   entry (`CHEBI:20489` LTQ).
+2. **UniProt Swiss-Prot Eukaryota excluding Viridiplantae polypeptide-derived
+   and covalently attached cofactor `MOD_RES`/`CROSSLNK` sweep:** confirmed that
+   active polypeptide-derived cofactors with ChEBI roles are already covered
+   (`l-topaquinone`, `mio-cofactor`, and `pyruvoyl-cofactor`), as are covalently
+   attached small-molecule prosthetic groups (`biotin`,
+   `r-lipoic-acid`/`r-dihydrolipoamide`, and core `fad`/`fmn`), while
+   `3-oxoalanine` / formylglycine (`CHEBI:37012`, 56 sulfatases) and `lysine
+   tyrosylquinone` / LTQ (`CHEBI:20489`, 26 lysyl oxidases) are blocked by
+   upstream ChEBI role gaps. `Cysteinyl-selenocysteine (Cys-Sec)` involves the
+   cotranslationally incorporated 21st proteinogenic amino acid
+   `L-selenocysteine` (`CHEBI:16633`, which carries no ChEBI cofactor role) and
+   is out of scope.
+3. **Full-depth ChEBI cofactor-role transitive closure:** traversed all 6 ChEBI
+   cofactor sub-roles (`CHEBI:23357`, `23354`, `24430`, `26348`, `26671`,
+   `26672`) and their `is_a` descendant hierarchy to termination (depth 4,
+   `next_frontier=0`, with no `>100`-child branches skipped; 632 total entities);
+   after excluding already-covered entries (and conjugates) and siderophores
+   (`CHEBI:26672`), all **373** remaining uncovered entities were inspected
+   (254 concrete 3-star, 37 2-star, 6 Markush R-group, and 76 generic
+   [no-formula or unspecified-charge] classes).
+4. **80-compound classic eukaryotic cofactor check** across Metazoa, Fungi,
+   Amoebozoa, and non-plant protists.
+
+### Additions and eukaryotic enrichments
+
+- **3 new cofactor records added (`115 -> 118`):**
+  - `myo-inositol-hexakisphosphate` (`CHEBI:17401`, fully deprotonated 12-
+    conjugate base `CHEBI:58130` used by UniProt/Rhea, `PROSTHETIC_GROUP`):
+    buried structural and catalytic prosthetic group of eukaryotic RNA-editing
+    adenosine deaminases (*Homo sapiens* ADAR2 `P78563`, experimental
+    `ECO:0000269` `PMID:16141067`) and tRNA adenosine(37) deaminases
+    (*Saccharomyces cerevisiae* TAD1 `P53065`, experimental `ECO:0000269`
+    `PMID:16141067`; *Drosophila melanogaster* ADAT1 `Q9V3R6` via PTM
+    `EC:3.5.4.34`), plus PTM `COFACTOR_REQ_CHEBI_17401` and
+    `COFACTOR_REQ_CHEBI_58130`.
+  - `tetrahydrodictyopterin` (`CHEBI:52447`, `D-threo-tetrahydrobiopterin` /
+    `DH4`, `COENZYME`, specifying the `(1'R,2'R)` `D-threo` side chain with C6
+    unspecified in ChEBI): pterin redox coenzyme of *Dictyostelium discoideum*
+    phenylalanine-4-hydroxylase (`Q54XS1`, experimental `ECO:0000269`
+    `PMID:18835579` `FUNCTION` annotation) and PTM `COFACTOR_REQ_CHEBI_52447`,
+    stereochemically distinct in its side chain from metazoan
+    `tetrahydrobiopterin` (`CHEBI:59560`).
+  - `r-dihydrolipoamide` (`CHEBI:43711`, `PROSTHETIC_GROUP`): free primary-amide
+    ChEBI cofactor-role anchor for the reduced dithiol amide redox partner of
+    oxidized `r-lipoic-acid` (`CHEBI:30314`), verified through experimental
+    `ECO:0000269` `CATALYTIC ACTIVITY` annotations on *Homo sapiens*
+    mitochondrial dihydrolipoyl dehydrogenase (`P09622`) and *Saccharomyces
+    cerevisiae* mitochondrial PDH E2 (`P12695`) with explicit disclosure of the
+    covalent lysyl residue proxy (`CHEBI:83100`, lacking a ChEBI cofactor role).
+- **5 existing non-seed records enriched with verified eukaryotic model-organism
+  evidence (14 initial seed records untouched):**
+  - `6-hydroxy-fad` (`CHEBI:40260`): added PTM `EC:1.6.5.-` via *Homo sapiens*
+    AIFM2/FSP1 (`Q9BRQ8`, `CHEBI:60470`, experimental `ECO:0000269` PMIDs
+    `15958387`, `37739993`, `38414669`, `39160155`), upgrading from similarity-only
+    fungal evidence and closing its PTM enzyme-exemplar research gap.
+  - `l-ascorbic-acid` (`CHEBI:29073`): added physiological metazoan PTM
+    `EC:1.14.11.4` via *Homo sapiens* PLOD1 (`Q02809`, `CHEBI:38290`,
+    experimental `ECO:0000269` `PMID:8621606`) alongside the bacterial in vitro
+    assay exemplar.
+  - `tetrahydrobiopterin` (`CHEBI:59560`): added PTM `EC:1.14.13.39` via *Homo
+    sapiens* NOS1 (`P29475`, experimental `ECO:0000269` `PMID:25286850`).
+  - `mo-molybdopterin` (`CHEBI:71306`): added PTM `EC:1.8.3.1` via *Gallus
+    gallus* sulfite oxidase (`P07850`, `CHEBI:71302`, experimental `ECO:0000269`
+    `PMID:9428520`).
+  - `mio-cofactor` (`CHEBI:155971`): added metazoan *Homo sapiens* HAL
+    (`P42357`, `/comments/5` `PTM`, `ECO:0000250`) evidence for autocatalytic
+    Ala-Ser-Gly MIO formation.
+
+### Eukaryotic exclusion and upstream ChEBI role-gap accounting
+
+- **Explicit non-cofactor, precursor, and misclassified exclusions from the
+  full-depth 632-entity ChEBI closure:**
+  - *Antioxidants, oxidized byproducts, substrates, and metabolic intermediates:*
+    `dehydro-D-arabinono-1,4-lactone` / D-erythroascorbic acid (`CHEBI:17803`,
+    fungal cellular antioxidant and peroxidase/oxidase substrate with 0 UniProt
+    `COFACTOR`/`Binding_Site` hits and no verified physiological enzyme cofactor
+    role), `L-dehydroascorbic acid` (`CHEBI:27956`, oxidized reaction byproduct
+    of L-ascorbate), `riboflavin cyclic 4',5'-phosphate` / cFMN (`CHEBI:15045`,
+    TKFC FAD-metabolism product, 0 UniProt `COFACTOR` hits), `acetyl-CoA`
+    (`CHEBI:15351`, acyl-donor metabolite), `S-adenosyl-L-homocysteine`
+    (`CHEBI:16680`, demethylated SAM byproduct/inhibitor), damaged hydrated
+    `(S)/(R)-NAD(P)HX` (`CHEBI:44236`/`134125`/`64084`/`64085`), `N5-sulfo-FADH2`
+    (`CHEBI:45686`, transient APS-reductase covalent intermediate),
+    `(glutathione)4[2Fe(III)-2S]` (`CHEBI:167627`, 2-star mitochondrial
+    Atm1/ABCB7 Fe-S export cargo), and `[3Fe-3S](0)` (`CHEBI:747783`, 2-star
+    MiaB turnover intermediate).
+  - *Vitamer precursors and coordination/stereochemical duplicates:*
+    `aquacob(III)alamin` (`CHEBI:15852`) and `hydroxocobalamin` (`CHEBI:27786`,
+    vitamin B12 vitamer precursors/resting-state forms with 0 UniProt `COFACTOR`
+    hits), `L-cysteinyl sulfurated eukaryotic molybdenum cofactor(2-)`
+    (`CHEBI:60103`, protein-Cys-coordinated active-site view of `mo-molybdopterin`
+    `CHEBI:71306` in sulfite oxidase carrying an upstream ChEBI mislabeling as
+    "sulfurated" despite its dioxo `Mo(=O)2(S-Cys)` structure and 0 UniProt/PTM/
+    PathwayMech usage), `D-pantetheine 4'-phosphate` (`CHEBI:4222`,
+    stereochemically defined D/(R)-enantiomer subclass (`is_a` child) of curated
+    `pantetheine-4-phosphate` `CHEBI:16858`), `Co-methyl-Co-5-
+    hydroxybenzimidazolylcob(III)amide` (`CHEBI:16379`, transient methylated
+    turnover state of archaeal `factor-iii-cobamide` `CHEBI:17679`, 0 UniProt
+    `COFACTOR` hits), `trans-heme d` epimers (`CHEBI:62808`/`62812`, non-natural
+    epimers vs curated *cis*-heme *d*), `iron methylchlorin` (`CHEBI:62806`,
+    synthetic reconstituted model), and defined-tail F420 oligomers
+    (`CHEBI:16848`/`59536`/`59537`/`63314`, covered by `coenzyme-f420`
+    `CHEBI:133980`).
+  - *Non-physiological divalent metal assay surrogates:* `Sr(2+)`
+    (`CHEBI:35104`, 2 bacterial/archaeal partial in vitro replacements),
+    `Ba(2+)` (`CHEBI:37136`, 1 *E. coli* MobA in vitro replacement), and
+    `Pb(2+)` (`CHEBI:49807`, 1 *Shigella* in vitro activation assay); zero
+    eukaryotic or physiological metalloenzyme roles exist.
+  - *Plant exclusion:* `phytochromobilin` (`CHEBI:26116`/`15619`/`146182`).
+- **Major eukaryotic model-organism cofactors blocked by upstream ChEBI role
+  gaps (each verified to lack `CHEBI:23357`, `CHEBI:23354`, and `CHEBI:26348`
+  in ChEBI `roles_classification`, so they cannot pass `seed_audit.py` until
+  upstream ChEBI assigns a cofactor role or adds the entity):**
+  - `CHEBI:20489` / `CHEBI:73669` (`5'-(N(6)-L-lysine)-L-tyrosylquinone`, LTQ —
+    26 Swiss-Prot metazoan lysyl oxidases `LOX`/`LOXL1`-`4`)
+  - `CHEBI:37012` (`L-3-oxoalanine` / formylglycine FGly — 56 Swiss-Prot
+    eukaryotic sulfatases)
+  - `CHEBI:46245` (`coenzyme Q10`), `CHEBI:18160` (`ubiquinone-9`),
+    `CHEBI:52971` (`ubiquinone-6`), `CHEBI:64183` (`ubiquinol-10`), and
+    `CHEBI:140751` (`rhodoquinone-9`, *C. elegans*)
+  - `CHEBI:28433` (`phyllohydroquinone` / `KH2`), `CHEBI:78277`
+    (`menaquinone-4`), and `CHEBI:193091` (`menaquinol-4`, metazoan vitamin K
+    cycle / GGCX)
+  - `CHEBI:16066` (`11-cis-retinal`), `CHEBI:17898` (`all-trans-retinal`), and
+    `CHEBI:15035` (`retinal`, metazoan opsins)
+  - `CHEBI:17980`/`58339` (`PAPS`), `CHEBI:15637`/`195364` (`10-formyl-THF`),
+    `CHEBI:15641`/`136009` (`5-methyl-THF`), `CHEBI:15640`/`63606`
+    (`5-formyl-THF`), `CHEBI:168563` (`5-formimino-THF`), and `CHEBI:15633`
+    (`dihydrofolic acid`)
+  - `CHEBI:4828` (`ergothioneine`), `CHEBI:83318` (`ovothiol A`),
+    `CHEBI:17842`/`58290` (`trypanothione`, kinetoplastids), `CHEBI:16613`
+    (`glutathionylspermidine`), and `CHEBI:17033` (`biliverdin`)
+  - **Substituent-group / residue ChEBI ID siblings already covered via
+    cofactor-role anchors:** `CHEBI:45360` (`pyruvoyl group`, lacking a ChEBI
+    cofactor role; covered via `CofactorMech:pyruvoyl-cofactor` `CHEBI:15361`)
+    and `CHEBI:83100` (`N(6)-[(R)-dihydrolipoyl]-L-lysine residue`, lacking a
+    ChEBI cofactor role; covered via `CofactorMech:r-dihydrolipoamide`
+    `CHEBI:43711`).
+  - **8-formyl-FAD** (experimentally observed in human ETF and *Aspergillus*
+    formate oxidase): no ChEBI entity currently exists.
+
+`seed_sources.json` now retains **655** selected factual source projections
 (with `organism.lineage` preserved across all retained UniProt projections) with
 exact raw-source SHA-256 digests and `CC-BY-4.0` provenance.

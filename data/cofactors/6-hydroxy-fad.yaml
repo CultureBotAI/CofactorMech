@@ -5,7 +5,7 @@
   "categories": [
     "PROSTHETIC_GROUP"
   ],
-  "description": "6-hydroxy-FAD is represented by the precise ChEBI entity CHEBI:40260. 6-Hydroxy-FAD is a ring-hydroxylated flavin adenine dinucleotide prosthetic group reported in specialized microbial flavoenzymes (such as anaerobic bacterial electron-transferring flavoproteins) and predicted by sequence similarity in fungal oxidoreductases (such as Penicillium herquei PhnG, annotated by similarity to human AIFM2/FSP1 UniProtKB:Q9BRQ8). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "description": "6-hydroxy-FAD is represented by the precise ChEBI entity CHEBI:40260. 6-Hydroxy-FAD is a ring-hydroxylated flavin adenine dinucleotide prosthetic group experimentally demonstrated as a non-covalent cofactor of human ferroptosis suppressor protein 1 (Homo sapiens AIFM2/FSP1, UniProtKB:Q9BRQ8, EC:1.6.5.-) and annotated by sequence similarity to human Q9BRQ8 in fungal oxidoreductases (such as Penicillium herquei PhnG, UniProtKB:A0A142C7A5). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
   "evidence": [
     {
       "reference": "https://www.ebi.ac.uk/chebi/CHEBI:40260",
@@ -41,16 +41,46 @@
           "source_license": "CC-BY-4.0"
         }
       ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.6.5.-",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q9BRQ8 (Homo sapiens ferroptosis suppressor protein 1, AIFM2/FSP1) as a named eukaryotic model-organism exemplar. Its independently retrieved UniProt entry /comments/6 annotates 6-hydroxy-FAD (CHEBI:60470) with experimental ECO:0000269 evidence (PMIDs 15958387, 37739993, 38414669, 39160155), noting non-covalent binding of 6-hydroxy-FAD. This link is restricted to that named exemplar, not every member of EC:1.6.5.-. CHEBI:60470 is a conjugate base distinct from CHEBI:40260.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-6-5-ec1-6-5--.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-6-5-ec1-6-5--.yaml",
+      "status": "VERIFIED",
+      "target_chemical_id": "CHEBI:60470",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-6-5-ec1-6-5--.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named Homo sapiens exemplar UniProtKB:Q9BRQ8 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q9BRQ8.json",
+          "title": "UniProt human AIFM2/FSP1 6-hydroxy-FAD cofactor annotation (Q9BRQ8)",
+          "claim": "UniProtKB:Q9BRQ8 (Homo sapiens AIFM2/FSP1) /comments/6 annotates 6-hydroxy-FAD (CHEBI:60470) with experimental ECO:0000269 evidence (PMIDs 15958387, 37739993, 38414669, 39160155) and notes non-covalent binding.",
+          "locator": "JSON Pointer /comments/6",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:40260",
+          "title": "ChEBI CHEBI:40260",
+          "claim": "ChEBI links CHEBI:40260 and CHEBI:60470 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
     }
   ],
   "research_gaps": [
     {
       "corpus": "mediaingredientmech",
       "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
-    },
-    {
-      "corpus": "proteintraitsmech",
-      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
     },
     {
       "corpus": "pathwaymech",
@@ -71,6 +101,20 @@
       "action": "EDIT",
       "summary": "Remove erroneous 6HDNO/glycolate claim and specify human Q9BRQ8 similarity basis (M6)",
       "history_file": "history/records/6-hydroxy-fad/2026-12-10T063026Z-antigravity-curator-f30461.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:09:06Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add experimental Homo sapiens AIFM2/FSP1 (Q9BRQ8) PTM EC:1.6.5.- link for 6-hydroxy-FAD",
+      "history_file": "history/records/6-hydroxy-fad/2026-12-10T080906Z-antigravity-curator-20782a.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:32:31Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remove uncited bacterial ETF mention from description (Note-5)",
+      "history_file": "history/records/6-hydroxy-fad/2026-12-10T083231Z-antigravity-curator-fc3a7f.yaml"
     }
   ]
 }

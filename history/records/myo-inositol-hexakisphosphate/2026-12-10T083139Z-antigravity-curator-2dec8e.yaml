@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/myo-inositol-hexakisphosphate.yaml",
+    "slug": "myo-inositol-hexakisphosphate"
+  },
+  "session": {
+    "id": "2026-12-10T083139Z-antigravity-curator-2dec8e",
+    "timestamp": "2026-12-10T08:31:39Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope description strictly to retained exemplars and clarify CHEBI:58130 protonation wording (Major-3, Minor-4)",
+      "details": "Remove uncited Dictyostelium discoideum from description (scoping strictly to retained P78563, P53065, and Q9V3R6) and clarify CHEBI:58130 as the fully deprotonated 12- conjugate base used by UniProt/Rhea."
+    }
+  ]
+}
