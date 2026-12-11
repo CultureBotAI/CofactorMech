@@ -1,0 +1,70 @@
+{
+  "id": "CofactorMech:divinyl-chlorophyll-a-prime",
+  "name": "divinyl chlorophyll a'",
+  "chemical_id": "CHEBI:189420",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "divinyl chlorophyll a' is represented by the precise ChEBI entity CHEBI:189420 (ChEBI label: divinylchlorophyll a'). Divinyl chlorophyll a' is the C13(2)-epimer of divinyl chlorophyll a (CHEBI:73113) and the 8-vinyl analog of chlorophyll a' (CHEBI:189419). A review of analytical HPLC studies across four marine Prochlorococcus strains (PMID:27334004) reports low-abundance divinyl chlorophyll a' alongside divinyl pheophytin a while monovinyl chlorophyll a' is undetectable, pointing toward divinyl-type reaction-center chlorophylls in Photosystem I. UniProtKB:Q9L4N4 (Prochlorococcus marinus strain SARG / CCMP1375 / SS120 PsaA) assigns CHEBI:189420 to axial binding residue His-698 via rule-based HAMAP annotation (ECO:0000255) and describes P700 as a divinyl chlorophyll a/divinyl chlorophyll a' heterodimer by similarity (ECO:0000250); direct atomic-resolution structural confirmation of divinyl chlorophyll a' in Prochlorococcus Photosystem I remains pending. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:189420",
+      "title": "ChEBI CHEBI:189420",
+      "claim": "ChEBI assigns a cofactor role (CHEBI:23357) to CHEBI:189420.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q9L4N4.json",
+      "title": "UniProt Prochlorococcus marinus Photosystem I PsaA binding site (Q9L4N4)",
+      "claim": "UniProtKB:Q9L4N4 (Prochlorococcus marinus strain SARG / CCMP1375 / SS120 PsaA) axial binding-site feature at His-698 annotates divinylchlorophyll a' (CHEBI:189420) via rule-based HAMAP annotation (ECO:0000255, MF_00458).",
+      "locator": "JSON Pointer /features/15",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q9L4N4.json",
+      "title": "UniProt Prochlorococcus marinus Photosystem I cofactor note (Q9L4N4)",
+      "claim": "UniProtKB:Q9L4N4 COFACTOR note describes P700 as a divinyl chlorophyll a/divinyl chlorophyll a' dimer by similarity (ECO:0000250).",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/27334004/",
+      "title": "Komatsu et al. (2016) Photosynth Res (review)",
+      "claim": "Review summarizing HPLC profiling across four Prochlorococcus strains that detects low-abundance divinyl chlorophyll a' alongside divinyl pheophytin a while monovinyl chlorophyll a' is undetected, pointing toward divinyl-type PSI reaction-center chlorophylls.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:189420 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; Prochlorococcus PsaA entries annotate CHEBI:189420 via HAMAP rule-based Binding site features rather than structured COFACTOR cofactorCrossReference entries (Q9L4N4 mentions divinyl chlorophyll a' only in COFACTOR note prose by similarity)."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-11T01:53:45Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate divinyl chlorophyll a' with verified ChEBI, UniProt Q9L4N4 and Prochlorococcus HPLC evidence",
+      "history_file": "history/records/divinyl-chlorophyll-a-prime/2026-12-11T015345Z-antigravity-curator-0a001d.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T02:20:02Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remediate adversarial review findings m1 and m4 on divinyl-chlorophyll-a-prime",
+      "history_file": "history/records/divinyl-chlorophyll-a-prime/2026-12-11T022002Z-antigravity-curator-5fdb7f.yaml"
+    }
+  ]
+}

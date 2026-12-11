@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
+    "slug": "geranylgeranyl-bacteriochlorophyll-a"
+  },
+  "session": {
+    "id": "2026-12-11T022010Z-antigravity-curator-3365fd",
+    "timestamp": "2026-12-11T02:20:10Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate adversarial review finding M1 on geranylgeranyl-bacteriochlorophyll-a",
+      "details": "Correct PMID:12719425 first-author citation title from Addlesee et al. (2003) to Qian et al. (2003) J Biol Chem."
+    }
+  ]
+}

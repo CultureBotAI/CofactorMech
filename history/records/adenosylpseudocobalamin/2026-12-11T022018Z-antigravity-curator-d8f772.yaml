@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/adenosylpseudocobalamin.yaml",
+    "slug": "adenosylpseudocobalamin"
+  },
+  "session": {
+    "id": "2026-12-11T022018Z-antigravity-curator-d8f772",
+    "timestamp": "2026-12-11T02:20:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate adversarial review findings M4, M5, M6, m6 and m7 on adenosylpseudocobalamin",
+      "details": "Scope PMID:221006 base-on shift to active-site cob(II)amide degradation product, distinguish Ado[Ade]Cba in vitro binding from CN[Ade]Cba S. meliloti growth EC50 and EcMCM Ado[2-MeAde]Cba affinity in PMID:31551329, fully paraphrase PMID:27040778 with species-specific remodeling qualifier, and refine PMID:19889098/17888910 wording."
+    }
+  ]
+}

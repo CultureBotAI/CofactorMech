@@ -1,0 +1,84 @@
+{
+  "id": "CofactorMech:geranylgeranyl-bacteriochlorophyll-a",
+  "name": "geranylgeranyl bacteriochlorophyll a",
+  "chemical_id": "CHEBI:91131",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "geranylgeranyl bacteriochlorophyll a is represented by the precise ChEBI entity CHEBI:91131 (ChEBI label: geranylgeranyl bacteriochlorophyllide a; BChl a_GG / BChl a_G). It is bacteriochlorophyll a esterified at its propionic acid side chain with all-trans-geranylgeraniol rather than phytol (bacteriochlorophyll a, CHEBI:30033). Although geranylgeranyl bacteriochlorophyll a is a biosynthetic intermediate in purple bacteria with full geranylgeranyl reductase (BchP) activity, wild-type Rhodospirillum rubrum harbors a naturally occurring bchP variant (geranylgeranyl-bacteriopheophytin reductase) unable to reduce BChl a_GG and therefore uses geranylgeranyl bacteriochlorophyll a exclusively as its mature native photosynthetic light-harvesting and reaction-center prosthetic group, resolved at 2.76 A resolution by cryo-EM in the native R. rubrum LH1-RC core complex. Heterologous expression of Rhodobacter sphaeroides bchP in R. rubrum demonstrates that phytylated bacteriochlorophyll a can functionally substitute for native BChl a_GG in both the reaction center and LH1. The transconjugant grows photosynthetically, and its LH1 ring retains 16 alpha-beta units around the reaction center. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:91131",
+      "title": "ChEBI CHEBI:91131",
+      "claim": "ChEBI assigns a cofactor role (CHEBI:23357) to CHEBI:91131.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/34323477/",
+      "title": "Tani et al. (2021) Biochemistry",
+      "claim": "In the 2.76 A cryo-EM structure of native Rhodospirillum rubrum LH1-RC, 16 LH1 alpha-beta units surround the reaction center. Geranylgeranyl tails of beta-bound BChl a_G contact the bacteriochlorin rings of nearby alpha-bound BChl a_G.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24301602/",
+      "title": "Francke and Amesz (1995) Photosynth Res",
+      "claim": "Normal-phase HPLC pigment analysis establishes that wild-type Rhodospirillum rubrum contains solely geranylgeranyl-esterified bacteriochlorophyll a (BChl a_GG), whereas its bacteriopheophytin carries a phytyl tail.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11872709/",
+      "title": "Addlesee and Hunter (2002) J Bacteriol",
+      "claim": "Rhodospirillum rubrum encodes a natural bchP variant (GG-bacteriopheophytin reductase) that reduces bacteriopheophytin only and leaves BChl a_GG unreduced.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/12719425/",
+      "title": "Qian et al. (2003) J Biol Chem",
+      "claim": "Rhodospirillum rubrum expressing Rhodobacter sphaeroides bchP grows photosynthetically with phytylated bacteriochlorophyll a in both the reaction center and LH1. The projection map of the mutant complex shows 16 LH1 alpha-beta units forming a ring around the reaction center.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by."
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:91131 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; upstream UniProt Rhodospirillum rubrum reaction-center entries (e.g., P10717/P10718) do not annotate CHEBI:91131."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-11T01:53:56Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate geranylgeranyl bacteriochlorophyll a with verified ChEBI and native R. rubrum LH1-RC cryo-EM evidence",
+      "history_file": "history/records/geranylgeranyl-bacteriochlorophyll-a/2026-12-11T015356Z-antigravity-curator-833ed9.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T02:20:10Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remediate adversarial review finding M1 on geranylgeranyl-bacteriochlorophyll-a",
+      "history_file": "history/records/geranylgeranyl-bacteriochlorophyll-a/2026-12-11T022010Z-antigravity-curator-3365fd.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T03:18:05Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Assign the 16 alpha-beta units to LH1",
+      "history_file": "history/records/geranylgeranyl-bacteriochlorophyll-a/2026-12-11T031805Z-codex-09ee0c.yaml"
+    }
+  ]
+}

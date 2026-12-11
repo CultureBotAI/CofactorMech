@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/divinyl-chlorophyll-a-prime.yaml",
+    "slug": "divinyl-chlorophyll-a-prime"
+  },
+  "session": {
+    "id": "2026-12-11T022002Z-antigravity-curator-5fdb7f",
+    "timestamp": "2026-12-11T02:20:02Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate adversarial review findings m1 and m4 on divinyl-chlorophyll-a-prime",
+      "details": "Identify PMID:27334004 as a review in description, tie heterodimer wording to Q9L4N4 ECO:0000250, rephrase non-OA abstract echo, and clarify structured COFACTOR cross-reference absence in PTM gap."
+    }
+  ]
+}
