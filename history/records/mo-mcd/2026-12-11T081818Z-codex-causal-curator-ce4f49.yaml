@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-mcd.yaml",
+    "slug": "mo-mcd"
+  },
+  "session": {
+    "id": "2026-12-11T081818Z-codex-causal-curator-ce4f49",
+    "timestamp": "2026-12-11T08:18:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Disclose the isopropanol-containing 1VLB cofactor preparation",
+      "details": "Address independent review finding and issue #62: the 2015 authors call 1VLB native, but its crystallographic preparation contains isopropanol and the 2016 primary comparison identifies it as isopropanol-bound. Narrow exclusions to distinct reduced and glycerol/ethylene-glycol Mo-site adduct preparations; preserve the bounded association and all oxidation-state, protonation, whole-MCD and chemical-component naming limitations."
+    }
+  ]
+}

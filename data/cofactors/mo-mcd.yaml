@@ -89,6 +89,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/mo-mcd/2026-12-11T073837Z-codex-causal-curator-1f4f99.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T08:18:18Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Disclose the isopropanol-containing 1VLB cofactor preparation",
+      "history_file": "history/records/mo-mcd/2026-12-11T081818Z-codex-causal-curator-ce4f49.yaml"
     }
   ],
   "causal_graphs": [
@@ -96,25 +103,25 @@
       "id": "mo-mcd-native-dgaor-binding",
       "title": "Author-assigned oxidized Mo-MCD reference scaffold in bacterial aldehyde oxidoreductase",
       "organism": "Desulfovibrio gigas aldehyde oxidoreductase purified from the native bacterium",
-      "context": "Native oxidized enzyme represented by the 1.28-angstrom structure 1VLB and the as-prepared Mo(VI) reference model in the primary EPR/QM-MM study; separate dithionite-reduced and alcohol-inhibited preparations are excluded from this edge.",
+      "context": "Oxidized reference preparation represented by the 1.28-angstrom structure 1VLB and the as-prepared Mo(VI) model in the primary EPR/QM-MM study. The 1VLB crystal contains isopropanol and is described as isopropanol-bound in the 2016 primary comparison. The 2015 study calls this structure native; that term does not mean a ligand-free preparation. Distinct dithionite-reduced samples and glycerol/ethylene-glycol Mo-site adducts are excluded from this edge.",
       "limitations": [
-        "The chemical anchor selects the cytidine-dinucleotide dithiolene scaffold with two oxo ligands and the authors Mo(VI)-hydroxo reference assignment. The 2015 primary study explicitly assigns native 1VLB and its Figure3a reference form to Mo(VI); this assignment is not inferred from the reduced Mo(V) EPR signal.",
-        "Whole-MCD association is grounded in the native 1VLB crystallographic study. The 2015 QM/MM calculation removes the cytidine-dinucleotide tail from its quantum model and supports the local Mo reference assignment, not an independent simulation of binding of the complete dinucleotide.",
+        "The chemical anchor selects the cytidine-dinucleotide dithiolene scaffold with two oxo ligands and the authors Mo(VI)-hydroxo reference assignment. The 2015 primary study explicitly assigns 1VLB and its Figure3a reference form to Mo(VI); this assignment is not inferred from the reduced Mo(V) EPR signal.",
+        "Whole-MCD association is grounded in the 1VLB crystallographic study, whose deposited preparation contains isopropanol. The 2015 QM/MM calculation removes the cytidine-dinucleotide tail from its quantum model and supports the local Mo reference assignment, not an independent simulation of binding of the complete dinucleotide.",
         "The 2001 oxidized crystal structure favors water rather than hydroxide for the labile equatorial oxygen ligand. The 2015 study uses a hydroxo/OHx reference model. CHEBI:71353 represents the hydroxo form; water/hydroxide occupancy, phosphate protonation and the exact whole-cofactor charge are not uniquely measured by these structures.",
-        "The deposited PCD chemical-component name uses Mo(V) dioxo-aqua terminology. That dictionary name is not treated as a measured redox state of the native enzyme; the graph explicitly follows the primary authors oxidized Mo(VI) assignment, with the naming and protonation disagreement retained.",
-        "The graph does not use peroxide-soaked, dithionite-activated, pyranopterin-oxidized or alcohol-inhibited structures as exact-state evidence. This dioxo cofactor is not equated with the sulfido-Mo cofactors of other xanthine-oxidase-family enzymes.",
+        "The deposited PCD chemical-component name uses Mo(V) dioxo-aqua terminology. That dictionary name is not treated as a measured redox state of the enzyme; the graph explicitly follows the primary authors oxidized Mo(VI) assignment, with the naming and protonation disagreement retained.",
+        "The graph does not use peroxide-soaked, dithionite-activated, pyranopterin-oxidized or the distinct glycerol/ethylene-glycol Mo-site-adduct preparations as exact-state evidence. This exclusion does not imply that the 1VLB crystal lacks isopropanol. This dioxo cofactor is not equated with the sulfido-Mo cofactors of other xanthine-oxidase-family enzymes.",
         "The edge is a bounded protein association supported by structure and an explicit author-assigned chemical reference form. It does not assert an elementary aldehyde-hydroxylation mechanism, a measured electron-transfer rate or a binding constant."
       ],
       "nodes": [
         {
           "id": "mo-mcd",
-          "label": "Author-assigned native Mo(VI) dioxo-hydroxo MCD reference scaffold",
+          "label": "Author-assigned oxidized Mo(VI) dioxo-hydroxo MCD reference scaffold",
           "kind": "COFACTOR",
           "chemical_id": "CHEBI:71353"
         },
         {
           "id": "dgaor",
-          "label": "Native oxidized D. gigas aldehyde oxidoreductase",
+          "label": "D. gigas aldehyde oxidoreductase in the authors oxidized 1VLB reference preparation",
           "kind": "PROTEIN"
         }
       ],
@@ -124,7 +131,7 @@
           "subject": "mo-mcd",
           "relation": "BINDS",
           "object": "dgaor",
-          "statement": "Native oxidized D. gigas aldehyde oxidoreductase binds the MCD dioxomolybdenum scaffold, represented by the primary authors Mo(VI)-hydroxo reference assignment with unresolved water/hydroxide protonation.",
+          "statement": "D. gigas aldehyde oxidoreductase in the isopropanol-containing 1VLB crystal binds the MCD dioxomolybdenum scaffold, represented by the primary authors Mo(VI)-hydroxo reference assignment with unresolved water/hydroxide protonation.",
           "evidence_type": "AUTHOR_INTERPRETATION",
           "evidence": [
             {
@@ -138,6 +145,13 @@
               "title": "Isotropic exchange interaction between Mo and the proximal FeS center in the xanthine oxidase family member aldehyde oxidoreductase from Desulfovibrio gigas on native and polyalcohol inhibited samples: an EPR and QM/MM study.",
               "claim": "The authors explicitly assign native 1VLB to Mo(VI), describe two oxo ligands and a labile hydroxo/OHx ligand, and distinguish this as-prepared reference form from the reduced Mo(V) species examined by EPR.",
               "locator": "Materials and methods, Computational methods, page235; Results and discussion, Figure3a and accompanying text, page237"
+            },
+            {
+              "reference": "https://doi.org/10.1371/journal.pone.0147333",
+              "title": "Archaeal Mo-Containing Glyceraldehyde Oxidoreductase Isozymes Exhibit Diverse Substrate Specificities through Unique Subunit Assemblies.",
+              "claim": "The primary comparison explicitly identifies D. gigas AOR structure 1VLB as isopropanol-bound and places the inhibitor in its active site. This citation qualifies the preparation; the archaeal GAOR2 structure is not substituted for the bacterial 1VLB reference.",
+              "locator": "Figure 2C caption and Results, Active site structure of GAOR2",
+              "source_license": "CC BY"
             }
           ]
         }
