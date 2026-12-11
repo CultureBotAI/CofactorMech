@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/divinyl-chlorophyll-a-prime.yaml",
+    "slug": "divinyl-chlorophyll-a-prime"
+  },
+  "session": {
+    "id": "2026-12-11T015345Z-antigravity-curator-0a001d",
+    "timestamp": "2026-12-11T01:53:45Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate divinyl chlorophyll a' with verified ChEBI, UniProt Q9L4N4 and Prochlorococcus HPLC evidence",
+      "details": "Add divinyl chlorophyll a' (CHEBI:189420) backed by Prochlorococcus marinus PsaA HAMAP/similarity annotations (Q9L4N4) and HPLC profiling across four Prochlorococcus strains (PMID 27334004)."
+    }
+  ]
+}

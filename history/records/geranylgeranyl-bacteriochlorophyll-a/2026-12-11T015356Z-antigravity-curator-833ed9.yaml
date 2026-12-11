@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
+    "slug": "geranylgeranyl-bacteriochlorophyll-a"
+  },
+  "session": {
+    "id": "2026-12-11T015356Z-antigravity-curator-833ed9",
+    "timestamp": "2026-12-11T01:53:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate geranylgeranyl bacteriochlorophyll a with verified ChEBI and native R. rubrum LH1-RC cryo-EM evidence",
+      "details": "Add geranylgeranyl bacteriochlorophyll a (CHEBI:91131) backed by native Rhodospirillum rubrum LH1-RC cryo-EM (PMID 34323477), HPLC (PMID 24301602), natural bchP variant genetics (PMID 11872709), and heterologous bchP substitution caveat (PMID 12719425)."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "CofactorMech:tetrahydrobiopterin",
+  "name": "sapropterin ((6R)-L-erythro-5,6,7,8-tetrahydrobiopterin)",
+  "chemical_id": "CHEBI:59560",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "sapropterin ((6R)-L-erythro-5,6,7,8-tetrahydrobiopterin) is represented by the precise ChEBI entity CHEBI:59560. (6R)-L-erythro-5,6,7,8-Tetrahydrobiopterin (BH4, sapropterin) functions as a pterin redox coenzyme documented in metazoan nitric oxide synthase (Homo sapiens NOS1, UniProtKB:P29475, EC:1.14.13.39) and bacterial nitric oxide synthase (Bacillus subtilis NOS, UniProtKB:O34453, EC:1.14.14.47); it is stereochemically distinct in its side chain from Dictyostelium discoideum tetrahydrodictyopterin (CHEBI:52447). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:59560",
+      "title": "ChEBI CHEBI:59560",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:59560.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_59560",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/sapropterin-chebi59560.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/sapropterin-chebi59560.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/sapropterin-chebi59560.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.14.14.47",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:O34453 (Bacillus subtilis (strain 168)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:59560. This link is restricted to that exemplar, not every member of EC:1.14.14.47. The UniProt cofactor annotation for Bacillus subtilis (strain 168) cites experimental ECO:0000269 evidence (PMID 11856757). UniProt notes that this Bacillus subtilis NOS exemplar prefers tetrahydrobiopterin (H4B) and can also bind tetrahydrofolate with lower affinity.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-14-14-47-ec1-14-14-47.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-14-47-ec1-14-14-47.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-14-47-ec1-14-14-47.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:O34453 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/O34453.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Bacillus subtilis (strain 168) cites experimental ECO:0000269 evidence (PMID 11856757). UniProt notes that this Bacillus subtilis NOS exemplar prefers tetrahydrobiopterin (H4B) and can also bind tetrahydrofolate with lower affinity.",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.14.13.39",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P29475 (Homo sapiens nitric oxide synthase 1, NOS1) as a named eukaryotic model-organism exemplar. Its independently retrieved UniProt entry /comments/5 annotates (6R)-L-erythro-5,6,7,8-tetrahydrobiopterin (CHEBI:59560) with experimental ECO:0000269 evidence (PMID 25286850), noting that BH4 may stabilize the dimeric form of the enzyme. This link is restricted to that named exemplar, not every member of EC:1.14.13.39.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-14-13-39-ec1-14-13-39.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-13-39-ec1-14-13-39.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-13-39-ec1-14-13-39.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named Homo sapiens exemplar UniProtKB:P29475 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P29475.json",
+          "title": "UniProt human NOS1 tetrahydrobiopterin cofactor annotation (P29475)",
+          "claim": "UniProtKB:P29475 (Homo sapiens NOS1) /comments/5 annotates CHEBI:59560 with experimental ECO:0000269 evidence (PMID 25286850) and notes that BH4 may stabilize the dimeric form of the enzyme.",
+          "locator": "JSON Pointer /comments/5",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:36:00Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/tetrahydrobiopterin/2026-12-10T053600Z-antigravity-curator-10b0fd.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:09:18Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add experimental Homo sapiens NOS1 (P29475) PTM EC:1.14.13.39 link for tetrahydrobiopterin",
+      "history_file": "history/records/tetrahydrobiopterin/2026-12-10T080918Z-antigravity-curator-b3e589.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:32:20Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Scope description strictly to retained human NOS1 and bacterial NOS evidence (Major-3)",
+      "history_file": "history/records/tetrahydrobiopterin/2026-12-10T083220Z-antigravity-curator-45c13c.yaml"
+    }
+  ]
+}

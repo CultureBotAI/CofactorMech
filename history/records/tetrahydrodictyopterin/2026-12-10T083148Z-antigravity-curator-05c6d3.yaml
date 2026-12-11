@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/tetrahydrodictyopterin.yaml",
+    "slug": "tetrahydrodictyopterin"
+  },
+  "session": {
+    "id": "2026-12-10T083148Z-antigravity-curator-05c6d3",
+    "timestamp": "2026-12-10T08:31:48Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Disclose unspecified pterin C6 stereocenter in CHEBI:52447 and align naming (Minor-3)",
+      "details": "Disclose that CHEBI:52447 specifies the (1'R,2'R) D-threo side-chain configuration while leaving the pterin-ring C6 stereocenter unspecified in ChEBI, and align D-threo-tetrahydrobiopterin / D-threo-tetrahydrodictyopterin terminology."
+    }
+  ]
+}

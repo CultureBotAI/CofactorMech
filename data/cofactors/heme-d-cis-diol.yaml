@@ -1,0 +1,106 @@
+{
+  "id": "CofactorMech:heme-d-cis-diol",
+  "name": "heme d cis-diol",
+  "chemical_id": "CHEBI:62811",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "The open heme d cis-diol (CHEBI:62811) is distinct from the heme d gamma-spirolactone (CHEBI:47459). UniProt annotates a conjugate form of the cis-diol (CHEBI:62814) for Escherichia coli cytochrome bd ubiquinol oxidase subunit CydA (UniProtKB:P0ABK0).",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:62811",
+      "title": "ChEBI CHEBI:62811",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:62811.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_62811",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/heme-d-cis-diol-chebi62811.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/heme-d-cis-diol-chebi62811.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/heme-d-cis-diol-chebi62811.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:7.1.1.7",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:P0ABK0 (Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:62814. This link is restricted to that exemplar, not every member of EC:7.1.1.7. The UniProt cofactor annotation for Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed. The annotated cofactor (CHEBI:62814) is a conjugate form distinct from CHEBI:62811.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/7-1-1-7-ec7-1-1-7.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/7-1-1-7-ec7-1-1-7.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/7-1-1-7-ec7-1-1-7.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:P0ABK0 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/P0ABK0.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Escherichia coli O6:H1 (strain CFT073 / ATCC 700928 / UPEC) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed.",
+          "locator": "JSON Pointer /comments/4",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:62811",
+          "title": "ChEBI CHEBI:62811",
+          "claim": "ChEBI links CHEBI:62811 and CHEBI:62814 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:62814"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "Edge e046 in MetaCyc:PWY-7545 records the class MetaCyc:HEME_D for CydA. The source identifies an unresolved stereochemical conflict and leaves the iron state unspecified. Assignment to the specific cis-diol CHEBI:62811 requires further evidence. Pinned source: https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyruvate-to-cytochrome-bd-oxidase-electron-transfer.yaml"
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:33:04Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/heme-d-cis-diol/2026-12-10T053304Z-antigravity-curator-2b2c96.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:32:03Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Distinguish heme d cis-diol (CHEBI:62811) from gamma-spirolactone (CHEBI:47459) (m2)",
+      "history_file": "history/records/heme-d-cis-diol/2026-12-10T063203Z-antigravity-curator-a551ac.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:43:04Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Move the class-level heme d pathway edge to a research gap",
+      "history_file": "history/records/heme-d-cis-diol/2026-12-10T224304Z-codex-reviewer-97ec7c.yaml"
+    }
+  ]
+}

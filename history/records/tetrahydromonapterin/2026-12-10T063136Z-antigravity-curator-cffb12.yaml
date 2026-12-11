@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/tetrahydromonapterin.yaml",
+    "slug": "tetrahydromonapterin"
+  },
+  "session": {
+    "id": "2026-12-10T063136Z-antigravity-curator-cffb12",
+    "timestamp": "2026-12-10T06:31:36Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental E. coli FolM UniProt P0AFS3 evidence and tighten description (M9)",
+      "details": "Fix M9 from independent adversarial review: attach verified Escherichia coli FolM (P0AFS3) RHEA:34847 experimental ECO:0000269 evidence (PMID 19897652) for exact CHEBI:71177 and align description to verified sources."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mio-cofactor.yaml",
+    "slug": "mio-cofactor"
+  },
+  "session": {
+    "id": "2026-12-10T083158Z-antigravity-curator-8faa76",
+    "timestamp": "2026-12-10T08:31:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remove uncited taxa/motifs from description and update PTM research gap (Major-3)",
+      "details": "Scope description strictly to retained P21310 (Pseudomonas putida, ECO:0000269) and P42357 (Homo sapiens, ECO:0000250) Ala-Ser-Gly MIO evidence, and update the PTM research gap to reflect microbial+eukaryotic scope and the UniProt PTM-vs-COFACTOR annotation boundary."
+    }
+  ]
+}

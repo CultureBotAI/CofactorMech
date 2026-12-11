@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:siroheme",
+  "name": "siroheme",
+  "chemical_id": "CHEBI:28599",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "siroheme is represented by the precise ChEBI entity CHEBI:28599. Siroheme is an iron-isobacteriochlorin prosthetic group required by microbial assimilatory and dissimilatory sulfite reductases and assimilatory nitrite reductases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:28599",
+      "title": "ChEBI CHEBI:28599",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:28599.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_28599",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/siroheme-chebi28599.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/siroheme-chebi28599.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/siroheme-chebi28599.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.7.7.1",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:I3R637 (Haloferax mediterranei (strain ATCC 33500 / DSM 1411 / JCM 8866 / NBRC 14739 / NCIMB 2177 / R-4)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:60052. This link is restricted to that exemplar, not every member of EC:1.7.7.1. The UniProt cofactor annotation for Haloferax mediterranei (strain ATCC 33500 / DSM 1411 / JCM 8866 / NBRC 14739 / NCIMB 2177 / R-4) cites experimental ECO:0000269 evidence (PMID 11267765). The annotated cofactor (CHEBI:60052) is a conjugate form distinct from CHEBI:28599.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-7-7-1-ec1-7-7-1.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-7-7-1-ec1-7-7-1.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-7-7-1-ec1-7-7-1.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:I3R637 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/I3R637.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Haloferax mediterranei (strain ATCC 33500 / DSM 1411 / JCM 8866 / NBRC 14739 / NCIMB 2177 / R-4) cites experimental ECO:0000269 evidence (PMID 11267765).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:28599",
+          "title": "ChEBI CHEBI:28599",
+          "claim": "ChEBI links CHEBI:28599 and CHEBI:60052 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60052"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "gomodel:YeastPathways_SO4ASSIM-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge cofactor-9d46cfed5fbc records SGD:S000003898 has_cofactor CHEBI:60052. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:60052, a distinct conjugate form of CHEBI:28599; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/assimilatory-sulfate-reduction.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/assimilatory-sulfate-reduction.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/assimilatory-sulfate-reduction.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge cofactor-9d46cfed5fbc records SGD:S000003898 has_cofactor CHEBI:60052. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/48",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:28599",
+          "title": "ChEBI CHEBI:28599",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:28599 to CHEBI:60052.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:60052"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:32:42Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/siroheme/2026-12-10T053242Z-antigravity-curator-9709e4.yaml"
+    }
+  ]
+}

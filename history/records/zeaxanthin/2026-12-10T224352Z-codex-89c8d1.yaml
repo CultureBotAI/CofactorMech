@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/zeaxanthin.yaml",
+    "slug": "zeaxanthin"
+  },
+  "session": {
+    "id": "2026-12-10T224352Z-codex-89c8d1",
+    "timestamp": "2026-12-10T22:43:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Separate IsiA pigment association from the quenching mechanism",
+      "details": "Checked UniProtKB Q55274, PMID 16086587 and PMID 19289052. Scoped energy dissipation to the aggregate and recorded uncertainty about the individual pigment."
+    }
+  ]
+}

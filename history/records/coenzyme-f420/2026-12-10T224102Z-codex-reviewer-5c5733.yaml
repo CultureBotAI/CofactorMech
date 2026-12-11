@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/coenzyme-f420.yaml",
+    "slug": "coenzyme-f420"
+  },
+  "session": {
+    "id": "2026-12-10T224102Z-codex-reviewer-5c5733",
+    "timestamp": "2026-12-10T22:41:02Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Ground F420 hydride transfer in archaeal Mtd and qualify its PhrA annotation",
+      "details": "Verified the primary observations in PMID 19761261, 10896222. Ground F420 hydride transfer in archaeal Mtd and qualify its PhrA annotation."
+    }
+  ]
+}

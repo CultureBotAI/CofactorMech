@@ -1,0 +1,84 @@
+{
+  "id": "CofactorMech:nickel-iron-sulfur-nife4s4",
+  "name": "[Ni-4Fe-4S] cluster",
+  "chemical_id": "CHEBI:47739",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "[Ni-4Fe-4S] cluster is represented by the precise ChEBI entity CHEBI:47739. The heterometallic [Ni-4Fe-4S] cluster functions as the active-site catalytic center in anaerobic microbial carbon monoxide dehydrogenases and acetyl-CoA synthase/decarbonylase complexes. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:47739",
+      "title": "ChEBI CHEBI:47739",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:47739.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_47739",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/nife4s4-cluster-chebi47739.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/nife4s4-cluster-chebi47739.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/nife4s4-cluster-chebi47739.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.2.7.4",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q46G04 (Methanosarcina barkeri (strain Fusaro / DSM 804)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:47739. This link is restricted to that exemplar, not every member of EC:1.2.7.4. The UniProt cofactor annotation for Methanosarcina barkeri (strain Fusaro / DSM 804) cites experimental ECO:0000269 evidence (PMID 18621675).",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-2-7-4-ec1-2-7-4.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-2-7-4-ec1-2-7-4.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-2-7-4-ec1-2-7-4.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:Q46G04 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q46G04.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Methanosarcina barkeri (strain Fusaro / DSM 804) cites experimental ECO:0000269 evidence (PMID 18621675).",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:31:46Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s4/2026-12-10T053146Z-antigravity-curator-d649a7.yaml"
+    }
+  ]
+}

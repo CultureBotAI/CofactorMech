@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/riboflavin.yaml",
+    "slug": "riboflavin"
+  },
+  "session": {
+    "id": "2026-12-10T054042Z-antigravity-curator-ca5717",
+    "timestamp": "2026-12-10T05:40:42Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate microbiology-domain cofactor riboflavin discovered in exhaustion audit",
+      "details": "Second-pass Swiss-Prot exhaustion check identified experimentally verified bound riboflavin prosthetic-group/cofactor roles in Vibrio cholerae NqrB (A5F5X0, PMID 20558724) and Streptomyces nodosus protoasukamycin 4-monooxygenase (D7P5V0, PMID 23890006), distinct from riboflavin's broader precursor role for FMN/FAD."
+    }
+  ]
+}

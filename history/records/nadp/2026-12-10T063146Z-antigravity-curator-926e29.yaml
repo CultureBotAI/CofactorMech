@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nadp.yaml",
+    "slug": "nadp"
+  },
+  "session": {
+    "id": "2026-12-10T063146Z-antigravity-curator-926e29",
+    "timestamp": "2026-12-10T06:31:46Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Replace 'universal' with 'widespread' in NADP(+) description (m1)",
+      "details": "Fix m1 from independent adversarial review: remove scope-inflation adjective 'universal' from nadp description."
+    }
+  ]
+}

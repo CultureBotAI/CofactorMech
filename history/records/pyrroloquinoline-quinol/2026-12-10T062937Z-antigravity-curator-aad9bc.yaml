@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
+    "slug": "pyrroloquinoline-quinol"
+  },
+  "session": {
+    "id": "2026-12-10T062937Z-antigravity-curator-aad9bc",
+    "timestamp": "2026-12-10T06:29:37Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate pyrroloquinoline quinol with verified ChEBI cofactor role and explicit speciation gap",
+      "details": "Add pyrroloquinoline quinol (CHEBI:18356) from recursive ChEBI is_a cofactor sweep as the two-electron-reduced redox counterpart of pyrroloquinoline quinone (CHEBI:18315)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/coenzyme-f430.yaml",
+    "slug": "coenzyme-f430"
+  },
+  "session": {
+    "id": "2026-12-10T224249Z-codex-reviewer-362c48",
+    "timestamp": "2026-12-10T22:42:49Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish methane formation from methane activation by F430-containing MCR",
+      "details": "Verified the primary observations in PMID 20520712. Distinguish methane formation from methane activation by F430-containing MCR."
+    }
+  ]
+}

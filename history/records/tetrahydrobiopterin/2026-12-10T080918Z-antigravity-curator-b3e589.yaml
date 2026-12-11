@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/tetrahydrobiopterin.yaml",
+    "slug": "tetrahydrobiopterin"
+  },
+  "session": {
+    "id": "2026-12-10T080918Z-antigravity-curator-b3e589",
+    "timestamp": "2026-12-10T08:09:18Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental Homo sapiens NOS1 (P29475) PTM EC:1.14.13.39 link for tetrahydrobiopterin",
+      "details": "Add verified PTM EC:1.14.13.39 REQUIRED_BY link via Homo sapiens nitric oxide synthase 1 (UniProtKB:P29475, CHEBI:59560, experimental ECO:0000269 PMID 25286850) alongside bacterial Bacillus subtilis NOS, and note stereochemical distinction from tetrahydrodictyopterin (CHEBI:52447)."
+    }
+  ]
+}

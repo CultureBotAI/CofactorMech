@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
+    "slug": "pyrroloquinoline-quinol"
+  },
+  "session": {
+    "id": "2026-12-10T065513Z-antigravity-curator-97a5fa",
+    "timestamp": "2026-12-10T06:55:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Harmonize pyrroloquinoline-quinol category to PROSTHETIC_GROUP matching PQQ (R2-m2)",
+      "details": "Fix R2-m2 from Round-2 independent adversarial re-review: align PQQH2 category with active-site-bound sibling pyrroloquinoline-quinone (PROSTHETIC_GROUP)."
+    }
+  ]
+}

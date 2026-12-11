@@ -1,0 +1,84 @@
+{
+  "id": "CofactorMech:pyruvoyl-cofactor",
+  "name": "pyruvate (covalent pyruvoyl prosthetic group)",
+  "chemical_id": "CHEBI:15361",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "pyruvate (covalent pyruvoyl prosthetic group) is represented by the precise ChEBI entity CHEBI:15361. UniProt annotates CHEBI:15361 (pyruvate) for the autocatalytically generated, covalently bound N-terminal pyruvoyl prosthetic group formed by internal serine cleavage in bacterial, archaeal, and fungal pyruvoyl-dependent decarboxylases (such as PanD, Psd, SpeD, and archaeal arginine decarboxylase); this record scopes specifically to that prosthetic group, not free cytosolic pyruvate substrate. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:15361",
+      "title": "ChEBI CHEBI:15361",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:15361.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_15361",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/pyruvate-chebi15361.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/pyruvate-chebi15361.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/pyruvate-chebi15361.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.1.1.19",
+      "relation": "REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q255I0 (Chlamydia felis (strain Fe/C-56)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:15361. This link is restricted to that exemplar, not every member of EC:4.1.1.19. The UniProt cofactor annotation for Chlamydia felis (strain Fe/C-56) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed. UniProt uses CHEBI:15361 to denote the autocatalytically generated, covalently bound N-terminal pyruvoyl prosthetic group of this decarboxylase, not free cytosolic pyruvate substrate.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-1-1-19-ec4-1-1-19.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-1-19-ec4-1-1-19.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-1-1-19-ec4-1-1-19.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:Q255I0 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q255I0.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Chlamydia felis (strain Fe/C-56) uses ECO:0000250 by sequence similarity; no direct assay of this exemplar is claimed. UniProt uses CHEBI:15361 to denote the autocatalytically generated, covalently bound N-terminal pyruvoyl prosthetic group of this decarboxylase, not free cytosolic pyruvate substrate.",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "PathwayMech contains free cytosolic pyruvate metabolite edges at commit 9584009d49579267233124f4a1057b9425a007d9, which are not substituted for the covalently attached autocatalytic pyruvoyl prosthetic group; no verified pyruvoyl cofactor edge was found."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:36:31Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/pyruvoyl-cofactor/2026-12-10T053631Z-antigravity-curator-f78f90.yaml"
+    }
+  ]
+}

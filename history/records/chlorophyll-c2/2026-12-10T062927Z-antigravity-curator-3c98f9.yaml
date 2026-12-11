@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/chlorophyll-c2.yaml",
+    "slug": "chlorophyll-c2"
+  },
+  "session": {
+    "id": "2026-12-10T062927Z-antigravity-curator-3c98f9",
+    "timestamp": "2026-12-10T06:29:27Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate chlorophyll c2 with verified ChEBI and UniProt Q39709 microalgal LHC evidence",
+      "details": "Add chlorophyll c2 (CHEBI:38203) from recursive ChEBI is_a cofactor sweep backed by ChEBI cofactor role and Isochrysis galbana FCP context (explicitly noting generic chlorophyll c UniProt annotation)."
+    }
+  ]
+}

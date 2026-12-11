@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
+    "slug": "pyrroloquinoline-quinol"
+  },
+  "session": {
+    "id": "2026-12-10T224243Z-codex-reviewer-743ba7",
+    "timestamp": "2026-12-10T22:42:43Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Cite the reduced PQQ structure in soluble glucose dehydrogenase",
+      "details": "PMID 10508152 reports the 1.9 angstrom complex containing glucose and reduced PQQ in soluble glucose dehydrogenase."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/myo-inositol-hexakisphosphate.yaml",
+    "slug": "myo-inositol-hexakisphosphate"
+  },
+  "session": {
+    "id": "2026-12-10T224155Z-codex-reviewer-9b3336",
+    "timestamp": "2026-12-10T22:41:55Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish the human IP6 structure, yeast activity and fly annotation",
+      "details": "PMID 16141067 reports a buried IP6 molecule in human ADAR2 and a requirement for IP6 in yeast TAD1 activity. Drosophila ADAT1 is annotated by sequence similarity."
+    }
+  ]
+}

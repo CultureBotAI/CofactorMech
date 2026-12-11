@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mycothiol.yaml",
+    "slug": "mycothiol"
+  },
+  "session": {
+    "id": "2026-12-10T053712Z-antigravity-curator-a7aeaa",
+    "timestamp": "2026-12-10T05:37:12Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "details": "Curated from exhaustive microbiology-domain frontier sweep across ChEBI cofactor/coenzyme/prosthetic-group roles, reviewed Bacteria/Archaea/Fungi Swiss-Prot cofactor annotations, and commit-pinned ProteinTraitsMech, PathwayMech, and MediaIngredientMech targets. Preserves conjugate states, annotation evidence tiers, provisional MIM status, organism/assay caveats, and explicit research gaps."
+    }
+  ]
+}

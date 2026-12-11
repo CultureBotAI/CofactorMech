@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:tetrahydrofolate",
+  "name": "(6S)-5,6,7,8-tetrahydrofolic acid",
+  "chemical_id": "CHEBI:15635",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "(6S)-5,6,7,8-tetrahydrofolic acid is represented by the precise ChEBI entity CHEBI:15635. (6S)-5,6,7,8-Tetrahydrofolate (THF) is the active reduced pterin-folate coenzyme carrying one-carbon units in microbial purine, thymidylate, methionine, and formylmethionine metabolism, as well as serving as a redox cofactor in bacterial nitric oxide synthases. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:15635",
+      "title": "ChEBI CHEBI:15635",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:15635.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_15635",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/6s-5-6-7-8-tetrahydrofolic-acid-chebi15635.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6s-5-6-7-8-tetrahydrofolic-acid-chebi15635.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6s-5-6-7-8-tetrahydrofolic-acid-chebi15635.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.14.14.47",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:Q9RR97 (Deinococcus radiodurans (strain ATCC 13939 / DSM 20539 / JCM 16871 / CCUG 27074 / LMG 4051 / NBRC 15346 / NCIMB 9279 / VKM B-1422 / R1)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:57453. This link is restricted to that exemplar, not every member of EC:1.14.14.47. The UniProt cofactor annotation for Deinococcus radiodurans (strain ATCC 13939 / DSM 20539 / JCM 16871 / CCUG 27074 / LMG 4051 / NBRC 15346 / NCIMB 9279 / VKM B-1422 / R1) cites experimental ECO:0000269 evidence (PMID 11756668). The annotated cofactor (CHEBI:57453) is a conjugate form distinct from CHEBI:15635.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-14-14-47-ec1-14-14-47.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-14-47-ec1-14-14-47.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-14-14-47-ec1-14-14-47.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:Q9RR97 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/Q9RR97.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Deinococcus radiodurans (strain ATCC 13939 / DSM 20539 / JCM 16871 / CCUG 27074 / LMG 4051 / NBRC 15346 / NCIMB 9279 / VKM B-1422 / R1) cites experimental ECO:0000269 evidence (PMID 11756668).",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:15635",
+          "title": "ChEBI CHEBI:15635",
+          "claim": "ChEBI links CHEBI:15635 and CHEBI:57453 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:57453"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PWY-6151",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge sam-cycle-edge-020 records RHEA:11173 produces CHEBI:57453. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. This edge represents one-carbon cycle regeneration of tetrahydrofolate(2-) by methionine synthase rather than de novo folate biosynthesis. The pathway chemical is CHEBI:57453, a distinct conjugate form of CHEBI:15635; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/s-adenosyl-l-methionine-cycle-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/s-adenosyl-l-methionine-cycle-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/s-adenosyl-l-methionine-cycle-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge sam-cycle-edge-020 records RHEA:11173 produces CHEBI:57453. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. This edge represents one-carbon cycle regeneration of tetrahydrofolate(2-) by methionine synthase rather than de novo folate biosynthesis.",
+          "locator": "JSON Pointer /mechanistic_edges/19",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:15635",
+          "title": "ChEBI CHEBI:15635",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:15635 to CHEBI:57453.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:57453"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:35:49Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/tetrahydrofolate/2026-12-10T053549Z-antigravity-curator-0466b4.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/adenosylcobalamin.yaml",
+    "slug": "adenosylcobalamin"
+  },
+  "session": {
+    "id": "2026-12-10T063208Z-antigravity-curator-f1efbc",
+    "timestamp": "2026-12-10T06:32:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Harmonize adenosylcobalamin categories to COENZYME and PROSTHETIC_GROUP (m2)",
+      "details": "Fix m2 from independent adversarial review: align adenosylcobalamin categories with ChEBI roles and sibling methylcobalamin."
+    }
+  ]
+}

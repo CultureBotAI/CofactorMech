@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/fo-deazariboflavin.yaml",
+    "slug": "fo-deazariboflavin"
+  },
+  "session": {
+    "id": "2026-12-10T224116Z-codex-reviewer-d66c9a",
+    "timestamp": "2026-12-10T22:41:16Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Ground the cyanobacterial antenna assignment in PhrA mass spectrometry",
+      "details": "Verified the primary observations in PMID 10896222. Ground the cyanobacterial antenna assignment in PhrA mass spectrometry."
+    }
+  ]
+}

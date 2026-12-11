@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/r-dihydrolipoamide.yaml",
+    "slug": "r-dihydrolipoamide"
+  },
+  "session": {
+    "id": "2026-12-10T080900Z-antigravity-curator-e8e303",
+    "timestamp": "2026-12-10T08:09:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate (R)-dihydrolipoamide prosthetic-group reduced redox state with ChEBI and UniProt P09622/P12695 evidence",
+      "details": "Create CofactorMech:r-dihydrolipoamide (CHEBI:43711), the reduced dithiol amide prosthetic-group redox partner of CofactorMech:r-lipoic-acid (CHEBI:30314), with experimental Homo sapiens DLD (P09622) and Saccharomyces cerevisiae LAT1 (P12695) ECO:0000269 evidence."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "CofactorMech:chlorophyll-c2",
+  "name": "chlorophyll c2",
+  "chemical_id": "CHEBI:38203",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Chlorophyll c2 (CHEBI:38203) is an accessory pigment of the marine diatom Phaeodactylum tricornutum. Pigment analysis resolved chlorophylls c1 and c2 in its purified light-harvesting complexes.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:38203",
+      "title": "ChEBI CHEBI:38203",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:38203.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q39709.json",
+      "title": "UniProt microalgal chlorophyll a-c LHC function annotation (Q39709)",
+      "claim": "UniProtKB:Q39709 (Isochrysis galbana fucoxanthin-chlorophyll a-c binding protein, Haptophyta) function annotation documents excitation-energy transfer from chlorophyll c to chlorophyll a and photosynthetic reaction centers (issuing-database annotation; chlorophyll c variants c1/c2 are not separated in UniProt).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16664694/",
+      "title": "Light-Harvesting Function in the Diatom Phaeodactylum tricornutum: I. Isolation and Characterization of Pigment-Protein Complexes.",
+      "claim": "The pigment analysis in the abstract identifies chlorophylls c1 and c2 in purified Phaeodactylum tricornutum antenna complexes and reports transfer of absorbed energy to chlorophyll a.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:29:27Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate chlorophyll c2 with verified ChEBI and UniProt Q39709 microalgal LHC evidence",
+      "history_file": "history/records/chlorophyll-c2/2026-12-10T062927Z-antigravity-curator-3c98f9.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:41:43Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Cite isomer-resolved chlorophyll c2 in diatom antenna complexes",
+      "history_file": "history/records/chlorophyll-c2/2026-12-10T224143Z-codex-reviewer-00e4a2.yaml"
+    }
+  ]
+}

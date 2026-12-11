@@ -1,0 +1,107 @@
+{
+  "id": "CofactorMech:pyridoxamine-5-phosphate",
+  "name": "pyridoxamine 5'-phosphate",
+  "chemical_id": "CHEBI:18335",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "pyridoxamine 5'-phosphate is represented by the precise ChEBI entity CHEBI:18335. Pyridoxamine 5'-phosphate (PMP) is the aminated vitamin B6 phosphate coenzyme interconverted with pyridoxal 5'-phosphate (CHEBI:18405) during microbial aminotransferase half-reactions, amino-sugar dehydrations, and vitamin B6 salvage. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18335",
+      "title": "ChEBI CHEBI:18335",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:18335.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0AFI7.json",
+      "title": "UniProt microbial vitamin B6 salvage annotation (P0AFI7)",
+      "claim": "UniProtKB:P0AFI7 (Escherichia coli K-12 PdxH) catalytic activity RHEA:15817 annotates pyridoxamine 5'-phosphate(1-) (CHEBI:58451) oxidation to pyridoxal 5'-phosphate with experimental ECO:0000269 evidence (PMIDs 7860596, 9693059, 11786019).",
+      "locator": "JSON Pointer /comments/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18335",
+      "title": "ChEBI CHEBI:18335",
+      "claim": "ChEBI links CHEBI:18335 and CHEBI:58451 in the same conjugate acid/base series.",
+      "locator": "JSON Pointer /ontology_relations",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PLPSAL-PWY",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge edge-010 records RHEA:25105 produces CHEBI:58451. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:58451, a distinct conjugate form of CHEBI:18335; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/pyridoxal-5-phosphate-salvage-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyridoxal-5-phosphate-salvage-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyridoxal-5-phosphate-salvage-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge edge-010 records RHEA:25105 produces CHEBI:58451. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/9",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18335",
+          "title": "ChEBI CHEBI:18335",
+          "claim": "ChEBI links CHEBI:18335 and CHEBI:58451 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58451"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:PLPSAL-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge edge-013 records CHEBI:58451 consumes RHEA:15818. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. In MetaCyc:PLPSAL-PWY this edge records vitamin B6 salvage oxidation of PMP to PLP rather than aminotransferase catalysis. The pathway chemical is CHEBI:58451, a distinct conjugate form of CHEBI:18335; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/pyridoxal-5-phosphate-salvage-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyridoxal-5-phosphate-salvage-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/pyridoxal-5-phosphate-salvage-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge edge-013 records CHEBI:58451 consumes RHEA:15818. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/12",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18335",
+          "title": "ChEBI CHEBI:18335",
+          "claim": "ChEBI links CHEBI:18335 and CHEBI:58451 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58451"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:18335/CHEBI:58451 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; UniProt annotates transaminases under pyridoxal 5'-phosphate (CHEBI:597326)."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T06:28:20Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate pyridoxamine 5'-phosphate with verified ChEBI, UniProt P0AFI7, and PathwayMech PLPSAL-PWY links",
+      "history_file": "history/records/pyridoxamine-5-phosphate/2026-12-10T062820Z-antigravity-curator-1a76dc.yaml"
+    }
+  ]
+}

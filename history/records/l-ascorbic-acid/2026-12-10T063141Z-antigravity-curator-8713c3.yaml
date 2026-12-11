@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/l-ascorbic-acid.yaml",
+    "slug": "l-ascorbic-acid"
+  },
+  "session": {
+    "id": "2026-12-10T063141Z-antigravity-curator-8713c3",
+    "timestamp": "2026-12-10T06:31:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Qualify bacterial Fe(II)/2OG-dioxygenase L-ascorbate use as in vitro assay reactivation (M10a)",
+      "details": "Fix M10a from independent adversarial review: qualify description and EC:1.14.11.75 (A0A0H3L116) basis to distinguish in vitro bacterial assay reactivation from endogenous bacterial biosynthesis or physiological dependence."
+    }
+  ]
+}

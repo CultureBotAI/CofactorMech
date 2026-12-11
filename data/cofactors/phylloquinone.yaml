@@ -1,0 +1,98 @@
+{
+  "id": "CofactorMech:phylloquinone",
+  "name": "phylloquinone (vitamin K1)",
+  "chemical_id": "CHEBI:18067",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "phylloquinone (vitamin K1) is represented by the precise ChEBI entity CHEBI:18067. Phylloquinone (vitamin K1) functions as the tightly bound secondary electron acceptor prosthetic group (A1 site) in cyanobacterial Photosystem I reaction centers. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18067",
+      "title": "ChEBI CHEBI:18067",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:18067.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0A405.json",
+      "title": "UniProt cyanobacterial Photosystem I phylloquinone binding site (P0A405)",
+      "claim": "UniProtKB:P0A405 (Thermosynechococcus vestitus BP-1 Photosystem I PsaA) binding-site feature at Trp-697 annotates exact phylloquinone (CHEBI:18067) with experimental ECO:0000269 evidence (PMIDs 10066800, 11418848).",
+      "locator": "JSON Pointer /features/28",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/P0A405.json",
+      "title": "UniProt cyanobacterial Photosystem I cofactor note (P0A405)",
+      "claim": "UniProtKB:P0A405 cofactor note documents two phylloquinones at the A1 electron-transfer site with experimental ECO:0000269 evidence (PMIDs 8901876, 10066799, 10066800, 11418848).",
+      "locator": "JSON Pointer /comments/2",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:18067",
+      "relation": "SUPPLIED_BY",
+      "basis": "The current MIM ontology mapping exactly matches the candidate cofactor chemical identifier CHEBI:18067. This establishes a compound supply link, not organism-specific uptake or requirement.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Vitamin_K1.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Vitamin_K1.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Vitamin_K1.yaml",
+          "title": "MIM ingredient identity",
+          "claim": "The cited ingredient is mapped to CHEBI:18067; this is a compound-identity assertion, not a bioavailability measurement.",
+          "locator": "JSON Pointer /identifier",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_18067",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/phylloquinone-chebi18067.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/phylloquinone-chebi18067.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/phylloquinone-chebi18067.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:37:37Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/phylloquinone/2026-12-10T053737Z-antigravity-curator-46acfa.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:31:14Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Add experimental cyanobacterial Photosystem I UniProt P0A405 phylloquinone evidence (M9)",
+      "history_file": "history/records/phylloquinone/2026-12-10T063114Z-antigravity-curator-cb253c.yaml"
+    }
+  ]
+}

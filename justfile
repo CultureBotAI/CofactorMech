@@ -6,7 +6,7 @@ default:
 check: lint validate audit-seed test
 
 lint:
-    uv run --locked ruff check src tests/test_native.py scripts/check_review_event_base.py tests/test_review_event_base.py tests/test_seed_evidence.py tests/test_site.py scripts/adhoc/verify_site_browser.py
+    uv run --locked ruff check src tests/test_native.py scripts/check_review_event_base.py scripts/prepare_review_sources.py tests/test_review_event_base.py tests/test_seed_evidence.py tests/test_curated_evidence.py tests/test_site.py scripts/adhoc/verify_site_browser.py
 
 validate:
     uv run --locked cofactormech validate
@@ -18,7 +18,7 @@ validate-data: validate
 
 validate-all: validate
 
-test:
+test: prepare-review-sources
     uv run --locked pytest -q
 
 check-vendored:
@@ -31,7 +31,10 @@ new-history *args:
 validate-history:
     uv run --locked cofactormech validate
 
-check-review-event-base:
+prepare-review-sources:
+    uv run --locked python scripts/prepare_review_sources.py
+
+check-review-event-base: prepare-review-sources
     uv run --locked python scripts/check_review_event_base.py
 
 audit-seed:

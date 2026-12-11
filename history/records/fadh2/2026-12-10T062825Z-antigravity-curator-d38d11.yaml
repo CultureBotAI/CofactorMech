@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/fadh2.yaml",
+    "slug": "fadh2"
+  },
+  "session": {
+    "id": "2026-12-10T062825Z-antigravity-curator-d38d11",
+    "timestamp": "2026-12-10T06:28:25Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate FADH2 with verified ChEBI and UniProt A0A1E7MYN1 microbial evidence",
+      "details": "Add FADH2 (CHEBI:17877) from recursive ChEBI is_a cofactor sweep as the reduced flavin coenzyme paired with FAD, backed by Kitasatospora aureofaciens CtcP UniProt evidence."
+    }
+  ]
+}

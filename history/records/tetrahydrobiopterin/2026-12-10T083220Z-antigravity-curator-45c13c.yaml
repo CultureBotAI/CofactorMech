@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/tetrahydrobiopterin.yaml",
+    "slug": "tetrahydrobiopterin"
+  },
+  "session": {
+    "id": "2026-12-10T083220Z-antigravity-curator-45c13c",
+    "timestamp": "2026-12-10T08:32:20Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope description strictly to retained human NOS1 and bacterial NOS evidence (Major-3)",
+      "details": "Remove uncited aromatic amino acid hydroxylase claim from description so it reflects strictly retained P29475 (Homo sapiens NOS1, EC:1.14.13.39) and O34453 (Bacillus subtilis NOS, EC:1.14.14.47) evidence."
+    }
+  ]
+}

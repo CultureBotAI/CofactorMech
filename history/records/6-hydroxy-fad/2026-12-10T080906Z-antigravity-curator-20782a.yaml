@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/6-hydroxy-fad.yaml",
+    "slug": "6-hydroxy-fad"
+  },
+  "session": {
+    "id": "2026-12-10T080906Z-antigravity-curator-20782a",
+    "timestamp": "2026-12-10T08:09:06Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental Homo sapiens AIFM2/FSP1 (Q9BRQ8) PTM EC:1.6.5.- link for 6-hydroxy-FAD",
+      "details": "Add verified PTM EC:1.6.5.- CONJUGATE_FORM_REQUIRED_BY link via Homo sapiens AIFM2/FSP1 (UniProtKB:Q9BRQ8, CHEBI:60470, experimental ECO:0000269 PMIDs 15958387, 37739993, 38414669, 39160155), update description, and close the PTM enzyme-exemplar research gap."
+    }
+  ]
+}

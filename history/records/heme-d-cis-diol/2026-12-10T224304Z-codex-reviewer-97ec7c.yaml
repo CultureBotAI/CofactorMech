@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/heme-d-cis-diol.yaml",
+    "slug": "heme-d-cis-diol"
+  },
+  "session": {
+    "id": "2026-12-10T224304Z-codex-reviewer-97ec7c",
+    "timestamp": "2026-12-10T22:43:04Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-reviewer",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Move the class-level heme d pathway edge to a research gap",
+      "details": "PathwayMech PWY-7545 edge e046 retains MetaCyc HEME_D with unresolved stereochemistry. The independent UniProt-based PTM relation is retained."
+    }
+  ]
+}

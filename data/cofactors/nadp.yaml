@@ -1,0 +1,122 @@
+{
+  "id": "CofactorMech:nadp",
+  "name": "NADP(+)",
+  "chemical_id": "CHEBI:18009",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "NADP(+) is represented by the precise ChEBI entity CHEBI:18009. Nicotinamide adenine dinucleotide phosphate (NADP+) is a widespread 2'-phosphorylated pyridine nucleotide coenzyme mediating hydride transfer in microbial anabolic pathways and antioxidant defense, distinct from NAD(+) (CHEBI:15846). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18009",
+      "title": "ChEBI CHEBI:18009",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:18009.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_18009",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/nadp-chebi18009.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/nadp-chebi18009.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/nadp-chebi18009.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:4.2.1.115",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:O25511 (Helicobacter pylori (strain ATCC 700392 / 26695)) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:58349. This link is restricted to that exemplar, not every member of EC:4.2.1.115. The UniProt cofactor annotation for Helicobacter pylori (strain ATCC 700392 / 26695) cites experimental ECO:0000269 evidence (PMID 16651261). The annotated cofactor (CHEBI:58349) is a conjugate form distinct from CHEBI:18009.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/4-2-1-115-ec4-2-1-115.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-2-1-115-ec4-2-1-115.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/4-2-1-115-ec4-2-1-115.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:O25511 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/O25511.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Helicobacter pylori (strain ATCC 700392 / 26695) cites experimental ECO:0000269 evidence (PMID 16651261).",
+          "locator": "JSON Pointer /comments/2",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18009",
+          "title": "ChEBI CHEBI:18009",
+          "claim": "ChEBI links CHEBI:18009 and CHEBI:58349 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58349"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:NADPHOS-DEPHOS-PWY",
+      "relation": "CONJUGATE_FORM_PRODUCED_BY",
+      "basis": "PathwayMech edge nad-004 records RHEA:18630 produces CHEBI:58349. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:58349, a distinct conjugate form of CHEBI:18009; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/nad-phosphorylation-and-dephosphorylation.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nad-phosphorylation-and-dephosphorylation.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/nad-phosphorylation-and-dephosphorylation.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge nad-004 records RHEA:18630 produces CHEBI:58349. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18009",
+          "title": "ChEBI CHEBI:18009",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:18009 to CHEBI:58349.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58349"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:34:54Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/nadp/2026-12-10T053454Z-antigravity-curator-da6053.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T06:31:46Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Replace 'universal' with 'widespread' in NADP(+) description (m1)",
+      "history_file": "history/records/nadp/2026-12-10T063146Z-antigravity-curator-926e29.yaml"
+    }
+  ]
+}

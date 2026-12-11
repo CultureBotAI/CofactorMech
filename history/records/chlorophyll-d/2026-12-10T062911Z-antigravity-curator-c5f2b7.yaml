@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/chlorophyll-d.yaml",
+    "slug": "chlorophyll-d"
+  },
+  "session": {
+    "id": "2026-12-10T062911Z-antigravity-curator-c5f2b7",
+    "timestamp": "2026-12-10T06:29:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate chlorophyll d with verified ChEBI cofactor role and explicit UniProt annotation gap",
+      "details": "Add chlorophyll d (CHEBI:38199) from recursive ChEBI is_a cofactor sweep, explicitly noting upstream HAMAP chlorophyll a propagation on Acaryochloris marina entries."
+    }
+  ]
+}

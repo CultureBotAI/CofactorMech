@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mycothiol.yaml",
+    "slug": "mycothiol"
+  },
+  "session": {
+    "id": "2026-12-10T063124Z-antigravity-curator-b4b728",
+    "timestamp": "2026-12-10T06:31:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add PathwayMech PWY-6223 cofactor-use edge and M. tuberculosis P9WJN1 evidence (M9)",
+      "details": "Fix M9 from independent adversarial review: add verified PathwayMech gentisate-degradation-i.yaml has_cofactor edge (gentisate-024) and experimental Mycobacterium tuberculosis P9WJN1 evidence."
+    }
+  ]
+}

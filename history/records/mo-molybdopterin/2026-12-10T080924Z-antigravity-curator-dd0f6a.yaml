@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/mo-molybdopterin.yaml",
+    "slug": "mo-molybdopterin"
+  },
+  "session": {
+    "id": "2026-12-10T080924Z-antigravity-curator-dd0f6a",
+    "timestamp": "2026-12-10T08:09:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimental Gallus gallus SUOX (P07850) PTM EC:1.8.3.1 link for Mo-molybdopterin",
+      "details": "Add verified PTM EC:1.8.3.1 CONJUGATE_FORM_REQUIRED_BY link via Gallus gallus sulfite oxidase (UniProtKB:P07850, CHEBI:71302, experimental ECO:0000269 PMID 9428520) and update description to cover eukaryotic sulfite oxidase family enzymes."
+    }
+  ]
+}

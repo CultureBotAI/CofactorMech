@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/bacteriochlorophyll-b.yaml",
+    "slug": "bacteriochlorophyll-b"
+  },
+  "session": {
+    "id": "2026-12-10T062856Z-antigravity-curator-d49d9f",
+    "timestamp": "2026-12-10T06:28:56Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate (7R,8Z)-bacteriochlorophyll b with verified ChEBI and UniProt P06009 evidence",
+      "details": "Add (7R,8Z)-bacteriochlorophyll b (CHEBI:30034) from recursive ChEBI is_a cofactor sweep backed by Blastochloris viridis reaction-center L-chain binding-site annotation."
+    }
+  ]
+}

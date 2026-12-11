@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cob-iii-alamin.yaml",
+    "slug": "cob-iii-alamin"
+  },
+  "session": {
+    "id": "2026-12-10T065519Z-antigravity-curator-12469f",
+    "timestamp": "2026-12-10T06:55:19Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Harmonize cob(III)alamin category to PROSTHETIC_GROUP matching cob(I)/(II)alamin (R2-m2)",
+      "details": "Fix R2-m2 from Round-2 independent adversarial re-review: align cob(III)alamin category with oxidation-state siblings cob(I)alamin and cob(II)alamin (PROSTHETIC_GROUP) and ChEBI CHEBI:26348."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:pyrroloquinoline-quinone",
+  "name": "pyrroloquinoline quinone (PQQ)",
+  "chemical_id": "CHEBI:18315",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "pyrroloquinoline quinone (PQQ) is represented by the precise ChEBI entity CHEBI:18315. Pyrroloquinoline quinone (PQQ) is an ortho-quinone tricarboxylic acid prosthetic group of Gram-negative bacterial periplasmic quinoprotein dehydrogenases (such as methanol, ethanol, glucose, and glycerol dehydrogenases). Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18315",
+      "title": "ChEBI CHEBI:18315",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:18315.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_18315",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/pyrroloquinoline-quinone-chebi18315.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/pyrroloquinoline-quinone-chebi18315.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/pyrroloquinoline-quinone-chebi18315.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "EC:1.1.2.10",
+      "relation": "CONJUGATE_FORM_REQUIRED_BY",
+      "basis": "The PTM enzyme-class record retains UniProtKB:A0A3F2YLY8 (Methylotuvimicrobium buryatense) as a named microbial exemplar. Its independently retrieved UniProt entry annotates CHEBI:58442. This link is restricted to that exemplar, not every member of EC:1.1.2.10. The UniProt cofactor annotation for Methylotuvimicrobium buryatense cites experimental ECO:0000269 evidence (PMID 30132076). The annotated cofactor (CHEBI:58442) is a conjugate form distinct from CHEBI:18315.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/enzymatic_activity/ec/1-1-2-10-ec1-1-2-10.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-2-10-ec1-1-2-10.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/enzymatic_activity/ec/1-1-2-10-ec1-1-2-10.yaml",
+          "title": "PTM named enzyme exemplar",
+          "claim": "The exact named microbial exemplar UniProtKB:A0A3F2YLY8 is retained in canonical_examples.",
+          "locator": "JSON Pointer /canonical_examples/1",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://rest.uniprot.org/uniprotkb/A0A3F2YLY8.json",
+          "title": "UniProt microbial enzyme cofactor annotation",
+          "claim": "The UniProt cofactor annotation for Methylotuvimicrobium buryatense cites experimental ECO:0000269 evidence (PMID 30132076).",
+          "locator": "JSON Pointer /comments/3",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18315",
+          "title": "ChEBI CHEBI:18315",
+          "claim": "ChEBI links CHEBI:18315 and CHEBI:58442 in the same conjugate acid/base series.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58442"
+    },
+    {
+      "corpus": "pathwaymech",
+      "identifier": "MetaCyc:QUINATEDEG-PWY",
+      "relation": "CONJUGATE_FORM_USED_BY",
+      "basis": "PathwayMech edge quinate-035 records UniProtKB:Q59086 has_cofactor CHEBI:58442. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux. The pathway chemical is CHEBI:58442, a distinct conjugate form of CHEBI:18315; this link does not identify their charge states.",
+      "source_version": "9584009d49579267233124f4a1057b9425a007d9",
+      "source_path": "data/pathways/quinate-degradation-i.yaml",
+      "source_url": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/quinate-degradation-i.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/PathwayMech/blob/9584009d49579267233124f4a1057b9425a007d9/data/pathways/quinate-degradation-i.yaml",
+          "title": "PathwayMech reaction or cofactor edge",
+          "claim": "PathwayMech edge quinate-035 records UniProtKB:Q59086 has_cofactor CHEBI:58442. This is a cross-reference to the source-scoped reaction or cofactor annotation, not proof of complete pathway flux.",
+          "locator": "JSON Pointer /mechanistic_edges/34",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:18315",
+          "title": "ChEBI CHEBI:18315",
+          "claim": "ChEBI provides the conjugate-form relationship linking CHEBI:18315 to CHEBI:58442.",
+          "locator": "JSON Pointer /ontology_relations",
+          "source_license": "CC-BY-4.0"
+        }
+      ],
+      "target_chemical_id": "CHEBI:58442"
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:36:11Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/pyrroloquinoline-quinone/2026-12-10T053611Z-antigravity-curator-802eab.yaml"
+    }
+  ]
+}

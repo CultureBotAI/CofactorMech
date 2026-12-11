@@ -1,0 +1,90 @@
+{
+  "id": "CofactorMech:coenzyme-f420",
+  "name": "coenzyme F420",
+  "chemical_id": "CHEBI:133980",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "Oxidized coenzyme F420-(γ-Glu)n (CHEBI:133980) accepts hydride in the reversible reaction of Methanopyrus kandleri methylenetetrahydromethanopterin dehydrogenase. UniProt assigns this polyglutamylated species to cyanobacterial PhrA (Q55081). Mass spectrometry on that protein identified the antenna chromophore as Fo (CHEBI:43034).",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:133980",
+      "title": "ChEBI CHEBI:133980",
+      "claim": "ChEBI assigns a cofactor, coenzyme or prosthetic-group role to CHEBI:133980.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q55081.json",
+      "title": "UniProt microbial cofactor annotation (Q55081)",
+      "claim": "UniProt annotates Q55081 with CHEBI:133980 and cites PMID 10896222. The paper identifies Fo by mass spectrometry, so this database assignment is retained as a discrepancy.",
+      "locator": "JSON Pointer /comments/3",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19761261/",
+      "title": "Structural basis of the hydride transfer mechanism in F(420)-dependent methylenetetrahydromethanopterin dehydrogenase.",
+      "claim": "The enzymology and structure results in the abstract identify F420 as the hydride carrier of Methanopyrus kandleri methylenetetrahydromethanopterin dehydrogenase (Mtd).",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+      "title": "PhrA, the major photoreactivating factor in the cyanobacterium Synechocystis sp. strain PCC 6803 codes for a cyclobutane-pyrimidine-dimer-specific DNA photolyase.",
+      "claim": "The mass spectrometry result in the abstract identifies 8-hydroxy-5-deazariboflavin (Fo) and reduced FAD in PhrA purified from Synechocystis sp. PCC 6803.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase."
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_133980",
+      "relation": "REQUIRED_BY",
+      "basis": "Conceptual requirement coverage: this PTM trait defines the requirement for the same ChEBI chemical. It is not an organism-level or enzyme-level measurement.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/oxidised-coenzyme-f420-glu-n-polyanion-chebi133980.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/oxidised-coenzyme-f420-glu-n-polyanion-chebi133980.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/oxidised-coenzyme-f420-glu-n-polyanion-chebi133980.yaml",
+          "title": "PTM cofactor-requirement concept",
+          "claim": "The target is a CLASS trait with an explicit cross-reference to this chemical, rather than a measured protein observation.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The curated PTM link covers a cofactor-requirement concept only. No independently UniProt-verified named microbial enzyme exemplar requiring this exact ChEBI entity was matched in PTM EC canonical_examples at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-10T05:36:41Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
+      "history_file": "history/records/coenzyme-f420/2026-12-10T053641Z-antigravity-curator-274a18.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T22:41:02Z",
+      "curator": "codex-reviewer",
+      "action": "EDIT",
+      "summary": "Ground F420 hydride transfer in archaeal Mtd and qualify its PhrA annotation",
+      "history_file": "history/records/coenzyme-f420/2026-12-10T224102Z-codex-reviewer-5c5733.yaml"
+    }
+  ]
+}

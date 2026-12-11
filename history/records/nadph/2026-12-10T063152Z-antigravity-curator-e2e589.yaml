@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nadph.yaml",
+    "slug": "nadph"
+  },
+  "session": {
+    "id": "2026-12-10T063152Z-antigravity-curator-e2e589",
+    "timestamp": "2026-12-10T06:31:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add PROSTHETIC_GROUP category to NADPH matching tightly bound microbial roles (m2)",
+      "details": "Fix m2 from independent adversarial review: harmonize NADPH categories with NADH and its tightly bound catalytic/protective prosthetic-group role in microbial catalases and EC:1.1.99.37 (Q9RCG0)."
+    }
+  ]
+}

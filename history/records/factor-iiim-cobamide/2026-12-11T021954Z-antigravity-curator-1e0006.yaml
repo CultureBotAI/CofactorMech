@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/factor-iiim-cobamide.yaml",
+    "slug": "factor-iiim-cobamide"
+  },
+  "session": {
+    "id": "2026-12-11T021954Z-antigravity-curator-1e0006",
+    "timestamp": "2026-12-11T02:19:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Remediate adversarial review findings M2, M3, m3, m5 and I1 on factor-iiim-cobamide",
+      "details": "Add Q07340 /features/7 binding-site pointer (ECO:0000305/ECO:0007744), align PMC3326194 crystallographic caveat without unbacked PDB IDs, clarify CHEBI:157767 base-on sibling and CHEBI:157765 2-star SMILES caveat, and fix PTM gap wording."
+    }
+  ]
+}

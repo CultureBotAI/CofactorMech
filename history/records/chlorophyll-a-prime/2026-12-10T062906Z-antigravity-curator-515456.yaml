@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/chlorophyll-a-prime.yaml",
+    "slug": "chlorophyll-a-prime"
+  },
+  "session": {
+    "id": "2026-12-10T062906Z-antigravity-curator-515456",
+    "timestamp": "2026-12-10T06:29:06Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate chlorophyll a' with verified ChEBI and UniProt P0A405 Photosystem I evidence",
+      "details": "Add chlorophyll a' (CHEBI:189419) from recursive ChEBI is_a cofactor sweep backed by experimental Thermosynechococcus vestitus PsaA binding-site evidence."
+    }
+  ]
+}

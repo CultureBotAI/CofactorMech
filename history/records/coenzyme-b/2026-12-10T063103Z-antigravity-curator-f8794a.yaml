@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/coenzyme-b.yaml",
+    "slug": "coenzyme-b"
+  },
+  "session": {
+    "id": "2026-12-10T063103Z-antigravity-curator-f8794a",
+    "timestamp": "2026-12-10T06:31:03Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add archaeal McrA UniProt P11558 catalytic-activity evidence for coenzyme B (M9)",
+      "details": "Fix M9 from independent adversarial review: attach experimental Methanothermobacter marburgensis McrA (P11558) RHEA:12532 evidence (CHEBI:58596) with verified conjugate link to CHEBI:28890."
+    }
+  ]
+}
