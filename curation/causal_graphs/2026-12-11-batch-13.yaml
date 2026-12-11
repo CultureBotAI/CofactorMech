@@ -3,7 +3,7 @@
   "input_revision": "f375ca57e69718a9d20d586451c6f2e3421be986",
   "scope": "Eight previously graph-free microbial cofactor records: five iron-sulfur and three organic cofactors. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/iron-sulfur-2fe-2s.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/1902376/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-2fe-2s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-sulfur-3fe-4s.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/2920839/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-3fe-4s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-sulfur-4fe-4s.yaml",
@@ -34,7 +40,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/18852451/",
         "https://pubmed.ncbi.nlm.nih.gov/24338017/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-4fe-4s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-sulfur-8fe-7s.yaml",
@@ -44,7 +53,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9063865/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-8fe-7s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-sulfur-oxygen-4fe-2o-2s.yaml",
@@ -54,7 +66,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11106482/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-oxygen-4fe-2o-2s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/myo-inositol-hexakisphosphate.yaml",
@@ -64,7 +79,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/16141067/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-myo-inositol-hexakisphosphate-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/pyruvoyl-cofactor.yaml",
@@ -74,7 +92,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8464063/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-pyruvoyl-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/tetrahydrofolate.yaml",
@@ -84,7 +105,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/12220171/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-tetrahydrofolate-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -183,8 +207,9 @@
       "artifact_id": "source:web:1M7V-THG-rendered-evidence",
       "artifact_sha256": "ad09d3490049e1bec821e8929652f039926b47c3ba6b014945a5ab68d1517dac",
       "inspected": "Rendered PDB1M7V and CCD THG evidence for exact 6S monoglutamate identity; not original HTML.",
-      "publication_status": "selected_local_file_registration_workflow_in_progress",
-      "registration_note": "Selected source file and provenance retained locally; CLI catalog/get/ingest workflow still running. Durable library registration and Drive publication not yet claimed."
+      "publication_status": "pending",
+      "registration_note": "The final durable local receipt was verified after the scientific-input commit; Drive publication remains pending.",
+      "artifact_record_sha256": "3b74b7206a0f9c87a8ae444aa1cb4030ba293f0e372f1e141f4f6af8362b5c5a"
     },
     {
       "reference": "https://donaldlab.cs.duke.edu/Teaching/Topics09/files/papers/macbeth-inositol.pdf",
@@ -213,5 +238,17 @@
   "access_limitations": [
     "The four new cluster structure assertions and pyruvoyl placement are bounded by inspected primary abstracts. THF additionally has deposited ligand-identity evidence, and IP6 uses the primary yeast Results and Figures 6/7. The PFL-activase graph additionally reuses registered rendered primary structure and EPR Results sections from batch 11.",
     "Selected source states and exact hashes are listed individually. An in-progress workflow does not establish durable local registration; pending Drive publication does not establish successful sharing."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78"
+  }
 }

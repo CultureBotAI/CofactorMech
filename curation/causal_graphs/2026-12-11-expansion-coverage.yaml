@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after the upstream merge and batches 06 through 13; exact-byte inventory, not completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 75,
     "edges": 115,
     "records_without_graphs": 48,
-    "graph_records_with_matching_independent_review": 66,
-    "graph_records_pending_independent_review": 8
+    "graph_records_with_matching_independent_review": 74,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -577,7 +577,9 @@
       "record_sha256": "4c2f837940a717bf0d5b11ced7a7243c0833fedd6e5a7903a00d57a1caaf256d",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-2fe-2s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:iron-sulfur-3fe-4s",
@@ -585,7 +587,9 @@
       "record_sha256": "84f39eba0dbbd129e9f37c0dea8dba1a469b1579de1dd2f554e1b9efdce73726",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-3fe-4s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:iron-sulfur-4fe-4s",
@@ -593,7 +597,9 @@
       "record_sha256": "813d9f4c4425157c98d57eafb524e52fd866c4aa5c1b44c00ebe143da3a4dcf5",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-4fe-4s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:iron-sulfur-8fe-7s",
@@ -601,7 +607,9 @@
       "record_sha256": "142a7c2672cae6028652cb2eed4555a980423423d3d747bb0c98e2ff50e6a0f0",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-8fe-7s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:iron-sulfur-oxygen-4fe-2o-2s",
@@ -609,7 +617,9 @@
       "record_sha256": "20a3a9536ddb83770a8cc783c31b44db29d25033c42fb481c9ec43ddeb9b08fd",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-oxygen-4fe-2o-2s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:iron-vanadium-cofactor",
@@ -748,7 +758,9 @@
       "record_sha256": "a2775dd37863a32fa782e5172773fc99c077735057b3ebe416ac3d86d0470a61",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-myo-inositol-hexakisphosphate-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:nad",
@@ -915,7 +927,9 @@
       "record_sha256": "7a61cdc49614465b8730ef2b3115c1b83468996926d8d650134a7c93c013434c",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-pyruvoyl-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:r-dihydrolipoamide",
@@ -994,7 +1008,9 @@
       "record_sha256": "2fa82738953e3ac9c17df188d096f5616f5b949a68cda29f2684a989f65d23bd",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T062034Z-tetrahydrofolate-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:tetrahydromonapterin",
@@ -1047,5 +1063,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "f375ca57e69718a9d20d586451c6f2e3421be986"
+  "inventory_input_revision": "f375ca57e69718a9d20d586451c6f2e3421be986",
+  "scientific_input_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78"
 }
