@@ -1,17 +1,17 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after the upstream merge and batches 06 through 13; exact-byte inventory, not completion.",
+  "status": "in_progress",
+  "scope": "122-record corpus after the upstream merge and batches 06 through 14; exact-byte inventory, not completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
     "records": 122,
-    "records_with_graphs": 74,
-    "graphs": 75,
-    "edges": 115,
-    "records_without_graphs": 48,
+    "records_with_graphs": 82,
+    "graphs": 83,
+    "edges": 124,
+    "records_without_graphs": 40,
     "graph_records_with_matching_independent_review": 74,
-    "graph_records_pending_independent_review": 0
+    "graph_records_pending_independent_review": 8
   },
   "records": [
     {
@@ -34,9 +34,10 @@
     {
       "record_id": "CofactorMech:6-hydroxy-fad",
       "path": "data/cofactors/6-hydroxy-fad.yaml",
-      "record_sha256": "2a62f5137282b8aa0829c2bf86bc4bba7205d8ecc2d97d31c723ab3f5765bf2c",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "683c695a1d366d5ed0f89228787b32aab26a20909af14b47f99366a13151eea3",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:adenosylcobalamin",
@@ -245,9 +246,10 @@
     {
       "record_id": "CofactorMech:cobalt-iii",
       "path": "data/cofactors/cobalt-iii.yaml",
-      "record_sha256": "aedc3496ce2f910d6d90107a4f3257a61909b3b82efedd54f6847929f78c2fa7",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "5d27c54677192f488527a140a6b4decc4d92f7e160d3516be0dac148588c2401",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:cobalt",
@@ -306,9 +308,10 @@
     {
       "record_id": "CofactorMech:copper-i",
       "path": "data/cofactors/copper-i.yaml",
-      "record_sha256": "19ce85830a66476bc857e73e2118f01d04b7ccf4c6839a969b42f349febb39ef",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "628f28f117fc89b2d6a8facd56f05c55ac8707d5f9acb9aa2ad74c1f5ca14392",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:copper-sulfur-4cu-s",
@@ -546,16 +549,18 @@
     {
       "record_id": "CofactorMech:iron-ii",
       "path": "data/cofactors/iron-ii.yaml",
-      "record_sha256": "3edf625f68e83ae4946bbe0a85f30496e8644a461ae2c37c560dbcd80aba09ef",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "dad802252efda92d91b9bb9f15d20b4630933b3c68825ed5f53e437daa0153c4",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:iron-iii",
       "path": "data/cofactors/iron-iii.yaml",
-      "record_sha256": "5b3d156e1f95a9521dcdbbd7223b210391d4e6754999508850c3529ccfd36fab",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "bd737b42fc875b7ccfc9093edad169e5f7e61f145bd9525bf19eb2bc9e6e3934",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:iron-iron-cofactor",
@@ -862,9 +867,10 @@
     {
       "record_id": "CofactorMech:premycofactocin",
       "path": "data/cofactors/premycofactocin.yaml",
-      "record_sha256": "5d55693b499c6e38f5ff833e77a282bb3110744a25d106b71af13ce1ea571451",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "b8bc972fcaec1de0db2d0907cacd07b2319f15883117896ee97849e0158f5440",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:prenyl-fmn",
@@ -907,9 +913,10 @@
     {
       "record_id": "CofactorMech:pyrroloquinoline-quinol",
       "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
-      "record_sha256": "258ea20b1949a7d1d3eae4385ef4c2d44dd65f06dad594e3db73c37dc00daa1b",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "c33f10bebb8072db75d32b89eb04a1d726e681ae81b195e6e8c165cfefab6ab2",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:pyrroloquinoline-quinone",
@@ -941,9 +948,10 @@
     {
       "record_id": "CofactorMech:r-lipoic-acid",
       "path": "data/cofactors/r-lipoic-acid.yaml",
-      "record_sha256": "6398b9a61e053d5fbdb71a3404dbc51d8ed3eced6a61b8027ce319f80d354cbe",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "6731b6699df9160a604668638cb4e1a7b7cadc5f7d71f76fbf36b46e81d95d4a",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:riboflavin",
@@ -1063,6 +1071,5 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "f375ca57e69718a9d20d586451c6f2e3421be986",
-  "scientific_input_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78"
+  "inventory_input_revision": "57af8e246f7a6b3a4060e728a0f493ff9e3962ee"
 }

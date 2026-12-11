@@ -115,6 +115,58 @@
       "action": "EDIT",
       "summary": "Remove uncited bacterial ETF mention from description (Note-5)",
       "history_file": "history/records/6-hydroxy-fad/2026-12-10T083231Z-antigravity-curator-fc3a7f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:24:26Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/6-hydroxy-fad/2026-12-11T062426Z-codex-causal-curator-f34bcc.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "six-hydroxy-fad-reconstituted-phbh",
+      "title": "6-Hydroxy-FAD supports activity in a reconstituted bacterial hydroxylase",
+      "organism": "Pseudomonas fluorescens p-hydroxybenzoate hydroxylase",
+      "context": "In vitro replacement of native FAD by 6-hydroxy-FAD, followed by catalytic and transient-state kinetic measurements.",
+      "limitations": [
+        "This is an experimentally modified cofactor preparation. It does not establish that P. fluorescens normally biosynthesizes or uses 6-hydroxy-FAD in this enzyme.",
+        "6-Hydroxy-FAD carries a hydroxyl group at ring carbon 6; it is distinct from the transient C4a-hydroxyflavin state formed during flavin-monooxygenase catalysis.",
+        "The modified enzyme has lower hydroxylation activity and greater uncoupling than the native FAD enzyme. Cofactor substitution is not treated as equivalent physiological performance.",
+        "The primary abstract supports measured turnover. Proposed substrate geometry and individual oxygenated intermediates are not encoded as directly resolved structures."
+      ],
+      "nodes": [
+        {
+          "id": "six-oh-fad",
+          "label": "6-Hydroxy-FAD reference form used for reconstitution",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:40260"
+        },
+        {
+          "id": "hydroxylation",
+          "label": "NADPH- and oxygen-dependent p-hydroxybenzoate hydroxylation by reconstituted enzyme",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "supports-modified-enzyme-turnover",
+          "subject": "six-oh-fad",
+          "relation": "ENABLES",
+          "object": "hydroxylation",
+          "statement": "Replacing FAD with 6-hydroxy-FAD yields an enzyme preparation that retains measurable p-hydroxybenzoate hydroxylation activity.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/3571246/",
+              "title": "para-Hydroxybenzoate hydroxylase containing 6-hydroxy-FAD is an effective enzyme with modified reaction mechanisms.",
+              "claim": "Catalytic measurements establish hydroxylation by the substituted enzyme while distinguishing slower turnover and nonproductive NADPH oxidation.",
+              "locator": "Abstract, cofactor replacement and p-hydroxybenzoate activity measurements"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -78,6 +78,58 @@
       "action": "EDIT",
       "summary": "Correct premycofactocin structure description and add MftD A0QSB9 evidence (M4, M9)",
       "history_file": "history/records/premycofactocin/2026-12-10T063015Z-antigravity-curator-2bdbc7.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:24:36Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/premycofactocin/2026-12-11T062436Z-codex-causal-curator-3e5bee.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "pmft-mycobacterial-carveol-oxidation",
+      "title": "Premycofactocin supports bacterial carveol-dehydrogenase turnover",
+      "organism": "Mycobacterium smegmatis mc2 155 carveol dehydrogenase Msmeg_1410",
+      "context": "Purified-enzyme reactions with premycofactocin and carveol, analyzed by HPLC, UV-visible spectroscopy and product mass spectrometry.",
+      "limitations": [
+        "The anchor is the oxidized, unglycosylated premycofactocin core; glycosylated mycofactocins and reduced PMFTH2 are distinct molecules.",
+        "This experiment establishes activity with the tested purified enzyme and does not identify every physiological mycofactocin-dependent protein or cellular cofactor pool.",
+        "The study found activity toward enzyme-associated NADH but not free NADH under its control conditions. An electron-transfer trajectory or binding structure is not inferred.",
+        "The endpoint assay detects carvone and a species with mass consistent with PMFTH2; no redox potential, absolute stereochemical assignment beyond the reference entry or complete cofactor-recycling pathway is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "pmft",
+          "label": "Oxidized premycofactocin core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:150862"
+        },
+        {
+          "id": "oxidation",
+          "label": "MsCDH-dependent conversion of carveol to carvone",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "supports-carveol-oxidation",
+          "subject": "pmft",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "Premycofactocin supports carveol oxidation by purified M. smegmatis carveol dehydrogenase, with accompanying reduction of the cofactor.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/31381312/",
+              "title": "MftD Catalyzes the Formation of a Biologically Active Redox Center in the Biosynthesis of the Ribosomally Synthesized and Post-translationally Modified Redox Cofactor Mycofactocin.",
+              "claim": "HPLC detects carvone in the MsCDH/carveol/PMFT assay, and mass spectrometry supports formation of reduced PMFT.",
+              "locator": "Results, PMFT is Redox and Functionally Active In Vitro; Figure 6C-D; MsCDH-Carveol Modification Reactions"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

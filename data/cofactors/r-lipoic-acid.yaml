@@ -110,6 +110,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/r-lipoic-acid/2026-12-10T053527Z-antigravity-curator-97335f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:24:58Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/r-lipoic-acid/2026-12-11T062458Z-codex-causal-curator-ae505e.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "r-lipoate-ecoli-cofactor-incorporation",
+      "title": "Supplied R-lipoic acid is incorporated into bacterial pyruvate-dehydrogenase cofactor groups",
+      "organism": "Escherichia coli cells and their partially purified pyruvate dehydrogenase complex",
+      "context": "Comparison of radiolabeled lipoic-acid enantiomer uptake and autoradiographic detection of covalent incorporation into the E2 component.",
+      "limitations": [
+        "The anchor is supplied free R-lipoic acid. The incorporated lipoyl group is amide-linked to protein lysine and is not chemically identical to the free acid.",
+        "ENABLES summarizes cellular supply leading to cofactor incorporation, not direct one-step attachment of unactivated free acid or activity of an isolated ligase.",
+        "Cellular uptake and covalent cofactor incorporation are distinct: the S-enantiomer was taken up but was not detected as the covalently incorporated cofactor in the reported experiment.",
+        "The primary abstract does not establish every intervening ligation step, enzyme-complex flux or universal microbial dependence on externally supplied lipoic acid."
+      ],
+      "nodes": [
+        {
+          "id": "r-lipoate",
+          "label": "Supplied free R-lipoic acid reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:30314"
+        },
+        {
+          "id": "incorporation",
+          "label": "Covalent incorporation of lipoyl cofactor into E. coli pyruvate-dehydrogenase E2",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "supplies-covalent-lipoyl-group",
+          "subject": "r-lipoate",
+          "relation": "ENABLES",
+          "object": "incorporation",
+          "statement": "R-lipoic acid supplied to E. coli cells is incorporated into the covalently linked cofactor group of the E2 component.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/1515058/",
+              "title": "Incorporation of the enantiomers of lipoic acid into the pyruvate dehydrogenase complex from Escherichia coli in vivo.",
+              "claim": "Radiolabel uptake and autoradiography of the partially purified complex distinguish incorporation of R-lipoic acid from the S-enantiomer.",
+              "locator": "Abstract, radiolabeled enantiomer uptake and E2 autoradiography"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
