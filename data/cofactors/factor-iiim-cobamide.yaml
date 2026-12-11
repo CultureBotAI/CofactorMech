@@ -1,0 +1,91 @@
+{
+  "id": "CofactorMech:factor-iiim-cobamide",
+  "name": "5-methoxybenzimidazolylcob(I)amide (Factor IIIm)",
+  "chemical_id": "CHEBI:157765",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "5-methoxybenzimidazolylcob(I)amide (Factor IIIm) is represented by the precise ChEBI entity CHEBI:157765 (2-star reduced Co(I) monoanion anchor; note upstream ChEBI SMILES draws Co(I) base-on with the methoxy substituent at C6 relative to ribose-N1). 5-Methoxybenzimidazolylcobamide (Factor IIIm) is a bacterial cobamide prosthetic group carrying 5-methoxybenzimidazole as its lower axial ligand instead of 5,6-dimethylbenzimidazole (cobalamin) or 5-hydroxybenzimidazole (Factor III, CHEBI:17679). In the acetogen Neomoorella thermoacetica (formerly Clostridium thermoaceticum / Moorella thermoacetica), the native 88-kDa corrinoid/iron-sulfur protein (CoFeSP; UniProtKB:Q07340/Q07341) carries 5-methoxybenzimidazolylcobamide as its Wood-Ljungdahl pathway methyl carrier alongside one [4Fe-4S] cluster, cycling spectroscopically through Co(I), base-off Co(II), and base-off methylated Co(III) states (distinct from ChEBI's base-on methylated sibling CHEBI:157767). Reconstituted recombinant CoFeSP uses either vitamin B12 or native 5-methoxybenzimidazolylcobamide with equal efficiency in vitro. UniProt annotates CHEBI:157765 binding sites on both Q07340 (e.g., Thr-340, curator-inferred ECO:0000305 PMID:22419154 and ECO:0007744 PDB:4DJD) and Q07341 (Pro-188, ECO:0000269 PMID:22419154 and ECO:0007744 PDB:4DJD); however, the Methods text of PMID:22419154 (PMC3326194, native M. thermoacetica ATCC 39073 CoFeSP-MeTr) notes that thermal disorder of the B12-domain yielded weak density for benzimidazolyl substituents, so the crystallographic coordinates model a 5,6-dimethylbenzimidazole cobalamin lower ligand (unmethylated cobalamin or methylcobalamin) and cannot independently confirm the 5-methoxy substituent from electron density alone. Cofactor roles are organism- and enzyme-context annotations and do not establish bioavailability or a universal requirement.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:157765",
+      "title": "ChEBI CHEBI:157765",
+      "claim": "ChEBI assigns a cofactor role (CHEBI:23357) to CHEBI:157765.",
+      "locator": "JSON Pointer /roles_classification",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q07340.json",
+      "title": "UniProt Neomoorella thermoacetica CoFeSP large subunit function (Q07340)",
+      "claim": "UniProtKB:Q07340 (Neomoorella thermoacetica CoFeSP large subunit) FUNCTION comment states it binds 5-methoxybenzimidazolylcobamide methylated by AcsE with experimental ECO:0000269 evidence (PMIDs 2821001, 22419154, 2911576, 8449924).",
+      "locator": "JSON Pointer /comments/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q07340.json",
+      "title": "UniProt Neomoorella thermoacetica CoFeSP large subunit binding site (Q07340)",
+      "claim": "UniProtKB:Q07340 binding-site feature at Thr-340 (alongside Thr-346, 370-373, and Ala-433) annotates CHEBI:157765 citing curator-inferred ECO:0000305 (PMID 22419154) and ECO:0007744 (PDB:4DJD).",
+      "locator": "JSON Pointer /features/7",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q07341.json",
+      "title": "UniProt Neomoorella thermoacetica CoFeSP small subunit binding site (Q07341)",
+      "claim": "UniProtKB:Q07341 (Neomoorella thermoacetica CoFeSP small subunit) binding-site feature at Pro-188 annotates CHEBI:157765 citing experimental ECO:0000269 (PMID 22419154) and ECO:0007744 (PDB:4DJD).",
+      "locator": "JSON Pointer /features/2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/2821001/",
+      "title": "Ragsdale, Lindahl and Munck (1987) J Biol Chem",
+      "claim": "Homogeneous native 88-kDa CoFeSP purified from Clostridium thermoaceticum contains 5-methoxybenzimidazolylcobamide cycling through Co(I), base-off Co(II), and base-off methylated Co(III) states alongside one [4Fe-4S] cluster.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8449924/",
+      "title": "Lu et al. (1993) J Biol Chem",
+      "claim": "Reconstituted recombinant Clostridium thermoaceticum CoFeSP contains 1 mol corrinoid Co and 1 mol [4Fe-4S] per alpha-beta dimer and uses either vitamin B12 or native 5-methoxybenzimidazolylcobamide with equal efficiency as a methyl carrier.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/22419154/",
+      "title": "Kung et al. (2012) Nature (PMC3326194)",
+      "claim": "Crystal structures and in crystallo spectroscopy of native Moorella thermoacetica ATCC 39073 CoFeSP-MeTr capture B12-dependent methyl transfer, but the Methods text notes B12-domain thermal disorder precluded crystallographic confirmation of the 5-methoxy substituent so the models use a 5,6-dimethylbenzimidazole cobalamin lower ligand (unmethylated or methylated).",
+      "locator": "JSON Pointer /curator_summary",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only"
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "No verified direct supplier or documented precursor link in the 162-record current-role MediaIngredientMech candidate queue at commit 0529fc6bc065bfa04aba0aed234f6b0cfad6a142; biosynthesized, covalently assembled, or unmapped/MINERAL_SOURCE salts are not silently inferred."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "No matching cofactor-requirement concept or independently UniProt-verified microbial EC canonical_example for CHEBI:157765 was found in ProteinTraitsMech at commit 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f; UniProtKB:Q07340 and Q07341 annotate CHEBI:157765 in Binding site features (and Q07340 mentions 5-methoxybenzimidazolylcobamide in FUNCTION prose) rather than structured COFACTOR entries for CHEBI:157765."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "No verified exact-identifier or conjugate-form cofactor-use or biosynthesis edge was found in the complete 282-record PathwayMech snapshot at commit 9584009d49579267233124f4a1057b9425a007d9. Broader or narrower chemical classes are not substituted."
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-11T01:53:33Z",
+      "curator": "antigravity-curator",
+      "action": "CREATE",
+      "summary": "Curate Factor IIIm cobamide with verified ChEBI, UniProt Q07340/Q07341 and primary CoFeSP evidence",
+      "history_file": "history/records/factor-iiim-cobamide/2026-12-11T015333Z-antigravity-curator-8d65bf.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T02:19:54Z",
+      "curator": "antigravity-curator",
+      "action": "EDIT",
+      "summary": "Remediate adversarial review findings M2, M3, m3, m5 and I1 on factor-iiim-cobamide",
+      "history_file": "history/records/factor-iiim-cobamide/2026-12-11T021954Z-antigravity-curator-1e0006.yaml"
+    }
+  ]
+}

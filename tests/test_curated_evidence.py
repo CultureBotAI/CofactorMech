@@ -30,6 +30,18 @@ def record(slug):
     ("coenzyme-f430", "20520712", "activates methane"),
     ("ferriheme-b", "14646074", "Proteus mirabilis"),
     ("ferriheme-b", "9479449", "oxoferryl"),
+    ("factor-iiim-cobamide", "2821001", "Neomoorella thermoacetica"),
+    ("factor-iiim-cobamide", "8449924", "equal efficiency"),
+    ("divinyl-chlorophyll-a-prime", "27334004", "four marine Prochlorococcus strains"),
+    ("geranylgeranyl-bacteriochlorophyll-a", "34323477", "2.76 A"),
+    ("geranylgeranyl-bacteriochlorophyll-a", "24301602", "Rhodospirillum rubrum"),
+    ("geranylgeranyl-bacteriochlorophyll-a", "11872709", "bchP variant"),
+    ("geranylgeranyl-bacteriochlorophyll-a", "12719425", "functionally substitute"),
+    ("adenosylpseudocobalamin", "221006", "Lactobacillus leichmannii"),
+    ("adenosylpseudocobalamin", "10940017", "Clostridium cochlearium"),
+    ("adenosylpseudocobalamin", "17888910", "Lactobacillus reuteri CRL1098"),
+    ("adenosylpseudocobalamin", "19889098", "CbiZ"),
+    ("adenosylpseudocobalamin", "27040778", "Synechococcus"),
 ])
 def test_chemical_claim_keeps_its_primary_observation(slug, pmid, context, paper_sources):
     data = record(slug)
@@ -158,3 +170,70 @@ def test_metal_exclusions_acknowledge_in_vivo_strontium_substitution():
     provenance = (ROOT / "data" / "provenance" / "README.md").read_text()
     assert "14990562" in provenance
     assert "zero\n    eukaryotic or physiological metalloenzyme roles exist" not in provenance
+
+
+def test_factor_iiim_discloses_pdb_modeling_caveat_and_uniprot_support(paper_sources):
+    cofactor = record("factor-iiim-cobamide")
+    assert cofactor["chemical_id"] == "CHEBI:157765"
+    assert {"2821001", "8449924", "22419154"} <= pubmed_ids(cofactor["evidence"])
+    q07340_locs = {
+        e["locator"]
+        for e in cofactor["evidence"]
+        if e["reference"] == "https://rest.uniprot.org/uniprotkb/Q07340.json"
+    }
+    assert {"JSON Pointer /comments/0", "JSON Pointer /features/7"} <= q07340_locs
+    assert any(
+        e["reference"] == "https://rest.uniprot.org/uniprotkb/Q07341.json"
+        and e["locator"] == "JSON Pointer /features/2"
+        for e in cofactor["evidence"]
+    )
+    pmc_entry = next(
+        e for e in cofactor["evidence"] if e["reference"] == "https://pubmed.ncbi.nlm.nih.gov/22419154/"
+    )
+    summary = pointer(paper_sources[pmc_entry["reference"]], pmc_entry["locator"])
+    assert "thermal disorder" in summary and "XXXX" in summary
+    desc = cofactor["description"]
+    assert "CHEBI:157767" in desc and "base-on" in desc
+    assert "thermal disorder" in desc and "5,6-dimethylbenzimidazole" in desc
+
+
+def test_divinyl_chlorophyll_a_prime_scopes_rule_based_uniprot_and_hplc():
+    cofactor = record("divinyl-chlorophyll-a-prime")
+    assert cofactor["chemical_id"] == "CHEBI:189420"
+    assert "27334004" in pubmed_ids(cofactor["evidence"])
+    desc = cofactor["description"]
+    assert "review" in desc.lower()
+    assert "ECO:0000255" in desc and "ECO:0000250" in desc
+    assert "His-698" in desc and "remains pending" in desc
+
+
+def test_geranylgeranyl_bchla_distinguishes_native_r_rubrum_and_bchp_substitution():
+    cofactor = record("geranylgeranyl-bacteriochlorophyll-a")
+    assert cofactor["chemical_id"] == "CHEBI:91131"
+    assert {"34323477", "24301602", "11872709", "12719425"} <= pubmed_ids(cofactor["evidence"])
+    qian = next(
+        e for e in cofactor["evidence"] if e["reference"] == "https://pubmed.ncbi.nlm.nih.gov/12719425/"
+    )
+    assert qian["title"].startswith("Qian et al. (2003)")
+    desc = cofactor["description"]
+    assert "CHEBI:30033" in desc and "Rhodobacter sphaeroides bchP" in desc
+
+
+def test_adenosylpseudocobalamin_scopes_n7_structure_and_ortholog_selectivity(paper_sources):
+    cofactor = record("adenosylpseudocobalamin")
+    assert cofactor["chemical_id"] == "CHEBI:48573"
+    assert {"COENZYME", "PROSTHETIC_GROUP"} == set(cofactor["categories"])
+    assert {"221006", "10940017", "17888910", "31551329", "19889098", "27040778"} <= pubmed_ids(
+        cofactor["evidence"]
+    )
+    pmc_entry = next(
+        e for e in cofactor["evidence"] if e["reference"] == "https://pubmed.ncbi.nlm.nih.gov/31551329/"
+    )
+    summary = pointer(paper_sources[pmc_entry["reference"]], pmc_entry["locator"])
+    assert "CN[Ade]Cba" in summary and "Ado[2-MeAde]Cba" in summary
+    desc = cofactor["description"]
+    assert "alpha-N7-glycosidic" in desc and "N9-adenyl" in desc
+    assert "cob(II)amide" in desc
+    assert "Ado[Ade]Cba" in desc and "CN[Ade]Cba" in desc and "Ado[2-MeAde]Cba" in desc
+    assert "certain microalgal species" in desc
+    assert "orders of magnitude less bioavailable than cobalamin to several B12-dependent" not in desc

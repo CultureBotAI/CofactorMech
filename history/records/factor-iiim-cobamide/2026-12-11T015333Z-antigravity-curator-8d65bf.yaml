@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/factor-iiim-cobamide.yaml",
+    "slug": "factor-iiim-cobamide"
+  },
+  "session": {
+    "id": "2026-12-11T015333Z-antigravity-curator-8d65bf",
+    "timestamp": "2026-12-11T01:53:33Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate Factor IIIm cobamide with verified ChEBI, UniProt Q07340/Q07341 and primary CoFeSP evidence",
+      "details": "Add 5-methoxybenzimidazolylcob(I)amide (CHEBI:157765) backed by Neomoorella thermoacetica CoFeSP UniProt binding-site/function annotations and primary characterization (PMIDs 2821001, 8449924, 22419154)."
+    }
+  ]
+}

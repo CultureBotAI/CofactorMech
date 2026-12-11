@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/adenosylpseudocobalamin.yaml",
+    "slug": "adenosylpseudocobalamin"
+  },
+  "session": {
+    "id": "2026-12-11T015405Z-antigravity-curator-38a30c",
+    "timestamp": "2026-12-11T01:54:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "antigravity-curator",
+        "model": "Gemini",
+        "agent_tool": "antigravity"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "Curate adenosylpseudocobalamin with verified ChEBI and primary bacterial enzymatic and selectivity evidence",
+      "details": "Add adenosylpseudocobalamin (CHEBI:48573) backed by L. leichmannii RNR catalysis (PMID 221006), NMR identification of native 7-adeninylcobamide scaffolds (PMIDs 10940017, 17888910), MCM ortholog selectivity (PMID 31551329), CbiZ remodeling (PMID 19889098), and cyanobacterial/microalgal bioavailability contrast (PMID 27040778)."
+    }
+  ]
+}

@@ -101980,6 +101980,1280 @@
           ]
         }
       }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:157765",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/157765/",
+      "retrieved_at": "2026-12-11T01:16:32Z",
+      "source_sha256": "9f226cc3db6ec25ab7175761614e3a6e9d17697b6c7e280354c42c418ef30be9",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields; omitted source fields are not reconstructed.",
+      "data": {
+        "chebi_accession": "CHEBI:157765",
+        "name": "5-methoxybenzimidazolylcob(I)amide(1\u2212)",
+        "ascii_name": "5-methoxybenzimidazolylcob(I)amide(1-)",
+        "modified_on": null,
+        "ontology_relations": {
+          "incoming_relations": [],
+          "outgoing_relations": [
+            {
+              "init_id": 157765,
+              "final_id": 58945,
+              "relation_type": "is a",
+              "init_name": "5-methoxybenzimidazolylcob(I)amide(1\u2212)",
+              "final_name": "organophosphate oxoanion"
+            },
+            {
+              "init_id": 157765,
+              "final_id": 33913,
+              "relation_type": "is a",
+              "init_name": "5-methoxybenzimidazolylcob(I)amide(1\u2212)",
+              "final_name": "corrinoid"
+            }
+          ]
+        },
+        "chemical_data": {
+          "formula": "C61H86CoN13O15P",
+          "charge": -1,
+          "mass": "1331.342",
+          "monoisotopic_mass": "1330.54414"
+        },
+        "database_accessions": {
+          "CITATION": [
+            {
+              "accession_number": "2821001",
+              "source_name": "PubMed",
+              "url": "http://europepmc.org/abstract/MED/2821001"
+            },
+            {
+              "accession_number": "5880685",
+              "source_name": "PubMed",
+              "url": "http://europepmc.org/abstract/MED/5880685"
+            }
+          ]
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "definition": "An organic molecule or ion (usually a metal ion) that is required by an enzyme for its activity. It may be attached either loosely (coenzyme) or tightly (prosthetic group)."
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:189420",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/189420/",
+      "retrieved_at": "2026-12-11T01:17:12Z",
+      "source_sha256": "bbdd5e7893cb0be0469d5c255ba6b869e8748f52e5e4359a110cbf0db2f3187e",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields; omitted source fields are not reconstructed.",
+      "data": {
+        "chebi_accession": "CHEBI:189420",
+        "name": "divinylchlorophyll <em>a'</em>",
+        "ascii_name": "divinylchlorophyll a'",
+        "modified_on": null,
+        "ontology_relations": {
+          "incoming_relations": [],
+          "outgoing_relations": [
+            {
+              "init_id": 189420,
+              "final_id": 28966,
+              "relation_type": "is a",
+              "init_name": "divinylchlorophyll <em>a'</em>",
+              "final_name": "chlorophyll"
+            }
+          ]
+        },
+        "chemical_data": {
+          "formula": "C55H70MgN4O5",
+          "charge": 0,
+          "mass": "891.493",
+          "monoisotopic_mass": "890.51966"
+        },
+        "database_accessions": {},
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "definition": "An organic molecule or ion (usually a metal ion) that is required by an enzyme for its activity. It may be attached either loosely (coenzyme) or tightly (prosthetic group)."
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:91131",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/91131/",
+      "retrieved_at": "2026-12-11T01:17:13Z",
+      "source_sha256": "eff133b21e9166280cc825ecdbafe7a7fa9e4b3543cbd9d1ee38f47c60f57d53",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields; omitted source fields are not reconstructed.",
+      "data": {
+        "chebi_accession": "CHEBI:91131",
+        "name": "geranylgeranyl bacteriochlorophyllide <em>a</em>",
+        "ascii_name": "geranylgeranyl bacteriochlorophyllide a",
+        "modified_on": "2016-02-09T11:17:26Z",
+        "ontology_relations": {
+          "incoming_relations": [],
+          "outgoing_relations": [
+            {
+              "init_id": 91131,
+              "final_id": 81546,
+              "relation_type": "has functional parent",
+              "init_name": "geranylgeranyl bacteriochlorophyllide <em>a</em>",
+              "final_name": "bacteriochlorophyllide a"
+            },
+            {
+              "init_id": 91131,
+              "final_id": 46762,
+              "relation_type": "has functional parent",
+              "init_name": "geranylgeranyl bacteriochlorophyllide <em>a</em>",
+              "final_name": "(<i>E</i>,<i>E</i>,<i>E</i>)-geranylgeraniol"
+            },
+            {
+              "init_id": 91131,
+              "final_id": 33308,
+              "relation_type": "is a",
+              "init_name": "geranylgeranyl bacteriochlorophyllide <em>a</em>",
+              "final_name": "carboxylic ester"
+            },
+            {
+              "init_id": 91131,
+              "final_id": 28966,
+              "relation_type": "is a",
+              "init_name": "geranylgeranyl bacteriochlorophyllide <em>a</em>",
+              "final_name": "chlorophyll"
+            }
+          ]
+        },
+        "chemical_data": {
+          "formula": "C55H68MgN4O6",
+          "charge": 0,
+          "mass": "905.476",
+          "monoisotopic_mass": "904.49893"
+        },
+        "database_accessions": {
+          "REGISTRY_NUMBER": [
+            {
+              "accession_number": "9250438",
+              "source_name": "Reaxys",
+              "url": null
+            }
+          ],
+          "MANUAL_X_REF": [
+            {
+              "accession_number": "CPD-9088",
+              "source_name": "MetaCyc",
+              "url": "https://bioregistry.io/metacyc.compound:CPD-9088"
+            }
+          ]
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "definition": "An organic molecule or ion (usually a metal ion) that is required by an enzyme for its activity. It may be attached either loosely (coenzyme) or tightly (prosthetic group)."
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:48573",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/48573/",
+      "retrieved_at": "2026-12-11T01:17:15Z",
+      "source_sha256": "88206f100c1c2edb4305d776c65fa73a5b5be201be1d6a708163f7af8ed5f7bf",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields; omitted source fields are not reconstructed.",
+      "data": {
+        "chebi_accession": "CHEBI:48573",
+        "name": "adenosylpseudocoenzyme B<small><sub>12</sub></small>",
+        "ascii_name": "adenosylpseudocoenzyme B12",
+        "modified_on": "2014-05-22T15:16:26Z",
+        "ontology_relations": {
+          "incoming_relations": [],
+          "outgoing_relations": [
+            {
+              "init_id": 48573,
+              "final_id": 48572,
+              "relation_type": "is a",
+              "init_name": "adenosylpseudocoenzyme B<small><sub>12</sub></small>",
+              "final_name": "pseudocoenzyme B<small><sub>12</sub></small>"
+            }
+          ]
+        },
+        "chemical_data": {
+          "formula": "C68H95CoN21O17P",
+          "charge": 0,
+          "mass": "1568.545",
+          "monoisotopic_mass": "1567.62844"
+        },
+        "database_accessions": {
+          "REGISTRY_NUMBER": [
+            {
+              "accession_number": "9382442",
+              "source_name": "Beilstein",
+              "url": null
+            }
+          ]
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "definition": "An organic molecule or ion (usually a metal ion) that is required by an enzyme for its activity. It may be attached either loosely (coenzyme) or tightly (prosthetic group)."
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q07340.json",
+      "retrieved_at": "2026-12-11T01:27:46Z",
+      "source_sha256": "5c7545dcd9735ca3394ef9d9833008f622cb029f88efa6d8745ddbc8bf657a6d",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields and identified short factual excerpts; omitted source fields are not reconstructed.",
+      "data": {
+        "primaryAccession": "Q07340",
+        "entryAudit": {
+          "firstPublicDate": "1995-02-01",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2007-01-23",
+          "entryVersion": 107,
+          "sequenceVersion": 2
+        },
+        "organism": {
+          "scientificName": "Neomoorella thermoacetica",
+          "commonName": "Clostridium thermoaceticum",
+          "taxonId": 1525,
+          "lineage": [
+            "Bacteria",
+            "Bacillati",
+            "Bacillota",
+            "Clostridia",
+            "Neomoorellales",
+            "Neomoorellaceae",
+            "Neomoorella"
+          ]
+        },
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "22419154"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "2821001"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "2911576"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "8449924"
+                  }
+                ],
+                "value": "Acts as a methyl group carrier in the anaerobic acetyl-CoA pathway (Wood-Ljungdahl pathway) of carbon monoxide and carbon dioxide fixation. Binds the corrinoid 5-methoxybenzimidazolylcobamide which is then methylated by the AcsE subunit (PubMed:2821001)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "COFACTOR"
+          },
+          {
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "INTERACTION"
+          }
+        ],
+        "features": [
+          {
+            "type": "Initiator methionine"
+          },
+          {
+            "type": "Chain"
+          },
+          {
+            "type": "Domain"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 340,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 340,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:157765"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22419154"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "4DJD"
+              }
+            ],
+            "ligand": {
+              "name": "5-methoxybenzimidazolylcob(I)amide",
+              "id": "ChEBI:CHEBI:157765"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 346,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 346,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:157765"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22419154"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "4DJD"
+              }
+            ],
+            "ligand": {
+              "name": "5-methoxybenzimidazolylcob(I)amide",
+              "id": "ChEBI:CHEBI:157765"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 370,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 373,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:157765"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22419154"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "4DJD"
+              }
+            ],
+            "ligand": {
+              "name": "5-methoxybenzimidazolylcob(I)amide",
+              "id": "ChEBI:CHEBI:157765"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 433,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 433,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:157765"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305",
+                "source": "PubMed",
+                "id": "22419154"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "4DJD"
+              }
+            ],
+            "ligand": {
+              "name": "5-methoxybenzimidazolylcob(I)amide",
+              "id": "ChEBI:CHEBI:157765"
+            }
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q07341.json",
+      "retrieved_at": "2026-12-11T01:27:47Z",
+      "source_sha256": "536208c2ee8e32d40b700396121c02c72c10072425c6ec2ddac0181e1614c89a",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields and identified short factual excerpts; omitted source fields are not reconstructed.",
+      "data": {
+        "primaryAccession": "Q07341",
+        "entryAudit": {
+          "firstPublicDate": "1995-02-01",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2007-01-23",
+          "entryVersion": 112,
+          "sequenceVersion": 2
+        },
+        "organism": {
+          "scientificName": "Neomoorella thermoacetica",
+          "commonName": "Clostridium thermoaceticum",
+          "taxonId": 1525,
+          "lineage": [
+            "Bacteria",
+            "Bacillati",
+            "Bacillota",
+            "Clostridia",
+            "Neomoorellales",
+            "Neomoorellaceae",
+            "Neomoorella"
+          ]
+        },
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "22419154"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "2911576"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "8449924"
+                  }
+                ],
+                "value": "Acts as a methyl group carrier in the anaerobic acetyl-CoA pathway (Wood-Ljungdahl pathway) of carbon monoxide and carbon dioxide fixation"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "INTERACTION"
+          }
+        ],
+        "features": [
+          {
+            "type": "Initiator methionine"
+          },
+          {
+            "type": "Chain"
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 188,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 188,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:157765"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22419154"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "4DJD"
+              }
+            ],
+            "ligand": {
+              "name": "5-methoxybenzimidazolylcob(I)amide",
+              "id": "ChEBI:CHEBI:157765"
+            }
+          },
+          {
+            "type": "Sequence conflict"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Helix"
+          },
+          {
+            "type": "Turn"
+          },
+          {
+            "type": "Beta strand"
+          },
+          {
+            "type": "Helix"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://rest.uniprot.org/uniprotkb/Q9L4N4.json",
+      "retrieved_at": "2026-12-11T01:27:45Z",
+      "source_sha256": "548c409b15fcd497b58e862bf90abba0a6d6189ebad0beeba3ce179778e2d4a4",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected factual fields and identified short factual excerpts; omitted source fields are not reconstructed.",
+      "data": {
+        "primaryAccession": "Q9L4N4",
+        "entryAudit": {
+          "firstPublicDate": "2001-10-18",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2003-09-26",
+          "entryVersion": 144,
+          "sequenceVersion": 2
+        },
+        "organism": {
+          "scientificName": "Prochlorococcus marinus (strain SARG / CCMP1375 / SS120)",
+          "taxonId": 167539,
+          "lineage": [
+            "Bacteria",
+            "Bacillati",
+            "Cyanobacteriota",
+            "Cyanophyceae",
+            "Synechococcales",
+            "Prochlorococcaceae",
+            "Prochlorococcus"
+          ]
+        },
+        "comments": [
+          {
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY"
+          },
+          {
+            "commentType": "COFACTOR",
+            "note": {
+              "texts": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "PSI electron transfer chain: 5 divinyl chlorophyll a, 1 divinyl chlorophyll a', 2 phylloquinones and 3 4Fe-4S clusters. PSI core antenna: 90 divinyl chlorophyll a, 22 carotenoids, 3 phospholipids and 1 galactolipid. P700 is a divinyl chlorophyll a/divinyl chlorophyll a' dimer, A0 is one or more divinylchlorophyll a, A1 is one or both phylloquinones and FX is a shared 4Fe-4S iron-sulfur center."
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION"
+          },
+          {
+            "commentType": "INDUCTION"
+          },
+          {
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Transmembrane"
+          },
+          {
+            "type": "Region"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 698,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 698,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "axial binding residue",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:189420"
+              },
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:25107"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "HAMAP-Rule",
+                "id": "MF_00458"
+              }
+            ],
+            "ligand": {
+              "name": "divinylchlorophyll a'",
+              "id": "ChEBI:CHEBI:189420",
+              "label": "A1"
+            },
+            "ligandPart": {
+              "name": "Mg",
+              "id": "ChEBI:CHEBI:25107"
+            }
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Binding site"
+          },
+          {
+            "type": "Sequence conflict"
+          },
+          {
+            "type": "Sequence conflict"
+          }
+        ]
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/2821001/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A2821001+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:40:00Z",
+      "source_sha256": "4f94c0a89d2715fc8fdda21fd0df4a72b0fe52a8848802f7854547d4971d519a",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "2821001",
+              "source": "MED",
+              "title": "M\u00f6ssbauer, EPR, and optical studies of the corrinoid/iron-sulfur protein involved in the synthesis of acetyl coenzyme A by Clostridium thermoaceticum.",
+              "doi": "10.1016/s0021-9258(18)47936-7",
+              "abstract_finding": "Biochemical and spectroscopic analysis of homogeneous 88-kDa corrinoid/iron-sulfur protein isolated from Clostridium thermoaceticum identifies 5-methoxybenzimidazolylcobamide as its native corrinoid, occurring as reduced Co(I), as-isolated base-off Co(II), and methylated base-off Co(III) states alongside one [4Fe-4S] cluster."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8449924/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8449924+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:40:30Z",
+      "source_sha256": "bc494b81e2f8c2ffbd120a76ab9b3a2bfd1c0b7f3477260e99e04397d0231b35",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "8449924",
+              "source": "MED",
+              "title": "Sequence and expression of the gene encoding the corrinoid/iron-sulfur protein from Clostridium thermoaceticum and reconstitution of the recombinant protein to full activity.",
+              "doi": "10.1016/s0021-9258(18)53364-0",
+              "abstract_finding": "Cloning, sequencing, and urea-refolding reconstitution of recombinant Clostridium thermoaceticum corrinoid/iron-sulfur protein subunits demonstrate 1 mol corrinoid Co and 1 mol [4Fe-4S] per alpha-beta heterodimer and equal methyl-carrier efficiency when reconstituted with vitamin B12 or with native 5-methoxybenzimidazolylcobamide."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/27334004/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A27334004+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:38:25Z",
+      "source_sha256": "15e6fd8857920257ceb1f3555f08f2e8d23c192c3abf27726f7b426fb1d92b60",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "27334004",
+              "source": "MED",
+              "title": "Unique chlorophylls in picoplankton Prochlorococcus sp. \"Physicochemical properties of divinyl chlorophylls, and the discovery of monovinyl chlorophyll b as well as divinyl chlorophyll b in the species Prochlorococcus NIES-2086\".",
+              "doi": "10.1007/s11120-016-0283-5",
+              "abstract_finding": "Review article summarizing normal- and reversed-phase HPLC profiling across four marine Prochlorococcus strains that detects low-abundance divinyl chlorophyll a' alongside divinyl pheophytin a while finding no monovinyl chlorophyll a' or monovinyl pheophytin a, pointing toward divinyl-type reaction-center chlorophylls in Photosystem I and Photosystem II."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/34323477/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34323477+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:38:51Z",
+      "source_sha256": "c69f6ea45430c6421163eb802f14b7af0749ed868172d36fd336dc14a3adac80",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "34323477",
+              "source": "MED",
+              "title": "Cryo-EM Structure of the Photosynthetic LH1-RC Complex from <i>Rhodospirillum rubrum</i>.",
+              "doi": "10.1021/acs.biochem.1c00360",
+              "abstract_finding": "2.76 A cryo-EM structure of the native Rhodospirillum rubrum LH1-RC photosynthetic core complex resolves geranylgeranyl-esterified bacteriochlorophyll a (BChl a_G) bound within a 16-subunit alpha-beta LH1 ring, with beta-coordinated geranylgeraniol chains folded upward to contact neighboring alpha-coordinated bacteriochlorin macrocycles."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24301602/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A24301602+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:38:52Z",
+      "source_sha256": "4af5c4a406c2157305716f2c761b1015fdb386046b8dfd167bf702c808108160",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "24301602",
+              "source": "MED",
+              "title": "The size of the photosynthetic unit in purple bacteria.",
+              "doi": "10.1007/bf00020450",
+              "abstract_finding": "Normal-phase HPLC analysis of core-antenna purple bacteria shows that wild-type Rhodospirillum rubrum carries solely geranylgeranyl-esterified bacteriochlorophyll a (BChl a_GG) whereas its bacteriopheophytin carries a phytyl tail."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11872709/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11872709+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:38:53Z",
+      "source_sha256": "ca2c93b6a622c070acb5b05c38e4f244bbc992aae3089eea1632f316675c8297",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "11872709",
+              "source": "MED",
+              "title": "Rhodospirillum rubrum possesses a variant of the bchP gene, encoding geranylgeranyl-bacteriopheophytin reductase.",
+              "doi": "10.1128/jb.184.6.1578-1586.2002",
+              "abstract_finding": "Genetic and complementation analyses show Rhodospirillum rubrum carries a naturally altered bchP gene encoding a geranylgeranyl-bacteriopheophytin reductase that reduces bacteriopheophytin only and leaves BChl a_GG unreduced, whereas introducing Rhodobacter sphaeroides bchP restores phytylated bacteriochlorophyll a."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/12719425/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A12719425+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:39:59Z",
+      "source_sha256": "0942a08d0210ede3bd3e4f74594920fd0c08da74d23f2060b46ec0029cad0381",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "12719425",
+              "source": "MED",
+              "title": "A reaction center-light-harvesting 1 complex (RC-LH1) from a Rhodospirillum rubrum mutant with altered esterifying pigments: characterization by optical spectroscopy and cryo-electron microscopy.",
+              "doi": "10.1074/jbc.m302753200",
+              "abstract_finding": "Optical spectroscopy and 9 A 2D cryo-EM of a Rhodospirillum rubrum transconjugant expressing Rhodobacter sphaeroides bchP demonstrate that phytylated bacteriochlorophyll a can replace native BChl a_GG in vivo within functional 16-subunit RC-LH1 complexes supporting photosynthetic growth."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/221006/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A221006+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:37:01Z",
+      "source_sha256": "8ace4b39dfda3bb30e94ff4d7b3e8feac5bab362730c2bd4a7e469f3ff4b3bb3",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "221006",
+              "source": "MED",
+              "title": "Mechanism of Lactobacillus leichmannii ribonucleotide reductase studied with Coalpha-[alpha-(Aden-9-yl)]-Cobeta-adenosylcobamide (Pseudocoenzyme B12) as coenzyme.",
+              "doi": "10.1021/bi00578a031",
+              "abstract_finding": "EPR comparison of Clostridium tetanomorphum pseudocoenzyme B12 reacting as coenzyme with purified Lactobacillus leichmannii ribonucleotide reductase shows radical-pair EPR intermediates matching those formed with adenosylcobalamin; whereas free cob(II)amide in solution is base-off, cob(II)amide generated by pseudocoenzyme degradation within the catalytic site exhibits nitrogen superhyperfine triplets suggesting a base-on shift upon active-site binding (using historical Aden-9-yl nomenclature later revised to 7-adeninyl by NMR)."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10940017/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A10940017+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:37:23Z",
+      "source_sha256": "5ba55d6d1ed8b34a619357a2d5f9533f2895ccdb0c093c8c22b1b9af61ee7732",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "10940017",
+              "source": "MED",
+              "title": "Native corrinoids from Clostridium cochlearium are adeninylcobamides: spectroscopic analysis and identification of pseudovitamin B(12) and factor A.",
+              "doi": "10.1128/jb.182.17.4773-4782.2000",
+              "abstract_finding": "HPLC, UV-Vis, CD, mass spectrometry, and 1D/2D 1H/13C/15N NMR analysis of corrinoids extracted as Co(beta)-cyano derivatives from obligate anaerobe Clostridium cochlearium identify 7\"-adeninylcobamide (pseudovitamin B12, 60% of total corrinoids) alongside methylated adeninyl homologs as its principal native B12 cofactor scaffold."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17888910/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A17888910+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:37:15Z",
+      "source_sha256": "4c39d6882495b1fa04fcaca51af3809beedb37af28ee20287337a7c01eee3a51",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "17888910",
+              "source": "MED",
+              "title": "Pseudovitamin B(12) is the corrinoid produced by Lactobacillus reuteri CRL1098 under anaerobic conditions.",
+              "doi": "10.1016/j.febslet.2007.09.012",
+              "abstract_finding": "HPLC-DAD, mass spectrometry, and NMR structural characterization prove that Lactobacillus reuteri CRL1098 synthesizes exclusively the 7-adeninylcobamide scaffold (characterized as its Co(beta)-cyano derivative, Coalpha-[alpha-(7-adenyl)]-Cobeta-cyanocobamide) during anaerobic growth."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19889098/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A19889098+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:38:05Z",
+      "source_sha256": "3bff92b72ca907d7d33a200e80b935abba16618f5d2b554936f1d594f558b23f",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "19889098",
+              "source": "MED",
+              "title": "The cobinamide amidohydrolase (cobyric acid-forming) CbiZ enzyme: a critical activity of the cobamide remodelling system of Rhodobacter sphaeroides.",
+              "doi": "10.1111/j.1365-2958.2009.06928.x",
+              "abstract_finding": "Genetic and biochemical experiments establish that CbiZ, a cobyric-acid-forming amidohydrolase in Rhodobacter sphaeroides, is required to initiate remodeling of adenosylpseudocobalamin into adenosylcobalamin needed for growth on acetate, accepting adenosylpseudocobalamin but not adenosylcobalamin as substrate."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/27040778/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A27040778+AND+SRC%3AMED&format=json&resultType=core",
+      "retrieved_at": "2026-12-11T01:37:44Z",
+      "source_sha256": "1bb90f1ee81eeab43c2d3932589427f9ecb867b47d9a8c464ed3952e2d27eca4",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by.",
+      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "id": "27040778",
+              "source": "MED",
+              "title": "Cyanobacteria and Eukaryotic Algae Use Different Chemical Variants of Vitamin B12.",
+              "doi": "10.1016/j.cub.2016.02.041",
+              "abstract_finding": "Analytical and comparative-genomic results demonstrate that marine Synechococcus produces solely pseudocobalamin and that tested eukaryotic microalgae across diverse lineages show far lower bioavailability for pseudocobalamin than for cobalamin, although certain microalgal species can use pseudocobalamin when exogenous 5,6-dimethylbenzimidazole is supplied for remodeling, whereas Synechococcus lacks this remodeling capability."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/22419154/",
+      "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3326194&retmode=xml",
+      "retrieved_at": "2026-12-11T01:49:06Z",
+      "source_sha256": "d57e5479895f407dec8e3d75e4eb9f16b27e86682f37f02a5fbb0a423fb46635",
+      "source_license": "Publication rights reserved or unspecified; curator-authored factual summary only",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with bibliographic metadata from PMC/Europe PMC. Digest covers the fetched full-text XML response; no copyrighted prose is copied.",
+      "data": {
+        "pmid": "22419154",
+        "pmcid": "PMC3326194",
+        "doi": "10.1038/nature10916",
+        "title": "Visualizing molecular juggling within a B12-dependent methyltransferase complex.",
+        "publication_locator": "Methods sections 'Protein Purification', 'Structure Determination of Folate-Free CFeSP/MeTr Structure', and 'In crystallo UV-visible Absorption Spectroscopy on Folate-bound CFeSP/MeTr Crystals to Determine Liganded/Oxidation State of Bound B12 and Folate' in PMC3326194 XML",
+        "curator_summary": "X-ray crystal structures and in crystallo UV-visible spectroscopy of the 220-kDa complex assembled from native Moorella thermoacetica ATCC 39073 CoFeSP and recombinant MeTr capture conformational states of B12-dependent methyl transfer. The Methods text notes that while native M. thermoacetica CoFeSP harbors 5'-methoxybenzimidazolylcobamide, thermal disorder affecting the corrinoid-binding domain and bound B12 left weak density around the benzimidazolyl ring substituents, so the final crystallographic coordinates (three structures deposited with XXXX placeholders in the NIHMS manuscript XML; UniProtKB:Q07340/Q07341 link the folate-free entry as PDB:4DJD) model a 5,6-dimethylbenzimidazole cobalamin lower ligand (unmethylated cobalamin in the folate-free and folate-bound models, and methyl-Co in the reduced folate-bound model) and cannot confirm the 5-methoxy substituent from crystallographic density alone."
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/31551329/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6759758/fullTextXML",
+      "retrieved_at": "2026-12-11T01:38:31Z",
+      "source_sha256": "3f071ff90cb72fd4392196668ef7ebfeb98d09016506501a362e818c516ab96a",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. PMC lists the article license as CC-BY-4.0.",
+      "projection_note": "Curator paraphrase of the primary publication at the locator specified in data, with bibliographic metadata from PMC/Europe PMC. Digest covers the fetched full-text XML response; no copyrighted prose is copied.",
+      "data": {
+        "pmid": "31551329",
+        "pmcid": "PMC6759758",
+        "doi": "10.1128/mbio.01303-19",
+        "title": "Cofactor Selectivity in Methylmalonyl Coenzyme A Mutase, a Model Cobamide-Dependent Enzyme.",
+        "publication_locator": "Results (Fig. 2, Fig. 3, Fig. 5, Fig. S1C, Fig. S5) in PMC6759758 XML",
+        "curator_summary": "In vitro binding assays and bacterial growth assays establish ortholog-specific cobamide lower-ligand selectivity in methylmalonyl-CoA mutase (MCM). Adenosylpseudocobalamin (Ado[Ade]Cba) showed no appreciable binding to Sinorhizobium meliloti MCM (Sm MCM) at low-micromolar concentrations in vitro (Fig. 2B-C, Fig. S1C). In vivo, S. meliloti growth assays supplemented with cyanylated cobamides showed a much higher EC50 for CN[Ade]Cba than for CNCbl (Fig. 5), which uptake controls (Fig. S5) indicate is primarily attributable to enzyme selectivity. By contrast, Escherichia coli MCM bound its native methylated purinyl cobamide Ado[2-MeAde]Cba with highest affinity (Fig. 3A,C), reflecting higher tolerance for purinyl cobamides than Sm MCM."
+      }
     }
   ],
   "inventory": {
