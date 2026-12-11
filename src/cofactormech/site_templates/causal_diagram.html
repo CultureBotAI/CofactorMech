@@ -1,0 +1,25 @@
+{% set diagram = graph|diagram_layout %}
+<figure class="causal-diagram">
+  <figcaption>Arrows point to their targets. Select a node for its definition or a relationship for its recorded details.</figcaption>
+  <div class="causal-scroll" role="region" aria-label="Scrollable causal diagram" tabindex="0">
+    <svg xmlns="http://www.w3.org/2000/svg" role="group" aria-labelledby="{{ prefix }}-title {{ prefix }}-desc"
+         width="{{ diagram.width }}" height="{{ diagram.height }}" viewBox="0 0 {{ diagram.width }} {{ diagram.height }}">
+      <title id="{{ prefix }}-title">{{ graph.title }}</title>
+      <desc id="{{ prefix }}-desc">{{ diagram.nodes|length }} nodes and {{ diagram.edges|length }} directed relationships. Text descriptions follow the diagram.</desc>
+      <defs><marker id="{{ prefix }}-arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 Z"/></marker></defs>
+      {% for edge in diagram.edges %}
+      <a class="causal-arrow" href="#{{ prefix }}-edge-{{ edge.position }}" aria-label="{{ edge.source_label }} — {{ edge.relation }} → {{ edge.target_label }}. Read edge details.">
+        <title>{{ edge.source_label }} — {{ edge.relation }} → {{ edge.target_label }}</title>
+        <path data-source="{{ edge.source }}" data-target="{{ edge.target }}" d="M200 {{ edge.start }} H{{ edge.bend }} V{{ edge.end }} H200" marker-end="url(#{{ prefix }}-arrow)"/>
+        <text x="208" y="{{ edge.start - 3 }}">{{ edge.relation }}</text>
+      </a>
+      {% endfor %}
+      {% for node in diagram.nodes %}
+      <a class="causal-box" href="#{{ prefix }}-node-{{ node.id }}" aria-label="{{ node.label }}. Read node definition.">
+        <rect x="8" y="{{ node.y }}" width="192" height="{{ node.height }}" rx="6"/>
+        {% for line in node.lines %}<text x="17" y="{{ node.y + 21 + 18 * loop.index0 }}">{{ line }}</text>{% endfor %}
+      </a>
+      {% endfor %}
+    </svg>
+  </div>
+</figure>

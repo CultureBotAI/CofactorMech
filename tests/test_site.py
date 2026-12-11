@@ -47,10 +47,14 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
         assert record["id"] in detail
         for link in record.get("related_records", []):
             assert link["status"] in detail and link["source_version"] in detail
-        for graph in record.get("causal_graphs", []):
+        graphs = record.get("causal_graphs", [])
+        assert detail.count('class="causal-diagram"') == len(graphs)
+        for graph_num, graph in enumerate(graphs, 1):
             readable = unescape(detail)
             assert graph["organism"] in readable
-            for edge in graph["edges"]:
+            for edge_num, edge in enumerate(graph["edges"], 1):
+                assert f'href="#record-graph-{graph_num}-edge-{edge_num}"' in detail
+                assert f'id="record-graph-{graph_num}-edge-{edge_num}"' in detail
                 assert edge["statement"] in readable
                 for item in edge["evidence"]:
                     assert item["reference"] in readable
