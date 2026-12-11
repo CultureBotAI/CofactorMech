@@ -3,7 +3,7 @@
   "input_revision": "9fa04433d907c92463815b9be0f89e1084559f1b",
   "scope": "Ten previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/bis-molybdopterin-tungsten.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/7878465/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-bis-molybdopterin-tungsten-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/fe-coproporphyrin-iii.yaml",
@@ -24,7 +27,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/26083961/",
         "https://pubmed.ncbi.nlm.nih.gov/27982566/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-fe-coproporphyrin-iii-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferroheme-d1.yaml",
@@ -34,7 +40,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9760233/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-ferroheme-d1-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/mo-bis-mgd.yaml",
@@ -44,7 +53,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8658134/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-mo-bis-mgd-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/mo-molybdopterin-sulfurated.yaml",
@@ -55,7 +67,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/16597619/",
         "https://pubmed.ncbi.nlm.nih.gov/17649978/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-mo-molybdopterin-sulfurated-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/mo-se-mcd.yaml",
@@ -65,7 +80,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19549881/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-mo-se-mcd-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/nickel-iron-sulfur-nife4s4.yaml",
@@ -75,7 +93,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11593006/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-nickel-iron-sulfur-nife4s4-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/nickel-iron-sulfur-nife4s5.yaml",
@@ -85,7 +106,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11509720/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-nickel-iron-sulfur-nife4s5-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/siroheme.yaml",
@@ -95,7 +119,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9315848/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-siroheme-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/w-bis-mgd.yaml",
@@ -106,7 +133,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/10835270/",
         "https://www.rcsb.org/structure/1E18"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-w-bis-mgd-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -250,5 +280,17 @@
   "access_limitations": [
     "Mo-Se NDH and ferrous coproheme include inspected primary Results/methods. Other edges are bounded by primary abstracts and exact structural identity checks.",
     "Original source response bytes and truthful acquisition provenance are retained privately. Durable local registration and successful Drive publication are distinct states."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119"
+  }
 }
