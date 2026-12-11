@@ -1,0 +1,122 @@
+{
+  "batch_id": "2026-12-11-quinoprotein-07",
+  "input_revision": "c4f58d7fe538a14956e03a6524163221d096b7eb",
+  "scope": "Six previously graph-free records: distinct metal-ion and PQQ effects in bacterial quinoprotein assays. Graph additions and append-only history only; prior fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_pending_independent_scientific_review",
+  "records": [
+    {
+      "path": "data/cofactors/cadmium.yaml",
+      "record_sha256": "c997efc94f442e1f7ae0312b959e66be07285ed438a0284897faac5c8a54202e",
+      "graph_ids": [
+        "cadmium-acalcoaceticus-sgdh-reconstitution"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9266710/"
+      ]
+    },
+    {
+      "path": "data/cofactors/calcium.yaml",
+      "record_sha256": "24a46aa1ee7f5e65e01ae71a3628db441cc7f2e5df649f102e7b878b12a00590",
+      "graph_ids": [
+        "calcium-acalcoaceticus-sgdh-reconstitution"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9266710/"
+      ]
+    },
+    {
+      "path": "data/cofactors/cerium.yaml",
+      "record_sha256": "55154f41ea68deb45de3d7cf7c94d2ad65b0ff4614cc1262f9693b279793d940",
+      "graph_ids": [
+        "cerium-pputida-pedh-ethanol-assay"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/28655819/"
+      ]
+    },
+    {
+      "path": "data/cofactors/lanthanum.yaml",
+      "record_sha256": "03540022be88def67eb2ed389a1fcc85a765ac1147df4460563ff39b879bbfd8",
+      "graph_ids": [
+        "lanthanum-pputida-pedh-ethanol-assay"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/28655819/"
+      ]
+    },
+    {
+      "path": "data/cofactors/magnesium.yaml",
+      "record_sha256": "ba89e9126d5fc61f89af0ef03dd6b66724a7b74192244c2dacb0252648d4f980",
+      "graph_ids": [
+        "magnesium-acalcoaceticus-mgdh-reconstitution"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9578566/"
+      ]
+    },
+    {
+      "path": "data/cofactors/pyrroloquinoline-quinone.yaml",
+      "record_sha256": "f5affc872c4fc14dca9a598ebad6ef335c333a197c3652f93a3261efe8d29705",
+      "graph_ids": [
+        "pqq-acalcoaceticus-sgdh-reconstitution"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8951033/"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8951033/",
+      "artifact_id": "source:valency:pubmed-8951033-json",
+      "artifact_sha256": "0fc4e2b14742e4a0009846a66ab715612a83e990d8624921713ee62654c69bf4",
+      "artifact_record_sha256": "a3a7787ba20411d579fe8974694c310bded48a1516982448dc4bde46161a7d1b",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9266710/",
+      "artifact_id": "source:valency:pubmed-9266710-json",
+      "artifact_sha256": "b4231a8eae0e48c0b2b271d96e6ff7965a3a2a948b72fb51ead06f14cb89e30c",
+      "artifact_record_sha256": "0e905092c610707fc43c3d27fbcd54254b1d45a240144ef1de88df0373ffa7de",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9578566/",
+      "artifact_id": "source:valency:pubmed-9578566-json",
+      "artifact_sha256": "2d6438288278d42fbd04fa1a55e277cc4d1476cfe060c77182a3d30685cf28d2",
+      "artifact_record_sha256": "7562be927628ff9e397cc512d74edb907315f752a24e526b4a3e69ca204110e2",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/28655819/",
+      "artifact_id": "source:valency:pubmed-28655819-json",
+      "artifact_sha256": "572787d1156ed851835356c65eaf00fd845ddefbf7a3fde0c5ee8e339979eceb",
+      "artifact_record_sha256": "77f6047fd48748c228599f3b5e536d75f11633e62e1ac364feca17a987414c35",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5487730/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/28655819/",
+      "artifact_id": "source:tavily:PMC5487730-text",
+      "artifact_sha256": "bcc7aa05e95acce2de940e84f568073feb1921f8bbc998b75496bf28578cdc80",
+      "artifact_record_sha256": "3af57a34895709ab740886d09e5459458eced056f1ae1387702685a341459d96",
+      "publication_status": "pending",
+      "inspected": "Full text: biochemical characterization, Figure 2 and enzymatic activity/metal-dependency Methods."
+    }
+  ],
+  "scientific_limits": [
+    "Calcium and cadmium dimerization and Holo-X activation are separate prepared-enzyme experiments. Cadmium substitution is not a physiological cadmium requirement.",
+    "The soluble calcium-dependent and membrane magnesium-supported glucose dehydrogenases are distinct preparations; shared cofactor terminology does not merge their mechanisms.",
+    "PQQ-supported activity requires calcium in the selected soluble-enzyme study. PQQH2-like spectra are not treated as exact identification of a separate product.",
+    "Lanthanide graphs describe purified His-tagged PedH ethanol-dependent dye reduction, not cellular growth or atomic coordination. The retrieved Methods and Figure 2 differ in stated metal dose; no single resolved dose is assigned."
+  ],
+  "access_limitations": [
+    "The three glucose-dehydrogenase studies are scoped to their inspected primary abstracts. The PedH study was inspected in full text.",
+    "Selected artifacts are registered locally with pending Drive publication receipts; successful shared publication is not claimed."
+  ]
+}

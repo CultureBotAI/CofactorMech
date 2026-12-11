@@ -110,6 +110,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/pyrroloquinoline-quinone/2026-12-10T053611Z-antigravity-curator-802eab.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:18:22Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial quinoprotein causal graph",
+      "history_file": "history/records/pyrroloquinoline-quinone/2026-12-11T041822Z-codex-causal-curator-23848d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "pqq-acalcoaceticus-sgdh-reconstitution",
+      "title": "PQQ reconstitutes bacterial soluble glucose dehydrogenase in the presence of calcium",
+      "organism": "Acinetobacter calcoaceticus soluble glucose dehydrogenase expressed in Escherichia coli",
+      "context": "Purified recombinant dimeric apoenzyme titrated with PQQ in the presence of Ca2+; activity and cofactor stoichiometry measured.",
+      "limitations": [
+        "The chemical anchor denotes the named PQQ reconstitution reagent in its reference form; the experiment does not assign solution or bound protonation.",
+        "Calcium is required for the active holoenzyme. PQQ binding to the calcium-depleted dimer does not by itself establish full catalytic activity.",
+        "The graph is restricted to holoenzyme reconstitution and does not assert glucose-supported cellular growth or a complete catalytic cycle.",
+        "PQQ and reduced PQQH2 are distinct species; the PQQH2-like spectrum of an inactive preparation is not treated as definitive identification of a separate product."
+      ],
+      "nodes": [
+        {
+          "id": "pqq",
+          "label": "Supplied PQQ reconstitution reagent (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18315"
+        },
+        {
+          "id": "reconstitution",
+          "label": "Recovery of soluble glucose dehydrogenase activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pqq-dependent-recovery",
+          "subject": "pqq",
+          "relation": "ENABLES",
+          "object": "reconstitution",
+          "statement": "With Ca2+ present, PQQ addition to purified recombinant apoenzyme restores activity, with one PQQ associated per enzyme subunit.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8951033/",
+              "title": "Production, characterization, and reconstitution of recombinant quinoprotein glucose dehydrogenase (soluble type; EC 1.1.99.17) apoenzyme of Acinetobacter calcoaceticus.",
+              "claim": "Activity increases linearly with PQQ added during titration in the presence of calcium; measured subunit:PQQ stoichiometry is 1:1.",
+              "locator": "Abstract, apoenzyme titration and activity restoration"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

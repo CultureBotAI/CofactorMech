@@ -79,6 +79,59 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/cerium/2026-12-10T053108Z-antigravity-curator-8c65b6.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:17:57Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial quinoprotein causal graph",
+      "history_file": "history/records/cerium/2026-12-11T041757Z-codex-causal-curator-a69d0e.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cerium-pputida-pedh-ethanol-assay",
+      "title": "Ce3+ supports ethanol-dependent activity of bacterial PedH",
+      "organism": "Pseudomonas putida KT2440 PedH expressed in Escherichia coli BL21(DE3)",
+      "context": "Purified C-terminally His-tagged PedH; metal-substitution experiment with 10 mM ethanol in the PQQ-containing PMS/DCPIP dye-linked assay at pH 8.",
+      "limitations": [
+        "The supplied trivalent ion was added as its chloride salt. This graph does not equate that salt with the bare-ion cofactor or assign a measured free-ion concentration.",
+        "The endpoint is ethanol-dependent dye reduction in the purified-enzyme assay; no product stoichiometry or physiological electron acceptor is assigned.",
+        "Results and Figure 2 report a different metal concentration from the retrieved metal-dependency Methods text. The graph retains the qualitative activity finding without assigning a single resolved assay dose.",
+        "Active-site coordination was discussed using homology models, not a PedH crystal structure; no direct atomic binding edge is asserted.",
+        "Transcriptional regulation and cellular growth were separate experiments and are not inferred from this enzyme assay."
+      ],
+      "nodes": [
+        {
+          "id": "metal",
+          "label": "Supplied Ce3+ from the chloride salt",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:48782"
+        },
+        {
+          "id": "activity",
+          "label": "Ethanol-dependent PedH activity in the dye-linked assay",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "lanthanide-supported-activity",
+          "subject": "metal",
+          "relation": "ENABLES",
+          "object": "activity",
+          "statement": "Adding Ce3+ supports measurable ethanol-dependent PedH activity in the PQQ-containing assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/28655819/",
+              "title": "Functional Role of Lanthanides in Enzymatic Activity and Transcriptional Regulation of Pyrroloquinoline Quinone-Dependent Alcohol Dehydrogenases in Pseudomonas putida KT2440.",
+              "claim": "Purified PedH shows activity with La3+ and Ce3+ in the metal-substitution experiment with ethanol; the calcium condition does not support PedH activity.",
+              "locator": "Results: biochemical characterization of PedE and PedH; Figure 2; Methods: enzymatic activity assays and metal dependency"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

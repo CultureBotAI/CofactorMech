@@ -94,6 +94,79 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/calcium/2026-12-10T053040Z-antigravity-curator-a55bde.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:17:51Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial quinoprotein causal graph",
+      "history_file": "history/records/calcium/2026-12-11T041751Z-codex-causal-curator-059424.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "calcium-acalcoaceticus-sgdh-reconstitution",
+      "title": "Ca2+ supports soluble bacterial glucose dehydrogenase assembly and activation in vitro",
+      "organism": "Acinetobacter calcoaceticus soluble quinoprotein glucose dehydrogenase",
+      "context": "Separate interconversion assays of prepared monomeric apoenzyme (M) and an inactive PQQ-containing dimer (Holo-X).",
+      "limitations": [
+        "The graph represents supplied divalent metal ions in purified-enzyme preparations; it does not assign free-ion activity, cellular uptake, or a universally required intracellular metal.",
+        "Dimerization and activation were tested with different starting enzyme preparations. The graph does not imply that metal alone supplies the PQQ-containing holoenzyme.",
+        "Calcium is the reference cofactor; cadmium is an in vitro substitute in this study. Cadmium-supported reconstitution is not a physiological cadmium requirement.",
+        "Activation and structural dimerization use distinct metal-binding sites. The proposed direct metal-PQQ binding during activation is not represented as an experimentally resolved atomic interaction."
+      ],
+      "nodes": [
+        {
+          "id": "metal",
+          "label": "Supplied Ca2+",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29108"
+        },
+        {
+          "id": "dimerization",
+          "label": "Dimerization of monomeric sGDH apoenzyme",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "activation",
+          "label": "Activation of inactive PQQ-containing sGDH Holo-X",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "metal-supported-dimerization",
+          "subject": "metal",
+          "relation": "ENABLES",
+          "object": "dimerization",
+          "statement": "Adding Ca2+ supports dimerization of the prepared monomeric apoenzyme under the tested conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9266710/",
+              "title": "Ca2+ and its substitutes have two different binding sites and roles in soluble, quinoprotein (pyrroloquinoline-quinone-containing) glucose dehydrogenase.",
+              "claim": "Metal substitution experiments identify calcium and cadmium among the ions that permit apoenzyme dimerization.",
+              "locator": "Abstract, dimerization of M to D and metal-ion specificity"
+            }
+          ]
+        },
+        {
+          "id": "metal-supported-activation",
+          "subject": "metal",
+          "relation": "ENABLES",
+          "object": "activation",
+          "statement": "Ca2+ converts the inactive PQQ-containing Holo-X preparation into an active enzyme form in vitro.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9266710/",
+              "title": "Ca2+ and its substitutes have two different binding sites and roles in soluble, quinoprotein (pyrroloquinoline-quinone-containing) glucose dehydrogenase.",
+              "claim": "Conversion of inactive Holo-X into active holoenzyme is achieved by calcium or the metal ions effective in dimerization, including cadmium.",
+              "locator": "Abstract, Holo-X activation and hybrid holoenzymes"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

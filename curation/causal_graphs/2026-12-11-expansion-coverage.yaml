@@ -1,17 +1,17 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after merging origin/main at 1dda7641a8b00bed85e67435c209917c3895a172 and adding batch 06; a dated inventory, not a claim of completion.",
+  "status": "in_progress",
+  "scope": "122-record corpus after the upstream merge and batches 06 and 07; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
     "records": 122,
-    "records_with_graphs": 21,
-    "graphs": 22,
-    "edges": 39,
-    "records_without_graphs": 101,
+    "records_with_graphs": 27,
+    "graphs": 28,
+    "edges": 47,
+    "records_without_graphs": 95,
     "graph_records_with_matching_independent_review": 21,
-    "graph_records_pending_independent_review": 0
+    "graph_records_pending_independent_review": 6
   },
   "records": [
     {
@@ -101,23 +101,26 @@
     {
       "record_id": "CofactorMech:cadmium",
       "path": "data/cofactors/cadmium.yaml",
-      "record_sha256": "e7b971f4de0df2073aa3a0167a01f58dbfd891aa0b1048c80a6aee5a2e3e1aca",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "c997efc94f442e1f7ae0312b959e66be07285ed438a0284897faac5c8a54202e",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:calcium",
       "path": "data/cofactors/calcium.yaml",
-      "record_sha256": "361c65623e2b1df233ce620587f0600346b4e0df65b6cea41ff94b0fc49aed3a",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "24a46aa1ee7f5e65e01ae71a3628db441cc7f2e5df649f102e7b878b12a00590",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:cerium",
       "path": "data/cofactors/cerium.yaml",
-      "record_sha256": "8e06bef7b284893c7169c2f6af53de519b9e1a933145e51cb920b093a0fde887",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "55154f41ea68deb45de3d7cf7c94d2ad65b0ff4614cc1262f9693b279793d940",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:chlorophyll-a-prime",
@@ -552,16 +555,18 @@
     {
       "record_id": "CofactorMech:lanthanum",
       "path": "data/cofactors/lanthanum.yaml",
-      "record_sha256": "bdd9f20e6dda747e3c1f63ad4a0d1bb2fb85e5a8e40148e07d4177a1d29bb6d2",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "03540022be88def67eb2ed389a1fcc85a765ac1147df4460563ff39b879bbfd8",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:magnesium",
       "path": "data/cofactors/magnesium.yaml",
-      "record_sha256": "41eec3f611e241825922db97a0085304dc3be35a4c3c6d9395c2dcbc477b0844",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "ba89e9126d5fc61f89af0ef03dd6b66724a7b74192244c2dacb0252648d4f980",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:manganese",
@@ -785,9 +790,10 @@
     {
       "record_id": "CofactorMech:pyrroloquinoline-quinone",
       "path": "data/cofactors/pyrroloquinoline-quinone.yaml",
-      "record_sha256": "bc2c11baa282410c0e7cce3833406b763f87c8d0a112e9f3d2305aefa4d039c6",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "f5affc872c4fc14dca9a598ebad6ef335c333a197c3652f93a3261efe8d29705",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:pyruvoyl-cofactor",
@@ -904,5 +910,5 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "scientific_input_revision": "48d2a331486389bff6a692edc742e15df736a990"
+  "inventory_input_revision": "c4f58d7fe538a14956e03a6524163221d096b7eb"
 }
