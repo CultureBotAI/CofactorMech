@@ -1,0 +1,63 @@
+{
+  "status": "scoped_primary_evidence_followup",
+  "source_revision": "e3866836c906c19ded112a4ae2e62ea0d181ae28",
+  "report_sha256": "5ce4d7ca1501f32a852e69f8e9d9054ee15f4bc35fac0f8badf136628c155ea6",
+  "records": [
+    {
+      "record_id": "CofactorMech:heme-d-cis-diol",
+      "path": "data/cofactors/heme-d-cis-diol.yaml",
+      "sha256": "96b0e29c24ce239930099b2c46771e35dfced8cb4052428e43cf494ca34b6344",
+      "status": "exact_identity_evidence_gap_remains"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-gamma-spirolactone",
+      "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+      "sha256": "05d0f23a0ec5229219171cad5f409b2c8d9b5b372599666b31471e4fb5e8fd78",
+      "status": "exact_identity_evidence_gap_remains"
+    },
+    {
+      "record_id": "CofactorMech:mo-mgd",
+      "path": "data/cofactors/mo-mgd.yaml",
+      "sha256": "318e726bd28a1f5d331e79de521c090c1f195580990c34a378b6297fa8b4c8f5",
+      "status": "exact_identity_evidence_gap_remains"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "source:tavily:pmid-1662642-primary",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1662642/",
+      "source_sha256": "3dabc96b326543fedef2c6d0807020c6b4a0e95608063a775599b86d40aa91c6",
+      "registration_record_sha256": "d4377f3397b78426bae41f597d0ca8deefb39a7ee025cef1bcaaedc5b19586a0",
+      "rights": "unknown",
+      "publication_status": "pending",
+      "verified": "original_receipt_durable_bytes_match",
+      "inspected": "Author-hosted PDF rendered response; Methods and Figures 1\u20134."
+    },
+    {
+      "source_id": "source:tavily:doi-10.1021-ja00200a023",
+      "reference": "https://doi.org/10.1021/ja00200a023",
+      "source_sha256": "4498a7618990c4bb05e5daab23737f698e4c04051c900d1082e8c827332fdfb3",
+      "registration_record_sha256": "4cd55672af3c4cb572451442e92b4ad0f42f7fc11b98ec9799413aa0b5ad8fb1",
+      "rights": "unknown",
+      "publication_status": "pending",
+      "verified": "original_receipt_durable_bytes_match",
+      "inspected": "Author-hosted PDF rendered response; Results/Discussion and Experimental sections. Adjacent article fragments excluded."
+    },
+    {
+      "source_id": "doi:10.1046/j.1432-1327.1999.00201.x",
+      "reference": "https://doi.org/10.1046/j.1432-1327.1999.00201.x",
+      "source_sha256": "375c371b9ab3a40441407f36e7fb7a130f361f100b20e1aee1207062631cbac0",
+      "registration_record_sha256": "4ed816cf36d9838181299c83b28560c6b5a0ea5a21c2e9222ea79ced3c16c635",
+      "rights": "licensed",
+      "publication_status": "pending",
+      "verified": "original_receipt_durable_bytes_match",
+      "inspected": "Original nine-page PDF through authenticated Wiley TDM; cofactor identification and spectroscopy/discussion; page images 545\u2013547 inspected."
+    }
+  ],
+  "limits": [
+    "This is a bounded assessment, not an exhaustive absence claim.",
+    "No native records, histories, graphs or formal record reviews changed.",
+    "Publication state records the verified local receipt; successful Drive publication is not claimed.",
+    "Indexed publisher text was used for discovery only after the original Kardinahl PDF became available."
+  ]
+}
