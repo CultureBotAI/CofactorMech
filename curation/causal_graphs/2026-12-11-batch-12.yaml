@@ -3,7 +3,7 @@
   "input_revision": "5509a0e9459361eea1ece0fe55b32e9082f347a0",
   "scope": "Ten previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/dmrl-cofactor.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19854891/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-dmrl-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/fadh2.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/10653707/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-fadh2-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/fmn-l-threonine.yaml",
@@ -33,7 +39,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11163785/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-fmn-l-threonine-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/fmnh2.yaml",
@@ -43,7 +52,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9772191/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-fmnh2-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/fo-deazariboflavin.yaml",
@@ -53,7 +65,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/10896222/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-fo-deazariboflavin-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/nickel-pincer-nucleotide.yaml",
@@ -63,7 +78,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/29887527/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-nickel-pincer-nucleotide-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/prenyl-fmn.yaml",
@@ -73,7 +91,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/26083754/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-prenyl-fmn-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/riboflavin.yaml",
@@ -83,7 +104,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/20558724/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-riboflavin-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/tetrahydrobiopterin.yaml",
@@ -93,7 +117,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11856757/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-tetrahydrobiopterin-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/tetrahydrodictyopterin.yaml",
@@ -103,7 +130,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/18835579/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T055911Z-tetrahydrodictyopterin-causal-independent/review.yaml",
+      "reviewed_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -176,8 +206,9 @@
       "artifact_id": "source:valency:pubmed-21871890-json",
       "artifact_sha256": "195acd282b2e6105b9c846e512d7b41dceff3fbd728de2240b9459e75f185ba5",
       "inspected": "Primary-study metadata and abstract",
-      "publication_status": "selected_local_file_registration_workflow_in_progress",
-      "registration_note": "The selected original source response is retained locally. Shared catalog lookup/get and subsequent ingestion are still running; durable library registration and Drive publication are not yet claimed."
+      "publication_status": "pending",
+      "registration_note": "The final durable local receipt was verified after the scientific-input commit; Drive publication remains pending.",
+      "artifact_record_sha256": "cbe7128aba18413a44233100611369d0c6c21295981f1d7d1d98c549c98df521"
     },
     {
       "reference": "https://pubmed.ncbi.nlm.nih.gov/11856757/",
@@ -238,5 +269,17 @@
   "access_limitations": [
     "FADH2, FMN-threonine, DMRL, Fo, DH4, BH4 and reduced-FMN assertions are bounded by inspected primary abstracts. NPN and riboflavin additionally use relevant rendered primary full-text sections. The prenyl-FMN extraction includes extended-data material but omits the main Results narrative.",
     "Receipt-specific source-registration and publication states are reported individually. An in-progress workflow does not establish durable library registration; pending Drive publication is not successful sharing."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "758eadb77c40cb92d45affc0a38975ecdfade3a1"
+  }
 }
