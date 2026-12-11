@@ -1,7 +1,7 @@
 {
   "audit_id": "2026-12-10-causal-graph-coverage",
-  "status": "all_current_graph_additions_independently_reviewed",
-  "scope": "All maintained data/cofactors YAML records on this branch; prior cross-corpus relations are outside the scientific review scope.",
+  "status": "historical_pre_expansion_graph_additions_independently_reviewed",
+  "scope": "The 14 maintained data/cofactors records at revision f2ca8dd421794e398ca9a05d396fd6df9358f025, before merging the 122-record upstream corpus. This is a historical coverage snapshot, not current expanded-corpus coverage. Prior cross-corpus relations are outside the scientific review scope.",
   "inventory_method": "Recursive filesystem traversal, including ignored files, corroborated by rg --files --no-ignore --hidden data/cofactors and native corpus validation.",
   "counts": {
     "records": 14,
@@ -238,5 +238,6 @@
     "GitHub-hosted checks were queued at the audit; local validation is recorded separately.",
     "Selected source artifacts are registered durably in the private library. Publication attempts remain pending and are not described as shared.",
     "Draft PR23 remains unmerged."
-  ]
+  ],
+  "inventory_revision": "f2ca8dd421794e398ca9a05d396fd6df9358f025"
 }

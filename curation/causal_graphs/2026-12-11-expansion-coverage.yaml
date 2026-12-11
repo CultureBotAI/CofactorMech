@@ -1,0 +1,893 @@
+{
+  "audit_id": "2026-12-11-expanded-causal-graph-coverage",
+  "status": "in_progress",
+  "scope": "122-record corpus after merging origin/main at 1dda7641a8b00bed85e67435c209917c3895a172 and adding batch 06; a dated inventory, not a claim of completion.",
+  "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
+  "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
+  "counts": {
+    "records": 122,
+    "records_with_graphs": 21,
+    "graphs": 22,
+    "edges": 39,
+    "records_without_graphs": 101,
+    "graph_records_with_matching_independent_review": 14,
+    "graph_records_pending_independent_review": 7
+  },
+  "records": [
+    {
+      "record_id": "CofactorMech:3-hydroxyechinenone",
+      "path": "data/cofactors/3-hydroxyechinenone.yaml",
+      "record_sha256": "c2bf4ee7c13946d8e3dfb091e021c4a96a9c55cdd61572005d9c289f43b1b4fc",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:5-10-methylenetetrahydrofolate",
+      "path": "data/cofactors/5-10-methylenetetrahydrofolate.yaml",
+      "record_sha256": "b67cea147665eefdacf6962aed47cec21b099625ee7ac60de302ff4da51cef40",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:6-hydroxy-fad",
+      "path": "data/cofactors/6-hydroxy-fad.yaml",
+      "record_sha256": "2a62f5137282b8aa0829c2bf86bc4bba7205d8ecc2d97d31c723ab3f5765bf2c",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:adenosylcobalamin",
+      "path": "data/cofactors/adenosylcobalamin.yaml",
+      "record_sha256": "7c70534793a9fe45c468365e47a0852b4b8cc2f336f725abbfcab729e08f0c51",
+      "graph_count": 2,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:adenosylpseudocobalamin",
+      "path": "data/cofactors/adenosylpseudocobalamin.yaml",
+      "record_sha256": "e082ba888f770661850b1de0f8d04a69f29fbda8300d55309a480b800d430766",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:bacillithiol",
+      "path": "data/cofactors/bacillithiol.yaml",
+      "record_sha256": "a04b41c3a911ceda3102b81accfc14762f5b3cd06bbb6fd32906848ca0066cfd",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:bacteriochlorophyll-a",
+      "path": "data/cofactors/bacteriochlorophyll-a.yaml",
+      "record_sha256": "793da402604f56e618eb18dcaf61010e12a8540aaa1a9de1013b482f96231180",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:bacteriochlorophyll-b",
+      "path": "data/cofactors/bacteriochlorophyll-b.yaml",
+      "record_sha256": "922d423d3b51c86ce603ec51533c42be491067f315b559dc005a2eaed088198e",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:beta-carotene",
+      "path": "data/cofactors/beta-carotene.yaml",
+      "record_sha256": "203ec408bcb36a4a2799e92fb53c810012ec8d666d8452a02a82ea8e5988a6f7",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:biotin",
+      "path": "data/cofactors/biotin.yaml",
+      "record_sha256": "064f68c9dadd9801d0b7bdc0d6b6dab50235d25319cf81910a94e51ab56a2bee",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085953Z-biotin-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:bis-molybdopterin-tungsten",
+      "path": "data/cofactors/bis-molybdopterin-tungsten.yaml",
+      "record_sha256": "b7db547fb755ec7de3adaaaa0bb41cfca7bb80b9f22729abce63c43951c9ffe2",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:cadmium",
+      "path": "data/cofactors/cadmium.yaml",
+      "record_sha256": "e7b971f4de0df2073aa3a0167a01f58dbfd891aa0b1048c80a6aee5a2e3e1aca",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:calcium",
+      "path": "data/cofactors/calcium.yaml",
+      "record_sha256": "361c65623e2b1df233ce620587f0600346b4e0df65b6cea41ff94b0fc49aed3a",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:cerium",
+      "path": "data/cofactors/cerium.yaml",
+      "record_sha256": "8e06bef7b284893c7169c2f6af53de519b9e1a933145e51cb920b093a0fde887",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-a-prime",
+      "path": "data/cofactors/chlorophyll-a-prime.yaml",
+      "record_sha256": "491a5377690035066363cbda033f9c12364049d180f667fcb8f402343fd4ec86",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-a",
+      "path": "data/cofactors/chlorophyll-a.yaml",
+      "record_sha256": "302aa63eb10fd180358c9c4be6125e4b588bc3ce2f605ef7bdfea820692d14cc",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-b",
+      "path": "data/cofactors/chlorophyll-b.yaml",
+      "record_sha256": "86c85543f8f5f8f3998c969b5bd7181c8ddc2c263dd804755f6a1fdd04ce3bb1",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-c1",
+      "path": "data/cofactors/chlorophyll-c1.yaml",
+      "record_sha256": "19db9aacdfd439758c50694062a52b22c0706573fe143d0196ee66c660d22c61",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-c2",
+      "path": "data/cofactors/chlorophyll-c2.yaml",
+      "record_sha256": "123c66e872e974d71739b9ab5eba72cd47d9e6324d189dc3dbc2f9044a258cae",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-d",
+      "path": "data/cofactors/chlorophyll-d.yaml",
+      "record_sha256": "1baccbab4b76afc516f2bcd58790dea0d7c43b87e6d0a7e88bf30ca7efb1630f",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:chlorophyll-f",
+      "path": "data/cofactors/chlorophyll-f.yaml",
+      "record_sha256": "eba7e77120ecabfc8a0919aba5cb52a71bd067ee48407b4696bcc1b2ed2021d5",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:cob-i-alamin",
+      "path": "data/cofactors/cob-i-alamin.yaml",
+      "record_sha256": "10b4d72b98f5aad25a237ded59abab2b93c4a044749c1e9bc07276b4a81e28af",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:cob-ii-alamin",
+      "path": "data/cofactors/cob-ii-alamin.yaml",
+      "record_sha256": "dcaf65194b0d3625e65b392f6ada04f8344afef80af35afa2775dbbf88d23640",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:cob-iii-alamin",
+      "path": "data/cofactors/cob-iii-alamin.yaml",
+      "record_sha256": "76ea3cd4436f3e8169af5ddfdb244a19d56cc7d249fe1a9c9f389d0907d37e78",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:cobalamin",
+      "path": "data/cofactors/cobalamin.yaml",
+      "record_sha256": "1754196d1d63c2f1e2d60ae9f9304d22f03dde77b2600a615f95ca9efb46368a",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085953Z-cobalamin-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:cobalt-iii",
+      "path": "data/cofactors/cobalt-iii.yaml",
+      "record_sha256": "aedc3496ce2f910d6d90107a4f3257a61909b3b82efedd54f6847929f78c2fa7",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:cobalt",
+      "path": "data/cofactors/cobalt.yaml",
+      "record_sha256": "5e6384848e7d4421275e501adc3cf951488a0dde6976c04167e5d9dc4d20780f",
+      "graph_count": 1,
+      "edge_count": 3,
+      "independent_review": "reviews/structured/20261210T084448Z-cobalt-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-a",
+      "path": "data/cofactors/coenzyme-a.yaml",
+      "record_sha256": "cc137cc4c0297fcbfd6aebc63275c407199f15bbee4b784e0f2b1a2a4a4113fd",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085953Z-coenzyme-a-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-b",
+      "path": "data/cofactors/coenzyme-b.yaml",
+      "record_sha256": "f00aa08b9bcfd3a67eead8b4a9201f150491181828b5f6dc07596aeb14f22095",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-f420",
+      "path": "data/cofactors/coenzyme-f420.yaml",
+      "record_sha256": "0cc5bef05f57bcaa0d14b34adc5024d2334e6d33228a26699e301c4523094cdf",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-f430",
+      "path": "data/cofactors/coenzyme-f430.yaml",
+      "record_sha256": "7b7922afa46b32930f651f4b2f33d7b1868a286250cd84d6fbc9f64c4a852137",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-m",
+      "path": "data/cofactors/coenzyme-m.yaml",
+      "record_sha256": "20de438d0bb1e72aba4cdec72fcd0dd24074cf15af3eeb02b1548a4e01992283",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085953Z-coenzyme-m-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:copper-i",
+      "path": "data/cofactors/copper-i.yaml",
+      "record_sha256": "19ce85830a66476bc857e73e2118f01d04b7ccf4c6839a969b42f349febb39ef",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:copper-sulfur-4cu-s",
+      "path": "data/cofactors/copper-sulfur-4cu-s.yaml",
+      "record_sha256": "6af388385b4c23378cebe376852161b698258adb84abf7d89aedd02fea7ff81a",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:copper",
+      "path": "data/cofactors/copper.yaml",
+      "record_sha256": "3df7ed9816b0bb3af1c860b6fcd8b107f761fb017b9e5198893dd6fc5abfc371",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085405Z-copper-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:dihydrogenvanadate",
+      "path": "data/cofactors/dihydrogenvanadate.yaml",
+      "record_sha256": "dfee68549f069da18ca5268074791154acb7b93bad1c2b0ce7758b2871f46a44",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:dipyrromethane-cofactor",
+      "path": "data/cofactors/dipyrromethane-cofactor.yaml",
+      "record_sha256": "4ffdf14241a3ebbcaa11c6c7bc05a8c65d5d84953dc3e53fc4f4b5054d7ae8f0",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:divinyl-chlorophyll-a-prime",
+      "path": "data/cofactors/divinyl-chlorophyll-a-prime.yaml",
+      "record_sha256": "a241be61fdf9a8e10323349b4cb805f3b5fd648cc69f8e1a16d5c93408532fde",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:divinyl-chlorophyll-a",
+      "path": "data/cofactors/divinyl-chlorophyll-a.yaml",
+      "record_sha256": "78717222aeb224ec85bb35afcf015ef3c3e5ce285104d301763870abe4d4a508",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:divinyl-chlorophyll-b",
+      "path": "data/cofactors/divinyl-chlorophyll-b.yaml",
+      "record_sha256": "3134ffb63e8ca33f8bbe8c44ff002f5e183d2f835c7058a0fb5453763fc80608",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:dmrl-cofactor",
+      "path": "data/cofactors/dmrl-cofactor.yaml",
+      "record_sha256": "55c3a342eee8fd634c0f13383dbdac2331371cb1e43c5d6e1edd2a0cfeb3e75d",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:echinenone",
+      "path": "data/cofactors/echinenone.yaml",
+      "record_sha256": "8899896b4e0a33c5c3712a6437e24e2e2cb3f99cd835769e3fab2610e6f071c8",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:factor-iii-cobamide",
+      "path": "data/cofactors/factor-iii-cobamide.yaml",
+      "record_sha256": "6cab9cd08704a48e06691a948c8d2afe549086ca605bcd947193fd8b15dd9a8e",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:factor-iiim-cobamide",
+      "path": "data/cofactors/factor-iiim-cobamide.yaml",
+      "record_sha256": "50c635a793cf9ea5f4b46f4d83a2d9357a2930098a377ff7b8d79432c0ec69b0",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:fad",
+      "path": "data/cofactors/fad.yaml",
+      "record_sha256": "31c731c4c04c330852cfc99ffee65180e972da0344e13e115c44c9eb38311f5e",
+      "graph_count": 1,
+      "edge_count": 1,
+      "independent_review": "reviews/structured/20261210T085953Z-fad-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:fadh2",
+      "path": "data/cofactors/fadh2.yaml",
+      "record_sha256": "c41602246e35255377219118aaa982b50f8ff1f2da241aaebc0bc6bc36978dd3",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:fe-coproporphyrin-iii",
+      "path": "data/cofactors/fe-coproporphyrin-iii.yaml",
+      "record_sha256": "6765b58d9665fed91a634c0de386c25237e83c0d2db9ceafed46df1988ee8699",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferriheme-a",
+      "path": "data/cofactors/ferriheme-a.yaml",
+      "record_sha256": "c584f26b665ee27f621e32bef526087c6161079b4fbea75e752200835566b38c",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferriheme-b",
+      "path": "data/cofactors/ferriheme-b.yaml",
+      "record_sha256": "36597ee8d57e4a5ff21bacdd56dc9fc2e8d3ee9fb173e8a427e68bec58368ddf",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferroheme-a",
+      "path": "data/cofactors/ferroheme-a.yaml",
+      "record_sha256": "dc28b4ca392997cef263a51d7dbcf4e4426db8ba97286e12546d2349ba92d5fa",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferroheme-b",
+      "path": "data/cofactors/ferroheme-b.yaml",
+      "record_sha256": "021a4650b408677384f302916c23a3c0bedebdaa95f8a85712726bd14a5b07db",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferroheme-c",
+      "path": "data/cofactors/ferroheme-c.yaml",
+      "record_sha256": "808ed48b2c37b5940b7e61e804ba79459c6ca749faf7b0a6af0bea5099542dea",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferroheme-d1",
+      "path": "data/cofactors/ferroheme-d1.yaml",
+      "record_sha256": "d80cfb921d3524d0732e0e94ece2456e727dbabb9acc0821320641fea1f2f89c",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:ferroheme-o",
+      "path": "data/cofactors/ferroheme-o.yaml",
+      "record_sha256": "ef56339d26238a3e2032843eb982302e3f0e8acb1bb440fc386e50ca71d66a59",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:fmn-l-threonine",
+      "path": "data/cofactors/fmn-l-threonine.yaml",
+      "record_sha256": "b458c7bc33c93fc203b992fd141565cd9e0145dd5c620e3628b8a434c0e4845f",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:fmn",
+      "path": "data/cofactors/fmn.yaml",
+      "record_sha256": "64614448240e37ce3039d2d57e6e70ac7d210f86bda65a8875ad92bfa71bc902",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085953Z-fmn-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:fmnh2",
+      "path": "data/cofactors/fmnh2.yaml",
+      "record_sha256": "7dcb66e55a101f603e39dab6b9860623e124aa27d2f7c5f64cca9d88b9bc78df",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:fo-deazariboflavin",
+      "path": "data/cofactors/fo-deazariboflavin.yaml",
+      "record_sha256": "d3fc1ca63c139a719da0f69793403fca6fa95aa5bc08732d53ba10b80ab12f7f",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:geranylgeranyl-bacteriochlorophyll-a",
+      "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
+      "record_sha256": "18618437c11b8087458ac17aa7daf1b8a67bd99c3804a07b0d5535102e096a20",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:glutathione",
+      "path": "data/cofactors/glutathione.yaml",
+      "record_sha256": "a05f758e354cc6ffea4a92ed8e951588aa08bbfd90587a2bbea753557cb15cd1",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:heme-d-cis-diol",
+      "path": "data/cofactors/heme-d-cis-diol.yaml",
+      "record_sha256": "96b0e29c24ce239930099b2c46771e35dfced8cb4052428e43cf494ca34b6344",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:heme-d-gamma-spirolactone",
+      "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+      "record_sha256": "05d0f23a0ec5229219171cad5f409b2c8d9b5b372599666b31471e4fb5e8fd78",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-ii",
+      "path": "data/cofactors/iron-ii.yaml",
+      "record_sha256": "3edf625f68e83ae4946bbe0a85f30496e8644a461ae2c37c560dbcd80aba09ef",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-iii",
+      "path": "data/cofactors/iron-iii.yaml",
+      "record_sha256": "5b3d156e1f95a9521dcdbbd7223b210391d4e6754999508850c3529ccfd36fab",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-iron-cofactor",
+      "path": "data/cofactors/iron-iron-cofactor.yaml",
+      "record_sha256": "9a2e073ba03e88130466c048144a85fa2c77bd88b782da24e7eae075bd1817cc",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-molybdenum-cofactor",
+      "path": "data/cofactors/iron-molybdenum-cofactor.yaml",
+      "record_sha256": "267882b05264dfb90f1924328bcdeccc1a0e586d01d598a1983d94d705d5c535",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-sulfur-2fe-2s",
+      "path": "data/cofactors/iron-sulfur-2fe-2s.yaml",
+      "record_sha256": "252fd8ed08d4e63e1aa6070bec2904809964225d0cdf442ae82531bffa6fc6b7",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-sulfur-3fe-4s",
+      "path": "data/cofactors/iron-sulfur-3fe-4s.yaml",
+      "record_sha256": "601fc76849a526054f658f7e2956038abc791e38ac3f698c1573798e5aef11e1",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-sulfur-4fe-4s",
+      "path": "data/cofactors/iron-sulfur-4fe-4s.yaml",
+      "record_sha256": "d4e9cd75371a8d1e933be93a063bb23933022717979470a6a0df2c28864bbf62",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-sulfur-8fe-7s",
+      "path": "data/cofactors/iron-sulfur-8fe-7s.yaml",
+      "record_sha256": "c827c7406cb79ed09b5b45fef816b6f1231685f3cdce1d4ad40b648cce1074f4",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-sulfur-oxygen-4fe-2o-2s",
+      "path": "data/cofactors/iron-sulfur-oxygen-4fe-2o-2s.yaml",
+      "record_sha256": "5eaecdfa7831b278af18fc266f878f0d8a0c27cb1212633d8ff10baf0bc7195a",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:iron-vanadium-cofactor",
+      "path": "data/cofactors/iron-vanadium-cofactor.yaml",
+      "record_sha256": "e6e5f317d9f8027448478aab050dd3afcc4192983e92a3f2e524216e647f850a",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:l-ascorbic-acid",
+      "path": "data/cofactors/l-ascorbic-acid.yaml",
+      "record_sha256": "02b7829c202f1b6dfc3e206f43193b73172a44731b4beb00a77751db27c9a04e",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:l-topaquinone",
+      "path": "data/cofactors/l-topaquinone.yaml",
+      "record_sha256": "5182716b6f5512a386fcb00e8a74c1956ad527039883173089c80d96a1873055",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:lanthanum",
+      "path": "data/cofactors/lanthanum.yaml",
+      "record_sha256": "bdd9f20e6dda747e3c1f63ad4a0d1bb2fb85e5a8e40148e07d4177a1d29bb6d2",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:magnesium",
+      "path": "data/cofactors/magnesium.yaml",
+      "record_sha256": "41eec3f611e241825922db97a0085304dc3be35a4c3c6d9395c2dcbc477b0844",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:manganese",
+      "path": "data/cofactors/manganese.yaml",
+      "record_sha256": "9957b602ebab8367461113a4940cf7730d828d5f3097566cf0277ae40aa16610",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085405Z-manganese-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:menaquinone-7",
+      "path": "data/cofactors/menaquinone-7.yaml",
+      "record_sha256": "e11515be14af125d91d2c841a1f8203a9867090b5fb1be767a3383540a5b602d",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:methylcobalamin",
+      "path": "data/cofactors/methylcobalamin.yaml",
+      "record_sha256": "718d9610983543bf021ab578ed04c4344dfbf86c8f6d447c1aef81d33ad2cad7",
+      "graph_count": 1,
+      "edge_count": 3,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:mio-cofactor",
+      "path": "data/cofactors/mio-cofactor.yaml",
+      "record_sha256": "6b630896b54caa10e0d86fe3189e6efa434e749477da74aed47f914b49dbd662",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mo-bis-mgd",
+      "path": "data/cofactors/mo-bis-mgd.yaml",
+      "record_sha256": "badcab0e8be9aa444d3b4f45140a609465a9856135e8267c3336b1366c89a889",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mo-mcd",
+      "path": "data/cofactors/mo-mcd.yaml",
+      "record_sha256": "6bdb71c757c7a8f140313f25aff7a76b21ae52c989338ff6739df5d6ad318a29",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mo-mgd",
+      "path": "data/cofactors/mo-mgd.yaml",
+      "record_sha256": "318e726bd28a1f5d331e79de521c090c1f195580990c34a378b6297fa8b4c8f5",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mo-molybdopterin-sulfurated",
+      "path": "data/cofactors/mo-molybdopterin-sulfurated.yaml",
+      "record_sha256": "4136339aa03ad931dc7d6096aa42f96941fdd5a5b710108697da5336a7261126",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mo-molybdopterin",
+      "path": "data/cofactors/mo-molybdopterin.yaml",
+      "record_sha256": "76494bd43bbcbda922f0b23d4a0687c38fac5c4a354e797373de9687c346fb53",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mo-se-mcd",
+      "path": "data/cofactors/mo-se-mcd.yaml",
+      "record_sha256": "39e22737e4ce13266ccb53d500844ddf2fc4836f5263f4fc21d81982aa8e21ec",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:mycothiol",
+      "path": "data/cofactors/mycothiol.yaml",
+      "record_sha256": "2676b4f5374a19a54642bb82fd125ccf2f7d98507e448ebeee9788ed9930a0c2",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:myo-inositol-hexakisphosphate",
+      "path": "data/cofactors/myo-inositol-hexakisphosphate.yaml",
+      "record_sha256": "4725af9a8e89122ce8c5a422e3c917118f62ad282492ed2f301fc37b994aece3",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:nad",
+      "path": "data/cofactors/nad.yaml",
+      "record_sha256": "d01cd35956c541963613bdc80a653a3fbdf03bed9ea3c21f5e35b71fcfb9e707",
+      "graph_count": 1,
+      "edge_count": 1,
+      "independent_review": "reviews/structured/20261210T085953Z-nad-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:nadh",
+      "path": "data/cofactors/nadh.yaml",
+      "record_sha256": "c228354a78813e38bd10421ca71a0b3f641e7e81b26189004b5c00e4c8aa9a6b",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:nadp",
+      "path": "data/cofactors/nadp.yaml",
+      "record_sha256": "2d1261505218c559a1ecbe1e1ae7dd8796e83e20eb29496cee5308edd54dbf26",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:nadph",
+      "path": "data/cofactors/nadph.yaml",
+      "record_sha256": "d2dd38870a3f3efcddb056da55c06552709a056b50cd7aef8a0277f7a9106a09",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
+    },
+    {
+      "record_id": "CofactorMech:nickel-iron-sulfur-nife4s4",
+      "path": "data/cofactors/nickel-iron-sulfur-nife4s4.yaml",
+      "record_sha256": "9bcd2f9319bc6b3f98dd7c9a8b6bd6c18f0f61795f5357ac98850a69d6992ee0",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:nickel-iron-sulfur-nife4s5",
+      "path": "data/cofactors/nickel-iron-sulfur-nife4s5.yaml",
+      "record_sha256": "adc395925ddf2b67c1d74f507e76c728538166305f58702042e0bd1e88701e90",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:nickel-pincer-nucleotide",
+      "path": "data/cofactors/nickel-pincer-nucleotide.yaml",
+      "record_sha256": "93a90dbbd9f78b7ab89163e85f404e993cd62bb35b68a2f9e1708a0cac652fe6",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:nickel",
+      "path": "data/cofactors/nickel.yaml",
+      "record_sha256": "898c171e002d95370d657192e788f7f2cc11b121f9f105134adc91ec7f398a0d",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T084448Z-nickel-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:pantetheine-4-phosphate",
+      "path": "data/cofactors/pantetheine-4-phosphate.yaml",
+      "record_sha256": "ca0826ac3283b607154b6f0e1c35747dede43e863b00ea7ef979d4113805f229",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:phylloquinone",
+      "path": "data/cofactors/phylloquinone.yaml",
+      "record_sha256": "4fe1218a1df8c9854c79b3f0253712e7707eb7b785bd5d7bf7aed530540bef66",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:potassium",
+      "path": "data/cofactors/potassium.yaml",
+      "record_sha256": "cd1986851f9fa0c8616a5c9b4cdaa2214662e90be5a7c3c00f374ac38a84ede4",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:premycofactocin",
+      "path": "data/cofactors/premycofactocin.yaml",
+      "record_sha256": "5d55693b499c6e38f5ff833e77a282bb3110744a25d106b71af13ce1ea571451",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:prenyl-fmn",
+      "path": "data/cofactors/prenyl-fmn.yaml",
+      "record_sha256": "b80a78340c5c79e46b65f248b99d3c13c95d37258b923a9d0fd2ed46a575d6fa",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:prenyl-fmnh2",
+      "path": "data/cofactors/prenyl-fmnh2.yaml",
+      "record_sha256": "ce711372e1004300c351facc04295c8b10531e6028de7359a83ad4dffe87ff39",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:pyridoxal-phosphate",
+      "path": "data/cofactors/pyridoxal-phosphate.yaml",
+      "record_sha256": "2ca73b62317c24610a560bfb079486ec2ef2220e81b2a95b3b4a14ebf21d4a9f",
+      "graph_count": 1,
+      "edge_count": 2,
+      "independent_review": "reviews/structured/20261210T085953Z-pyridoxal-phosphate-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:pyridoxamine-5-phosphate",
+      "path": "data/cofactors/pyridoxamine-5-phosphate.yaml",
+      "record_sha256": "582e591439dae7085e0653a5cd637dde7a62f3edcb3467bc77cc8b657a078098",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:pyrroloquinoline-quinol",
+      "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
+      "record_sha256": "258ea20b1949a7d1d3eae4385ef4c2d44dd65f06dad594e3db73c37dc00daa1b",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:pyrroloquinoline-quinone",
+      "path": "data/cofactors/pyrroloquinoline-quinone.yaml",
+      "record_sha256": "bc2c11baa282410c0e7cce3833406b763f87c8d0a112e9f3d2305aefa4d039c6",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:pyruvoyl-cofactor",
+      "path": "data/cofactors/pyruvoyl-cofactor.yaml",
+      "record_sha256": "0376262d4a53cb0701b494baf904347421b40834f5360f8c8b2576d22ddb7b14",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:r-dihydrolipoamide",
+      "path": "data/cofactors/r-dihydrolipoamide.yaml",
+      "record_sha256": "d04bd231b8fa4f158d2b0a8ab7f6053dfbd10bd4326a8bf31a0aa2dfc8810932",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:r-lipoic-acid",
+      "path": "data/cofactors/r-lipoic-acid.yaml",
+      "record_sha256": "6398b9a61e053d5fbdb71a3404dbc51d8ed3eced6a61b8027ce319f80d354cbe",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:riboflavin",
+      "path": "data/cofactors/riboflavin.yaml",
+      "record_sha256": "4d62b5155e6fcf761c4ecc399bd1a39690f483d3daa49762819630e8e98eb698",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:s-adenosyl-l-methionine",
+      "path": "data/cofactors/s-adenosyl-l-methionine.yaml",
+      "record_sha256": "8f79c71b9cc3b0c4cf704af9f350232f81b525752dab989b13ceb33c0c523ac3",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:siroheme",
+      "path": "data/cofactors/siroheme.yaml",
+      "record_sha256": "e1c161343ba297501500c58058304f221d9f33d38da28576e38c219c52753912",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:sodium",
+      "path": "data/cofactors/sodium.yaml",
+      "record_sha256": "00789462f69f4f0a8c8b98577ebbd2b76d32a21c4354ad54999deebe93435b99",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:tetrahydrobiopterin",
+      "path": "data/cofactors/tetrahydrobiopterin.yaml",
+      "record_sha256": "895ad795ad44710329f95a41d695bba0aa3104a431b4fc39bea507b0a80ae447",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:tetrahydrodictyopterin",
+      "path": "data/cofactors/tetrahydrodictyopterin.yaml",
+      "record_sha256": "9105da295f29e79088349f927ae81eb4955c6b85a5bd88b8076b57e018d30d04",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:tetrahydrofolate",
+      "path": "data/cofactors/tetrahydrofolate.yaml",
+      "record_sha256": "fc84f6fa6139b8c271b4c517ba33c688bcb59a3d8962b23dafcb4a901da3f396",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:tetrahydromonapterin",
+      "path": "data/cofactors/tetrahydromonapterin.yaml",
+      "record_sha256": "3673f823f25da383179a90d0f72dd482e37199d5f668803b0a6c53ba11b7b16e",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:thiamine-diphosphate",
+      "path": "data/cofactors/thiamine-diphosphate.yaml",
+      "record_sha256": "bb81734ea838a47399643756d6af987a4efbd735863d1fb0795517651ba5a888",
+      "graph_count": 1,
+      "edge_count": 1,
+      "independent_review": "reviews/structured/20261210T085953Z-thiamine-diphosphate-causal-independent/review.yaml"
+    },
+    {
+      "record_id": "CofactorMech:ttq-cofactor",
+      "path": "data/cofactors/ttq-cofactor.yaml",
+      "record_sha256": "7415f74d69e747bf90cca7445315866af6779c456bad9ca5b5f7dcd2e8e1d737",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:w-bis-mgd",
+      "path": "data/cofactors/w-bis-mgd.yaml",
+      "record_sha256": "1c4c9b9fcca38be92f75ea260a634a83e07f6a79510ce54e4392faf1aeea6ede",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:zeaxanthin",
+      "path": "data/cofactors/zeaxanthin.yaml",
+      "record_sha256": "c0e70de93b65acc7ebcd034b37c0ffa61bdf107365d35b9bc317f4aa518c26b8",
+      "graph_count": 0,
+      "edge_count": 0
+    },
+    {
+      "record_id": "CofactorMech:zinc",
+      "path": "data/cofactors/zinc.yaml",
+      "record_sha256": "9599e4ad96174da643a08f3d6cca546e616c225c648ef13e397fa9505b96472b",
+      "graph_count": 1,
+      "edge_count": 3,
+      "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
+    }
+  ]
+}

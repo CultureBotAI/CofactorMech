@@ -117,6 +117,80 @@
       "action": "EDIT",
       "summary": "Replace 'universal' with 'widespread' in NADP(+) description (m1)",
       "history_file": "history/records/nadp/2026-12-10T063146Z-antigravity-curator-926e29.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:01:29Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped bacterial nicotinamide causal graph",
+      "history_file": "history/records/nadp/2026-12-11T040129Z-codex-causal-curator-65aa98.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nadp-ecoli-nfsa-product-inhibition",
+      "title": "NADP+ binds bacterial NfsA and inhibits its nitrofurazone-reduction assay",
+      "organism": "Escherichia coli NfsA, purified recombinant enzyme",
+      "context": "Separate NADP+-complex crystallography and steady-state inhibition assays with NADPH and nitrofurazone; kinetic assays at 25 degrees C, pH 7.0, 50 mM NaCl and 4.5% DMSO.",
+      "limitations": [
+        "The ChEBI anchor identifies the named assay reagent in its reference form; solution and enzyme-bound protonation states were not independently assigned.",
+        "The supplied oxidized NADP+ is distinct from the NADPH electron donor. It is represented here as a bound product inhibitor, not as the reducing substrate.",
+        "The 2.1-angstrom structure resolves the adenosine/phosphate portion of NADP+; the nicotinamide portion has no resolved electron density. The edge does not assert a fully resolved catalytic pose.",
+        "Only two of eight crystallographic subunits contained resolved NADP+ moieties. The proposed alternating-site mechanism remains an interpretation, not a measured edge in this graph.",
+        "Inhibition is limited to the reported in vitro assay and is not a claim about growth or antibiotic susceptibility."
+      ],
+      "nodes": [
+        {
+          "id": "nadp",
+          "label": "Supplied oxidized NADP+ (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18009"
+        },
+        {
+          "id": "nfsa",
+          "label": "FMN-containing NfsA",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "reduction",
+          "label": "NADPH-supported NfsA nitrofurazone reduction",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "product-binding",
+          "subject": "nadp",
+          "relation": "BINDS",
+          "object": "nfsa",
+          "statement": "NADP+ binds NfsA, with its adenosine and phosphate region observed in the complex crystal structure.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/35648111/",
+              "title": "The 3D-structure, kinetics and dynamics of the E. coli nitroreductase NfsA with NADP+ provide glimpses of its catalytic mechanism.",
+              "claim": "Complex crystals grown with NADP+ contain resolved ligand density in two subunits, with a phosphate-binding loop conformation.",
+              "locator": "Methods: crystallography; Results: NADP+-bound structure; Figure 5"
+            }
+          ]
+        },
+        {
+          "id": "product-inhibition",
+          "subject": "nadp",
+          "relation": "INHIBITS",
+          "object": "reduction",
+          "statement": "Adding NADP+ decreases NADPH-supported nitrofurazone-reduction activity; the combined kinetic data fit mixed inhibition.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/35648111/",
+              "title": "The 3D-structure, kinetics and dynamics of the E. coli nitroreductase NfsA with NADP+ provide glimpses of its catalytic mechanism.",
+              "claim": "Initial-rate measurements with and without NADP+ quantify inhibition while varying either substrate; simultaneous fitting favors mixed inhibition.",
+              "locator": "Methods: kinetic studies with NADP+; Results: NADP(H) kinetics; Figure 3 and Table S2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

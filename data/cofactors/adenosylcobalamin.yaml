@@ -102,6 +102,99 @@
       "action": "EDIT",
       "summary": "Harmonize adenosylcobalamin categories to COENZYME and PROSTHETIC_GROUP (m2)",
       "history_file": "history/records/adenosylcobalamin/2026-12-10T063208Z-antigravity-curator-f1efbc.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:00:57Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial corrinoid causal graph",
+      "history_file": "history/records/adenosylcobalamin/2026-12-11T040057Z-codex-causal-curator-970ce2.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "adocbl-kpneumoniae-reactivation",
+      "title": "Adenosylcobalamin supports reactivation of bacterial glycerol dehydratase",
+      "organism": "Klebsiella pneumoniae glycerol dehydratase and GdrA/GdrB reactivating factor",
+      "context": "In vitro assays with inactivated glycerol dehydratase, purified recombinant reactivating factor, ATP, Mg2+ and free adenosylcobalamin.",
+      "limitations": [
+        "Reactivation requires the factor and nucleotide/metal conditions; adenosylcobalamin alone is not asserted sufficient.",
+        "Adenosylcobalamin is the supplied intact coenzyme. It is distinct from the damaged bound coenzyme and from the inactive enzyme-cyanocobalamin complex.",
+        "The graph is restricted to measured recovery of enzyme activity and does not assert a cellular growth phenotype."
+      ],
+      "nodes": [
+        {
+          "id": "adocbl",
+          "label": "Free adenosylcobalamin supplied for reactivation",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18408"
+        },
+        {
+          "id": "reactivation",
+          "label": "Factor-dependent recovery of glycerol dehydratase activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "coenzyme-dependent-reactivation",
+          "subject": "adocbl",
+          "relation": "ENABLES",
+          "object": "reactivation",
+          "statement": "With GdrA/GdrB, ATP and Mg2+, supplied adenosylcobalamin supports reactivation of glycerol- or oxygen-inactivated glycerol dehydratase.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11470792/",
+              "title": "Characterization and mechanism of action of a reactivating factor for adenosylcobalamin-dependent glycerol dehydratase.",
+              "claim": "Purified-factor reactivation assays restore activity in the presence of adenosylcobalamin and the required assay components.",
+              "locator": "Abstract, purified-factor reactivation and coenzyme exchange experiments"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adocbl-salmonella-double-mutant-growth",
+      "title": "Adenosylcobalamin supplementation supports a bacterial adenosyltransferase mutant",
+      "organism": "Salmonella enterica serovar Typhimurium BE121 (pduO cobA double mutant)",
+      "context": "Growth on 1,2-propanediol minimal medium with separately supplied adenosylcobalamin or cyanocobalamin.",
+      "limitations": [
+        "Adenosylcobalamin permits growth but does not restore the wild-type growth rate.",
+        "The observation is restricted to the tested mutant and medium; it is not a universal bacterial requirement.",
+        "This is a separate supplementation experiment, not direct evidence that a particular in vitro enzyme preparation supplies a cellular cofactor pool."
+      ],
+      "nodes": [
+        {
+          "id": "adocbl",
+          "label": "Adenosylcobalamin supplement",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18408"
+        },
+        {
+          "id": "growth",
+          "label": "BE121 growth on 1,2-propanediol minimal medium",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "adocbl-growth-support",
+          "subject": "adocbl",
+          "relation": "ENABLES",
+          "object": "growth",
+          "statement": "Supplied adenosylcobalamin supports growth of the pduO cobA mutant, whereas cyanocobalamin does not under the tested conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+              "title": "Functional genomic, biochemical, and genetic characterization of the Salmonella pduO gene, an ATP:cob(I)alamin adenosyltransferase gene.",
+              "claim": "The double-mutant growth curves show partial rescue with the adenosylated cofactor.",
+              "locator": "Results: AdoCbl corrects the phenotype of cobA pduO double mutants; Figure 3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
