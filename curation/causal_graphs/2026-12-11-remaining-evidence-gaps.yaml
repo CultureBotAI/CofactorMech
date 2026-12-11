@@ -1,0 +1,133 @@
+{
+  "status": "scoped_evidence_gap_inventory",
+  "scientific_input_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c",
+  "records": [
+    {
+      "record_id": "CofactorMech:factor-iiim-cobamide",
+      "path": "data/cofactors/factor-iiim-cobamide.yaml",
+      "chemical_id": "CHEBI:157765",
+      "sha256": "50c635a793cf9ea5f4b46f4d83a2d9357a2930098a377ff7b8d79432c0ec69b0",
+      "status": "unresolved_exact_identity_or_primary_evidence"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-cis-diol",
+      "path": "data/cofactors/heme-d-cis-diol.yaml",
+      "chemical_id": "CHEBI:62811",
+      "sha256": "96b0e29c24ce239930099b2c46771e35dfced8cb4052428e43cf494ca34b6344",
+      "status": "unresolved_exact_identity_or_primary_evidence"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-gamma-spirolactone",
+      "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+      "chemical_id": "CHEBI:47459",
+      "sha256": "05d0f23a0ec5229219171cad5f409b2c8d9b5b372599666b31471e4fb5e8fd78",
+      "status": "unresolved_exact_identity_or_primary_evidence"
+    },
+    {
+      "record_id": "CofactorMech:iron-iron-cofactor",
+      "path": "data/cofactors/iron-iron-cofactor.yaml",
+      "chemical_id": "CHEBI:60504",
+      "sha256": "9a2e073ba03e88130466c048144a85fa2c77bd88b782da24e7eae075bd1817cc",
+      "status": "unresolved_exact_identity_or_primary_evidence"
+    },
+    {
+      "record_id": "CofactorMech:iron-vanadium-cofactor",
+      "path": "data/cofactors/iron-vanadium-cofactor.yaml",
+      "chemical_id": "CHEBI:60357",
+      "sha256": "e6e5f317d9f8027448478aab050dd3afcc4192983e92a3f2e524216e647f850a",
+      "status": "unresolved_exact_identity_or_primary_evidence"
+    },
+    {
+      "record_id": "CofactorMech:mo-mgd",
+      "path": "data/cofactors/mo-mgd.yaml",
+      "chemical_id": "CHEBI:71343",
+      "sha256": "318e726bd28a1f5d331e79de521c090c1f195580990c34a378b6297fa8b4c8f5",
+      "status": "unresolved_exact_identity_or_primary_evidence"
+    }
+  ],
+  "sources": [
+    {
+      "artifact_id": "source:tavily:remaining-six-primary-evidence",
+      "reference": "https://doi.org/10.1038/s41929-023-00952-1",
+      "artifact_sha256": "078f3ef5716173c10d741590d2c47e8fb194cd2c52b2d1de89048ab9329090e9",
+      "artifact_record_sha256": "49c2dff1b90ee283981cdc64df3251706a4000b96893d98d890d15b7fd6fd310",
+      "publication_status": "pending",
+      "inspected": "Primary publisher FeFe carbide identity; two failed PMC fetches in the original response are excluded."
+    },
+    {
+      "artifact_id": "source:valency:pubmed-28692069-json",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/28692069/",
+      "artifact_sha256": "2e863f900469d08eca8d6feb6194c7c353be0c6facded1ed7b5aae57bb65fb3f",
+      "artifact_record_sha256": "9cdf8bc9b97089e7a2d386678c390720fd54efb31076b4a6650dda6d597b7f2c",
+      "publication_status": "pending",
+      "inspected": "Primary FeV structure abstract, eight sulfurs and carbide; bridging carbonate is a likely assignment."
+    },
+    {
+      "artifact_id": "source:valency:pubmed-32503839-json",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/32503839/",
+      "artifact_sha256": "3155732b7619421254e64eb85779dd4731e6c34cb5c135021346990c0d3cdf63",
+      "artifact_record_sha256": "c8269cf5d3a80f95eef9f86ee4e96ab2c0c11b28bb2eb655780ccd2823886a16",
+      "publication_status": "pending",
+      "inspected": "Primary regiospecific cobamide lower-ligand biosynthesis abstract."
+    },
+    {
+      "artifact_id": "source:valency:pubmed-8621527-json",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8621527/",
+      "artifact_sha256": "720e9b217de8168818540114404c449c0e67e71a800ae6f9e2eab51070ed1433",
+      "artifact_record_sha256": "d3c626ff092a69eddd4b5c4ab8dbdcedc271554ba702bc606255a2f97c864575",
+      "publication_status": "pending",
+      "inspected": "Primary cis-lactone catalase structure abstract."
+    },
+    {
+      "artifact_id": "source:valency:pubmed-10095793-json",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10095793/",
+      "artifact_sha256": "028e54df096e066dab7750239c661f6e76865242340b17286bb1648e70170e82",
+      "artifact_record_sha256": "310b060de0c17c26481ac2d81436bead5731912a7a7e46a8856157edffcedd9a",
+      "publication_status": "pending",
+      "inspected": "Primary Sulfolobus AOR/MGD evidence; exact dioxo-hydroxo assignment not established."
+    },
+    {
+      "artifact_id": "source:tavily:PMID8621527-primary-text",
+      "reference": "https://doi.org/10.1074/jbc.271.15.8863",
+      "artifact_sha256": "852508b4c787d175a97afa5fc75921bd905e19a779b5f28dd0f4465741ade18b",
+      "artifact_record_sha256": "fe79ae37fd5d5a35cf0637ba73cccf8935950700e6ec8876d20b1ddbf8e00979",
+      "publication_status": "pending",
+      "inspected": "Primary full-text Results and Discussion, native cis-lactone and ferric resting enzyme."
+    },
+    {
+      "artifact_id": "source:web:CHEBI71343-gap-identity",
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71343",
+      "artifact_sha256": "d25cbb297341ac76ba585072abf478773a03ae88743fb5567a408d8568e9dad4",
+      "artifact_record_sha256": "fec29823f3d5c0cdfedbfb3eb132f283f92e16e350dcefdbc5cc2e1221a7a05d",
+      "publication_status": "pending",
+      "inspected": "Official mono-MGD Mo(VI) dioxo-hydroxo reference identity; failed heme page requests excluded."
+    },
+    {
+      "artifact_id": "source:tavily:CHEBI17679-157765-PMC1748152",
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:157765",
+      "artifact_sha256": "c7418a8b1ce044aaa55df0d715ff670dba9c93a2d9da40ef800f4862c1c9ba9f",
+      "artifact_record_sha256": "10d912605e52690bd3eff0594615536a868541a17e59e6ad3af53ce8a3063cc1",
+      "publication_status": "pending",
+      "inspected": "Official Factor IIIm reference comparison; other pages excluded from this gap assessment."
+    },
+    {
+      "artifact_id": "source:tavily:CHEBI1989-43711-30409-60504-60357",
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:60504",
+      "artifact_sha256": "3e954556e77da477d5243d1c0c56c3bb858accfeb3ec9cee14ec3aa25efae522",
+      "artifact_record_sha256": "756565c0e9965864d2c2d06dd7d9f86b9fe2c2806db8536427751440eba80c97",
+      "publication_status": "pending",
+      "inspected": "Official FeFe/FeV legacy formula and definition comparison; other pages excluded from this gap assessment."
+    }
+  ],
+  "native_source_projection": {
+    "path": "data/provenance/seed_sources.json",
+    "sha256": "a90545e6cec930f2c338d8b88ea98223fc75d93a3f9957029e20755a456af0f4",
+    "scope": "Selected issuing-agency ChEBI projections for the six record groundings; original retrieval dates and payload hashes preserved."
+  },
+  "limits": [
+    "Not an exhaustive global absence claim.",
+    "No record identities or graph validation rules changed.",
+    "No scientific relation is inferred from missing graph coverage.",
+    "Local verified registration and successful Drive publication are distinct."
+  ]
+}

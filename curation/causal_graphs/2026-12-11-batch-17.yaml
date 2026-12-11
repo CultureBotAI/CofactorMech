@@ -3,7 +3,7 @@
   "input_revision": "c8c6f2a4636fe3c131d5cdad78107ff1677d8f2b",
   "scope": "One previously graph-free microbial Mo-MCD record. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/mo-mcd.yaml",
@@ -14,7 +14,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11713686/",
         "https://pubmed.ncbi.nlm.nih.gov/25344343/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T075329Z-mo-mcd-causal-independent/review.yaml",
+      "reviewed_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -68,5 +71,17 @@
   "access_limitations": [
     "Primary abstracts and selected primary Results/Methods support scoped associations. Reference-scaffold stereo/protonation precision is distinguished from experimentally resolved detail.",
     "Original rendered source responses are private. Durable local library registration and successful Drive publication remain distinct states."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c"
+  }
 }
