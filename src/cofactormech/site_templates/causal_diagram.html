@@ -1,7 +1,7 @@
 {% set diagram = graph|diagram_layout %}
 <figure class="causal-diagram">
   <figcaption>Arrows point to their targets. Select a node for its definition or a relationship for its recorded details.</figcaption>
-  <div class="causal-scroll" role="region" aria-label="Scrollable causal diagram" tabindex="0">
+  <div class="causal-scroll" role="region" aria-label="{{ graph.title }} — scrollable causal diagram" tabindex="0">
     <svg xmlns="http://www.w3.org/2000/svg" role="group" aria-labelledby="{{ prefix }}-title {{ prefix }}-desc"
          width="{{ diagram.width }}" height="{{ diagram.height }}" viewBox="0 0 {{ diagram.width }} {{ diagram.height }}">
       <title id="{{ prefix }}-title">{{ graph.title }}</title>

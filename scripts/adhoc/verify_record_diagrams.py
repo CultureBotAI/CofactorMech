@@ -10,12 +10,33 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import yaml
-from playwright.sync_api import sync_playwright
+
+from cofactormech.site import render_environment
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def verify_target(link, anchor, html):
+    assert link.get("href") == "#" + anchor, (link.get("href"), anchor)
+    assert html.count(' id="' + anchor + '"') == 1, anchor
+
+
+def verify_label_bounds(figure):
+    assert figure.locator(".causal-box").evaluate_all("""nodes => nodes.length && nodes.every(node => {
+        const box = node.querySelector('rect').getBBox()
+        return [...node.querySelectorAll('text')].every(text => {
+            const b = text.getBBox()
+            return b.x >= box.x && b.x + b.width <= box.x + box.width
+                   && b.y >= box.y && b.y + b.height <= box.y + box.height
+        })
+    })""")
+
+
 def main():
+    if not __debug__:
+        raise SystemExit("Diagram verification requires Python without -O or PYTHONOPTIMIZE.")
+    from playwright.sync_api import sync_playwright
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--executable", type=Path)
@@ -32,48 +53,47 @@ def main():
         assert len(diagrams) == len(graphs), source
         counts["records"] += 1
         counts["records_with_graphs"] += bool(graphs)
-        for graph, fragment in zip(graphs, diagrams, strict=True):
+        for graph_number, (graph, fragment) in enumerate(zip(graphs, diagrams, strict=True), 1):
+            prefix = f"record-graph-{graph_number}"
             svg = ElementTree.fromstring(fragment).find("{*}div/{*}svg")
             nodes = svg.findall("{*}a[@class='causal-box']")
             edges = svg.findall("{*}a[@class='causal-arrow']")
             assert len(nodes) == len(graph["nodes"]) and len(edges) == len(graph["edges"]), source
             for link, native in zip(nodes, graph["nodes"], strict=True):
                 assert link.get("aria-label") == native["label"] + ". Read node definition."
-            for link, native in zip(edges, graph["edges"], strict=True):
+                verify_target(link, f"{prefix}-node-{native['id']}", html)
+            for position, (link, native) in enumerate(zip(edges, graph["edges"], strict=True), 1):
+                verify_target(link, f"{prefix}-edge-{position}", html)
                 path = link.find("{*}path")
                 assert (path.get("data-source"), path.get("data-target")) == (native["subject"], native["object"])
                 assert path.get("marker-end") == "url(#" + svg.find("{*}defs/{*}marker").get("id") + ")"
                 assert link.find("{*}text").text == native["relation"].replace("_", " ").capitalize()
-            for link in nodes + edges:
-                anchor = link.get("href").removeprefix("#")
-                assert html.count('id="' + anchor + '"') == 1, (page, anchor)
             counts["graphs"] += 1
             counts["nodes"] += len(nodes)
             counts["edges"] += len(edges)
-            if example is None or len(graphs) > example[0]:
-                example = len(graphs), page
+        if graphs and (example is None or len(graphs) > example[0]):
+            example = len(graphs), page, graphs[0]["nodes"][0]["id"]
     assert example
+    wide_label_graph = {"title": "Wide labels", "nodes": [{"id": "a", "label": "Ａ" * 22}], "edges": []}
+    synthetic = render_environment().get_template("causal_diagram.html").render(graph=wide_label_graph, prefix="wide")
+    styles = (ROOT / "src/cofactormech/site_assets/site.css").read_text()
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(executable_path=args.executable)
         for width in (1280, 390):
             context = browser.new_context(viewport={"width": width, "height": 850}, java_script_enabled=False)
             page = context.new_page()
+            page.set_content(f"<!doctype html><style>{styles}</style>{synthetic}")
+            verify_label_bounds(page.locator(".causal-diagram"))
             page.goto(example[1].as_uri())
             figure = page.locator(".causal-diagram").first
             figure.scroll_into_view_if_needed()
             bounds = figure.locator(".causal-scroll").bounding_box()
             assert bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= width + 1
-            assert figure.locator(".causal-box").evaluate_all("""nodes => nodes.every(node => {
-                const box = node.querySelector('rect').getBBox()
-                return [...node.querySelectorAll('text')].every(text => {
-                    const b = text.getBBox()
-                    return b.x >= box.x && b.x + b.width <= box.x + box.width
-                })
-            })""")
+            verify_label_bounds(figure)
             figure.screenshot(path=args.output / f"diagram-{width}.png")
-            for links in (".causal-arrow", ".causal-box"):
+            for links, target in ((".causal-arrow", "#record-graph-1-edge-1"),
+                                  (".causal-box", f"#record-graph-1-node-{example[2]}")):
                 link = figure.locator(links).first
-                target = link.get_attribute("href")
                 link.focus()
                 page.keyboard.press("Enter")
                 assert page.url.endswith(target) and page.locator(target).count() == 1

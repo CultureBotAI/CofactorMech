@@ -1,6 +1,7 @@
 """Lay out recorded nodes and directed edges for the static record diagram."""
 from collections import defaultdict
 from textwrap import wrap
+from unicodedata import east_asian_width
 
 
 def diagram_layout(graph):
@@ -21,7 +22,10 @@ def diagram_layout(graph):
     boxes, ports = [], {}
     y = 8
     for node in nodes:
-        lines = wrap(node["label"], width=22) or [node["id"]]
+        label = node["label"] or node["id"]
+        # Wide and ambiguous-width glyphs can occupy two monospace columns.
+        line_limit = 11 if any(east_asian_width(char) in {"W", "F", "A"} for char in label) else 22
+        lines = wrap(label, width=line_limit) or [label]
         height = max(16 + 18 * len(lines), 16 + 24 * len(incident[node["id"]]))
         boxes.append(dict(id=node["id"], label=node["label"], y=y, height=height, lines=lines))
         for port, endpoint in enumerate(incident[node["id"]]):
@@ -35,12 +39,15 @@ def diagram_layout(graph):
         edge["start"] = ports[edge["position"], "source"]
         edge["end"] = ports[edge["position"], "target"]
     lanes = []
-    for edge in sorted(edges, key=lambda item: min(item["start"], item["end"])):
+    for edge in sorted(edges, key=lambda item: max(item["start"], item["end"])):
         low, high = sorted((edge["start"], edge["end"]))
-        lane = next((i for i, previous in enumerate(lanes) if previous < low), len(lanes))
+        # Enclosing routes run outside the routes they contain. A lane's last
+        # interval tells us whether it is free or holds a nested route.
+        first = max((i + 1 for i, (start, _) in enumerate(lanes) if start >= low), default=0)
+        lane = next((i for i in range(first, len(lanes)) if lanes[i][1] < low), len(lanes))
         if lane == len(lanes):
-            lanes.append(high)
+            lanes.append((low, high))
         else:
-            lanes[lane] = high
+            lanes[lane] = (low, high)
         edge["bend"] = first_lane + 18 * lane
     return dict(nodes=boxes, edges=edges, width=first_lane + 18 * len(lanes), height=y)
