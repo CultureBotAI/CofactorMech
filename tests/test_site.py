@@ -52,6 +52,9 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
         for graph_num, graph in enumerate(graphs, 1):
             readable = unescape(detail)
             assert graph["organism"] in readable
+            for node in graph["nodes"]:
+                anchor = f"record-graph-{graph_num}-node-{node['id']}"
+                assert f'href="#{anchor}"' in detail and f'id="{anchor}"' in detail
             for edge_num, edge in enumerate(graph["edges"], 1):
                 assert f'href="#record-graph-{graph_num}-edge-{edge_num}"' in detail
                 assert f'id="record-graph-{graph_num}-edge-{edge_num}"' in detail

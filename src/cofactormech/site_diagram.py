@@ -1,7 +1,30 @@
 """Lay out recorded nodes and directed edges for the static record diagram."""
 from collections import defaultdict
-from textwrap import wrap
 from unicodedata import east_asian_width
+
+import regex
+
+
+def label_lines(label):
+    """Wrap words in 22 monospace columns without splitting a Unicode grapheme."""
+    lines, line, width = [], "", 0
+    for word in label.split():
+        clusters = regex.findall(r"\X", word)
+        widths = [2 if any(east_asian_width(c) in {"W", "F", "A"} for c in cluster) else 1
+                  for cluster in clusters]
+        if line and width + 1 + sum(widths) > 22:
+            lines.append(line)
+            line, width = "", 0
+        if line:
+            line += " "
+            width += 1
+        for cluster, columns in zip(clusters, widths, strict=True):
+            if width + columns > 22:
+                lines.append(line)
+                line, width = "", 0
+            line += cluster
+            width += columns
+    return [*lines, line]
 
 
 def diagram_layout(graph):
@@ -23,9 +46,7 @@ def diagram_layout(graph):
     y = 8
     for node in nodes:
         label = node["label"] or node["id"]
-        # Wide and ambiguous-width glyphs can occupy two monospace columns.
-        line_limit = 11 if any(east_asian_width(char) in {"W", "F", "A"} for char in label) else 22
-        lines = wrap(label, width=line_limit) or [label]
+        lines = label_lines(label)
         height = max(16 + 18 * len(lines), 16 + 24 * len(incident[node["id"]]))
         boxes.append(dict(id=node["id"], label=node["label"], y=y, height=height, lines=lines))
         for port, endpoint in enumerate(incident[node["id"]]):

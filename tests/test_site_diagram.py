@@ -14,17 +14,22 @@ from cofactormech.site_diagram import diagram_layout
 def test_graph_links_and_direction():
     nodes = [{"id": key, "label": label} for key, label in
              (("later", "Final <state>"), ("first", "Initial state"), ("other", "Other state"))]
-    edges = [{"subject": a, "object": "later", "relation": relation} for a, relation in
-             (("first", "ENABLES"), ("other", "INHIBITS"), ("first", "INHIBITS"))]
+    edges = [{"subject": a, "object": b, "relation": relation} for a, b, relation in
+             (("first", "later", "CONVERTED_TO"), ("other", "later", "INHIBITS"),
+              ("first", "later", "INHIBITS"), ("later", "first", "CONVERTED_TO"))]
     graph = {"id": "example", "title": "Example graph", "nodes": nodes, "edges": edges}
     markup = render_environment().get_template("causal_diagram.html").render(graph=graph, prefix="sample")
     svg = ElementTree.fromstring(markup).find("{*}div/{*}svg")
-    assert svg is not None and svg.get("aria-labelledby") == "sample-title sample-desc"
+    assert svg is not None and svg.get("aria-labelledby") == "sample-title"
+    assert svg.get("aria-describedby") == "sample-desc"
     assert graph["title"] in ElementTree.fromstring(markup).find("div").get("aria-label")
     assert "&lt;state&gt;" in markup
     boxes = {node.get("href"): node.find("{*}rect") for node in svg.findall("{*}a[@class='causal-box']")}
     links = svg.findall("{*}a[@class='causal-arrow']")
     assert len(boxes) == len(nodes) and len(links) == len(edges)
+    assert [link.get("class") for link in svg.findall("{*}a")] == ["causal-box"] * len(nodes) + ["causal-arrow"] * len(edges)
+    marker = svg.find("{*}defs/{*}marker")
+    assert (marker.get("markerUnits"), marker.get("orient"), marker.get("refX"), marker.get("refY")) == ("userSpaceOnUse", "auto", "8", "4")
     paths = []
     for position, (link, edge) in enumerate(zip(links, edges, strict=True), 1):
         assert link.get("href") == f"#sample-edge-{position}"
@@ -32,7 +37,7 @@ def test_graph_links_and_direction():
         path = link.find("{*}path")
         assert (path.get("data-source"), path.get("data-target")) == (source, target)
         assert path.get("marker-end") == "url(#sample-arrow)"
-        assert link.find("{*}text").text == edge["relation"].capitalize()
+        assert link.find("{*}text").text == edge["relation"].replace("_", " ").capitalize()
         coordinates = path.get("d").replace("M", "").replace("H", "").replace("V", "").split()
         for endpoint, coordinate in ((source, coordinates[1]), (target, coordinates[3])):
             rect = boxes[f"#sample-node-{endpoint}"]
@@ -60,11 +65,30 @@ def test_wide_label_and_nested_relationship_routes():
 def test_verifier_rejects_swapped_existing_fragments_and_optimized_python(tmp_path):
     verifier = Path(__file__).resolve().parents[1] / "scripts/adhoc/verify_record_diagrams.py"
     verify_target = runpy.run_path(str(verifier))["verify_target"]
-    html = '<p id="graph-node-a"></p><p id="graph-node-b"></p>'
+    ids = {"graph-node-a", "graph-node-b"}
     link = ElementTree.fromstring('<a href="#graph-node-a"/>')
-    verify_target(link, "graph-node-a", html)
+    verify_target(link, "graph-node-a", ids)
     with pytest.raises(AssertionError):
-        verify_target(link, "graph-node-b", html)
+        verify_target(link, "graph-node-b", ids)
     output = tmp_path / "receipt"
     result = subprocess.run([sys.executable, "-O", str(verifier), "--output", str(output)], capture_output=True, text=True)
     assert result.returncode and "without -O" in result.stderr and not output.exists()
+
+
+@pytest.mark.parametrize("cluster", ["e\u0301", "👩‍🔬"])
+@pytest.mark.parametrize("prefix", ["Ａ123456789", "Ａ" * 10 + "1"])
+def test_graphemes_survive_wrapping(cluster, prefix):
+    label = prefix + cluster + "XYZ"
+    lines = diagram_layout({"nodes": [{"id": "a", "label": label}], "edges": []})["nodes"][0]["lines"]
+    assert "".join(lines) == label
+    assert any(cluster in line for line in lines)
+
+
+def test_region_names_distinguish_repeated_graph_titles():
+    graph = {"title": "Repeated title", "nodes": [{"id": key, "label": key} for key in "ab"],
+             "edges": [{"subject": "a", "object": "b", "relation": "ENABLES"}]}
+    template = render_environment().get_template("causal_diagram.html")
+    regions = [ElementTree.fromstring(template.render(graph=graph, prefix=f"g{i}", diagram_number=i)).find("div")
+               for i in (1, 2)]
+    assert len({region.get("aria-label") for region in regions}) == 2
+    assert "2 nodes and 1 directed relationship." in regions[0].find("{*}svg/{*}desc").text
