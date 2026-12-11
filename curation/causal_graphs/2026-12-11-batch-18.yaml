@@ -1,6 +1,6 @@
 {
   "batch": "18",
-  "status": "scientific_correction_applied_review_and_full_gates_pending",
+  "status": "corrected_independently_reviewed_all_gates_passed",
   "parent_checkpoint": "7e8779c082089d356c5764e13a10ac19e7d41e7f",
   "issue": "https://github.com/CultureBotAI/CofactorMech/issues/62",
   "scope": "Clarify the existing Mo-MCD graph experimental preparation; no new graph, identity migration or cross-corpus relation.",
@@ -11,7 +11,10 @@
       "sha256": "68fba353e53eb1852732ee2fefa0e8e348cdb11a0896181f3bdbc8d769e07751",
       "history_file": "history/records/mo-mcd/2026-12-11T081818Z-codex-causal-curator-ce4f49.yaml",
       "history_sha256": "e5f04e81311942e334f01aee3956c4db3fd02859454790bb0e9e35a2c75197e6",
-      "independent_review_status": "pending"
+      "independent_review_status": "completed",
+      "independent_review": "reviews/structured/20261211T083008Z-mo-mcd-preparation-resolved/review.yaml",
+      "reviewed_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -67,7 +70,22 @@
   "validation": {
     "history_dry_run_exit_code": 0,
     "history_apply_exit_code": 0,
-    "full_gates": "pending"
+    "full_gates": "passed",
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "schema_exit_code": 0,
+    "vendored_first_attempt_exit_code": 1,
+    "vendored_first_attempt_reason": "Pinned artifact fetch read timeout",
+    "vendored_retry_exit_code": 0,
+    "vendored_artifacts": 22,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "cumulative_valid_reviews": 127,
+    "cumulative_check_exit_code": 0,
+    "cumulative_review_scope": "declared_scopes_only",
+    "hosted_checks": "all_success_deploy_skipped"
   },
   "preservation": "Existing fields outside causal_graphs preserved; previous curation events remain an exact prefix; original graph and edge IDs preserved.",
   "coverage": {
@@ -76,5 +94,7 @@
     "graphs": 117,
     "edges": 161,
     "records_without_graphs": 6
-  }
+  },
+  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+  "finding_review": "reviews/structured/20261211T082527Z-mo-mcd-preparation-finding/review.yaml"
 }

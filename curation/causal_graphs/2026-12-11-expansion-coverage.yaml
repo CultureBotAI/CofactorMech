@@ -1,7 +1,7 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
   "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after the upstream merge and batches 06 through 17; exact-byte inventory, not completion.",
+  "scope": "122-record corpus after the upstream merge, batches 06 through 17, and batch 18 Mo-MCD preparation clarification; exact-byte inventory, not completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
@@ -794,11 +794,11 @@
     {
       "record_id": "CofactorMech:mo-mcd",
       "path": "data/cofactors/mo-mcd.yaml",
-      "record_sha256": "8aed628b507d9fa4ec2c4609b7b1db71ba835662aefe6e1ee7309fd428463aa8",
+      "record_sha256": "68fba353e53eb1852732ee2fefa0e8e348cdb11a0896181f3bdbc8d769e07751",
       "graph_count": 1,
       "edge_count": 1,
-      "independent_review": "reviews/structured/20261211T075329Z-mo-mcd-causal-independent/review.yaml",
-      "reviewed_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c",
+      "independent_review": "reviews/structured/20261211T083008Z-mo-mcd-preparation-resolved/review.yaml",
+      "reviewed_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
       "verdict": "pass_with_limitations"
     },
     {
@@ -1189,6 +1189,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "c8c6f2a4636fe3c131d5cdad78107ff1677d8f2b",
-  "scientific_input_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c"
+  "inventory_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b"
 }
