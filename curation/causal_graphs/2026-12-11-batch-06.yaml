@@ -3,7 +3,7 @@
   "input_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "scope": "Eight graphs across seven previously graph-free records; graph additions and append-only history only. Existing record identity and cross-corpus links are retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/adenosylcobalamin.yaml",
@@ -15,7 +15,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11160088/",
         "https://pubmed.ncbi.nlm.nih.gov/11470792/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-adenosylcobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/adenosylpseudocobalamin.yaml",
@@ -25,7 +28,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19889098/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041256Z-adenosylpseudocobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/cob-i-alamin.yaml",
@@ -35,7 +41,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11160088/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-cob-i-alamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/methylcobalamin.yaml",
@@ -45,7 +54,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8702528/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-methylcobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/nadh.yaml",
@@ -55,7 +67,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/35648111/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-nadh-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/nadp.yaml",
@@ -65,7 +80,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/35648111/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-nadp-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/nadph.yaml",
@@ -75,7 +93,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/35648111/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-nadph-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -105,7 +126,8 @@
       "artifact_id": "source:valency:pubmed-19889098-json",
       "artifact_sha256": "ef18854843e51f4d47fb0822aece4871feca0c3f095ab771a78816e38de14dbf",
       "inspected": "Primary-study abstract and metadata",
-      "publication_status": "registration_and_publication_attempt_in_progress"
+      "publication_status": "pending",
+      "artifact_record_sha256": "4eff0b305e8a166353409289ccd5f8d8b4495307aea893ed8594116c566768c3"
     },
     {
       "reference": "https://pubmed.ncbi.nlm.nih.gov/35648111/",
@@ -148,5 +170,17 @@
   ],
   "access_limitations": [
     "Selected full text is retained privately. Shared-library pending receipts mean durable local acquisition, not successful Drive publication."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "48d2a331486389bff6a692edc742e15df736a990"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after merging origin/main at 1dda7641a8b00bed85e67435c209917c3895a172 and adding batch 06; a dated inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 22,
     "edges": 39,
     "records_without_graphs": 101,
-    "graph_records_with_matching_independent_review": 14,
-    "graph_records_pending_independent_review": 7
+    "graph_records_with_matching_independent_review": 21,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -41,7 +41,9 @@
       "record_sha256": "7c70534793a9fe45c468365e47a0852b4b8cc2f336f725abbfcab729e08f0c51",
       "graph_count": 2,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041154Z-adenosylcobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:adenosylpseudocobalamin",
@@ -49,7 +51,9 @@
       "record_sha256": "e082ba888f770661850b1de0f8d04a69f29fbda8300d55309a480b800d430766",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041256Z-adenosylpseudocobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:bacillithiol",
@@ -170,7 +174,9 @@
       "record_sha256": "10b4d72b98f5aad25a237ded59abab2b93c4a044749c1e9bc07276b4a81e28af",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041154Z-cob-i-alamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:cob-ii-alamin",
@@ -578,7 +584,9 @@
       "record_sha256": "718d9610983543bf021ab578ed04c4344dfbf86c8f6d447c1aef81d33ad2cad7",
       "graph_count": 1,
       "edge_count": 3,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041154Z-methylcobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:mio-cofactor",
@@ -657,7 +665,9 @@
       "record_sha256": "c228354a78813e38bd10421ca71a0b3f641e7e81b26189004b5c00e4c8aa9a6b",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041154Z-nadh-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:nadp",
@@ -665,7 +675,9 @@
       "record_sha256": "2d1261505218c559a1ecbe1e1ae7dd8796e83e20eb29496cee5308edd54dbf26",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041154Z-nadp-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:nadph",
@@ -673,7 +685,9 @@
       "record_sha256": "d2dd38870a3f3efcddb056da55c06552709a056b50cd7aef8a0277f7a9106a09",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T041154Z-nadph-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:nickel-iron-sulfur-nife4s4",
@@ -889,5 +903,6 @@
       "edge_count": 3,
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
-  ]
+  ],
+  "scientific_input_revision": "48d2a331486389bff6a692edc742e15df736a990"
 }
