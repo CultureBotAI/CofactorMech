@@ -94,6 +94,59 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/potassium/2026-12-10T053035Z-antigravity-curator-3e5642.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:39Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/potassium/2026-12-11T052839Z-codex-causal-curator-501db9.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "potassium-ecoli-pfl-activation",
+      "title": "Potassium promotes bacterial PFL activation in an anaerobic coupled assay",
+      "organism": "Escherichia coli",
+      "context": "PFL activating enzyme purified with alkali-metal salts omitted, then compared in anaerobic coupled activity assays containing SAM, oxamate, photoreductant and defined monovalent cation additions.",
+      "limitations": [
+        "The anchor is potassium ion; chloride is the counterion used in the relevant salt addition.",
+        "Potassium gives the highest activity among the tested alkali-metal ions, but ammonium closely matches it. The result is not a uniquely potassium-dependent mechanism.",
+        "Residual activity without deliberate cation addition may reflect trace cation carryover. Absolute absence of every monovalent cation was not established.",
+        "The crystallographic cation assignment in this study is sodium. No potassium-specific atomic structure or physiological growth phenotype is inferred from the activity assay.",
+        "The readout is a coupled PFL activation/activity assay, not direct measurement of the rate of SAM carbon-sulfur bond cleavage."
+      ],
+      "nodes": [
+        {
+          "id": "k",
+          "label": "Potassium ion",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29103"
+        },
+        {
+          "id": "activation",
+          "label": "SAM-dependent activation of PFL by reduced PFL activase",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "activity-stimulation",
+          "subject": "k",
+          "relation": "ENABLES",
+          "object": "activation",
+          "statement": "Potassium addition promotes PFL activase activity in the anaerobic coupled assay and gives the maximal response among the tested alkali-metal cations.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/28768413/",
+              "title": "Monovalent Cation Activation of the Radical SAM Enzyme Pyruvate Formate-Lyase Activating Enzyme.",
+              "claim": "Cation substitution assays show a sharp activity maximum at potassium among lithium through cesium, with ammonium comparably effective.",
+              "locator": "Experimental Procedures, PFL-AE Activity Assays; Results, cation-dependent activity; Figure 8"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

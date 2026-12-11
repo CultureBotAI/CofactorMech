@@ -78,6 +78,57 @@
       "action": "EDIT",
       "summary": "Add UniProt P22619 TTQ cross-link evidence and disclose CHEBI:134061 vs CHEBI:20251 split (M9)",
       "history_file": "history/records/ttq-cofactor/2026-12-10T063052Z-antigravity-curator-f709e5.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:29:10Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/ttq-cofactor/2026-12-11T052910Z-codex-causal-curator-06a761.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ttq-paracoccus-madh-light-subunit",
+      "title": "TTQ is covalently embedded in the methylamine dehydrogenase light subunit",
+      "organism": "Paracoccus denitrificans",
+      "context": "2.8 angstrom crystal structure of methylamine dehydrogenase containing two heavy and two light subunits.",
+      "limitations": [
+        "The anchor is the cross-linked amino-acid residue structure CHEBI:134061. The pre-existing record discloses UniProt use of sibling residue identifier CHEBI:20251; this graph does not equate those identifiers.",
+        "Trp57 and Trp107 are the numbering reported for the mature crystallographic light subunit. They are not substituted for the different numbering in the existing UniProt annotation.",
+        "The graph records covalent active-site incorporation. It does not infer an electron-transfer rate, a particular turnover intermediate or the cofactor maturation pathway from this structure."
+      ],
+      "nodes": [
+        {
+          "id": "ttq",
+          "label": "Cross-linked di-tryptophan orthoquinone residue (TTQ)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:134061"
+        },
+        {
+          "id": "maua",
+          "label": "Methylamine dehydrogenase light subunit in the heavy/light complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "light-chain-linkage",
+          "subject": "ttq",
+          "relation": "BINDS",
+          "object": "maua",
+          "statement": "TTQ forms the covalent cross-link between light-subunit Trp57 and Trp107 in the crystallographic methylamine dehydrogenase active site.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/1409575/",
+              "title": "Three-dimensional structure of the quinoprotein methylamine dehydrogenase from Paracoccus denitrificans determined by molecular replacement at 2.8 A resolution.",
+              "claim": "The primary structure analysis locates the redox cofactor in the light subunit and identifies its two covalently linked tryptophan side chains, one bearing an orthoquinone.",
+              "locator": "Abstract, light-subunit active site and TTQ cross-link"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

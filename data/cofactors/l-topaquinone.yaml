@@ -91,6 +91,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/l-topaquinone/2026-12-10T053621Z-antigravity-curator-7f12ee.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:29Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/l-topaquinone/2026-12-11T052829Z-codex-causal-curator-6ae36a.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "tpq-arthrobacter-amine-oxidase",
+      "title": "Protein-derived TPQ occupies the bacterial copper amine oxidase active site",
+      "organism": "Arthrobacter globiformis",
+      "context": "Crystal structures of phenylethylamine oxidase in active holo, inactive holo and apo preparations; holoenzyme structures at 2.2 and 2.8 angstrom resolution.",
+      "limitations": [
+        "The anchor is the post-translationally modified amino-acid residue, not free topaquinone supplied to the enzyme.",
+        "TPQ occurs in both active and inactive holo preparations, so cofactor incorporation alone is not asserted to be sufficient for catalysis.",
+        "Crystal disorder prevents unequivocal assignment of TPQ orientation around its Cbeta-Cgamma bond in this study. No unique ring orientation or complete catalytic sequence is encoded.",
+        "The structure comparison supports active-site occupancy, not a quantitative assay of every proposed copper-dependent maturation step."
+      ],
+      "nodes": [
+        {
+          "id": "tpq",
+          "label": "Protein-derived L-topaquinone residue",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:46045"
+        },
+        {
+          "id": "agao",
+          "label": "Copper-containing phenylethylamine oxidase holoenzyme",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "active-site-incorporation",
+          "subject": "tpq",
+          "relation": "BINDS",
+          "object": "agao",
+          "statement": "The tyrosine-derived TPQ residue is covalently incorporated at the active site of the crystallized holoenzyme.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9405045/",
+              "title": "Crystal structures of the copper-containing amine oxidase from Arthrobacter globiformis in the holo and apo forms: implications for the biogenesis of topaquinone.",
+              "claim": "Holoenzyme structures contain the post-translationally generated TPQ group, whereas the apo preparation contains density consistent with unmodified tyrosine.",
+              "locator": "Abstract, active/inactive holoenzyme and apoenzyme comparison"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

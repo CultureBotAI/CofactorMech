@@ -92,6 +92,78 @@
       "action": "EDIT",
       "summary": "Remove uncited taxa/motifs from description and update PTM research gap (Major-3)",
       "history_file": "history/records/mio-cofactor/2026-12-10T083158Z-antigravity-curator-8faa76.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:34Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/mio-cofactor/2026-12-11T052834Z-codex-causal-curator-fdb04f.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "mio-pseudomonas-histidase-active-site",
+      "title": "Protein-derived MIO forms the electrophilic center of bacterial histidase",
+      "organism": "Pseudomonas putida",
+      "context": "Crystallographic characterization of bacterial histidine ammonia-lyase at 2.1 angstrom resolution, interpreted together with active-site mutagenesis.",
+      "limitations": [
+        "MIO is the covalent Ala142-Ser143-Gly144-derived group within the histidase polypeptide, not a freely diffusible vitamin added to the assay.",
+        "The inspected primary abstract supports the modified active site and its electrophilic interpretation. Substrate placement is modeled and the reaction mechanism is proposed; elementary bond-breaking steps are not treated as directly observed.",
+        "The graph does not identify the crystallized preparation as unmodified wild type or extend the bacterial result to human HAL or plant phenylalanine ammonia-lyase."
+      ],
+      "nodes": [
+        {
+          "id": "mio",
+          "label": "Covalent Ala-Ser-Gly-derived MIO group",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:155971"
+        },
+        {
+          "id": "histidase",
+          "label": "Histidine ammonia-lyase polypeptide",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "deamination",
+          "label": "Nonoxidative elimination of the histidine alpha-amino group",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "polypeptide-linkage",
+          "subject": "mio",
+          "relation": "BINDS",
+          "object": "histidase",
+          "statement": "MIO is covalently incorporated into the histidase active site through modification of residues 142-144.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10220322/",
+              "title": "Crystal structure of histidine ammonia-lyase revealing a novel polypeptide modification as the catalytic electrophile.",
+              "claim": "The 2.1 angstrom crystal structure identifies the Ala-Ser-Gly-derived MIO modification within the enzyme active center.",
+              "locator": "Abstract, crystal structure and Ala142-Ser143-Gly144 modification"
+            }
+          ]
+        },
+        {
+          "id": "electrophilic-contribution",
+          "subject": "mio",
+          "relation": "ENABLES",
+          "object": "deamination",
+          "statement": "The authors interpret the protein-derived MIO group as the catalytic electrophile supporting histidine deamination.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10220322/",
+              "title": "Crystal structure of histidine ammonia-lyase revealing a novel polypeptide modification as the catalytic electrophile.",
+              "claim": "The modified active center and mutagenesis support an electrophilic role for MIO; the substrate geometry and reaction mechanism are modeled or proposed.",
+              "locator": "Abstract, active-center mutagenesis and proposed reaction mechanism"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

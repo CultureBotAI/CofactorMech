@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/potassium.yaml",
+    "slug": "potassium"
+  },
+  "session": {
+    "id": "2026-12-11T052839Z-codex-causal-curator-501db9",
+    "timestamp": "2026-12-11T05:28:39Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish covalent protein-derived groups, inactive nickel(II) F430 binding and the measured SAM-dependent PFL activation assay. Preserve all prior fields and history and state chemical identity and assay limitations."
+    }
+  ]
+}
