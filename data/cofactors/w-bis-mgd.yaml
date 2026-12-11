@@ -68,6 +68,85 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/w-bis-mgd/2026-12-10T053416Z-antigravity-curator-9888a7.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:56:13Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/w-bis-mgd/2026-12-11T065613Z-codex-causal-curator-654dcd.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "tungsten-substituted-rcapsulatus-dmsor",
+      "title": "Tungsten-substituted bacterial DMSO reductase reduces dimethyl sulfoxide",
+      "organism": "Rhodobacter capsulatus tungsten-substituted dimethylsulfoxide reductase",
+      "context": "Structural and spectroscopic characterization of W-DMSOR compared with the molybdenum enzyme, with solution activity measurements.",
+      "limitations": [
+        "This is an experimentally tungsten-substituted enzyme that normally uses molybdenum; it does not establish an obligatory physiological tungsten requirement.",
+        "The anchor denotes the oxotungsten bis-MGD reference core in the protein-coordinated preparation. Ser147 supplies an additional protein ligand; exact protonation and catalytic redox intermediates are not assigned.",
+        "The graph is limited to DMSO reduction. The study reports no significant DMS oxidation by W-DMSOR, so reversible catalysis is not inferred.",
+        "Binding and turnover are distinct measurements; no elementary oxygen-transfer trajectory or free-cofactor sufficiency is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "wmgd",
+          "label": "Protein-associated oxotungsten bis-MGD reference core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:61128"
+        },
+        {
+          "id": "wdmsor",
+          "label": "Tungsten-substituted R. capsulatus DMSO reductase",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "reduction",
+          "label": "Reduction of dimethyl sulfoxide by W-DMSOR",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "wdmsor-cofactor-association",
+          "subject": "wmgd",
+          "relation": "BINDS",
+          "object": "wdmsor",
+          "statement": "The tungsten cofactor is held in DMSO reductase by two pyranopterin dithiolene groups with serine and oxygen ligation.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10835270/",
+              "title": "Dimethylsulfoxide reductase: an enzyme capable of catalysis with either molybdenum or tungsten at the active site.",
+              "claim": "Crystallography and spectroscopy characterize tungsten in the substituted enzyme active site.",
+              "locator": "Abstract, W-DMSOR crystallographic coordination and spectroscopic agreement"
+            },
+            {
+              "reference": "https://www.rcsb.org/structure/1E18",
+              "title": "RCSB PDB 1E18, tungsten-substituted DMSO reductase",
+              "claim": "The remediated structure models the cofactor as CCD DC9, bis-molybdopterin guanine dinucleotide oxo tungsten.",
+              "locator": "Version 2.0, Small Molecules; DC9 chemical component summary"
+            }
+          ]
+        },
+        {
+          "id": "wdmsor-dmso-reduction",
+          "subject": "wdmsor",
+          "relation": "CATALYZES",
+          "object": "reduction",
+          "statement": "The tungsten-substituted enzyme catalyzes reduction of dimethyl sulfoxide.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10835270/",
+              "title": "Dimethylsulfoxide reductase: an enzyme capable of catalysis with either molybdenum or tungsten at the active site.",
+              "claim": "The activity comparison reports DMSO reduction by W-DMSOR and distinguishes the poorly supported reverse oxidation reaction.",
+              "locator": "Abstract, comparison of W-DMSOR and Mo-DMSOR catalytic activities"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

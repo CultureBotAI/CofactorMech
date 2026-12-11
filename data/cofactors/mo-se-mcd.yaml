@@ -67,6 +67,78 @@
       "action": "EDIT",
       "summary": "Correct Eubacterium barkeri subunit name from NdhS to NdhM/NdhL (M5)",
       "history_file": "history/records/mo-se-mcd/2026-12-10T063020Z-antigravity-curator-1061f7.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:56:05Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/mo-se-mcd/2026-12-11T065605Z-codex-causal-curator-bc70e2.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "selenido-moco-ebarkeri-ndh",
+      "title": "Selenium-containing molybdenum cofactor associates with bacterial nicotinate dehydrogenase",
+      "organism": "Eubacterium barkeri nicotinate dehydrogenase",
+      "context": "Purified-enzyme structure with anomalous scattering at the selenium edge, plus a separate nicotinate-dependent NADP+ reduction assay.",
+      "limitations": [
+        "The anchor is the MCD-containing Mo-Se reference form. The protein-bound site has oxo, hydroxo and terminal selenium ligands; the experiment does not determine every proton or the complete charge distribution of the ChEBI reference.",
+        "The terminal selenium is not a selenocysteine residue or the sulfido ligand of a different molybdenum hydroxylase.",
+        "Structure and solution activity are separate measurements on active enzyme preparations. The proposed hydride-transfer path and computed selenium advantage are not directly observed reaction steps."
+      ],
+      "nodes": [
+        {
+          "id": "mose",
+          "label": "Protein-associated selenium-containing Mo-MCD reference scaffold",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:73094"
+        },
+        {
+          "id": "ndh",
+          "label": "E. barkeri nicotinate dehydrogenase",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "activity",
+          "label": "Nicotinate-dependent NADP+ reduction in the hydroxylase assay",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ndh-selenido-cofactor-binding",
+          "subject": "mose",
+          "relation": "BINDS",
+          "object": "ndh",
+          "statement": "The enzyme binds an MCD-containing molybdenum cofactor with a terminal selenium ligand.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19549881/",
+              "title": "The Mo-Se active site of nicotinate dehydrogenase.",
+              "claim": "The structure resolves the pyranopterin cofactor and anomalous scattering identifies selenium directly coordinated to molybdenum.",
+              "locator": "Results, overall structure and Mo-Se active site; Figures 1-2"
+            }
+          ]
+        },
+        {
+          "id": "ndh-nicotinate-dependent-activity",
+          "subject": "ndh",
+          "relation": "CATALYZES",
+          "object": "activity",
+          "statement": "The purified enzyme catalyzes nicotinate-dependent NADP+ reduction in the reported hydroxylase assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19549881/",
+              "title": "The Mo-Se active site of nicotinate dehydrogenase.",
+              "claim": "Solution assays monitor NADPH formation, and the preparations used for crystallization retain measured hydroxylase activity.",
+              "locator": "Materials and Methods, Activity Measurement and Crystallographic Methods"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
