@@ -1,17 +1,17 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after the upstream merge and batches 06 through 16; exact-byte inventory, not completion.",
+  "status": "in_progress",
+  "scope": "122-record corpus after the upstream merge and batches 06 through 17; exact-byte inventory, not completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
     "records": 122,
-    "records_with_graphs": 115,
-    "graphs": 116,
-    "edges": 160,
-    "records_without_graphs": 7,
+    "records_with_graphs": 116,
+    "graphs": 117,
+    "edges": 161,
+    "records_without_graphs": 6,
     "graph_records_with_matching_independent_review": 115,
-    "graph_records_pending_independent_review": 0
+    "graph_records_pending_independent_review": 1
   },
   "records": [
     {
@@ -794,9 +794,10 @@
     {
       "record_id": "CofactorMech:mo-mcd",
       "path": "data/cofactors/mo-mcd.yaml",
-      "record_sha256": "6bdb71c757c7a8f140313f25aff7a76b21ae52c989338ff6739df5d6ad318a29",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "8aed628b507d9fa4ec2c4609b7b1db71ba835662aefe6e1ee7309fd428463aa8",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:mo-mgd",
@@ -1186,6 +1187,5 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "42f409a7865f89cfc3f47a7111609e23098248de",
-  "scientific_input_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52"
+  "inventory_input_revision": "c8c6f2a4636fe3c131d5cdad78107ff1677d8f2b"
 }
