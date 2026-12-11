@@ -1,7 +1,7 @@
 """Verify record diagrams against all local source records and probe a representative in Chrome.
 
 Inputs are the project source and generated site; --output receives aggregate verification
-counts and two screenshots. Tracks the record-diagram Pages PR, 2026-12-10.
+counts and a screenshot per viewport and representative diagram. Tracks the record-diagram Pages PR, 2026-12-10.
 """
 import argparse
 import json
@@ -21,6 +21,12 @@ def verify_target(link, anchor, ids):
     assert anchor in ids, anchor
 
 
+def verify_node_name(link, label):
+    # XML attribute normalization converts literal tabs and line endings to spaces.
+    normalized = re.sub(r"\r\n|[\t\n\r]", " ", label)
+    assert link.get("aria-label") == normalized + ". Read node definition."
+
+
 def verify_label_bounds(figure):
     assert figure.locator(".causal-box").evaluate_all("""nodes => nodes.length && nodes.every(node => {
         const box = node.querySelector('rect').getBBox()
@@ -37,7 +43,7 @@ def verify_label_bounds(figure):
             const box = link.querySelector('text').getBBox()
             const start = paths[i].getPointAtLength(0)
             const stroke = parseFloat(getComputedStyle(paths[i]).strokeWidth)
-            return box.x + box.width < firstBend && box.y + box.height <= start.y - stroke / 2
+            return box.x + box.width < firstBend - stroke / 2 && box.y + box.height <= start.y - stroke / 2
         })
     }""")
 
@@ -75,7 +81,7 @@ def main():
             edges = svg.findall("{*}a[@class='causal-arrow']")
             assert len(nodes) == len(graph["nodes"]) and len(edges) == len(graph["edges"]), source
             for link, native in zip(nodes, graph["nodes"], strict=True):
-                assert link.get("aria-label") == native["label"] + ". Read node definition."
+                verify_node_name(link, native["label"])
                 verify_target(link, f"{prefix}-node-{native['id']}", parsed.ids)
             for position, (link, native) in enumerate(zip(edges, graph["edges"], strict=True), 1):
                 verify_target(link, f"{prefix}-edge-{position}", parsed.ids)
@@ -90,9 +96,12 @@ def main():
             example = len(graphs), page, [graph["nodes"][0]["id"] for graph in graphs]
     assert example
     wide_label_graph = {"title": "Wide labels", "nodes": [{"id": "a", "label": "Ａ" * 22},
-                                                           {"id": "b", "label": "Ａ123456789e\u0301 👩‍🔬"}],
+                                                           {"id": "b", "label": "Ａ123456789e\u0301 👩‍🔬"},
+                                                           {"id": "c", "label": "🇨🇦" * 22}],
                         "edges": [{"subject": "a", "object": "b", "relation": "CONVERTED_TO"}]}
     synthetic = render_environment().get_template("causal_diagram.html").render(graph=wide_label_graph, prefix="wide")
+    source, target, _ = wide_label_graph["nodes"]
+    edge_name = f"{source['label']} — Converted to → {target['label']}. Read edge details."
     styles = (ROOT / "src/cofactormech/site_assets/site.css").read_text()
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(executable_path=args.executable)
@@ -101,6 +110,7 @@ def main():
             page = context.new_page()
             page.set_content(f"<!doctype html><style>{styles}</style>{synthetic}")
             verify_label_bounds(page.locator(".causal-diagram"))
+            assert page.get_by_role("link", name=edge_name, exact=True).count() == 1
             page.goto(example[1].as_uri())
             assert page.evaluate("document.documentElement.scrollWidth") <= width
             figures = page.locator(".causal-diagram")

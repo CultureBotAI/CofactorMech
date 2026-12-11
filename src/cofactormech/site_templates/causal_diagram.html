@@ -10,12 +10,12 @@
       {% for node in diagram.nodes %}
       <a class="causal-box" href="#{{ prefix }}-node-{{ node.id }}" aria-label="{{ node.label }}. Read node definition.">
         <rect x="8" y="{{ node.y }}" width="192" height="{{ node.height }}" rx="6"/>
-        {% for line in node.lines %}<text x="17" y="{{ node.y + 21 + 18 * loop.index0 }}">{{ line }}</text>{% endfor %}
+        {% for line in node.lines %}<text x="17" y="{{ node.y + 21 + 18 * loop.index0 }}" textLength="{{ node.line_widths[loop.index0] }}" lengthAdjust="spacingAndGlyphs">{{ line }}</text>{% endfor %}
       </a>
       {% endfor %}
       {% for edge in diagram.edges %}
-      <a class="causal-arrow" href="#{{ prefix }}-edge-{{ edge.position }}" aria-label="{{ edge.source_label }} — {{ edge.relation }} → {{ edge.target_label }}. Read edge details.">
-        <title>{{ edge.source_label }} — {{ edge.relation }} → {{ edge.target_label }}</title>
+      <a class="causal-arrow" href="#{{ prefix }}-edge-{{ edge.position }}" aria-labelledby="{{ prefix }}-edge-title-{{ edge.position }}">
+        <title id="{{ prefix }}-edge-title-{{ edge.position }}">{{ edge.source_label }} — {{ edge.relation }} → {{ edge.target_label }}. Read edge details.</title>
         <path data-source="{{ edge.source }}" data-target="{{ edge.target }}" d="M200 {{ edge.start }} H{{ edge.bend }} V{{ edge.end }} H200" marker-end="url(#{{ prefix }}-arrow)"/>
         <text x="208" y="{{ edge.start - 6 }}">{{ edge.relation }}</text>
       </a>

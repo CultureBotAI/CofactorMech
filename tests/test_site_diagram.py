@@ -33,6 +33,7 @@ def test_graph_links_and_direction():
     paths = []
     for position, (link, edge) in enumerate(zip(links, edges, strict=True), 1):
         assert link.get("href") == f"#sample-edge-{position}"
+        assert link.get("aria-labelledby") == link.find("{*}title").get("id") == f"sample-edge-title-{position}"
         source, target = edge["subject"], edge["object"]
         path = link.find("{*}path")
         assert (path.get("data-source"), path.get("data-target")) == (source, target)
@@ -92,3 +93,17 @@ def test_region_names_distinguish_repeated_graph_titles():
                for i in (1, 2)]
     assert len({region.get("aria-label") for region in regions}) == 2
     assert "2 nodes and 1 directed relationship." in regions[0].find("{*}svg/{*}desc").text
+
+
+def test_flags_marked_spaces_and_xml_newlines():
+    labels = {"flags": "🇨🇦" * 22, "space": "A" * 22 + " \u0301B", "newline": "First\nstage\tA\r\nB"}
+    graph = {"title": "Labels", "nodes": [{"id": key, "label": label} for key, label in labels.items()], "edges": []}
+    flags, space, _ = diagram_layout(graph)["nodes"]
+    assert flags["lines"] == ["🇨🇦" * 11] * 2
+    assert space["lines"] == ["A" * 22, " \u0301B"]
+    markup = render_environment().get_template("causal_diagram.html").render(graph=graph, prefix="sample")
+    flag_text = ElementTree.fromstring(markup).findall("{*}div/{*}svg/{*}a[@href='#sample-node-flags']/{*}text")
+    assert [(element.get("textLength"), element.get("lengthAdjust")) for element in flag_text] == [("176", "spacingAndGlyphs")] * 2
+    node = ElementTree.fromstring(markup).find("{*}div/{*}svg/{*}a[@href='#sample-node-newline']")
+    verifier = Path(__file__).resolve().parents[1] / "scripts/adhoc/verify_record_diagrams.py"
+    runpy.run_path(str(verifier))["verify_node_name"](node, labels["newline"])

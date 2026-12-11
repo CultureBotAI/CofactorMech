@@ -1,30 +1,35 @@
 """Lay out recorded nodes and directed edges for the static record diagram."""
 from collections import defaultdict
+from itertools import groupby
 from unicodedata import east_asian_width
 
 import regex
+
+EMOJI = regex.compile(r"[\p{Regional_Indicator}\p{Extended_Pictographic}\u20e3]")
 
 
 def label_lines(label):
     """Wrap words in 22 monospace columns without splitting a Unicode grapheme."""
     lines, line, width = [], "", 0
-    for word in label.split():
-        clusters = regex.findall(r"\X", word)
-        widths = [2 if any(east_asian_width(c) in {"W", "F", "A"} for c in cluster) else 1
-                  for cluster in clusters]
+    for whitespace, word in groupby(regex.findall(r"\X", label), key=str.isspace):
+        if whitespace:
+            continue
+        clusters = list(word)
+        widths = [2 if EMOJI.search(cluster) or any(east_asian_width(c) in {"W", "F", "A"} for c in cluster)
+                  else 1 for cluster in clusters]
         if line and width + 1 + sum(widths) > 22:
-            lines.append(line)
+            lines.append((line, width))
             line, width = "", 0
         if line:
             line += " "
             width += 1
         for cluster, columns in zip(clusters, widths, strict=True):
             if width + columns > 22:
-                lines.append(line)
+                lines.append((line, width))
                 line, width = "", 0
             line += cluster
             width += columns
-    return [*lines, line]
+    return [*lines, (line, width)]
 
 
 def diagram_layout(graph):
@@ -46,9 +51,11 @@ def diagram_layout(graph):
     y = 8
     for node in nodes:
         label = node["label"] or node["id"]
-        lines = label_lines(label)
+        rows = label_lines(label)
+        lines = [line for line, _ in rows]
         height = max(16 + 18 * len(lines), 16 + 24 * len(incident[node["id"]]))
-        boxes.append(dict(id=node["id"], label=node["label"], y=y, height=height, lines=lines))
+        boxes.append(dict(id=node["id"], label=node["label"], y=y, height=height, lines=lines,
+                          line_widths=[columns * 8 for _, columns in rows]))
         for port, endpoint in enumerate(incident[node["id"]]):
             ports[endpoint] = y + 17 + 24 * port
         y += height + 14
