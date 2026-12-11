@@ -71,6 +71,79 @@
       "action": "EDIT",
       "summary": "Add experimental Bacillus subtilis BrxC UniProt P39914 evidence and tighten description (M9)",
       "history_file": "history/records/bacillithiol/2026-12-10T063130Z-antigravity-curator-0e36f6.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:32:42Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial thiol causal graph",
+      "history_file": "history/records/bacillithiol/2026-12-11T043242Z-codex-causal-curator-2e5f48.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "bacillithiol-bsubtilis-acidification-protection",
+      "title": "Bacillithiol-dependent acidification contributes to methylglyoxal protection",
+      "organism": "Bacillus subtilis wild-type and bshC, glxB and khtU mutant comparisons",
+      "context": "Intracellular pH measurements after methylglyoxal exposure; separate sodium-benzoate rescue experiments measured colony-forming survival.",
+      "limitations": [
+        "BSH dependence was tested genetically, not by extracellular cofactor supplementation; the anchor uses the reduced chemical reference form.",
+        "KhtU is also required. S-lactoyl-BSH gating is a proposed explanation, not a directly resolved ligand-binding step.",
+        "Acidification and survival were measured in separate experiments. Benzoate rescue supports a causal interpretation but does not isolate every benzoate effect.",
+        "Other BSH-independent protective pathways remain active; no complete detoxification mechanism is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "bacillithiol",
+          "label": "Reduced bacillithiol (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:61338"
+        },
+        {
+          "id": "acidification",
+          "label": "Methylglyoxal-triggered cytoplasmic acidification",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "protection",
+          "label": "Maintenance of colony-forming survival during methylglyoxal exposure",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "bsh-dependent-acidification",
+          "subject": "bacillithiol",
+          "relation": "ENABLES",
+          "object": "acidification",
+          "statement": "BSH production supports the measured acidification response: wild-type cells acidify after methylglyoxal addition, whereas BSH-null bshC cells do not.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/24330391/",
+              "title": "Methylglyoxal resistance in Bacillus subtilis: contributions of bacillithiol-dependent and independent pathways.",
+              "claim": "Intracellular pH measurements distinguish wild-type from bshC and khtU mutants after methylglyoxal treatment.",
+              "locator": "Results: Methylglyoxal induces BSH-dependent cytoplasmic acidification; Figure 4"
+            }
+          ]
+        },
+        {
+          "id": "acidification-supports-survival",
+          "subject": "acidification",
+          "relation": "ENABLES",
+          "object": "protection",
+          "statement": "The authors infer that cytoplasmic acidification promotes survival because acidifying benzoate treatment protects wild-type, bshC and khtU cells during methylglyoxal exposure.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/24330391/",
+              "title": "Methylglyoxal resistance in Bacillus subtilis: contributions of bacillithiol-dependent and independent pathways.",
+              "claim": "Benzoate rescue of colony-forming survival supports the authors causal interpretation of acidification-mediated protection.",
+              "locator": "Results: Cytoplasmic acidification is sufficient for protection of cells from MG even in the absence of BSH; Figure 5"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

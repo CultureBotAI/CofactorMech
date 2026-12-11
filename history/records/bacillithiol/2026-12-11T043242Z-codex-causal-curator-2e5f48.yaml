@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/bacillithiol.yaml",
+    "slug": "bacillithiol"
+  },
+  "session": {
+    "id": "2026-12-11T043242Z-codex-causal-curator-2e5f48",
+    "timestamp": "2026-12-11T04:32:42Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimentally scoped microbial thiol causal graph",
+      "details": "Retain primary evidence for the named thiol and measured enzyme or cellular endpoint. Distinguish covalent adducts and author interpretation; preserve prior fields and history."
+    }
+  ]
+}

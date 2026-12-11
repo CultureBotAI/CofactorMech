@@ -110,6 +110,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/glutathione/2026-12-10T053707Z-antigravity-curator-460d87.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:32:48Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial thiol causal graph",
+      "history_file": "history/records/glutathione/2026-12-11T043248Z-codex-causal-curator-196d92.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "glutathione-ecoli-formaldehyde-oxidation",
+      "title": "Glutathione supports formaldehyde oxidation by the bacterial class III alcohol dehydrogenase",
+      "organism": "Escherichia coli glutathione-dependent formaldehyde dehydrogenase",
+      "context": "Purified enzyme characterization with NAD+ and glutathione-dependent formaldehyde activity; the actual enzyme substrate is S-(hydroxymethyl)glutathione.",
+      "limitations": [
+        "The anchor denotes reduced glutathione in its reference form. Free glutathione and its covalent S-(hydroxymethyl) adduct are distinct species.",
+        "This is a conditional assay-level role for glutathione; it is not an assertion that free glutathione alone is the substrate oxidized by the enzyme.",
+        "NAD+ and the enzyme are also required. Glutathione-independent oxidation of other alcohols is a separate activity.",
+        "The graph does not assign downstream product identity, a complete formaldehyde detoxification pathway, or a cellular survival phenotype."
+      ],
+      "nodes": [
+        {
+          "id": "glutathione",
+          "label": "Reduced glutathione (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16856"
+        },
+        {
+          "id": "oxidation",
+          "label": "NAD+-dependent formaldehyde dehydrogenase assay activity via the glutathione adduct",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "glutathione-supported-activity",
+          "subject": "glutathione",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "Glutathione supports formaldehyde dehydrogenase activity of the purified enzyme; the oxidized substrate is its S-(hydroxymethyl) adduct with NAD+ as cosubstrate.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/1731906/",
+              "title": "Purification, characterization, and partial sequence of the glutathione-dependent formaldehyde dehydrogenase from Escherichia coli: a class III alcohol dehydrogenase.",
+              "claim": "Purified E. coli enzyme has high formaldehyde activity in the presence of glutathione and uses S-(hydroxymethyl)glutathione and NAD+ as substrates.",
+              "locator": "Abstract, substrate characterization and glutathione-dependent formaldehyde activity"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

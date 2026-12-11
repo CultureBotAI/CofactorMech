@@ -105,6 +105,78 @@
       "action": "EDIT",
       "summary": "Add PathwayMech PWY-6223 cofactor-use edge and M. tuberculosis P9WJN1 evidence (M9)",
       "history_file": "history/records/mycothiol/2026-12-10T063124Z-antigravity-curator-b4b728.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:32:54Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial thiol causal graph",
+      "history_file": "history/records/mycothiol/2026-12-11T043254Z-codex-causal-curator-a142c8.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "mycothiol-cglutamicum-maleylpyruvate-isomerization",
+      "title": "Mycothiol supports bacterial maleylpyruvate isomerization",
+      "organism": "Corynebacterium glutamicum NCgl2918 maleylpyruvate isomerase expressed in Escherichia coli",
+      "context": "Purified recombinant enzyme assayed with maleylpyruvate and mycothiol; substrate kinetics reported with 2.5 micromolar mycothiol.",
+      "limitations": [
+        "The anchor denotes reduced mycothiol in its chemical reference form, without assigning assay protonation or a bound covalent intermediate.",
+        "The graph concerns the purified enzyme; biosynthetic-mutant growth defects do not establish that extracellular mycothiol supplementation restores growth.",
+        "The named fumarylpyruvate product is retained without an unverified charge-specific chemical identifier. A complete gentisate pathway is not inferred."
+      ],
+      "nodes": [
+        {
+          "id": "mycothiol",
+          "label": "Reduced mycothiol (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16768"
+        },
+        {
+          "id": "isomerization",
+          "label": "NCgl2918-catalyzed maleylpyruvate isomerization",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "fumarylpyruvate",
+          "label": "Fumarylpyruvate product",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "mycothiol-dependent-isomerization",
+          "subject": "mycothiol",
+          "relation": "ENABLES",
+          "object": "isomerization",
+          "statement": "Mycothiol serves as the required cofactor for maleylpyruvate isomerization by purified recombinant NCgl2918.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16481315/",
+              "title": "The gene ncgl2918 encodes a novel maleylpyruvate isomerase that needs mycothiol as cofactor and links mycothiol biosynthesis and gentisate assimilation in Corynebacterium glutamicum.",
+              "claim": "The purified NCgl2918 enzyme is mycothiol-dependent; maleylpyruvate kinetics were measured with mycothiol present.",
+              "locator": "Abstract, mycothiol cofactor requirement and purified recombinant enzyme kinetics"
+            }
+          ]
+        },
+        {
+          "id": "fumarylpyruvate-production",
+          "subject": "isomerization",
+          "relation": "PRODUCES",
+          "object": "fumarylpyruvate",
+          "statement": "The mycothiol-dependent NCgl2918 reaction converts maleylpyruvate to fumarylpyruvate.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16481315/",
+              "title": "The gene ncgl2918 encodes a novel maleylpyruvate isomerase that needs mycothiol as cofactor and links mycothiol biosynthesis and gentisate assimilation in Corynebacterium glutamicum.",
+              "claim": "The study identifies fumarylpyruvate as the product of the mycothiol-dependent isomerase reaction.",
+              "locator": "Abstract, maleylpyruvate-to-fumarylpyruvate conversion"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
