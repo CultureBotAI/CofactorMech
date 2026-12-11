@@ -390,6 +390,64 @@
       "action": "EDIT",
       "summary": "Remove uncited human SUOX and Cys-thiolate ligand claims from description (Major-3)",
       "history_file": "history/records/mo-molybdopterin/2026-12-10T083209Z-antigravity-curator-9c3af5.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:30Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/mo-molybdopterin/2026-12-11T071930Z-codex-causal-curator-47f8ae.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "dioxo-moco-desulfo-xdh",
+      "title": "Dioxo-hydroxo molybdopterin is retained in inactive bacterial desulfo XDH",
+      "organism": "Rhodobacter capsulatus xanthine dehydrogenase expressed in Escherichia coli",
+      "context": "Crystallographic analysis of inactive desulfo enzyme with hypoxanthine, PDB2W3R, and the remediated deposited cofactor model.",
+      "limitations": [
+        "This graph concerns the inactive desulfo preparation. The catalytically competent sulfurated molybdopterin cofactor is a different record and is not substituted for this dioxo form.",
+        "CHEBI:71306 denotes the dioxo-hydroxo reference scaffold. The remediated CCD DYI model has the same elemental formula and scaffold but a different formal-charge representation; exact charge, protonation and metal valence are not independently resolved by this crystal experiment.",
+        "The structural observation is cofactor association at 2.90 angstrom resolution, not a claim that the dioxo cofactor enables normal XDH substrate oxidation.",
+        "The primary abstract and deposited structure were inspected; access to the full primary Results narrative was unavailable."
+      ],
+      "nodes": [
+        {
+          "id": "moco",
+          "label": "Dioxo-hydroxo molybdopterin reference scaffold",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:71306"
+        },
+        {
+          "id": "xdh",
+          "label": "Inactive desulfo R. capsulatus XDH with hypoxanthine",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "desulfo-moco-association",
+          "subject": "moco",
+          "relation": "BINDS",
+          "object": "xdh",
+          "statement": "The dioxo-hydroxo molybdopterin scaffold is retained in the inactive desulfo Rhodobacter capsulatus xanthine dehydrogenase preparation crystallized with hypoxanthine.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19109249/",
+              "title": "Mechanism of Substrate and Inhibitor Binding of Rhodobacter capsulatus Xanthine Dehydrogenase.",
+              "claim": "Inactive desulfo xanthine dehydrogenase was crystallized with hypoxanthine to prevent substrate turnover; the corresponding deposited structure is 2W3R.",
+              "locator": "Abstract, inactive desulfo preparation; associated PDB2W3R structure"
+            },
+            {
+              "reference": "https://www.rcsb.org/structure/2W3R",
+              "title": "RCSB PDB2W3R, version 2.0",
+              "claim": "The desulfo XDH structure lists molybdopterin hydrox dioxo molybdenum (CCD DYI) in the molybdenum-containing subunit at 2.90 angstrom resolution.",
+              "locator": "Version2.0, 2026-09-02 metalloprotein remediation; Small Molecules, DYI; Experimental Data"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

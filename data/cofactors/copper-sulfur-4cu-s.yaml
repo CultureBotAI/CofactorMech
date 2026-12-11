@@ -89,6 +89,58 @@
       "action": "EDIT",
       "summary": "Distinguish the CuZ* and CuZ sulfide stoichiometries",
       "history_file": "history/records/copper-sulfur-4cu-s/2026-12-10T224051Z-codex-reviewer-aa203c.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:17Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/copper-sulfur-4cu-s/2026-12-11T071817Z-codex-causal-curator-983ec2.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cuz-star-paracoccus-structural-association",
+      "title": "A one-sulfide tetracopper core associates with bacterial nitrous oxide reductase",
+      "organism": "Paracoccus denitrificans nitrous oxide reductase",
+      "context": "High-resolution crystallography and inorganic sulfur analysis revise the central bridging atom assignment.",
+      "limitations": [
+        "The anchor represents the one-sulfide four-copper core now termed CuZ*. The older paper calls this center CuZ; the later two-sulfide CuZ form is a distinct structure.",
+        "Histidine and solvent-derived ligands are part of the protein complex and are not additional sulfides in the reference core.",
+        "The structural association does not determine a unique copper oxidation-state distribution or establish that every observed preparation is competent for rapid turnover.",
+        "No catalytic sufficiency or elementary nitrous-oxide reduction mechanism is inferred from this binding edge."
+      ],
+      "nodes": [
+        {
+          "id": "cuzstar",
+          "label": "One-sulfide tetracopper reference core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:33730"
+        },
+        {
+          "id": "nosz",
+          "label": "P. denitrificans nitrous oxide reductase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "one-sulfide-center-association",
+          "subject": "cuzstar",
+          "relation": "BINDS",
+          "object": "nosz",
+          "statement": "The nitrous oxide reductase preparation contains a tetracopper center with a bridging inorganic sulfide.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11024061/",
+              "title": "Revisiting the catalytic CuZ cluster of nitrous oxide (N2O) reductase. Evidence of a bridging inorganic sulfur.",
+              "claim": "The 1.6 angstrom P. denitrificans structure and inorganic sulfur determination support sulfide rather than the previously proposed bridging oxygen.",
+              "locator": "Abstract, inorganic sulfur analysis and P. denitrificans crystal structure"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

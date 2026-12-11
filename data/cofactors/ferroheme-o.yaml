@@ -68,6 +68,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/ferroheme-o/2026-12-10T053258Z-antigravity-curator-2fe3f2.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:53Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/ferroheme-o/2026-12-11T071853Z-codex-causal-curator-023038.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferroheme-o-bacterial-bo3-complex",
+      "title": "Ferrous heme o associates with bacterial cytochrome bo3",
+      "organism": "Escherichia coli cytochrome bo3 oxidase preparation",
+      "context": "Optical photolysis experiments on isolated CO-bound fully reduced and mixed-valence oxidase variants; this graph selects the fully reduced bo3 preparation.",
+      "limitations": [
+        "The anchor denotes the ferrous heme-o reference scaffold at the oxygen-binding site. The low-spin heme-b site in bo3 is distinct; an oo3 variant with low-spin heme o is separately studied in the source.",
+        "Carbon monoxide is an exogenous ligand in the selected preparation. This association edge does not equate the CO complex with the oxygen-reducing catalytic state.",
+        "Mixed-valence preparations and redistribution after photolysis contain changing oxidation-state populations and are not substituted for the initial fully reduced preparation.",
+        "Spectroscopic assignment identifies the heme form and redox preparation; it does not independently determine every stereochemical feature of the reference scaffold or carboxyl protonation."
+      ],
+      "nodes": [
+        {
+          "id": "heme",
+          "label": "Ferrous heme-o reference core at the oxygen-binding site",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:36301"
+        },
+        {
+          "id": "bo3",
+          "label": "Fully reduced CO-bound E. coli cytochrome bo3",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "heme-o-bo3-association",
+          "subject": "heme",
+          "relation": "BINDS",
+          "object": "bo3",
+          "statement": "The fully reduced cytochrome bo3 preparation contains the oxygen-binding heme-o center studied through its CO-bound optical behavior.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8218207/",
+              "title": "Intramolecular electron transfer in cytochrome o of Escherichia coli: events following the photolysis of fully and partially reduced CO-bound forms of the bo3 and oo3 enzymes.",
+              "claim": "The study distinguishes fully reduced from mixed-valence CO complexes and the bo3 from oo3 heme composition.",
+              "locator": "Abstract, isolated-enzyme preparations and CO photolysis comparisons"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

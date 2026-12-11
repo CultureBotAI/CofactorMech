@@ -1,0 +1,586 @@
+{
+  "batch_id": "2026-12-11-microbial-cofactor-expansion-16",
+  "input_revision": "42f409a7865f89cfc3f47a7111609e23098248de",
+  "scope": "Twenty-three previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_pending_independent_scientific_review",
+  "records": [
+    {
+      "path": "data/cofactors/5-10-methylenetetrahydrofolate.yaml",
+      "record_sha256": "cd60005c5f4164fd502cadeea35c310552a0afa21e68ffa96c10009666abb500",
+      "graph_ids": [
+        "methylenethf-thermotoga-thyx"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/25068636/"
+      ]
+    },
+    {
+      "path": "data/cofactors/beta-carotene.yaml",
+      "record_sha256": "c8eba861fd7ba407b3e03746069b2732121c44cf41cc5f0da00dbd81b17e1e7f",
+      "graph_ids": [
+        "beta-carotene-cyanobacterial-psii"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20558739/"
+      ]
+    },
+    {
+      "path": "data/cofactors/cob-ii-alamin.yaml",
+      "record_sha256": "9f702fd5a63b1275037ab7eb08bdf0ca276f75d448d23128b21d7a7284f30984",
+      "graph_ids": [
+        "cobii-salmonella-pdus-reduction"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20656910/"
+      ]
+    },
+    {
+      "path": "data/cofactors/cob-iii-alamin.yaml",
+      "record_sha256": "b28b50923254ece1f4c1d3e11d4f189696e3dde5becc290f2aee6c158233fc7f",
+      "graph_ids": [
+        "cobiii-salmonella-pdus-reduction"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20656910/"
+      ]
+    },
+    {
+      "path": "data/cofactors/copper-sulfur-4cu-s.yaml",
+      "record_sha256": "42d92674b47a50c5891179538545f13ff866428f303f41ac748ec960e1249bb2",
+      "graph_ids": [
+        "cuz-star-paracoccus-structural-association"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11024061/"
+      ]
+    },
+    {
+      "path": "data/cofactors/dihydrogenvanadate.yaml",
+      "record_sha256": "3608c0e7ba72a5b68b5ee73c2ad9390e62d6f9f1ac648ca51bfdef5ae948a0eb",
+      "graph_ids": [
+        "dihydrogenvanadate-fungal-vcpo-model"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16608356/",
+        "https://pubmed.ncbi.nlm.nih.gov/17440907/",
+        "https://pubmed.ncbi.nlm.nih.gov/8552646/"
+      ]
+    },
+    {
+      "path": "data/cofactors/divinyl-chlorophyll-a.yaml",
+      "record_sha256": "52e31dac677ea871f3104f19f21d21c862e13162824d1692319549b46cc9c338",
+      "graph_ids": [
+        "divinyl-chlorophyll-a-prochlorococcus-antenna"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/30627680/"
+      ]
+    },
+    {
+      "path": "data/cofactors/divinyl-chlorophyll-a-prime.yaml",
+      "record_sha256": "eba87122471dd0c01ba4be76c6a7e4eddd975bb68db602af31e2cfd3e300735e",
+      "graph_ids": [
+        "divinyl-chlorophyll-prime-ex-vivo-epimerization"
+      ],
+      "sources": [
+        "https://doi.org/10.1007/s43630-026-00860-w"
+      ]
+    },
+    {
+      "path": "data/cofactors/divinyl-chlorophyll-b.yaml",
+      "record_sha256": "e832a2e94c7d7cd15b6ff54581c4dc6d391636198d28f5bcb7afec11dfc88ca4",
+      "graph_ids": [
+        "divinyl-chlorophyll-b-prochlorococcus-antenna"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/30627680/"
+      ]
+    },
+    {
+      "path": "data/cofactors/factor-iii-cobamide.yaml",
+      "record_sha256": "fc63f94984e644560e90003320319cbef4df350df46b31c0a93503983dd386a2",
+      "graph_ids": [
+        "factoriii-mtr-methylation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8001564/"
+      ]
+    },
+    {
+      "path": "data/cofactors/ferriheme-a.yaml",
+      "record_sha256": "74e6cd494f20b4a6d9bbcea67ef95d6ec4d9f070e15accc7d4815aa1ad2a1f15",
+      "graph_ids": [
+        "ferric-heme-a-rs-oxidase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19397279/"
+      ]
+    },
+    {
+      "path": "data/cofactors/ferriheme-b.yaml",
+      "record_sha256": "29a6dfaac96486c700f05fab4baa12b2b695834e81805cfc8e96f5077c0ca083",
+      "graph_ids": [
+        "ferric-heme-b-fungal-p450nor"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11258878/"
+      ]
+    },
+    {
+      "path": "data/cofactors/ferroheme-a.yaml",
+      "record_sha256": "86ac617515f10d975de4b530762002326302eacf7d851e07d0addad6f8439f5b",
+      "graph_ids": [
+        "ferrous-heme-a-rs-oxidase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19397279/"
+      ]
+    },
+    {
+      "path": "data/cofactors/ferroheme-b.yaml",
+      "record_sha256": "25d908ab66da34ee9f2d095f73ba39a67763450de80a81f36d2a51a3da92636e",
+      "graph_ids": [
+        "ferrous-heme-b-fungal-p450nor"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11258878/"
+      ]
+    },
+    {
+      "path": "data/cofactors/ferroheme-c.yaml",
+      "record_sha256": "e1f29aefceb2a53a582027d61621bb62131351c875559ed79bc4c606d31ed83d",
+      "graph_ids": [
+        "ferroheme-c-bacterial-c551"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/1654086/"
+      ]
+    },
+    {
+      "path": "data/cofactors/ferroheme-o.yaml",
+      "record_sha256": "7cb9aafb36187fbd5df6e8b4b1f54bf71a0b4148fb0d66f34742148e117092d0",
+      "graph_ids": [
+        "ferroheme-o-bacterial-bo3-complex"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8218207/"
+      ]
+    },
+    {
+      "path": "data/cofactors/iron-molybdenum-cofactor.yaml",
+      "record_sha256": "02dd972cdb23c618c187108ee9b706ef9f217798ebb65b6a39ff0d96bf7dca98",
+      "graph_ids": [
+        "femoco-azotobacter-nitrogenase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/22096190/",
+        "https://www.rcsb.org/structure/3U7Q"
+      ]
+    },
+    {
+      "path": "data/cofactors/l-ascorbic-acid.yaml",
+      "record_sha256": "6a4a46ef70c7620f9cec3122212f90c902d93e4a636fdb96cb1d58bb8a6f15ed",
+      "graph_ids": [
+        "l-ascorbic-acid-lpmo-peroxidase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37507015/"
+      ]
+    },
+    {
+      "path": "data/cofactors/menaquinone-7.yaml",
+      "record_sha256": "c25f22489c80cc591dd10dcefc8b89563838c96c7014583c70046f9510364138",
+      "graph_ids": [
+        "menaquinone7-green-sulfur-reaction-center"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9536963/"
+      ]
+    },
+    {
+      "path": "data/cofactors/mo-molybdopterin.yaml",
+      "record_sha256": "29a7349919a6599d907fb935e279d30d7554dc0b36fe173226b2c68ee5e18475",
+      "graph_ids": [
+        "dioxo-moco-desulfo-xdh"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19109249/",
+        "https://www.rcsb.org/structure/2W3R"
+      ]
+    },
+    {
+      "path": "data/cofactors/pantetheine-4-phosphate.yaml",
+      "record_sha256": "c9d754415cac911299b8c1f25149b1dcdfe466a2292ca52ebc4e792407f04bce",
+      "graph_ids": [
+        "phosphopantetheine-ecoli-acp-attachment"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/7559576/"
+      ]
+    },
+    {
+      "path": "data/cofactors/r-dihydrolipoamide.yaml",
+      "record_sha256": "842e6e1a1a88b1140c6fa24bf067eb827b8a3597c7675cfd64c9d287881c32dc",
+      "graph_ids": [
+        "r-dihydrolipoamide-modeled-dehydrogenase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9383983/"
+      ]
+    },
+    {
+      "path": "data/cofactors/zeaxanthin.yaml",
+      "record_sha256": "095a7561d3603539d4334bc4646354fa04f46840a134d2f2f90bba2709073331",
+      "graph_ids": [
+        "zeaxanthin-cyanobacterial-ocp-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19366615/"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11258878/",
+      "artifact_id": "source:valency:pubmed-11258878-json",
+      "artifact_sha256": "0c7042c225cc2245de50b4c27ad4b2182725c86c876a75f6af959cde2f1e7edc",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "39c2b8a779a1b50c780d242cc63af97c3bcf6cb6cecef6d9fbccaf642cadaa07",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20558739/",
+      "artifact_id": "source:valency:pubmed-20558739-json",
+      "artifact_sha256": "aa8689681b85556d83d20ce003ef4be07c28f06b8c45c6ac6945fef051f6bc35",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "6a5c9932992d73d4f4f77f885321abae0ab6d32aca82eec99fca189c81663026",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19366615/",
+      "artifact_id": "source:valency:pubmed-19366615-json",
+      "artifact_sha256": "259cec8fe42efa1837236a920096dc7d5a03176e06a49325cbcb63054e05396d",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "cf5aede36c68d4316be22b07f4cbcb6cb30918fa54234a4c2b15761568e7c8df",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9536963/",
+      "artifact_id": "source:valency:pubmed-9536963-json",
+      "artifact_sha256": "01809cf564893977ac697be622d378dc703ce395b38baea0f63a9bc53e8caa15",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "8e955d0b0fbf7815faf9c7600031e462ffec37aa28ba3981a4a45180dbe8c7f9",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11024061/",
+      "artifact_id": "source:valency:pubmed-11024061-json",
+      "artifact_sha256": "fdedaea6125a7a8bdffb3399e358e4b23ed2998d40171037490eb5f145554da4",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "37786114e1c1027ae6f1b94ce5c31681a4c2310c85cc2862cce44ba5ff4b208a",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24364717/",
+      "artifact_id": "source:valency:pubmed-24364717-json",
+      "artifact_sha256": "4a5583bd2a859bc79f7eb766176dcc4185f879aa4e28256640af46a623237835",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "48c8fdd20e8ad2f4d5538635be7cd84ced433f88f894ee71fd9c9ef016fcdb96",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16608356/",
+      "artifact_id": "source:valency:pubmed-16608356-json",
+      "artifact_sha256": "8f08e11b87048eddab03b0d1fc4a164fbc2c035229dfb1ded1de9d9e68d95019",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "cf96f11363a99167d7febe8ee39b5d9b2cde2fac11e669049de4350780bb440e",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17440907/",
+      "artifact_id": "source:valency:pubmed-17440907-json",
+      "artifact_sha256": "34bb96768099e6b511f1b0fb98424395162a06c03b1bc77b6bbd57b34d71e3d9",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "b34318388025430c6f3c6e3d7aeed866a3b484e408657639e757353b9b06d498",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8552646/",
+      "artifact_id": "source:valency:pubmed-8552646-json",
+      "artifact_sha256": "8dff2e7e5f380fe71baf6da5d1de34b1ed94d3d1144d728bec4b49c510652746",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "c96bb7a3200f5bfcb88cba011cc09e3b3ba3dd865d62310be2bd1a19bb24e469",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/7559576/",
+      "artifact_id": "source:valency:pubmed-7559576-json",
+      "artifact_sha256": "8018191308056d27e057d0f09cb90329c9deb6080975f9645ee9a4b51792309d",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "60a0b8f0ac0ca78a418cba2406c24b3629c0c0d52750f73467e9a0a3314404cc",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.rcsb.org/structure/1GEI",
+      "artifact_id": "source:tavily:PMID11258878-19366615-rendered-evidence",
+      "artifact_sha256": "c77033de3cb653fef380f7520646acaa3c91a9caf3217bb5dd22e7615c709804",
+      "inspected": "RCSB1GEI heme scaffold and primary OCP abstract; rendered provider response.",
+      "artifact_record_sha256": "9e384cb08bd201833c7036b0acaa484075b164b0049f59de12ac064fb591020b",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2924040/",
+      "artifact_id": "source:tavily:PMC2924040-rendered-text",
+      "artifact_sha256": "834e6fcc7c083928e1a633802718d01320446b68d1a6f9b298229652d0edb92c",
+      "inspected": "Primary PSII Results/Methods including beta-carotene density and spectroscopic limitations.",
+      "artifact_record_sha256": "b20140466610a578c8c853912466173164f06d936dc8ef561d1bf8d153d3ba86",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.sciencedirect.com/science/article/pii/S0005272809000206",
+      "artifact_id": "source:web:PMID19366615-indexed-text",
+      "artifact_sha256": "193591d5d937c7baad46dee6d548a38a136d5bb2ccaa84b5bb55ec5264a57240",
+      "inspected": "Indexed primary publisher Methods/Results, OCP carotenoid mixture and organism; not original HTML.",
+      "artifact_record_sha256": "3a6413f0e6af67fc99f6b6fa05135d2a61d98d3108c3c55a83f7128c6d7b336e",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36144",
+      "artifact_id": "source:tavily:CHEBI36144-17627-17579-27547-44245",
+      "artifact_sha256": "6725656272831443a025819e8d60f66a161396b1cbafb85ea4961408b66d83a9",
+      "inspected": "Official heme/pigment reference identities independently inspected; exact provider response.",
+      "artifact_record_sha256": "231165852530bb342a1ecbc21f4a1bedd1972a53c3272b7feca6e23584883286",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.academia.edu/10656620/51V_Solid_State_Magic_Angle_Spinning_NMR_Spectroscopy_of_Vanadium_Chloroperoxidase",
+      "artifact_id": "source:web:PMID16608356-primary-copy",
+      "artifact_sha256": "bd669aa0493362bf066ce99574f9fed8b08214b79097700c92af1fbb88eddace",
+      "inspected": "Primary paper copy rendered by web provider, including recombinant fungal protein and lyophilized NMR preparation.",
+      "artifact_record_sha256": "9a46c352f01b50bf26c32f7a5d2ee5fd2af27f1d97beae47e2804b5d1e7041f9",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16858",
+      "artifact_id": "source:tavily:CHEBI16858-33730-35169",
+      "artifact_sha256": "c8c737cb1d3a1c2ba688d11d85742c8c2326fff4777e4d3c5e48713a849d417c",
+      "inspected": "Official phosphopantetheine, Cu4S and dihydrogenvanadate reference identities.",
+      "artifact_record_sha256": "6b25d665f64668b6458e04f6fb10b025891586a4f02c29be08ad9c9dc62fe560",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19397279/",
+      "artifact_id": "source:valency:pubmed-19397279-json",
+      "artifact_sha256": "1a31876196677a0e85d7c44a260257fb2f18d208bfcdc638a50b87a1d8560722",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "0347c228134224491ee3c751943ac34e83f7adf1cb29aef589109dab6bfb3713",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1654086/",
+      "artifact_id": "source:valency:pubmed-1654086-json",
+      "artifact_sha256": "ecce24c49960849e5851340fba81b9e901b3ef78fde6537e4fe16afac0b6d695",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "8c63f13ffd7798a2d14671afe27ce41ce6576b62adc30ef2e85b455bd707edfc",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8218207/",
+      "artifact_id": "source:valency:pubmed-8218207-json",
+      "artifact_sha256": "c1ab375f71babb9c6c950425a766666098c296d172add9ff1e3572bee88ac5f0",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "a1ea92fbb3b3eb86f7cccfd56c0ab1eb9ec2e9b874fba4ac9e291afd4adcabf0",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20656910/",
+      "artifact_id": "source:valency:pubmed-20656910-json",
+      "artifact_sha256": "d48da607541516975a4f998f754e7bf1fd857a9a46ef1d02002f5740164d6181",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "08da36b5db02e58aa39062af98d7569c4c1a26469de9a9ccdb701d6e58011ebc",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/30627680/",
+      "artifact_id": "source:valency:pubmed-30627680-json",
+      "artifact_sha256": "3fd398fd3e0c82a9dc10c641de19fe89fb89b7e3400a86159faf3bd098799e2f",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "11f8e9a8f5501bb3a5a5d0f66e33d8507cf38d66af4853c881eb0d21db965c74",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2720787/",
+      "artifact_id": "source:tavily:PMC2720787-rendered-text",
+      "artifact_sha256": "eefdf181772d77b3ba55fd86b97152a7834cd5178c6c295d3604b09d0b4b9168",
+      "inspected": "Primary reduced/oxidized bacterial oxidase structures and optical redox verification.",
+      "artifact_record_sha256": "f3ac85bb3fb4ce8e52763fc2a140c9a0977fc0e45604d8eea851ec4f1cbb7d0a",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36183",
+      "artifact_id": "source:tavily:CHEBI36183-36163-60562-36301",
+      "artifact_sha256": "49af4bfbccb5a0841e2baab28757b8b9807d6f5a7d4d0a7d689d29968d3e9cdf",
+      "inspected": "Official heme reference identities; exact original provider response.",
+      "artifact_record_sha256": "cf81fbd8be908f58e3b5d0bb3cec5624d867b0289534f46dd304d3be8256dc54",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2944522/",
+      "artifact_id": "source:tavily:PMC2944522-rendered-text",
+      "artifact_sha256": "5b5ff7564cf5efd98962921c5d4775fa2fbce0b77ef380279fcdba04004ef55b",
+      "inspected": "Primary PduS reductase assays, traps, controls and Table2.",
+      "artifact_record_sha256": "23f473176bd5621208960e2e11cbfb43fb976d3651e13b815d9a183fa49704f4",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6312871/",
+      "artifact_id": "source:tavily:PMC6312871-CHEBI28911-16304",
+      "artifact_sha256": "f30ad4595fe243579448d327d020c9716142b40006ea2b9b04cab696bbd0f78a",
+      "inspected": "Primary thylakoid pigment identities and PcbB-enriched antenna fractions; official cobalamin reference identities.",
+      "artifact_record_sha256": "4d97a1b160057bcbc34bb5935e8003216ccdecc834f803dc95ce23b48cb64f0d",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/37507015/",
+      "artifact_id": "source:valency:pubmed-37507015-json",
+      "artifact_sha256": "a347b83cbb05bfb494b0441190f59cfaca479717402550793ee2fbb7efa6da5b",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "700a6a4f029cb1fe4c256ba4d2aac9d405a5efff27bf71234b616c6531a6559d",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19109249/",
+      "artifact_id": "source:valency:pubmed-19109249-json",
+      "artifact_sha256": "21d01b7a36bbcfc9e5e2f2a31784ef17535a904f0d6daadee6d7503abd463196",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "d133334e559048b99944c6747e408829ba56600da12f32b4a6908fe2d4a43141",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/25068636/",
+      "artifact_id": "source:valency:pubmed-25068636-json",
+      "artifact_sha256": "2c213b6a3749404ca3715791f88bd54b31c3053c3cb58839cb8aea1e19ed4888",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "eff16b5dbb017d7ab58a376eadbade39e051fc0420265a79c8cb24b06d780e0b",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8001564/",
+      "artifact_id": "source:valency:pubmed-8001564-json",
+      "artifact_sha256": "02a726ffb3729d3c7931e7ab1f1ef74271d73df368887d1ac6412064bf8c51ce",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "97d249bb819905dcefb0453fdbb4bc556963e133c76c661219a05780792a0816",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9383983/",
+      "artifact_id": "source:valency:pubmed-9383983-json",
+      "artifact_sha256": "1572728745f229780790f314d755c6b9d385a0d059d1e6ee6f23a4b4d0376848",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "a19ad282375084b4ac15390df2a8587328dca60d1689ac7c5510c1e411e6196f",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/22096190/",
+      "artifact_id": "source:valency:pubmed-22096190-json",
+      "artifact_sha256": "910e56ac77f67437572fd76c7052ca7a36cfc35d873a1868d6630408d2f51b00",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "c503680765fc3662227feb0ab4e2bc671a0cda89462fba5e327140468463f6fa",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10458328/",
+      "artifact_id": "source:tavily:PMC10458328-PMC5223172",
+      "artifact_sha256": "8accc313c346f6173f61a6cef6f9d0e83e9c19ea35d6c638e9fa59eca98f9993",
+      "inspected": "Selected 2023 primary reductant-peroxidase kinetics, Fig2/Table2 and Methods. The additional 2017 paper is background only.",
+      "artifact_record_sha256": "d1bf3e52fd533d81f2d0bf37e82e356225f5bf609b1bcd8725935484ede5f1f5",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.rcsb.org/structure/2W3R",
+      "artifact_id": "source:web:2W3R-DYI-rendered-evidence",
+      "artifact_sha256": "084f066eb6f1ab53e62fdaad291da254ee3317ea5b4a287b6dac069bad2199b9",
+      "inspected": "Desulfo bacterial XDH structure2W3R version2.0 and remediated ligandDYI identity.",
+      "artifact_record_sha256": "be1b94527b3dd4291466591086d849813832d56e84ba66a80a0f6235026f4e3e",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71306",
+      "artifact_id": "source:tavily:CHEBI29073-71306-DYI",
+      "artifact_sha256": "e85206d61d1a7aac5870f470181cb80c63c43da250175f1aafef0f561851f0e5",
+      "inspected": "Official ascorbic-acid and dioxohydroxomolybdopterin identities plus ligandDYI; unresolved formal-charge precision retained.",
+      "artifact_record_sha256": "167f8ecf2df2eaf8bf54f61b507a3978ec4202fefb2537bbec918605643132d0",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4139161/",
+      "artifact_id": "source:tavily:PMC4139161-rendered-text",
+      "artifact_sha256": "b0811ea0d486c2bbef6843f16707f448ca611a7e840ed298793c8a7a4ca7384f",
+      "inspected": "Primary ThyX single-turnover assays, Methods, substrate identity and controls.",
+      "artifact_record_sha256": "eb7e2a2faebfff313f37f02fbe888703b17a43674120b68ad067be44f2de83da",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17679",
+      "artifact_id": "source:tavily:CHEBI17679-157765-PMC1748152",
+      "artifact_sha256": "c7418a8b1ce044aaa55df0d715ff670dba9c93a2d9da40ef800f4862c1c9ba9f",
+      "inspected": "Official factorIII identity comparison; additional MtaBC abstract retained as background, not graph support.",
+      "artifact_record_sha256": "10d912605e52690bd3eff0594615536a868541a17e59e6ad3af53ce8a3063cc1",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:30409",
+      "artifact_id": "source:tavily:CHEBI1989-43711-30409-60504-60357",
+      "artifact_sha256": "3e954556e77da477d5243d1c0c56c3bb858accfeb3ec9cee14ec3aa25efae522",
+      "inspected": "Official methylene-THF, R-dihydrolipoamide and FeMoco reference identities; FeFe/V entries retained for unresolved gap comparison.",
+      "artifact_record_sha256": "756565c0e9965864d2c2d06dd7d9f86b9fe2c2806db8536427751440eba80c97",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3268367/",
+      "artifact_id": "source:tavily:PMC3268367-3U7Q",
+      "artifact_sha256": "5459e5644b6acb132c01c3922ea0735ffaff1103387172682e05949aa7d1a9bd",
+      "inspected": "Primary 1.0angstrom FeMoco structure and isotope-ESEEM Results; structure3U7Q and separated ICS/HCA components.",
+      "artifact_record_sha256": "c8d2bda352452289002b75c5038aaacde1198ff1ebb7b277ba7d90ac51adad1a",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s43630-026-00860-w",
+      "artifact_id": "source:tavily:doi-10.1007-s43630-026-00860-w",
+      "artifact_sha256": "e70492d69f2432a3773bea00608174fc1e668cac8e04dc62583719d0c6e44f91",
+      "inspected": "Primary ex-vivo microbial pigment epimerization, Methods Equation1 and Results Figures2-4/Table2.",
+      "artifact_record_sha256": "4c02d1c6e9b98d01f24b2ddfd808990c5bb1e0381f7770f8f350ed980e368255",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:189420",
+      "artifact_id": "source:tavily:CHEBI189420-71353",
+      "artifact_sha256": "76273d5715d1132627a0f808ff46c4c4485fe91533c1e86919a9a172806a2826",
+      "inspected": "Official divinylchlorophyll a-prime stereochemical identity; Mo-MCD comparison is excluded-candidate background.",
+      "artifact_record_sha256": "90ba31e36ace4c7f2a2a22340373ce7d89e64d811c46ea29792201082c2c217f",
+      "publication_status": "pending"
+    }
+  ],
+  "scientific_limits": [
+    "Ferric and ferrous fungal heme-b graphs select separate isocyanide preparations, not natural nitric oxide turnover.",
+    "PSII beta-carotene sites include density limitations. Zeaxanthin-OCP is a mixed-carotenoid preparation without normal photoactivation.",
+    "Menaquinone7 co-isolation supports complex association; geometric isomers and elementary A1 electron transfer are not directly resolved.",
+    "Phosphopantetheine represents a protein-bound reference moiety installed from CoA, not free phosphopantetheine as donor.",
+    "The one-sulfide CuZ-star core is distinct from the two-sulfide CuZ form; structural binding is not rapid-turnover competence.",
+    "Dihydrogenvanadate binding is a model-supported AUTHOR_INTERPRETATION. Later NMR/QM-MM comparisons permit two or three protons; a unique protonation state is not established.",
+    "Heme-a redox states are optically verified with irradiation caveats; heme-c is a protein-incorporated reference moiety; heme-o selects the fully reduced CO-bound bo3 preparation.",
+    "PduS cobalamin reduction selects hydroxocobalamin reference cores; Co(I) is detected by trapping and coupled assays, not stable free accumulation.",
+    "Divinyl chlorophyll a/b associate with PcbB-enriched mixed-protein fractions; bulk identity and fraction spectra do not establish atomic sites.",
+    "Ascorbic acid selects off-pathway LPMO reductant-peroxidase turnover without polysaccharide, not cellulose degradation or an endogenous cofactor assertion.",
+    "Desulfo MoMPT selects inactive XDH and the remediated DYI scaffold; the CCD/ChEBI formal-charge difference is explicitly unresolved.",
+    "Methylene-THF supports acid-quench dTMP formation in a reduced ThyX assay, without asserting an elementary mechanism or complete steady-state turnover.",
+    "FactorIII Co(I) formation is an author interpretation of EPR and methylation results. Free R-dihydrolipoamide binding is a computational author model, not directly measured affinity or stereoselectivity.",
+    "Divinyl chlorophyll a-prime selects ex-vivo microbial pigment chemistry; forward epimerization is observed and reverse epimerization is the authors kinetic model, not physiological PSI-assembly evidence.",
+    "FeMoco binding and its interstitial carbon are structurally and spectroscopically supported; the graph does not assign every metal valence or an N2-reduction mechanism."
+  ],
+  "access_limitations": [
+    "Primary abstracts and selected primary Results/Methods support scoped associations. Reference-scaffold stereo/protonation precision is distinguished from experimentally resolved detail.",
+    "Original rendered source responses are private. Durable local library registration and successful Drive publication remain distinct states."
+  ]
+}

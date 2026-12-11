@@ -79,6 +79,59 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/cob-ii-alamin/2026-12-10T053443Z-antigravity-curator-c50031.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:00Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/cob-ii-alamin/2026-12-11T071900Z-codex-causal-curator-944879.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cobii-salmonella-pdus-reduction",
+      "title": "PduS reduces cob(II)alamin to a chemically trapped cob(I)alamin intermediate",
+      "organism": "Salmonella enterica PduS expressed in Escherichia coli",
+      "context": "Anaerobic NADH-dependent assays of purified His6-tagged PduS using either an iodoacetate trap or a coupled PduO reaction.",
+      "limitations": [
+        "Cob(I)alamin formation is detected through chemical trapping as carboxymethylcobalamin and corroborated by PduO-coupled adenosylcobalamin formation. A stable untrapped cob(I)alamin pool was not the assay endpoint.",
+        "Carboxymethylcobalamin and adenosylcobalamin are distinct products of the detection reactions and are not equated with the cob(I)alamin intermediate.",
+        "The graph concerns the in vitro substrate reduction and does not claim a directly resolved PduS-cobalamin binding structure or a particular lower-ligand coordination state.",
+        "Cellular recycling and a proposed protected PduS-PduO transfer mechanism are outside this edge."
+      ],
+      "nodes": [
+        {
+          "id": "cobii",
+          "label": "Cob(II)alamin assay substrate reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16304"
+        },
+        {
+          "id": "cobi",
+          "label": "Cob(I)alamin intermediate detected by trapping",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:15982"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cobii-to-cobi",
+          "subject": "cobii",
+          "relation": "CONVERTED_TO",
+          "object": "cobi",
+          "statement": "Purified PduS with NADH reduces cob(II)alamin to cob(I)alamin, detected by iodoacetate trapping and a separate PduO-coupled assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20656910/",
+              "title": "Characterization of the PduS cobalamin reductase of Salmonella enterica and its role in the Pdu microcompartment.",
+              "claim": "Both trapping and coupled assays detect cob(II)alamin reductase activity in purified PduS preparations.",
+              "locator": "Methods, cobalamin reductase assays methods 1 and 2; Results, purification and activity; Table 2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

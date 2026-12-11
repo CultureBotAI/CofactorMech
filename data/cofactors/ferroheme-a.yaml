@@ -58,6 +58,58 @@
       "action": "CREATE",
       "summary": "Curate ferroheme a with verified ChEBI and UniProt P00401 and P98002 binding-site evidence",
       "history_file": "history/records/ferroheme-a/2026-12-10T062841Z-antigravity-curator-4e85d6.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:40Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/ferroheme-a/2026-12-11T071840Z-codex-causal-curator-8d3e37.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferrous-heme-a-rs-oxidase",
+      "title": "Ferrous heme a associates with bacterial cytochrome c oxidase",
+      "organism": "Rhodobacter sphaeroides cytochrome c oxidase",
+      "context": "Comparison of chemically reduced and oxidized oxidase crystals with optical characterization and reversible reoxidation.",
+      "limitations": [
+        "The anchor is the ferrous heme-a reference core. Heme a and heme a3 are site names for the same peripheral scaffold in distinct protein environments.",
+        "The graph selects the ferrous preparation, not ferryl, oxygen-bound or cyanide-bound catalytic states.",
+        "Spectroscopy supports the redox preparation. X-ray exposure and ligand assignments require care; individual water/hydroxide protonation and every local side-chain conformation are not assigned by this edge.",
+        "The proposed coupling between conformational change and proton uptake is not encoded as a directly observed causal step. Binding alone is not catalytic sufficiency."
+      ],
+      "nodes": [
+        {
+          "id": "heme",
+          "label": "Protein-associated ferrous heme-a reference core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:36163"
+        },
+        {
+          "id": "oxidase",
+          "label": "R. sphaeroides cytochrome c oxidase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ferrous-heme-a-association",
+          "subject": "heme",
+          "relation": "BINDS",
+          "object": "oxidase",
+          "statement": "Heme-a groups remain associated with oxidase in the ferrous preparation characterized by crystal comparison and optical measurements.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19397279/",
+              "title": "Redox-dependent conformational changes in cytochrome C oxidase suggest a gating mechanism for proton uptake.",
+              "claim": "The study compares reduced and oxidized structures, with spectral characterization and reversible reoxidation of the crystals.",
+              "locator": "Results, reduced/oxidized structure comparison and spectral characterization; Figures 1, 2 and 6"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

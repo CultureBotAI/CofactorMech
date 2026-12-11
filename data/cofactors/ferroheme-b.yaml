@@ -131,6 +131,58 @@
       "action": "EDIT",
       "summary": "Limit ferroheme b to its ferrous identity and the cited protein annotation",
       "history_file": "history/records/ferroheme-b/2026-12-10T224330Z-codex-reviewer-32b0fc.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:17:59Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/ferroheme-b/2026-12-11T071759Z-codex-causal-curator-585d0e.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferrous-heme-b-fungal-p450nor",
+      "title": "Ferrous heme b associates with a fungal cytochrome P450 complex",
+      "organism": "Fusarium oxysporum cytochrome P450nor",
+      "context": "Crystallographic and spectroscopic comparison of ferric and ferrous n-butyl-isocyanide complexes of P450nor and P450cam; this graph selects the ferrous fungal preparation.",
+      "limitations": [
+        "The anchor is the ferrous iron-protoporphyrin IX reference core in a protein complex containing an exogenous isocyanide ligand. It is not the other iron oxidation state or a heme salt.",
+        "The binding experiment uses an artificial ligand. It does not demonstrate native nitric-oxide reduction, catalytic sufficiency of isolated heme, or an elementary catalytic intermediate.",
+        "P450nor and bacterial P450cam differ in the heme-pocket environment. Quantitative ligand geometry from P450cam is not transferred to the fungal enzyme.",
+        "Peripheral carboxyl protonation and complete charge distribution of the protein-bound heme are not fixed by the reference chemical formula."
+      ],
+      "nodes": [
+        {
+          "id": "heme",
+          "label": "Protein-associated ferrous heme b reference core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17627"
+        },
+        {
+          "id": "p450nor",
+          "label": "Ferrous isocyanide-bound F. oxysporum P450nor",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ferrous-heme-association",
+          "subject": "heme",
+          "relation": "BINDS",
+          "object": "p450nor",
+          "statement": "The ferrous P450nor preparation contains heme coordinated by a protein cysteine thiolate and n-butyl isocyanide.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11258878/",
+              "title": "Structural characterization of n-butyl-isocyanide complexes of cytochromes P450nor and P450cam.",
+              "claim": "The study determines the ferric and ferrous isocyanide-complex structures and characterizes their optical and vibrational spectra.",
+              "locator": "Abstract, P450nor redox-state complexes, spectra, and cysteine coordination"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

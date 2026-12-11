@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferriheme-b.yaml",
+    "slug": "ferriheme-b"
+  },
+  "session": {
+    "id": "2026-12-11T071752Z-codex-causal-curator-e60d4a",
+    "timestamp": "2026-12-11T07:17:52Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish ferric and ferrous fungal heme preparations and microbial pigment association from catalytic or photoprotective activity. Preserve all prior fields and history, and retain exact species, chemical-form, and assay limitations."
+    }
+  ]
+}

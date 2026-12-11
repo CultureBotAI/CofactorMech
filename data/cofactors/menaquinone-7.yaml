@@ -71,6 +71,59 @@
       "action": "EDIT",
       "summary": "Add experimental Bacillus subtilis ForC UniProt O34720 menaquinone-7 binding-site evidence (M9)",
       "history_file": "history/records/menaquinone-7/2026-12-10T063119Z-antigravity-curator-59ee84.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:05Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/menaquinone-7/2026-12-11T071805Z-codex-causal-curator-8b9d67.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "menaquinone7-green-sulfur-reaction-center",
+      "title": "Menaquinone-7 associates with a green sulfur bacterial reaction center",
+      "organism": "Chlorobium vibrioforme NCIMB 8327 photosynthetic reaction center complex",
+      "context": "Quinone extraction and HPLC of isolated photosynthetically active reaction centers, with separate EPR measurements of photoaccumulated radicals.",
+      "limitations": [
+        "The anchor is the oxidized menaquinone-7 reference scaffold identified by extraction and HPLC. The photoaccumulated semiquinone is a distinct state.",
+        "The association edge concerns the isolated reaction-center complex; it does not assign an atomic binding pocket or an individual protein subunit.",
+        "The reported content is approximately 1.7 MK-7 molecules per isolated reaction center, not proof of an integer occupancy at every site.",
+        "The authors interpret the EPR signal as evidence for the A1 electron-acceptor role. This binding graph does not encode that mechanistic assignment as a directly observed elementary electron-transfer step.",
+        "Extraction and HPLC identify the named MK-7 quinone; they do not independently resolve every side-chain geometric isomer of the all-trans reference structure."
+      ],
+      "nodes": [
+        {
+          "id": "mk7",
+          "label": "Reaction-center-associated menaquinone-7 reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:44245"
+        },
+        {
+          "id": "rc",
+          "label": "C. vibrioforme NCIMB 8327 reaction center complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "mk7-reaction-center-association",
+          "subject": "mk7",
+          "relation": "BINDS",
+          "object": "rc",
+          "statement": "Menaquinone-7 co-isolates with the purified photosynthetic reaction center as its detected quinone component.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9536963/",
+              "title": "Menaquinone-7 in the reaction center complex of the green sulfur bacterium Chlorobium vibrioforme functions as the electron acceptor A1.",
+              "claim": "Quinone extraction and HPLC identify MK-7 in isolated reaction centers, whereas chlorobiumquinone also occurs in the membrane preparation.",
+              "locator": "Abstract, reaction-center isolation and quinone extraction/HPLC comparison"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

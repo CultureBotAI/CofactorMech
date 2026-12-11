@@ -117,6 +117,57 @@
       "action": "EDIT",
       "summary": "Limit the phosphopantetheine assignment to supported carrier domains",
       "history_file": "history/records/pantetheine-4-phosphate/2026-12-10T224030Z-codex-reviewer-9a7a8f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:28Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/pantetheine-4-phosphate/2026-12-11T071828Z-codex-causal-curator-0f49cd.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "phosphopantetheine-ecoli-acp-attachment",
+      "title": "Phosphopantetheine is covalently attached to bacterial acyl carrier protein",
+      "organism": "Escherichia coli acyl carrier protein and holo-ACP synthase",
+      "context": "Biochemical purification and recombinant characterization of the enzyme transferring the phosphopantetheine moiety from coenzyme A to ACP.",
+      "limitations": [
+        "CHEBI:16858 is the free phosphopantetheine reference compound. The graph represents its covalently bound moiety, with a phosphate ester to protein serine, rather than free phosphopantetheine as the transfer donor.",
+        "Coenzyme A is the donor in the experiment; free phosphopantetheine, pantetheine, pantothenate and acylated carrier-protein thioesters are distinct forms.",
+        "Attachment to ACP Ser36 is the bounded relation. The graph does not assign an acyl substrate, demonstrate fatty-acid pathway flux or equate attachment alone with a complete biosynthetic activity."
+      ],
+      "nodes": [
+        {
+          "id": "ppant",
+          "label": "ACP-bound phosphopantetheine reference moiety",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16858"
+        },
+        {
+          "id": "acp",
+          "label": "E. coli acyl carrier protein modified at Ser36",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "covalent-acp-attachment",
+          "subject": "ppant",
+          "relation": "BINDS",
+          "object": "acp",
+          "statement": "Holo-ACP synthase installs the phosphopantetheine moiety from coenzyme A on E. coli ACP Ser36.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7559576/",
+              "title": "Cloning, overproduction, and characterization of the Escherichia coli holo-acyl carrier protein synthase.",
+              "claim": "The primary study identifies and characterizes the enzyme responsible for phosphopantetheine transfer from CoA to ACP Ser36.",
+              "locator": "Abstract, phosphopantetheine transfer and purified/recombinant ACPS characterization"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

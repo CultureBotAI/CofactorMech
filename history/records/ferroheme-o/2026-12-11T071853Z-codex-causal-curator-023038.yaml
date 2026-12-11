@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferroheme-o.yaml",
+    "slug": "ferroheme-o"
+  },
+  "session": {
+    "id": "2026-12-11T071853Z-codex-causal-curator-023038",
+    "timestamp": "2026-12-11T07:18:53Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish ferric and ferrous bacterial heme-a preparations, the heme-c protein-linked reference moiety, and reduced heme-o in an artificial CO complex. Preserve all prior fields and history, and retain exact species, chemical-form, and assay limitations."
+    }
+  ]
+}

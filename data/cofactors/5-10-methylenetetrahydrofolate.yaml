@@ -153,6 +153,58 @@
       "action": "EDIT",
       "summary": "Correct P0A884 /features/3 claim from Arg-51 to residue 51 (R2-M1)",
       "history_file": "history/records/5-10-methylenetetrahydrofolate/2026-12-10T065508Z-antigravity-curator-a52444.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:37Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/5-10-methylenetetrahydrofolate/2026-12-11T071937Z-codex-causal-curator-eea42a.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "methylenethf-thermotoga-thyx",
+      "title": "Methylene tetrahydrofolate supports dTMP formation by reduced bacterial ThyX",
+      "organism": "Thermotoga maritima wild-type ThyX expressed in Escherichia coli",
+      "context": "Anaerobic oxidative-half-reaction experiments with purified reduced ThyX, dUMP and the supplied (6R)-5,10-methylenetetrahydrofolate reagent, monitored by spectroscopy and acid-quench HPLC.",
+      "limitations": [
+        "The anchor denotes the (6R) methylene-THF reference acid; its assay acid/base pool at pH8 is not an exclusively neutral acid population. It is distinct from methenyl-THF and the covalent inhibitor adducts found in some ThyA structures.",
+        "The edge concerns the measured oxidative half-reaction of pre-reduced ThyX with dUMP, not a complete steady-state reductase cycle or physiological growth requirement.",
+        "Formaldehyde was present in the reagent mixture; a control found no spectroscopic reaction between free reduced enzyme and formaldehyde alone.",
+        "Transient species and the proposed electrostatic activation mechanism are not assigned as directly observed elementary causal steps."
+      ],
+      "nodes": [
+        {
+          "id": "methylene-thf",
+          "label": "(6R)-5,10-methylenetetrahydrofolic acid reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:1989"
+        },
+        {
+          "id": "dtmp-formation",
+          "label": "dUMP-to-dTMP conversion in the oxidative half-reaction of reduced T. maritima ThyX",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "supports-thyx-dtmp-formation",
+          "subject": "methylene-thf",
+          "relation": "ENABLES",
+          "object": "dtmp-formation",
+          "statement": "Supplied (6R)-5,10-methylenetetrahydrofolate supports dTMP formation from dUMP by pre-reduced wild-type T. maritima ThyX under the reported anaerobic assay conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/25068636/",
+              "title": "Detection of intermediates in the oxidative half-reaction of the FAD-dependent thymidylate synthase from Thermotoga maritima: carbon transfer without covalent pyrimidine activation.",
+              "claim": "The study identifies the (6R) reagent, follows flavin oxidation after substrate addition, and quantifies dUMP and dTMP by acid-quench HPLC with authentic standards.",
+              "locator": "Abstract; Experimental procedures, Materials/Substrates/Acid quenching; Results, Figures2-3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
