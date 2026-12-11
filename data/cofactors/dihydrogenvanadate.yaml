@@ -86,6 +86,70 @@
       "action": "EDIT",
       "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on P49053 cofactor citation (M2)",
       "history_file": "history/records/dihydrogenvanadate/2026-12-10T062953Z-antigravity-curator-5c289c.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:22Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/dihydrogenvanadate/2026-12-11T071822Z-codex-causal-curator-c6e77c.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "dihydrogenvanadate-fungal-vcpo-model",
+      "title": "A dihydrogenvanadate model describes the bound fungal chloroperoxidase cofactor",
+      "organism": "Curvularia inaequalis vanadium chloroperoxidase expressed in Saccharomyces cerevisiae",
+      "context": "Solid-state vanadium NMR of lyophilized recombinant chloroperoxidase interpreted with active-site quantum-chemical models, contextualized by fungal chloroperoxidase crystallography.",
+      "limitations": [
+        "The exact H2VO4-minus assignment is a model-supported interpretation of the bound vanadate center, not direct observation of hydrogen positions by crystallography.",
+        "The favored model in the NMR study has axial and equatorial hydroxyl groups. A later QM/MM comparison permits either doubly or triply protonated alternatives; this graph does not establish a unique protonation state.",
+        "The bound center includes a histidine ligand. It is distinct from a free vanadate salt and from a peroxide-bound catalytic intermediate.",
+        "The graph is restricted to the cofactor-association model and does not encode a measured halogenation step or infer that this precise protonation state is required for catalysis."
+      ],
+      "nodes": [
+        {
+          "id": "vanadate",
+          "label": "Dihydrogenvanadate reference model for the bound cofactor",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:35169"
+        },
+        {
+          "id": "vcpo",
+          "label": "C. inaequalis vanadium chloroperoxidase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "bound-vanadate-model",
+          "subject": "vanadate",
+          "relation": "BINDS",
+          "object": "vcpo",
+          "statement": "NMR-constrained active-site models support a bound anionic vanadate bearing two hydroxyl groups as a candidate cofactor configuration.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16608356/",
+              "title": "51V solid-state magic angle spinning NMR spectroscopy of vanadium chloroperoxidase.",
+              "claim": "Experimental vanadium NMR observables are compared with DFT models; the authors favor an anionic center with one axial and one equatorial hydroxyl group.",
+              "locator": "Experimental Methods, sample preparation and NMR; abstract, measured tensors and modeled coordination/protonation assignment"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8552646/",
+              "title": "X-ray structure of a vanadium-containing enzyme: chloroperoxidase from the fungus Curvularia inaequalis.",
+              "claim": "The fungal chloroperoxidase structure establishes the protein-associated vanadium center and histidine ligation; its original hydrogen-vanadate assignment is not direct proton localization.",
+              "locator": "Abstract, azide-complex crystallography and native-state proposal"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/17440907/",
+              "title": "51V NMR chemical shifts calculated from QM/MM models of vanadium chloroperoxidase.",
+              "claim": "A later comparison of calculated NMR tensors permits doubly or triply protonated cofactor models, limiting uniqueness of the two-proton interpretation.",
+              "locator": "Abstract, model comparison and protonation alternatives"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

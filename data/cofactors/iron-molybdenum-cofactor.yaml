@@ -64,6 +64,64 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/iron-molybdenum-cofactor/2026-12-10T053203Z-antigravity-curator-477815.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:54Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-molybdenum-cofactor/2026-12-11T071954Z-codex-causal-curator-27289f.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "femoco-azotobacter-nitrogenase",
+      "title": "Carbon-containing FeMo cofactor associates with bacterial nitrogenase",
+      "organism": "Azotobacter vinelandii nitrogenase MoFe protein",
+      "context": "Atomic-resolution X-ray crystallography and complementary ESEEM analysis of uniformly carbon-13- or nitrogen-15-labeled MoFe protein.",
+      "limitations": [
+        "The anchor denotes the Fe7MoS9C-homocitrate reference cofactor. The distinct electron-transfer P-cluster and the Mo-free FeMoco precursor are not substituted for it.",
+        "PDB3U7Q stores the inorganic carbon-containing cluster and homocitrate as separate components. The graph refers to their associated cofactor scaffold, not the inorganic cluster alone.",
+        "Interstitial carbon identity is supported by the electron-density and isotope-sensitive analyses; the graph does not assign every metal oxidation state, ligand protonation state or electron count from crystallography.",
+        "The observation supports protein association. Nitrogen binding geometry, intermediate hydrogenation steps and catalytic sufficiency are outside this edge."
+      ],
+      "nodes": [
+        {
+          "id": "femoco",
+          "label": "Carbon-containing FeMo-homocitrate reference cofactor",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:30409"
+        },
+        {
+          "id": "mofe-protein",
+          "label": "A. vinelandii nitrogenase MoFe protein containing FeMoco",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "femoco-protein-association",
+          "subject": "femoco",
+          "relation": "BINDS",
+          "object": "mofe-protein",
+          "statement": "The carbon-containing FeMo-homocitrate cofactor is resolved in Azotobacter vinelandii nitrogenase MoFe protein, with isotope-sensitive ESEEM evidence supporting its interstitial carbon.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/22096190/",
+              "title": "Evidence for interstitial carbon in nitrogenase FeMo cofactor.",
+              "claim": "A 1.0 angstrom structural model resolves two FeMo cofactors and assigns their central atoms to carbon; uniformly isotope-labeled A. vinelandii MoFe protein provides complementary ESEEM evidence.",
+              "locator": "Main text, electron-density analysis and isotope-labeled MoFe protein; Figure1A-D; deposited structure3U7Q"
+            },
+            {
+              "reference": "https://www.rcsb.org/structure/3U7Q",
+              "title": "RCSB PDB3U7Q, A. vinelandii nitrogenase MoFe protein",
+              "claim": "The structural deposit identifies A. vinelandii MoFe protein and separately lists the carbon-containing Fe7MoS9 cluster (ICS) and its homocitrate ligand (HCA).",
+              "locator": "Macromolecules; Small Molecules, ICS and HCA; Experimental Data, 1.0 angstrom resolution"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

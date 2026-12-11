@@ -183,6 +183,58 @@
       "action": "EDIT",
       "summary": "Add physiological Homo sapiens PLOD1 (Q02809) PTM EC:1.14.11.4 link for L-ascorbic acid",
       "history_file": "history/records/l-ascorbic-acid/2026-12-10T080912Z-antigravity-curator-869e48.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:24Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/l-ascorbic-acid/2026-12-11T071924Z-codex-causal-curator-a912e7.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "l-ascorbic-acid-lpmo-peroxidase",
+      "title": "Supplied L-ascorbic acid supports microbial LPMO reductant-peroxidase turnover",
+      "organism": "Purified Neurospora crassa NcAA9C, Streptomyces coelicolor ScAA10C and Serratia marcescens SmAA10A",
+      "context": "Solution kinetic assays with supplied L-ascorbic acid and hydrogen peroxide, without a polysaccharide substrate; ascorbate oxidation monitored spectrophotometrically.",
+      "limitations": [
+        "The anchor is the explicitly named L-ascorbic acid reagent. At assay pH 5 it participates in the acid/base pool with L-ascorbate; the edge does not assign the neutral acid as the sole reacting species.",
+        "Ascorbate is a consumed reductant/cosubstrate in this off-pathway peroxidase reaction. This is not a claim of permanent cofactor binding or endogenous microbial vitamin-C dependence.",
+        "The measured relation is reductant oxidation under the reported enzyme and peroxide conditions. It is distinct from productive cellulose or chitin cleavage and can accompany irreversible LPMO inactivation.",
+        "No elementary copper reduction, radical intermediate or uniquely identified oxidation-product structure is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "ascorbic-acid",
+          "label": "Supplied L-ascorbic acid reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29073"
+        },
+        {
+          "id": "peroxidase",
+          "label": "Hydrogen-peroxide-dependent reductant-peroxidase turnover by the tested microbial LPMOs",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "supports-reductant-peroxidase",
+          "subject": "ascorbic-acid",
+          "relation": "ENABLES",
+          "object": "peroxidase",
+          "statement": "Supplied L-ascorbic acid serves as the oxidizable reductant in hydrogen-peroxide-dependent turnover by the tested purified microbial LPMOs.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/37507015/",
+              "title": "The \"life-span\" of lytic polysaccharide monooxygenases (LPMOs) correlates to the number of turnovers in the reductant peroxidase reaction.",
+              "claim": "Ascorbate-dependent saturation kinetics and corrected oxidation progress curves establish reductant-peroxidase turnover; Materials explicitly identifies the L-ascorbic acid reagent.",
+              "locator": "Results, Ascorbate peroxidase reaction; Figure 2 and Table 2; Experimental procedures, Materials and Reductant peroxidase reaction"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

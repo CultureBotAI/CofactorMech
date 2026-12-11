@@ -64,6 +64,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/beta-carotene/2026-12-10T053752Z-antigravity-curator-0d9642.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:17:47Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/beta-carotene/2026-12-11T071747Z-codex-causal-curator-afc1a5.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "beta-carotene-cyanobacterial-psii",
+      "title": "Beta-carotene associates with monomeric cyanobacterial photosystem II",
+      "organism": "Thermosynechococcus elongatus monomeric photosystem II core complex",
+      "context": "Crystal structure at 3.6 angstrom resolution and absorption spectroscopy of redissolved crystals.",
+      "limitations": [
+        "The graph concerns the monomeric purified photosystem II preparation, not all photosystems or a freely dissolved carotene pool.",
+        "Eleven beta-carotene positions were assigned. Some electron density is discontinuous, so localization also uses ionone-ring density and comparison with the dimer; the best resolved site is Car D2.",
+        "Absorption spectroscopy corroborates carotenoid content but does not alone establish each local geometric isomer or every atomic conformation.",
+        "Structural association does not directly measure a particular energy-transfer, electron-transfer, or photoprotective causal step."
+      ],
+      "nodes": [
+        {
+          "id": "carotene",
+          "label": "Protein-associated beta-carotene reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17579"
+        },
+        {
+          "id": "psii",
+          "label": "Monomeric T. elongatus photosystem II core complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "psii-beta-carotene-association",
+          "subject": "carotene",
+          "relation": "BINDS",
+          "object": "psii",
+          "statement": "Beta-carotene is associated with the isolated monomeric photosystem II complex, with structural site assignments corroborated by crystal absorption measurements.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20558739/",
+              "title": "Crystal structure of monomeric photosystem II from Thermosynechococcus elongatus at 3.6-a resolution.",
+              "claim": "Eleven carotene sites are assigned, with explicitly described density limitations and supporting absorption spectroscopy.",
+              "locator": "Results, cofactor arrangement and beta-carotenes; Experimental Procedures, absorption spectroscopy of redissolved crystals"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

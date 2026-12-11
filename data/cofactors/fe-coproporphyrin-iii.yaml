@@ -94,6 +94,64 @@
       "action": "EDIT",
       "summary": "Clarify dual substrate/cofactor mechanism and Fe(II)/Fe(III) state in description (m2)",
       "history_file": "history/records/fe-coproporphyrin-iii/2026-12-10T063157Z-antigravity-curator-abde76.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:56:24Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/fe-coproporphyrin-iii/2026-12-11T065624Z-codex-causal-curator-27ff09.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferrous-coproheme-sahemq-binding",
+      "title": "Ferrous coproheme associates with bacterial coproheme decarboxylase",
+      "organism": "Staphylococcus aureus coproheme decarboxylase HemQ",
+      "context": "Spectroscopic analysis of purified protein-coproheme complexes following anaerobic reduction; species and protein preparation follow the cited SaHemQ study.",
+      "limitations": [
+        "The anchor is Fe(II)-coproheme III in the reduced complex. Ferric coproheme, harderoheme intermediates, and heme b products are distinct chemical species.",
+        "Coproheme is both a bound tetrapyrrole and a consumed substrate in this system. Binding does not imply a permanently unchanged prosthetic group.",
+        "The measured ferrous complex oxidizes rapidly in air. The graph does not claim that O2 directly drives its oxidative decarboxylation, which the study did not observe.",
+        "Reference carboxyl protonation, physiological oxidant delivery, and high-valent intermediates are not fixed by this association evidence."
+      ],
+      "nodes": [
+        {
+          "id": "copro",
+          "label": "Protein-associated ferrous coproheme III reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:60454"
+        },
+        {
+          "id": "hemq",
+          "label": "Reduced coproheme-containing S. aureus HemQ",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ferrous-coproheme-association",
+          "subject": "copro",
+          "relation": "BINDS",
+          "object": "hemq",
+          "statement": "Anaerobically reduced HemQ contains a five-coordinate high-spin ferrous coproheme complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/27982566/",
+              "title": "Reactions of Ferrous Coproheme Decarboxylase (HemQ) with O2 and H2O2 Yield Ferric Heme b.",
+              "claim": "UV-visible and resonance Raman measurements distinguish the reduced coproheme complex and its coordination and iron state.",
+              "locator": "Experimental Methods, Protein production and complex formation and Heme reduction; Results, UV/vis features and resonance Raman analysis; Figure 6"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/26083961/",
+              "title": "Unusual Peroxide-Dependent, Heme-Transforming Reaction Catalyzed by HemQ.",
+              "claim": "The primary preparation study cited in the ferrous-complex article identifies the enzyme as S. aureus HemQ.",
+              "locator": "Abstract, SaHemQ identity; cited as reference 5 in PMID27982566 protein-preparation methods"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

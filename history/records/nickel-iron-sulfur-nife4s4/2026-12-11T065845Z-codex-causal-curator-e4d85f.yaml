@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nickel-iron-sulfur-nife4s4.yaml",
+    "slug": "nickel-iron-sulfur-nife4s4"
+  },
+  "session": {
+    "id": "2026-12-11T065845Z-codex-causal-curator-e4d85f",
+    "timestamp": "2026-12-11T06:58:45Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish ferrous heme preparations, cluster core stoichiometries, and structural association from catalytic mechanisms. Preserve all prior fields and history, and retain exact species, chemical-form, and assay limitations."
+    }
+  ]
+}

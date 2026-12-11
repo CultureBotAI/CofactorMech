@@ -65,6 +65,75 @@
       "action": "EDIT",
       "summary": "Remediate adversarial review findings m1 and m4 on divinyl-chlorophyll-a-prime",
       "history_file": "history/records/divinyl-chlorophyll-a-prime/2026-12-11T022002Z-antigravity-curator-5fdb7f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:20:00Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/divinyl-chlorophyll-a-prime/2026-12-11T072000Z-codex-causal-curator-3a309d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "divinyl-chlorophyll-prime-ex-vivo-epimerization",
+      "title": "Reversible epimerization of a microbial divinyl chlorophyll pigment in a chemical model assay",
+      "organism": "Pigment extracted from cultured Euglena gracilis strain z with a disrupted divinyl chlorophyllide reductase gene",
+      "context": "HPLC-purified pigment in diethyl ether with triethylamine at 20 degrees Celsius in the dark; time-resolved HPLC and a reversible pseudo-first-order kinetic model.",
+      "limitations": [
+        "This graph describes ex vivo pigment chemistry after extraction from a genetically modified microorganism. It does not establish an endogenous epimerase, in vivo pigment interconversion, or incorporation into a photosystem.",
+        "The prime anchor is the C13(2)S epimer of divinyl chlorophyll a, distinguished from the C13(2)R non-prime epimer and from monovinyl chlorophyll a-prime.",
+        "Non-prime to prime conversion was observed by HPLC. The reverse direction is the authors reversible kinetic-model interpretation of time courses and equilibrium composition, not a separately measured reaction begun with isolated prime pigment.",
+        "The proposed connection to photosystem-I assembly is not encoded. The elementary enolate intermediate and a specific biological catalytic protein remain unestablished."
+      ],
+      "nodes": [
+        {
+          "id": "prime",
+          "label": "Divinyl chlorophyll a-prime, C13(2)S reference epimer",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:189420"
+        },
+        {
+          "id": "nonprime",
+          "label": "Divinyl chlorophyll a, C13(2)R epimer",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:73113"
+        }
+      ],
+      "edges": [
+        {
+          "id": "model-reverse-epimerization",
+          "subject": "prime",
+          "relation": "CONVERTED_TO",
+          "object": "nonprime",
+          "statement": "The authors reversible kinetic model includes conversion of divinyl chlorophyll a-prime to its non-prime epimer under the triethylamine/ether assay conditions.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://doi.org/10.1007/s43630-026-00860-w",
+              "title": "Epimerization of chlorophyll a analogs: effects of the vinyl groups in the A-ring and B-ring of the chlorin macrocycle",
+              "claim": "Equation1 defines forward and reverse pseudo-first-order rates; HPLC time courses and equilibrium compositions are interpreted using this reversible epimerization model.",
+              "locator": "Section2 Materials and methods, Equation1 and equilibrium analysis; Section3 Results and discussion, Figures3-4 and Table2"
+            }
+          ]
+        },
+        {
+          "id": "observed-prime-formation",
+          "subject": "nonprime",
+          "relation": "CONVERTED_TO",
+          "object": "prime",
+          "statement": "Triethylamine treatment of purified divinyl chlorophyll a extracted from the Euglena mutant produces the a-prime epimer in the ex vivo assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://doi.org/10.1007/s43630-026-00860-w",
+              "title": "Epimerization of chlorophyll a analogs: effects of the vinyl groups in the A-ring and B-ring of the chlorin macrocycle",
+              "claim": "The paper identifies the mutant Euglena source and reports a later-eluting DV-Chl a-prime product after triethylamine treatment; time courses quantify its accumulation.",
+              "locator": "Section2 Materials and methods, pigment source and epimerization; Section3 Results and discussion, Figure2C-D and Figure3B"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

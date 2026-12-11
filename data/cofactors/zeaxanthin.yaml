@@ -85,6 +85,58 @@
       "action": "EDIT",
       "summary": "Separate IsiA pigment association from the quenching mechanism",
       "history_file": "history/records/zeaxanthin/2026-12-10T224352Z-codex-89c8d1.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:11Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/zeaxanthin/2026-12-11T071811Z-codex-causal-curator-a69dbd.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "zeaxanthin-cyanobacterial-ocp-binding",
+      "title": "Zeaxanthin associates with a non-photoactivating orange carotenoid protein preparation",
+      "organism": "Synechocystis sp. PCC 6803 orange carotenoid protein in a carotenoid-altered background",
+      "context": "Isolation and light-response characterization of OCP from a preparation deficient in the usual keto-carotenoids.",
+      "limitations": [
+        "Zeaxanthin differs from echinenone and hydroxyechinenone in lacking the carotenoid carbonyl group. These chemical forms are not interchanged.",
+        "This is an altered carotenoid background; the result does not establish that zeaxanthin is the normal photoactive OCP cofactor.",
+        "The zeaxanthin-associated preparation does not undergo the normal light-induced red-state conversion or induce the tested blue-green-light photoprotective response. Binding is therefore not equated with that activity.",
+        "The isolated preparation contains mostly zeaxanthin with minor other carotenoids, including a tentative trace of echinenone. Chromatographic identification does not independently resolve every stereochemical feature of the reference structure."
+      ],
+      "nodes": [
+        {
+          "id": "zea",
+          "label": "OCP-associated zeaxanthin reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:27547"
+        },
+        {
+          "id": "ocp",
+          "label": "Zeaxanthin-associated Synechocystis OCP preparation",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ocp-zeaxanthin-association",
+          "subject": "zea",
+          "relation": "BINDS",
+          "object": "ocp",
+          "statement": "OCP isolated from the carotenoid-altered strain associates with zeaxanthin, although the preparation lacks the normal photoactivation response.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19366615/",
+              "title": "Influence of zeaxanthin and echinenone binding on the activity of the orange carotenoid protein.",
+              "claim": "Pigment chromatography identifies zeaxanthin as the major OCP-associated carotenoid in the altered strain; light-response measurements are separate.",
+              "locator": "Methods 2.1 and 2.5; Results 3.4 and Figure 7; abstract, light response"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

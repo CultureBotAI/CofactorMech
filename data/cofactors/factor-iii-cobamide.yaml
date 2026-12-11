@@ -87,6 +87,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/factor-iii-cobamide/2026-12-10T053438Z-antigravity-curator-796e9e.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:43Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/factor-iii-cobamide/2026-12-11T071943Z-codex-causal-curator-e03aa8.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "factoriii-mtr-methylation",
+      "title": "Reduced factor III is interpreted as the methyl acceptor in archaeal Mtr",
+      "organism": "Methanobacterium thermoautotrophicum strain Marburg purified methyltransferase complex",
+      "context": "EPR and chemical methylation/demethylation experiments on the purified membrane-associated enzyme after Ti(III)citrate reduction.",
+      "limitations": [
+        "The Co(I) state is the authors interpretation of reductive activation, loss of the Co(II) EPR signal and methyl-transfer competence. The edge is not a direct atomic or uniquely redox-specific observation of a Co(I) intermediate.",
+        "The anchor is 5-hydroxybenzimidazolylcob(I)amide, not dimethylbenzimidazole cobalamin or the methoxy factor IIIm. Bound protonation and lower-base coordination are not fully resolved by these experiments.",
+        "The product is an enzyme-bound methyl-Co(III) cobamide; it is chemically distinct from the reduced Co(I) reference.",
+        "No sodium translocation or elementary nucleophilic-attack geometry is inferred as a directly measured edge. The inspected primary abstract supports this bounded interpretation."
+      ],
+      "nodes": [
+        {
+          "id": "factoriii",
+          "label": "Enzyme-bound factor III Co(I) reference form inferred after reduction",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17679"
+        },
+        {
+          "id": "methyl-factoriii",
+          "label": "Enzyme-bound methyl-5-hydroxybenzimidazolylcob(III)amide",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "interpreted-factoriii-methylation",
+          "subject": "factoriii",
+          "relation": "CONVERTED_TO",
+          "object": "methyl-factoriii",
+          "statement": "The authors interpret the reductively activated factor III Co(I) state as accepting the methyl group from N5-methyltetrahydromethanopterin to form the observed enzyme-bound methyl-Co(III) cobamide.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8001564/",
+              "title": "N5-methyltetrahydromethanopterin:coenzyme M methyltransferase from Methanobacterium thermoautotrophicum. Catalytic mechanism and sodium ion dependence.",
+              "claim": "Reduction quenches the inactive Co(II) EPR signal; incubation with Ti(III) and methyl-H4MPT forms enzyme-bound methyl-5-hydroxybenzimidazolylcob(III)amide, interpreted as methylation of the reduced Co(I) form.",
+              "locator": "Abstract, EPR/reductive activation, methylation and interpretation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

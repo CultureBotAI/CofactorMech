@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/ferroheme-d1.yaml",
+    "slug": "ferroheme-d1"
+  },
+  "session": {
+    "id": "2026-12-11T065635Z-codex-causal-curator-dffa69",
+    "timestamp": "2026-12-11T06:56:35Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish ferrous heme preparations, cluster core stoichiometries, and structural association from catalytic mechanisms. Preserve all prior fields and history, and retain exact species, chemical-form, and assay limitations."
+    }
+  ]
+}

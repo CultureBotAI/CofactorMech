@@ -91,6 +91,57 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/mo-bis-mgd/2026-12-10T053347Z-antigravity-curator-7dcaf2.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:55:42Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/mo-bis-mgd/2026-12-11T065542Z-codex-causal-curator-2034b0.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "monooxo-moco-rsphaeroides-dmsor",
+      "title": "Monooxo molybdenum bis-MGD associates with bacterial DMSO reductase",
+      "organism": "Rhodobacter sphaeroides dimethylsulfoxide reductase",
+      "context": "Crystallographic comparison of oxidized and reduced DMSO reductase.",
+      "limitations": [
+        "The graph concerns the monooxo Mo(VI) bis-MGD reference core in the oxidized preparation, with an additional Ser147 protein ligand.",
+        "The reduced Mo(IV) preparation has altered pterin coordination and is a distinct chemical state; it is not assigned the unchanged oxidized cofactor identity.",
+        "The paper proposes a catalytic mechanism from the structures. This graph encodes the measured cofactor association and does not assert a directly observed substrate-reduction step."
+      ],
+      "nodes": [
+        {
+          "id": "momgd",
+          "label": "Oxidized monooxo molybdenum bis-MGD reference core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:22894"
+        },
+        {
+          "id": "dmsor",
+          "label": "Oxidized R. sphaeroides DMSO reductase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "dmsor-monooxo-cofactor-binding",
+          "subject": "momgd",
+          "relation": "BINDS",
+          "object": "dmsor",
+          "statement": "The oxidized enzyme contains a monooxo molybdenum cofactor coordinated by two MGD dithiolene groups and Ser147.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8658134/",
+              "title": "Crystal structure of DMSO reductase: redox-linked changes in molybdopterin coordination.",
+              "claim": "The structure resolves the monooxo bis-MGD site and compares its coordination with the reduced enzyme.",
+              "locator": "Abstract, monooxo cofactor structure and Mo(VI)/Mo(IV) comparison"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

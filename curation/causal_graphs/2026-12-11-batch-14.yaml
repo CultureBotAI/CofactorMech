@@ -3,7 +3,7 @@
   "input_revision": "57af8e246f7a6b3a4060e728a0f493ff9e3962ee",
   "scope": "Eight previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/6-hydroxy-fad.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/3571246/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-6-hydroxy-fad-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/cobalt-iii.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9154927/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-cobalt-iii-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/copper-i.yaml",
@@ -33,7 +39,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19381697/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-copper-i-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-ii.yaml",
@@ -43,7 +52,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11955067/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-iron-ii-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-iii.yaml",
@@ -53,7 +65,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/10891075/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-iron-iii-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/premycofactocin.yaml",
@@ -63,7 +78,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/31381312/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-premycofactocin-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
@@ -73,7 +91,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/10508152/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-pyrroloquinoline-quinol-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/r-lipoic-acid.yaml",
@@ -83,7 +104,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/1515058/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-r-lipoic-acid-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -181,5 +205,17 @@
   "access_limitations": [
     "PMFT and PQQH2 include inspected primary Results/methods text. The other six records are bounded by inspected primary abstracts and their explicit context.",
     "Exact source hashes and registration states are listed individually. A running workflow is not durable registration; pending Drive publication is not successful sharing."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "18947670df7727e0d177784cca9e60157a88fd10"
+  }
 }
