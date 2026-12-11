@@ -3,7 +3,7 @@
   "input_revision": "3fd4d0c486c8968dbb8f7e18f7b51eaa46254262",
   "scope": "Thirteen previously graph-free microbial pigment records. Additions and append-only history only; prior fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/3-hydroxyechinenone.yaml",
@@ -14,7 +14,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/18687902/",
         "https://pubmed.ncbi.nlm.nih.gov/20368334/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-3-hydroxyechinenone-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/bacteriochlorophyll-a.yaml",
@@ -24,7 +27,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/20521767/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-bacteriochlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/bacteriochlorophyll-b.yaml",
@@ -34,7 +40,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/27218197/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-bacteriochlorophyll-b-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-a.yaml",
@@ -44,7 +53,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/16664694/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-a-prime.yaml",
@@ -54,7 +66,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/12755700/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-a-prime-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-b.yaml",
@@ -64,7 +79,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/12837938/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-b-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-c1.yaml",
@@ -74,7 +92,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/16664694/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-c1-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-c2.yaml",
@@ -84,7 +105,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/16664694/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-c2-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-d.yaml",
@@ -94,7 +118,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/33879791/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-d-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/chlorophyll-f.yaml",
@@ -104,7 +131,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/28122212/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-f-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/echinenone.yaml",
@@ -114,7 +144,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/20368334/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-echinenone-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
@@ -124,7 +157,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/34323477/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-geranylgeranyl-bacteriochlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/phylloquinone.yaml",
@@ -134,7 +170,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11418848/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T051905Z-phylloquinone-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -282,5 +321,17 @@
   "access_limitations": [
     "Primary abstracts support the structural/composition, FMO-comparator and BChl b excitation claims. Chlorophyll f uses original full text; OCP uses selected primary full-text passages. Additional Prochloron and FMO passages were inspected as bounded corroboration.",
     "Selected artifacts are registered locally with receipt-specific publication status. Pending Drive publication is not successful sharing."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817"
+  }
 }

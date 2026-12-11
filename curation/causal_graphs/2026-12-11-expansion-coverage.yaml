@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after the upstream merge and batches 06 through 10; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 47,
     "edges": 78,
     "records_without_graphs": 76,
-    "graph_records_with_matching_independent_review": 33,
-    "graph_records_pending_independent_review": 13
+    "graph_records_with_matching_independent_review": 46,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -20,7 +20,9 @@
       "record_sha256": "7bb69c390061486b5bf24f8aa3d107e690d3272888a8cfe9509ed7257d8fabdf",
       "graph_count": 1,
       "edge_count": 3,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-3-hydroxyechinenone-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:5-10-methylenetetrahydrofolate",
@@ -72,7 +74,9 @@
       "record_sha256": "aaa47fc58015ab11348385f9f566e32462713359216e6c32cfdc20d01bb52a0d",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-bacteriochlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:bacteriochlorophyll-b",
@@ -80,7 +84,9 @@
       "record_sha256": "2dcb23e2b47e2310b0ca79c8a0d38f1611a6315e86f88499d7c38b49229f3855",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-bacteriochlorophyll-b-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:beta-carotene",
@@ -140,7 +146,9 @@
       "record_sha256": "fcc68aba28d5ed3a197d2eaa86e1674836e051a8eed165197ae06a337aa18d85",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-a-prime-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-a",
@@ -148,7 +156,9 @@
       "record_sha256": "41a8d6f84e4c88708cf65cc505884dec0a9e7cf0124471f932d525ae33dfc393",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-b",
@@ -156,7 +166,9 @@
       "record_sha256": "01d38928a340617b4f71ede86d819c3379b18fc564732f017582cd5529ce2052",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-b-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-c1",
@@ -164,7 +176,9 @@
       "record_sha256": "5f50633b378220753fb77722e2570bc4c52a2f4fde7d1e450ad5329a723cd313",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-c1-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-c2",
@@ -172,7 +186,9 @@
       "record_sha256": "c21c92416fbeb3c1812043d7976573f33d91a2b9c5499fe163d5a6ccb4c8cecd",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-c2-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-d",
@@ -180,7 +196,9 @@
       "record_sha256": "67b916869e17c94ff96681e47d041bef935a951d51358b74516b9c2a3e750244",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-d-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-f",
@@ -188,7 +206,9 @@
       "record_sha256": "d1cfa115a73c0ff0d4264b0cc5e9407c846e8eb32ed6620589325a02d48cbad1",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-chlorophyll-f-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:cob-i-alamin",
@@ -350,7 +370,9 @@
       "record_sha256": "4fc31a0afc6a121f079a4e0fa244b38d021c808808ec9cc5471ea114bcefd871",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-echinenone-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:factor-iii-cobamide",
@@ -472,7 +494,9 @@
       "record_sha256": "42e5c8d8aafbe00c9092470c01636a9b3715ff1ce29fa999b62d85b3812a7a69",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-geranylgeranyl-bacteriochlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:glutathione",
@@ -773,7 +797,9 @@
       "record_sha256": "a384b08531ed0efb1b081c528349d6226ef0b5706ab96bb9d9ace148e820dc32",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T051905Z-phylloquinone-causal-independent/review.yaml",
+      "reviewed_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:potassium",
@@ -953,5 +979,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "3fd4d0c486c8968dbb8f7e18f7b51eaa46254262"
+  "inventory_input_revision": "3fd4d0c486c8968dbb8f7e18f7b51eaa46254262",
+  "scientific_input_revision": "72fc7c8b0856b48787e6d912556c1cce2bb7b817"
 }
