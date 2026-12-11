@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/adenosylpseudocobalamin.yaml",
+    "slug": "adenosylpseudocobalamin"
+  },
+  "session": {
+    "id": "2026-12-11T031926Z-codex-9cc9f6",
+    "timestamp": "2026-12-11T03:19:26Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Scope the coenzyme category and cyano-form growth experiments",
+      "details": "Distinguish the N7 nucleotide linkage, five-strain extract analysis and inferred microalgal remodeling. Retain the category supported by the ribonucleotide reductase assay for issues 52 and 53."
+    }
+  ]
+}

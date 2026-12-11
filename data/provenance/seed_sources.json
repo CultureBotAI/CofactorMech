@@ -102038,7 +102038,11 @@
             "name": "cofactor",
             "definition": "An organic molecule or ion (usually a metal ion) that is required by an enzyme for its activity. It may be attached either loosely (coenzyme) or tightly (prosthetic group)."
           }
-        ]
+        ],
+        "stars": 2,
+        "default_structure": {
+          "smiles": "[H][C@]12[C@H](CC(N)=O)[C@@]3(C)CCC(=O)NC[C@@H](C)OP(=O)([O-])O[C@H]4[C@@H](O)[C@H](O[C@@H]4CO)n4c[n+](c5ccc(OC)cc54)[Co-4]456[N]1C3=C(C)C1=[N+]4C(=CC3=[N+]5C(=C(C)C4=[N+]6[C@]2(C)[C@@](C)(CC(N)=O)[C@@H]4CCC(N)=O)[C@@](C)(CC(N)=O)[C@@H]3CCC(N)=O)C(C)(C)[C@@H]1CCC(N)=O"
+        }
       }
     },
     {
@@ -102986,7 +102990,7 @@
               "source": "MED",
               "title": "M\u00f6ssbauer, EPR, and optical studies of the corrinoid/iron-sulfur protein involved in the synthesis of acetyl coenzyme A by Clostridium thermoaceticum.",
               "doi": "10.1016/s0021-9258(18)47936-7",
-              "abstract_finding": "Biochemical and spectroscopic analysis of homogeneous 88-kDa corrinoid/iron-sulfur protein isolated from Clostridium thermoaceticum identifies 5-methoxybenzimidazolylcobamide as its native corrinoid, occurring as reduced Co(I), as-isolated base-off Co(II), and methylated base-off Co(III) states alongside one [4Fe-4S] cluster."
+              "abstract_finding": "The 88-kDa corrinoid/iron-sulfur protein of Clostridium thermoaceticum contains one [4Fe-4S] cluster and 5-methoxybenzimidazolylcobamide. Cobalt was Co(I) in the reduced protein, Co(II) as isolated and Co(III) after methylation. EPR showed an uncoordinated benzimidazole base in Co(II). Optical spectra suggested a base-off methyl-Co(III) state."
             }
           ]
         }
@@ -103049,7 +103053,7 @@
               "source": "MED",
               "title": "Cryo-EM Structure of the Photosynthetic LH1-RC Complex from <i>Rhodospirillum rubrum</i>.",
               "doi": "10.1021/acs.biochem.1c00360",
-              "abstract_finding": "2.76 A cryo-EM structure of the native Rhodospirillum rubrum LH1-RC photosynthetic core complex resolves geranylgeranyl-esterified bacteriochlorophyll a (BChl a_G) bound within a 16-subunit alpha-beta LH1 ring, with beta-coordinated geranylgeraniol chains folded upward to contact neighboring alpha-coordinated bacteriochlorin macrocycles."
+              "abstract_finding": "The 2.76 A cryo-EM structure of the native Rhodospirillum rubrum LH1-RC complex shows a ring of 16 LH1 alpha-beta units around the reaction center. Geranylgeranyl tails of beta-associated bacteriochlorophyll a fold back toward adjacent alpha-associated pigment macrocycles."
             }
           ]
         }
@@ -103112,7 +103116,7 @@
               "source": "MED",
               "title": "A reaction center-light-harvesting 1 complex (RC-LH1) from a Rhodospirillum rubrum mutant with altered esterifying pigments: characterization by optical spectroscopy and cryo-electron microscopy.",
               "doi": "10.1074/jbc.m302753200",
-              "abstract_finding": "Optical spectroscopy and 9 A 2D cryo-EM of a Rhodospirillum rubrum transconjugant expressing Rhodobacter sphaeroides bchP demonstrate that phytylated bacteriochlorophyll a can replace native BChl a_GG in vivo within functional 16-subunit RC-LH1 complexes supporting photosynthetic growth."
+              "abstract_finding": "A Rhodospirillum rubrum transconjugant expressing Rhodobacter sphaeroides bchP grew photosynthetically with phytylated bacteriochlorophyll a replacing native BChl a_GG in the reaction center and LH1. A 9 A projection map shows 16 LH1 alpha-beta units surrounding the reaction center."
             }
           ]
         }
@@ -103204,23 +103208,18 @@
     },
     {
       "reference": "https://pubmed.ncbi.nlm.nih.gov/27040778/",
-      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A27040778+AND+SRC%3AMED&format=json&resultType=core",
-      "retrieved_at": "2026-12-11T01:37:44Z",
-      "source_sha256": "1bb90f1ee81eeab43c2d3932589427f9ecb867b47d9a8c464ed3952e2d27eca4",
-      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and an original paraphrase. Europe PMC lists the article license as cc by.",
-      "projection_note": "Selected bibliographic fields from /resultList/result/0. The curator paraphrased the experimental observation in abstractText. No abstract text is retained.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC4850488/unicode",
+      "retrieved_at": "2026-12-11T03:17:13Z",
+      "source_sha256": "ad3e987f8fdea449fad80b91ade4c276cc2529822f3e2c1ec9b05bfc66604ef3",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Bibliographic fields and a curator summary of the indicated full-text passages. The SHA-256 digest covers the original NCBI BioC XML response.",
       "data": {
-        "resultList": {
-          "result": [
-            {
-              "id": "27040778",
-              "source": "MED",
-              "title": "Cyanobacteria and Eukaryotic Algae Use Different Chemical Variants of Vitamin B12.",
-              "doi": "10.1016/j.cub.2016.02.041",
-              "abstract_finding": "Analytical and comparative-genomic results demonstrate that marine Synechococcus produces solely pseudocobalamin and that tested eukaryotic microalgae across diverse lineages show far lower bioavailability for pseudocobalamin than for cobalamin, although certain microalgal species can use pseudocobalamin when exogenous 5,6-dimethylbenzimidazole is supplied for remodeling, whereas Synechococcus lacks this remodeling capability."
-            }
-          ]
-        }
+        "pmid": "27040778",
+        "pmcid": "PMC4850488",
+        "doi": "10.1016/j.cub.2016.02.041",
+        "title": "Cyanobacteria and Eukaryotic Algae Use Different Chemical Variants of Vitamin B12",
+        "publication_locator": "Figures 1B, 2, 4 and 5, Experimental Procedures and Discussion. NCBI BioC XML passage offsets 8898 (five strains and cyano extraction), 11622 and 29531 (algal growth and cyano forms), 16741 and 18707 (DMB rescue), and 26460 (remodeling inference and detection limit).",
+        "curator_summary": "Cyano derivatization and LC-MS of extracts from five axenic marine Synechococcus strains (CC9311, WH8102, WH7803, WH7805 and WH5701) identified cyanopseudocobalamin as their sole detected corrinoid derivative. The method does not identify the original upper ligand. At low concentrations, cyanopseudocobalamin supported less growth of the tested microalgae than cyanocobalamin. DMB supplementation with cyanopseudocobalamin rescued growth of Pavlova lutheri and a Chlamydomonas reinhardtii metE mutant. The authors inferred lower-ligand remodeling from this response. No corrinoid was detectable in the supplemented C. reinhardtii cells."
       }
     },
     {
@@ -103235,8 +103234,8 @@
         "pmcid": "PMC3326194",
         "doi": "10.1038/nature10916",
         "title": "Visualizing molecular juggling within a B12-dependent methyltransferase complex.",
-        "publication_locator": "Methods sections 'Protein Purification', 'Structure Determination of Folate-Free CFeSP/MeTr Structure', and 'In crystallo UV-visible Absorption Spectroscopy on Folate-bound CFeSP/MeTr Crystals to Determine Liganded/Oxidation State of Bound B12 and Folate' in PMC3326194 XML",
-        "curator_summary": "X-ray crystal structures and in crystallo UV-visible spectroscopy of the 220-kDa complex assembled from native Moorella thermoacetica ATCC 39073 CoFeSP and recombinant MeTr capture conformational states of B12-dependent methyl transfer. The Methods text notes that while native M. thermoacetica CoFeSP harbors 5'-methoxybenzimidazolylcobamide, thermal disorder affecting the corrinoid-binding domain and bound B12 left weak density around the benzimidazolyl ring substituents, so the final crystallographic coordinates (three structures deposited with XXXX placeholders in the NIHMS manuscript XML; UniProtKB:Q07340/Q07341 link the folate-free entry as PDB:4DJD) model a 5,6-dimethylbenzimidazole cobalamin lower ligand (unmethylated cobalamin in the folate-free and folate-bound models, and methyl-Co in the reduced folate-bound model) and cannot confirm the 5-methoxy substituent from crystallographic density alone."
+        "publication_locator": "Methods sections 'Protein Purification', 'Structure Determination of Folate-Free CFeSP/MeTr Structure', and 'In crystallo UV-visible Absorption Spectroscopy on Folate-bound CFeSP/MeTr Crystals to Determine Liganded/Oxidation State of Bound B12 and Folate' in PMC3326194 XML. Also see introductory reactions 1\u20133 and Figure 3 for reductive activation and methyl transfer.",
+        "curator_summary": "X-ray crystal structures and in crystallo UV-visible spectroscopy of the 220-kDa complex assembled from native Moorella thermoacetica ATCC 39073 CoFeSP and recombinant MeTr capture conformational states of B12-dependent methyl transfer. The Methods text notes that while native M. thermoacetica CoFeSP harbors 5'-methoxybenzimidazolylcobamide, thermal disorder affecting the corrinoid-binding domain and bound B12 left weak density around the benzimidazolyl ring substituents, so the final crystallographic coordinates (three structures deposited with XXXX placeholders in the NIHMS manuscript XML; UniProtKB:Q07340/Q07341 link the folate-free entry as PDB:4DJD) model a 5,6-dimethylbenzimidazole cobalamin lower ligand (unmethylated cobalamin in the folate-free and folate-bound models, and methyl-Co in the reduced folate-bound model) and cannot confirm the 5-methoxy substituent from crystallographic density alone. In the catalytic cycle Co(I) accepts the methyl group to form methyl-Co(III), which transfers it to acetyl-CoA synthase and regenerates Co(I). Inactive Co(II) requires reductive reactivation through the [4Fe-4S] cluster. Figure 3 distinguishes the as-isolated, reduced and methylated states spectroscopically."
       }
     },
     {
@@ -103253,6 +103252,38 @@
         "title": "Cofactor Selectivity in Methylmalonyl Coenzyme A Mutase, a Model Cobamide-Dependent Enzyme.",
         "publication_locator": "Results (Fig. 2, Fig. 3, Fig. 5, Fig. S1C, Fig. S5) in PMC6759758 XML",
         "curator_summary": "In vitro binding assays and bacterial growth assays establish ortholog-specific cobamide lower-ligand selectivity in methylmalonyl-CoA mutase (MCM). Adenosylpseudocobalamin (Ado[Ade]Cba) showed no appreciable binding to Sinorhizobium meliloti MCM (Sm MCM) at low-micromolar concentrations in vitro (Fig. 2B-C, Fig. S1C). In vivo, S. meliloti growth assays supplemented with cyanylated cobamides showed a much higher EC50 for CN[Ade]Cba than for CNCbl (Fig. 5), which uptake controls (Fig. S5) indicate is primarily attributable to enzyme selectivity. By contrast, Escherichia coli MCM bound its native methylated purinyl cobamide Ado[2-MeAde]Cba with highest affinity (Fig. 3A,C), reflecting higher tolerance for purinyl cobamides than Sm MCM."
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:157767",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/157767/",
+      "retrieved_at": "2026-12-11T03:19:00Z",
+      "source_sha256": "823975e9b569f41a0e81898394e382bc3105a39bf1a5c8ad6708b8b53bd7b160",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "Selected ChEBI identity and structure fields.",
+      "data": {
+        "chebi_accession": "CHEBI:157767",
+        "ascii_name": "Co-methyl-5-methoxybenzimidazolylcob(III)amide",
+        "stars": 2,
+        "default_structure": {
+          "smiles": "[H][C@]12[C@H](CC(N)=O)[C@@]3(C)CCC(=O)NC[C@@H](C)OP(=O)([O-])O[C@H]4[C@@H](O)[C@H](O[C@@H]4CO)n4c[n+](c5ccc(OC)cc54)[Co-3]456([CH3])[N]1C3=C(C)C1=[N+]4C(=CC3=[N+]5C(=C(C)C4=[N+]6[C@]2(C)[C@@](C)(CC(N)=O)[C@@H]4CCC(N)=O)[C@@](C)(CC(N)=O)[C@@H]3CCC(N)=O)C(C)(C)[C@@H]1CCC(N)=O"
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/32503839/",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397103/",
+      "retrieved_at": "2026-12-11T03:18:25Z",
+      "source_sha256": "82fde935be0e958c862985fbd8126b2115686bbe9ca2689818893a91ab5f3f81",
+      "source_license": "Original publication rights apply. Retained fields contain bibliographic facts and a curator-authored summary.",
+      "projection_note": "SHA-256 of the inspected PMC article HTML. The projection contains bibliographic identifiers, the title and an original summary.",
+      "data": {
+        "pmid": "32503839",
+        "pmcid": "PMC7397103",
+        "doi": "10.1074/jbc.RA120.014197",
+        "title": "CobT and BzaC catalyze the regiospecific activation and methylation of the 5-hydroxybenzimidazole lower ligand in anaerobic cobamide biosynthesis",
+        "publication_locator": "Results, Figures 3B and 6, and Discussion, Figure 7C and the following paragraph.",
+        "curator_summary": "In assays with purified Moorella thermoacetica enzymes, CobT made the 5-hydroxybenzimidazole riboside phosphate regiospecifically. BzaC preferentially methylated its riboside over the corresponding 6-hydroxy regioisomer. The authors distinguish C5- and C6-methoxy cobamides and identify the C5 species as the native product based on earlier work."
       }
     }
   ],

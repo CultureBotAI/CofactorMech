@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/factor-iiim-cobamide.yaml",
+    "slug": "factor-iiim-cobamide"
+  },
+  "session": {
+    "id": "2026-12-11T032032Z-codex-f3aeca",
+    "timestamp": "2026-12-11T03:20:32Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Correct Factor IIIm identity, redox states and structural evidence",
+      "details": "Document the C5 versus C6 discrepancy, CoII reactivation, individual UniProt features and recombinant MeTr in the crystallographic preparation for issues 48 through 51."
+    }
+  ]
+}

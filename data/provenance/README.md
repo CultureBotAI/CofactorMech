@@ -6,16 +6,16 @@ The repository currently contains **122 curated cofactor entities** covering
 microbiology and non-plant eukaryotic model organisms (14 initial seed records
 from 2026-11-08, 101 microbiology-domain additions on 2026-12-10, 3 eukaryotic
 model-organism/cross-domain additions on 2026-12-10, and 4 microbiology-domain
-follow-up additions on 2026-12-11; multi-label category counts: 82
-`PROSTHETIC_GROUP`, 30 `COENZYME`, and 16 `METAL_ION`), backed by **192**
+follow-up additions on 2026-12-11; multi-label category counts: 81
+`PROSTHETIC_GROUP`, 30 `COENZYME`, and 16 `METAL_ION`), backed by **195**
 append-only history sidecars under `history/records/`. Across the pinned
 upstream corpora there are **39** MediaIngredientMech supplier/precursor links
 (across 38 unique candidate paths, with 124 of the 162 current-role candidates
 explicitly deferred), **52** PathwayMech links (across 37 unique pathway files),
 and **154** ProteinTraitsMech links (89 conceptual `COFACTOR_REQ` links and 65
-named EC exemplar links). `seed_sources.json` retains **694** source projections
-with the SHA-256 digests of their original responses or files. The 32
-publication entries (30 primary studies and 2 MEDLINE-indexed reviews) include
+named EC exemplar links). `seed_sources.json` retains **696** source projections
+with the SHA-256 digests of their original responses or files. The 33
+publication entries (31 primary studies and 2 MEDLINE-indexed reviews) include
 bibliographic facts and curator summaries with source-specific rights
 information. A supplier link documents chemical
 composition or a known precursor relationship. Uptake, bioavailability and
@@ -82,7 +82,7 @@ records; no MetaCyc database or literature text is redistributed.
 ## Evidence scope
 
 `seed_sources.json` originally retained 232 selected source projections in the
-2026-11-08 seed and now retains **694** projections with original source
+2026-11-08 seed and now retains **696** projections with original source
 byte SHA-256, source URL, licence and either exact commit/path or retrieval time.
 For live databases, ChEBI `modified_on` and UniProt `entryAudit` preserve their
 reported versions. A projection omits fields; its original-source digest does
@@ -459,25 +459,29 @@ discovery checks:
 
 ## Microbiology-domain follow-up expansion (2026-12-11)
 
-An exhaustive second microbiology-domain sweep (Bacteria, Archaea, Fungi, and
-non-plant microbial Eukaryotes/protists/microalgae, excluding Viridiplantae)
-closed the remaining ChEBI depth and UniProt `Binding_Site_Annotation` frontiers
-at the same pinned upstream commits (`MIM 0529fc6b`, `PathwayMech 9584009d`,
-`PTM 8d08b33c`):
+The December 11 search used live ChEBI and reviewed UniProtKB data. The three
+sibling corpora were checked at their pinned Git revisions.
 
-1. **Full-depth ChEBI cofactor-role transitive closure to termination (depth 7):**
-   traversed all six ChEBI cofactor sub-roles (`CHEBI:23357`, `23354`, `24430`,
-   `26348`, `26671`, `26672`) and their `is_a` descendants to complete
-   termination (`624` non-siderophore entities; `310` concrete uncovered
-   entities across `296` conjugate clusters, plus `17` Markush/R-group and `77`
-   generic classes), supplemented by a `686`-entity non-`is_a` neighbor check
-   (conjugates, tautomers, enantiomers, functional parents, and substituent
-   groups) confirming zero additional non-conjugate role-bearing entities.
-2. **Reviewed Swiss-Prot microbial `COFACTOR` (121), `Binding_Site_Annotation`
-   (781), and `MOD_RES`/`CROSSLNK` (135) sweeps**, combined with re-verification
-   of all 287 untruncated PTM `cofactor_requirement/chebi/*.yaml` concepts, all
-   282 PathwayMech pathways, all 162 MIM candidates, and a 144-term microbial
-   cofactor literature checklist.
+1. The ChEBI search followed the cofactor role and its descendants
+   (`CHEBI:23357`, `23354`, `24430`, `26348`, `26671`, `26672`). It collected
+   chemicals with those roles, excluded siderophore-only seeds, and followed
+   chemical `is_a` descendants through depth 7, after which no new descendants
+   were found. Of 624
+   entities, 164 were already covered directly or through a conjugate. Another
+   56 failed the role filter. The remainder comprised 310 concrete entities in
+   296 conjugate clusters, 17 Markush/R-group entries and 77 generic classes.
+   A separate check of 686 neighbors through selected relations (including
+   conjugacy, tautomerism and functional parentage) found 45 with a qualifying
+   role, all directly conjugate to a starting entity.
+2. The Swiss-Prot queries covered Bacteria, Archaea and Eukaryota outside
+   Viridiplantae and Metazoa. Grouping by ligand yielded **121 distinct ChEBI
+   identifiers** in structured cofactor annotations and **781** in binding-site
+   annotations. A keyword filter on modified-residue and cross-link annotations
+   yielded **135 distinct comment texts**. These counts describe the selected
+   fields and filters in that query run.
+3. The cross-corpus checks covered 287 ProteinTraitsMech cofactor concept paths
+   (`8d08b33c`), 282 PathwayMech pathways (`9584009d`) and 162 MIM candidates
+   (`0529fc6b`). The literature checklist supplied 144 additional search terms.
 
 ### Follow-up additions (`118 -> 122`)
 
@@ -485,13 +489,17 @@ at the same pinned upstream commits (`MIM 0529fc6b`, `PathwayMech 9584009d`,
   `5-methoxybenzimidazolylcob(I)amide (Factor IIIm)`, promoted from the earlier
   2026-12-10 unlinked 2-star exclusion after the Swiss-Prot
   `Binding_Site_Annotation` sweep uncovered *Neomoorella thermoacetica* CoFeSP
-  (`Q07340`/`Q07341`, `ECO:0000269`) alongside primary biochemical and
-  spectroscopic identification (`PMID:2821001`, `8449924`, `22419154`).
-  Explicitly discloses Co(I)/Co(II)/methyl-Co(III) turnover states, equal
-  in vitro efficiency with cobalamin in reconstituted CoFeSP, and the
-  `PMC3326194` crystallographic modeling caveat (models use a
-  5,6-dimethylbenzimidazole cobalamin lower ligand due to thermal disorder of
-  the lower-ligand ring).
+  (Q07340 Thr-340, curator inference `ECO:0000305`, and Q07341 Pro-188,
+  experimental `ECO:0000269`). UniProt uses the named ChEBI Co(I) entry.
+  Its drawn methoxy position differs from the native C5 isomer. Productive
+  methyl transfer alternates between Co(I) and methyl-Co(III). Inactive
+  Co(II) can re-enter the cycle after reduction. Cobalamin was equally
+  efficient in reconstituted CoFeSP in vitro. Crystallographic models of
+  native CoFeSP with recombinant MeTr use cobalamin because the disordered
+  ring substituents could not be resolved. [Regioisomer study](https://pubmed.ncbi.nlm.nih.gov/32503839/),
+  [spectroscopy](https://pubmed.ncbi.nlm.nih.gov/2821001/),
+  [reconstitution](https://pubmed.ncbi.nlm.nih.gov/8449924/) and
+  [structure and mechanism](https://pmc.ncbi.nlm.nih.gov/articles/PMC3326194/).
 - **`divinyl-chlorophyll-a-prime` (`CHEBI:189420`, 2-star, `PROSTHETIC_GROUP`):**
   `divinyl chlorophyll a'`, the C13(2)-epimer of curated `divinyl-chlorophyll-a`
   (`CHEBI:73113`) and 8-vinyl analog of curated `chlorophyll-a-prime`
@@ -507,8 +515,8 @@ at the same pinned upstream commits (`MIM 0529fc6b`, `PathwayMech 9584009d`,
   resolved at 2.76 Å by cryo-EM in the native LH1–RC core complex
   (`PMID:34323477`), with the heterologous `bchP` phytyl-substitution caveat
   (`PMID:12719425`).
-- **`adenosylpseudocobalamin` (`CHEBI:48573`, 3-star, `COENZYME` and
-  `PROSTHETIC_GROUP`):** `adenosylpseudocoenzyme B12` (7-adeninylcobamide
+- **`adenosylpseudocobalamin` (`CHEBI:48573`, 3-star, `COENZYME`):**
+  `adenosylpseudocoenzyme B12` (7-adeninylcobamide
   coenzyme), uncovered at depth 5 in ChEBI and backed by coenzyme reaction and
   radical-pair EPR studies with *Lactobacillus leichmannii* ribonucleotide
   reductase (`PMID:221006`), NMR proof of native 7-adeninylcobamide scaffolds
@@ -521,29 +529,43 @@ at the same pinned upstream commits (`MIM 0529fc6b`, `PathwayMech 9584009d`,
 ### Follow-up exclusions and expanded upstream ChEBI role-gap accounting
 
 - **Explicitly excluded microbiology candidates from the depth-7 sweep:**
-  - `Mo-MAD` (`CHEBI:231441`/`231442`): `CHEBI:231442` carries an upstream ChEBI
-    SMILES/protonation defect yielding the exact formula and charge (`-4`) of
-    `MoO3` (`CHEBI:231441`), both entries trace solely to a trapped *Arabidopsis*
-    Cnx1E biosynthetic intermediate (`Moco-AMP`), and no microbial mono-pterin
-    `MoO3`/`MoO2(OH)`-MAD holoenzyme requirement is established.
-  - `(6R)-L-threo-tetrahydrobiopterin` (`CHEBI:64241`): *Tetrahymena pyriformis*
-    ciliapterin was refuted as D-monapterin (`tetrahydromonapterin`), and in
-    *Chlorobaculum tepidum* (`Q8KES3`) it is a biosynthetic intermediate
-    immediately glycosylated to tetrahydrotepidopterin with no established
-    enzyme cofactor dependency.
-  - `(R)-S-adenosyl-L-methionine zwitterion` (`CHEBI:142093`): inactive damaged
-    diastereomer cleared by damage-preemption `(R)-SAM` hydrolases (`A4X4S2`).
+  - **Mo–MAD.** ChEBI reports the same formula, C20H22MoN10O15P2S2, and
+    charge, −4, for both complete molybdopterin adenosine dinucleotide
+    complexes. The hydroxo-labeled entry encodes an unprotonated oxygen in
+    its SMILES. Both entries cite a trapped *Arabidopsis* Cnx1E biosynthetic
+    intermediate. The search found no corresponding microbial holoenzyme
+    requirement. [Trioxo complex](https://www.ebi.ac.uk/chebi/CHEBI:231441),
+    [hydroxo-labeled complex](https://www.ebi.ac.uk/chebi/CHEBI:231442) and
+    [Cnx1E study](https://pubmed.ncbi.nlm.nih.gov/34183818/).
+  - **(6R)-L-threo-tetrahydrobiopterin (`CHEBI:64241`).** The major pterin
+    in *Tetrahymena pyriformis* strain W, originally assigned as ciliapterin,
+    was reassigned to D-monapterin. In *Chlorobaculum tepidum* the L-threo
+    compound is the pterin moiety of tetrahydrotepidopterin, the predominant
+    cellular form of the glycoside. These
+    observations leave the enzyme cofactor role of the free L-threo compound
+    unresolved. [Strain W reassignment](https://pubmed.ncbi.nlm.nih.gov/1782220/)
+    and [glycoside identification](https://pubmed.ncbi.nlm.nih.gov/9468332/).
+  - **(R)-S-adenosyl-L-methionine zwitterion (`CHEBI:142093`).** This
+    diastereomer forms through spontaneous inversion of ordinary SAM.
+    *Saccharomyces cerevisiae* Mht1 and Sam4 use it as a methyl donor to
+    homocysteine during metabolite salvage. A bacterial hydrolase provides
+    another clearance route. The follow-up left this stereospecific salvage
+    activity outside the four additions. [Yeast methyl transfer](https://pubmed.ncbi.nlm.nih.gov/17264075/),
+    [cellular clearance](https://pubmed.ncbi.nlm.nih.gov/20421295/) and
+    [hydrolase A4X4S2](https://www.uniprot.org/uniprotkb/A4X4S2/entry).
   - Transient methylated cobamide turnover states (`CHEBI:157767` for Factor
     IIIm; `CHEBI:16379` for Factor III), analytical cyano extraction derivative
     `cyanopseudocoenzyme B12` (`CHEBI:48568`), biosynthetic/mutant intermediates
     `8-formyl-FMN` (`CHEBI:140156`), `sirohydrochlorin` (`CHEBI:18023`),
     `geranylgeranyl-chlorophyll a` (`CHEBI:64668`), `7(1)-hydroxychlorophyll a`
     (`CHEBI:76032`), and `zinc protoporphyrin` (`CHEBI:28783`).
-- **Additional microbiology cofactors verified live to lack `CHEBI:23357`,
-  `CHEBI:23354`, and `CHEBI:26348` in ChEBI (blocked by the `seed_audit.py`
-  role gate until upstream ChEBI assigns cofactor roles):**
+- **Candidates missing a required ChEBI role.** The ChEBI entries below
+  lacked the roles accepted by the seed audit at the time of the survey.
+  Admission also requires evidence for the specific chemical form.
   `2'-(5''-phosphoribosyl)-3'-dephospho-CoA` (`CHEBI:65332`, citrate lyase
-  prosthetic group), `1,5-dihydrocoenzyme F420` (`CHEBI:15823`/`57530`/`139511`),
+  prosthetic group), `1,5-dihydrocoenzyme F420` (`CHEBI:15823` and its
+  tetraanion `CHEBI:57530`), the variable-chain reduced F420 polyanion
+  (`CHEBI:139511`),
   `CaMn4O5` PSII oxygen-evolving complex (`CHEBI:189552`),
   `5,6,7,8-tetrahydrosarcinapterin` (`CHEBI:59345`/`59924`),
   `dihydromethanophenazine` (`CHEBI:50375`), `ubiquinone-8` (`CHEBI:61683`),
@@ -551,14 +573,21 @@ at the same pinned upstream commits (`MIM 0529fc6b`, `PathwayMech 9584009d`,
   `caldariellaquinone` (`CHEBI:73387`), `2-demethylmenaquinone-8`
   (`CHEBI:48455`), `bacteriopheophytin a` (`CHEBI:41213`), `pheophytin a`
   (`CHEBI:44898`), `Zn-bacteriochlorophyll a` (`CHEBI:29709`),
-  `phycoerythrobilin` (`CHEBI:15618`), `salinixanthin` (`CHEBI:219950`),
-  `FMN-L-serine` (`CHEBI:156050`), `(R)-lipoamide` (`CHEBI:83094`), and
-  `FeGP cofactor` ([Fe]-hydrogenase iron-guanylylpyridinol, no ChEBI entity).
+  (3Z)-phycoerythrobilin (`CHEBI:15618`), salinixanthin (`CHEBI:219950`)
+  and the FMN-L-serine(2−) residue (`CHEBI:156050`).
+- **Free amide and protein-bound group.** (R)-lipoamide (`CHEBI:83094`) is a
+  free primary amide. The physiological oxidized group on *E. coli* E2 is
+  an (R)-lipoyl-lysine residue (`CHEBI:83099`). Its role in pyruvate
+  dehydrogenase leaves the free amide's cofactor activity unresolved.
+  [Free amide](https://www.ebi.ac.uk/chebi/CHEBI:83094) and
+  [E2 lipoyl domains](https://pubmed.ncbi.nlm.nih.gov/2121129/).
+- The survey could not resolve a ChEBI entry for the FeGP
+  iron-guanylylpyridinol cofactor of [Fe]-hydrogenase.
 
-The 662 corpus and database projections preserve upstream attribution, including
-`organism.lineage` in the UniProt projections. The repository retains 32
+The 663 corpus and database projections preserve upstream attribution, including
+`organism.lineage` in the UniProt projections. The repository retains 33
 publication entries (17 primary studies and 1 MEDLINE-indexed review
-`PMID:9479449` from the PR 24 review, plus 13 primary studies and 1 review
+`PMID:9479449` from the PR 24 review, plus 14 primary studies and 1 review
 `PMID:27334004` from the 2026-12-11 microbiology follow-up). Each records its
 retrieval URL, payload digest, rights information and a locator for the
 curator's account of the observation. The cited publications retain their

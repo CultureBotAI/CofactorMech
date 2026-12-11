@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
+    "slug": "geranylgeranyl-bacteriochlorophyll-a"
+  },
+  "session": {
+    "id": "2026-12-11T031805Z-codex-09ee0c",
+    "timestamp": "2026-12-11T03:18:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Assign the 16 alpha-beta units to LH1",
+      "details": "Distinguish the LH1 ring from the full RC-LH1 complex in the Tani and Qian observations for issue 54."
+    }
+  ]
+}
