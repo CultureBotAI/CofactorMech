@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after the upstream merge and batches 06 through 08; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 31,
     "edges": 52,
     "records_without_graphs": 92,
-    "graph_records_with_matching_independent_review": 27,
-    "graph_records_pending_independent_review": 3
+    "graph_records_with_matching_independent_review": 30,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -61,7 +61,9 @@
       "record_sha256": "d1bb5f86f149c4b628f17942d1157137921245926615c447f866d95226e22b15",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T044038Z-bacillithiol-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:bacteriochlorophyll-a",
@@ -460,7 +462,9 @@
       "record_sha256": "05d3dc50acfc6c43a3b536f0fd6ab2f71373b8fc1e2a44a6d5fdb775b1c1dabb",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T044038Z-glutathione-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:heme-d-cis-diol",
@@ -660,7 +664,9 @@
       "record_sha256": "b32b4770fd5b8610d5c78123b9d903036ab8948e80661f9210df8341968b3479",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T044038Z-mycothiol-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:myo-inositol-hexakisphosphate",
@@ -925,5 +931,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "b09830199c220c22a9d935236b3c41de92878773"
+  "inventory_input_revision": "b09830199c220c22a9d935236b3c41de92878773",
+  "scientific_input_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4"
 }

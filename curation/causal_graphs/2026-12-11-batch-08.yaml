@@ -3,7 +3,7 @@
   "input_revision": "b09830199c220c22a9d935236b3c41de92878773",
   "scope": "Three previously graph-free thiol cofactor records. Additions and append-only history only; prior fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/bacillithiol.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/24330391/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T044038Z-bacillithiol-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/glutathione.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/1731906/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T044038Z-glutathione-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/mycothiol.yaml",
@@ -33,7 +39,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/16481315/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T044038Z-mycothiol-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -79,5 +88,17 @@
   "access_limitations": [
     "Mycothiol and glutathione edges are scoped to inspected primary abstracts. Bacillithiol uses the inspected publisher Results and figures in a selected-text response.",
     "Source artifacts are retained locally and registered through the shared literature workflow. Publication status is recorded per receipt; pending does not mean shared."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4"
+  }
 }
