@@ -156,6 +156,58 @@
       "action": "EDIT",
       "summary": "Distinguish the human IP6 structure, yeast activity and fly annotation",
       "history_file": "history/records/myo-inositol-hexakisphosphate/2026-12-10T224155Z-codex-reviewer-9b3336.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:57Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/myo-inositol-hexakisphosphate/2026-12-11T060557Z-codex-causal-curator-a5f249.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ip6-yeast-adat1-editing",
+      "title": "IP6 supports yeast ADAT1-dependent tRNA editing",
+      "organism": "Saccharomyces cerevisiae wild-type and ipk1-deletion strains",
+      "context": "tRNA-adenosine editing in yeast cells and extracts, with IP6 addition to the deficient extract.",
+      "limitations": [
+        "The anchor is the myo-inositol hexakisphosphate reference acid; assay and cellular protonation states are not individually assigned. Its conjugate-base form is chemically distinct from the neutral reference.",
+        "The measured rescue concerns yeast extract and reaches partial wild-type activity. It does not establish that purified ADAT1 alone binds IP6 or that added IP6 is sufficient without the extract components.",
+        "The crystal structure in the same publication is human ADAR2, not yeast ADAT1. Its binding geometry is not transferred to this graph.",
+        "The effect is specific to the A37 editing assay; ADAT2/3-mediated A34 editing was retained in the IP6-deficient extract."
+      ],
+      "nodes": [
+        {
+          "id": "ip6",
+          "label": "myo-Inositol hexakisphosphate reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17401"
+        },
+        {
+          "id": "editing",
+          "label": "ADAT1-dependent adenosine-37 to inosine editing in yeast tRNA-Ala",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "restores-a37-editing",
+          "subject": "ip6",
+          "relation": "ENABLES",
+          "object": "editing",
+          "statement": "Adding IP6 to extracts from IP6-deficient yeast restores part of the ADAT1-dependent tRNA-Ala A37 deamination activity.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16141067/",
+              "title": "Inositol hexakisphosphate is bound in the ADAR2 core and required for RNA editing.",
+              "claim": "IP6 supplementation partially rescues A37 editing in ipk1-deletion extracts; the similarly charged inositol hexakissulfate does not rescue it.",
+              "locator": "Results, yeast ADAT1 activity and IP6 supplementation; Figures 6 and 7"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -82,6 +82,57 @@
       "action": "EDIT",
       "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on B5ZZ34 cofactor citation (M2)",
       "history_file": "history/records/iron-sulfur-2fe-2s/2026-12-10T062959Z-antigravity-curator-605b4d.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:21Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-sulfur-2fe-2s/2026-12-11T060521Z-codex-causal-curator-444515.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cyanobacterial-2fe2s-ferredoxin",
+      "title": "Oxidized [2Fe-2S] cluster is coordinated in cyanobacterial ferredoxin",
+      "organism": "Anabaena species strain PCC 7120",
+      "context": "X-ray structure of isolated oxidized ferredoxin at 2.5 angstrom resolution.",
+      "limitations": [
+        "CHEBI:190135 denotes the two-iron/two-inorganic-sulfur cluster class; the experiment concerns its oxidized protein-bound state, not every redox state or a free cluster.",
+        "Protein cysteine ligands are additional to the two inorganic sulfurs in the cluster designation.",
+        "The inspected primary abstract establishes coordination in this cyanobacterial protein. Photosynthetic electron-transfer rates, assembly reactions and physiological partners are not measured by this structure."
+      ],
+      "nodes": [
+        {
+          "id": "cluster",
+          "label": "Oxidized protein-bound [2Fe-2S] cluster",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:190135"
+        },
+        {
+          "id": "ferredoxin",
+          "label": "Anabaena PCC 7120 plant-type ferredoxin",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ferredoxin-coordination",
+          "subject": "cluster",
+          "relation": "BINDS",
+          "object": "ferredoxin",
+          "statement": "The [2Fe-2S] cluster is coordinated within oxidized Anabaena PCC 7120 ferredoxin through inorganic sulfurs and protein cysteine sulfurs.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/1902376/",
+              "title": "Crystallization and structure determination to 2.5-A resolution of the oxidized [2Fe-2S] ferredoxin isolated from Anabaena 7120.",
+              "claim": "X-ray analysis resolves the cluster near the protein edge and tetrahedral coordination of its iron atoms.",
+              "locator": "Abstract, oxidized-ferredoxin structure and cluster coordination"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

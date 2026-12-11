@@ -79,6 +79,57 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/iron-sulfur-oxygen-4fe-2o-2s/2026-12-10T053140Z-antigravity-curator-607434.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:51Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-sulfur-oxygen-4fe-2o-2s/2026-12-11T060551Z-codex-causal-curator-5dfadb.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "desulfovibrio-hybrid-cluster-association",
+      "title": "An iron-sulfur-oxygen hybrid cluster associates with bacterial HCP",
+      "organism": "Desulfovibrio vulgaris Hildenborough",
+      "context": "Synchrotron X-ray structure of hybrid-cluster protein at 1.6 angstrom resolution, including anomalous-scattering checks of metal and sulfur identity.",
+      "limitations": [
+        "The reference anchor describes the [4Fe-2S-2O] hybrid core; it is distinct from the conventional [4Fe-4S] cubane also present in HCP.",
+        "The reported hybrid site also includes a disordered bridging ligand and protein ligands. The reference formula is not asserted to enumerate the complete coordination sphere or establish every protonation state.",
+        "The primary paper leaves HCP function unresolved. The graph therefore encodes structural association only, without assigning hydroxylamine reduction, nitric-oxide reduction or a measured electron-transfer pathway."
+      ],
+      "nodes": [
+        {
+          "id": "hybrid",
+          "label": "Protein-associated [4Fe-2S-2O] hybrid-cluster core",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:60519"
+        },
+        {
+          "id": "hcp",
+          "label": "D. vulgaris Hildenborough hybrid-cluster protein",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "hcp-hybrid-association",
+          "subject": "hybrid",
+          "relation": "BINDS",
+          "object": "hcp",
+          "statement": "HCP contains an asymmetric four-iron hybrid cluster with two sulfido and two oxo bridges, distinct from its conventional cubane cluster.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11106482/",
+              "title": "Hybrid-cluster protein (HCP) from Desulfovibrio vulgaris (Hildenborough) at 1.6 A resolution.",
+              "claim": "Crystallography resolves the hybrid cluster buried within HCP and uses anomalous data to confirm iron and sulfur assignments.",
+              "locator": "Abstract, hybrid-cluster structure and anomalous-scattering analysis"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
