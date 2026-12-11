@@ -102,6 +102,79 @@
       "action": "CREATE",
       "summary": "Curate pyridoxamine 5'-phosphate with verified ChEBI, UniProt P0AFI7, and PathwayMech PLPSAL-PWY links",
       "history_file": "history/records/pyridoxamine-5-phosphate/2026-12-10T062820Z-antigravity-curator-1a76dc.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:46:00Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial coenzyme causal graph",
+      "history_file": "history/records/pyridoxamine-5-phosphate/2026-12-11T044600Z-codex-causal-curator-ea788d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "pmp-ecoli-pdxh-aerobic-oxidation",
+      "title": "Pyridoxamine 5-prime-phosphate serves as a substrate of bacterial PdxH",
+      "organism": "Escherichia coli K-12 PdxH pyridoxine/pyridoxamine 5-prime-phosphate oxidase",
+      "context": "Overexpressed, purified PdxH tested with pyridoxamine 5-prime-phosphate under aerobic conditions; substrate kinetics and peroxide production characterized.",
+      "limitations": [
+        "The anchor denotes the named PMP substrate in its chemical reference form; its solution protonation is not assigned.",
+        "This graph describes metabolism of a cofactor-form molecule as a substrate. FMN, not PMP, is the bound catalytic flavin in PdxH.",
+        "PMP utilization was measured in vitro. The authors favor pyridoxine 5-prime-phosphate as the physiological substrate from the relative catalytic efficiencies.",
+        "Molecular oxygen and active FMN-containing PdxH are also required. No cellular oxidative-stress phenotype or exact peroxide yield is inferred."
+      ],
+      "nodes": [
+        {
+          "id": "pmp",
+          "label": "Pyridoxamine 5-prime-phosphate substrate (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18335"
+        },
+        {
+          "id": "oxidation",
+          "label": "Aerobic PdxH-catalyzed oxidation of PMP",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "peroxide",
+          "label": "Hydrogen peroxide",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pmp-substrate-turnover",
+          "subject": "pmp",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "PMP acts as a substrate for the purified FMN-containing PdxH enzyme in the presence of molecular oxygen.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7860596/",
+              "title": "Kinetic limitation and cellular amount of pyridoxine (pyridoxamine) 5'-phosphate oxidase of Escherichia coli K-12.",
+              "claim": "The purified enzyme uses PMP under aerobic conditions; substrate-specific kinetic constants were determined.",
+              "locator": "Abstract, purified PdxH composition and PNP/PMP substrate kinetics"
+            }
+          ]
+        },
+        {
+          "id": "peroxide-formation",
+          "subject": "oxidation",
+          "relation": "PRODUCES",
+          "object": "peroxide",
+          "statement": "The aerobic PdxH reaction with PMP produces hydrogen peroxide.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7860596/",
+              "title": "Kinetic limitation and cellular amount of pyridoxine (pyridoxamine) 5'-phosphate oxidase of Escherichia coli K-12.",
+              "claim": "The study reports hydrogen peroxide production when purified PdxH uses PNP or PMP in the presence of molecular oxygen.",
+              "locator": "Abstract, oxygen-dependent substrate oxidation and hydrogen peroxide production"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

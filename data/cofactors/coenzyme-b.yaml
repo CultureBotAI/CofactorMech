@@ -78,6 +78,100 @@
       "action": "EDIT",
       "summary": "Add archaeal McrA UniProt P11558 catalytic-activity evidence for coenzyme B (M9)",
       "history_file": "history/records/coenzyme-b/2026-12-10T063103Z-antigravity-curator-f8794a.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:46:07Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial coenzyme causal graph",
+      "history_file": "history/records/coenzyme-b/2026-12-11T044607Z-codex-causal-curator-7672d0.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cob-mmarburgensis-productive-mcr-complex",
+      "title": "Coenzyme B supports methane formation after binding methyl-coenzyme M-loaded MCR",
+      "organism": "Methanothermobacter marburgensis methyl-coenzyme M reductase",
+      "context": "Purified active MCR with native substrates; anaerobic binding, stopped-flow and chemical-quench experiments at 25 degrees C.",
+      "limitations": [
+        "The anchor denotes supplied reduced CoB7SH in its reference chemical form; protonation is not assigned. The mixed CoB-S-S-CoM product is a distinct molecule.",
+        "This graph follows the productive order with methyl-SCoM bound first. CoB also binds free MCR, but that binary complex inhibits productive substrate entry.",
+        "The enzyme preparation contains active Ni(I)-F430. Detailed nickel intermediates and electron-transfer assignments are not represented as directly observed chemical steps.",
+        "The measured endpoint is methane formation in enzyme assays; no cellular growth, methane flux in a habitat, or complete methanogenesis pathway is inferred."
+      ],
+      "nodes": [
+        {
+          "id": "cob",
+          "label": "Reduced coenzyme B, CoB7SH (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:28890"
+        },
+        {
+          "id": "mcr",
+          "label": "Active MCR preloaded with methyl-SCoM",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "reaction",
+          "label": "MCR-catalyzed methane formation with both native substrates",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "methane",
+          "label": "Methane",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "productive-cob-binding",
+          "subject": "cob",
+          "relation": "BINDS",
+          "object": "mcr",
+          "statement": "CoB7SH binds the methyl-SCoM-loaded MCR complex to form the productive ternary complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/25691570/",
+              "title": "The reaction mechanism of methyl-coenzyme M reductase: how an enzyme enforces strict binding order.",
+              "claim": "Binding and rapid kinetic experiments distinguish productive CoB binding to methyl-SCoM-loaded MCR from the inhibitory reverse substrate order.",
+              "locator": "Abstract, productive ternary-complex formation; Experimental Procedures: Rapid Kinetic Studies"
+            }
+          ]
+        },
+        {
+          "id": "mcr-native-substrate-catalysis",
+          "subject": "mcr",
+          "relation": "CATALYZES",
+          "object": "reaction",
+          "statement": "Once CoB7SH joins methyl-SCoM-loaded active MCR, the enzyme catalyzes the methane-forming reaction.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/25691570/",
+              "title": "The reaction mechanism of methyl-coenzyme M reductase: how an enzyme enforces strict binding order.",
+              "claim": "Chemical-quench and stopped-flow measurements follow reaction of the active enzyme with its two native substrates in the productive order.",
+              "locator": "Abstract, reaction of native substrates and productive order; Experimental Procedures: MCR Activity Measurements and Rapid Kinetic Studies"
+            }
+          ]
+        },
+        {
+          "id": "methane-product",
+          "subject": "reaction",
+          "relation": "PRODUCES",
+          "object": "methane",
+          "statement": "The productive MCR reaction forms methane from the methyl group of methyl-SCoM.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/25691570/",
+              "title": "The reaction mechanism of methyl-coenzyme M reductase: how an enzyme enforces strict binding order.",
+              "claim": "The study follows conversion of radiolabeled methyl-SCoM to volatile methane and relates methane formation to the reaction kinetics.",
+              "locator": "Experimental Procedures: MCR Activity Measurements; abstract, methane formation after productive ternary-complex assembly"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

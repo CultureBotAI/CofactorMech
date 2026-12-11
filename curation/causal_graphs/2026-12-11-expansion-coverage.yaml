@@ -1,17 +1,17 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after the upstream merge and batches 06 through 08; current exact-byte inventory, not a claim of completion.",
+  "status": "in_progress",
+  "scope": "122-record corpus after the upstream merge and batches 06 through 09; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
     "records": 122,
-    "records_with_graphs": 30,
-    "graphs": 31,
-    "edges": 52,
-    "records_without_graphs": 92,
+    "records_with_graphs": 33,
+    "graphs": 34,
+    "edges": 58,
+    "records_without_graphs": 89,
     "graph_records_with_matching_independent_review": 30,
-    "graph_records_pending_independent_review": 0
+    "graph_records_pending_independent_review": 3
   },
   "records": [
     {
@@ -238,16 +238,18 @@
     {
       "record_id": "CofactorMech:coenzyme-b",
       "path": "data/cofactors/coenzyme-b.yaml",
-      "record_sha256": "f00aa08b9bcfd3a67eead8b4a9201f150491181828b5f6dc07596aeb14f22095",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "08f8ce0078473ad9d4b974afc7b20e77582a754a80a08096638f323771ef6fc1",
+      "graph_count": 1,
+      "edge_count": 3,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:coenzyme-f420",
       "path": "data/cofactors/coenzyme-f420.yaml",
-      "record_sha256": "0cc5bef05f57bcaa0d14b34adc5024d2334e6d33228a26699e301c4523094cdf",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "8d0c88ca891adc3fb9ba593795a08aac7bfabcf777a279e15e3b278a96aba98f",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:coenzyme-f430",
@@ -795,9 +797,10 @@
     {
       "record_id": "CofactorMech:pyridoxamine-5-phosphate",
       "path": "data/cofactors/pyridoxamine-5-phosphate.yaml",
-      "record_sha256": "582e591439dae7085e0653a5cd637dde7a62f3edcb3467bc77cc8b657a078098",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "26ec80ec2611e2cccba27a85324b67051c29361f10504696d999ef0c4894c8cf",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:pyrroloquinoline-quinol",
@@ -931,6 +934,5 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "b09830199c220c22a9d935236b3c41de92878773",
-  "scientific_input_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4"
+  "inventory_input_revision": "dba21d9eddccd96a0cb0635d5dfd102c9e835a70"
 }

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pyridoxamine-5-phosphate.yaml",
+    "slug": "pyridoxamine-5-phosphate"
+  },
+  "session": {
+    "id": "2026-12-11T044600Z-codex-causal-curator-ea788d",
+    "timestamp": "2026-12-11T04:46:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial coenzyme causal graph",
+      "details": "Scope each relation to the measured biochemical preparation; distinguish cofactor reference forms, substrate roles and productive binding order. Preserve all prior fields and history."
+    }
+  ]
+}
