@@ -3,7 +3,7 @@
   "input_revision": "dba21d9eddccd96a0cb0635d5dfd102c9e835a70",
   "scope": "Three previously graph-free cofactor records: coenzyme B, oxidized F420 and PMP. Additions and append-only history only; prior fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/coenzyme-b.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/25691570/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T050209Z-coenzyme-b-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/coenzyme-f420.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8631674/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T050209Z-coenzyme-f420-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/pyridoxamine-5-phosphate.yaml",
@@ -33,7 +39,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/7860596/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T050209Z-pyridoxamine-5-phosphate-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -79,5 +88,17 @@
   "access_limitations": [
     "F420 and PMP graphs are scoped to inspected primary abstracts. CoB uses the primary abstract and selected full-text passages from PMC.",
     "Selected artifacts are registered locally with receipt-specific publication status. Pending Drive publication is not successful sharing."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "afb52b8b07260b943ad00f310068515974343845"
+  }
 }

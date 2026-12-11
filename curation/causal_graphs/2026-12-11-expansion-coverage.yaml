@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after the upstream merge and batches 06 through 09; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 34,
     "edges": 58,
     "records_without_graphs": 89,
-    "graph_records_with_matching_independent_review": 30,
-    "graph_records_pending_independent_review": 3
+    "graph_records_with_matching_independent_review": 33,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -241,7 +241,9 @@
       "record_sha256": "08f8ce0078473ad9d4b974afc7b20e77582a754a80a08096638f323771ef6fc1",
       "graph_count": 1,
       "edge_count": 3,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T050209Z-coenzyme-b-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:coenzyme-f420",
@@ -249,7 +251,9 @@
       "record_sha256": "8d0c88ca891adc3fb9ba593795a08aac7bfabcf777a279e15e3b278a96aba98f",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T050209Z-coenzyme-f420-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:coenzyme-f430",
@@ -800,7 +804,9 @@
       "record_sha256": "26ec80ec2611e2cccba27a85324b67051c29361f10504696d999ef0c4894c8cf",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T050209Z-pyridoxamine-5-phosphate-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:pyrroloquinoline-quinol",
@@ -934,5 +940,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "dba21d9eddccd96a0cb0635d5dfd102c9e835a70"
+  "inventory_input_revision": "dba21d9eddccd96a0cb0635d5dfd102c9e835a70",
+  "scientific_input_revision": "afb52b8b07260b943ad00f310068515974343845"
 }
