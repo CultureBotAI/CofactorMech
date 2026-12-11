@@ -3,7 +3,7 @@
   "input_revision": "42f409a7865f89cfc3f47a7111609e23098248de",
   "scope": "Twenty-three previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/5-10-methylenetetrahydrofolate.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/25068636/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-5-10-methylenetetrahydrofolate-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/beta-carotene.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/20558739/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-beta-carotene-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/cob-ii-alamin.yaml",
@@ -33,7 +39,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/20656910/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-cob-ii-alamin-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/cob-iii-alamin.yaml",
@@ -43,7 +52,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/20656910/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-cob-iii-alamin-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/copper-sulfur-4cu-s.yaml",
@@ -53,7 +65,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11024061/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-copper-sulfur-4cu-s-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/dihydrogenvanadate.yaml",
@@ -65,7 +80,10 @@
         "https://pubmed.ncbi.nlm.nih.gov/16608356/",
         "https://pubmed.ncbi.nlm.nih.gov/17440907/",
         "https://pubmed.ncbi.nlm.nih.gov/8552646/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-dihydrogenvanadate-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/divinyl-chlorophyll-a.yaml",
@@ -75,7 +93,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/30627680/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-divinyl-chlorophyll-a-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/divinyl-chlorophyll-a-prime.yaml",
@@ -85,7 +106,10 @@
       ],
       "sources": [
         "https://doi.org/10.1007/s43630-026-00860-w"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-divinyl-chlorophyll-a-prime-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/divinyl-chlorophyll-b.yaml",
@@ -95,7 +119,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/30627680/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-divinyl-chlorophyll-b-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/factor-iii-cobamide.yaml",
@@ -105,7 +132,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8001564/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-factor-iii-cobamide-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferriheme-a.yaml",
@@ -115,7 +145,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19397279/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-ferriheme-a-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferriheme-b.yaml",
@@ -125,7 +158,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11258878/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-ferriheme-b-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferroheme-a.yaml",
@@ -135,7 +171,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19397279/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-ferroheme-a-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferroheme-b.yaml",
@@ -145,7 +184,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11258878/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-ferroheme-b-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferroheme-c.yaml",
@@ -155,7 +197,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/1654086/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-ferroheme-c-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ferroheme-o.yaml",
@@ -165,7 +210,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8218207/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-ferroheme-o-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/iron-molybdenum-cofactor.yaml",
@@ -176,7 +224,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/22096190/",
         "https://www.rcsb.org/structure/3U7Q"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-iron-molybdenum-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/l-ascorbic-acid.yaml",
@@ -186,7 +237,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/37507015/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-l-ascorbic-acid-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/menaquinone-7.yaml",
@@ -196,7 +250,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9536963/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-menaquinone-7-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/mo-molybdopterin.yaml",
@@ -207,7 +264,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19109249/",
         "https://www.rcsb.org/structure/2W3R"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-mo-molybdopterin-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/pantetheine-4-phosphate.yaml",
@@ -217,7 +277,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/7559576/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-pantetheine-4-phosphate-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/r-dihydrolipoamide.yaml",
@@ -227,7 +290,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9383983/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-r-dihydrolipoamide-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/zeaxanthin.yaml",
@@ -237,7 +303,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19366615/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T073416Z-zeaxanthin-causal-independent/review.yaml",
+      "reviewed_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -582,5 +651,17 @@
   "access_limitations": [
     "Primary abstracts and selected primary Results/Methods support scoped associations. Reference-scaffold stereo/protonation precision is distinguished from experimentally resolved detail.",
     "Original rendered source responses are private. Durable local library registration and successful Drive publication remain distinct states."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "79fca4a08d9098bab4081a0bff8abffb93772d52"
+  }
 }
