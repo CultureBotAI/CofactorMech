@@ -3,7 +3,7 @@
   "input_revision": "c4f58d7fe538a14956e03a6524163221d096b7eb",
   "scope": "Six previously graph-free records: distinct metal-ion and PQQ effects in bacterial quinoprotein assays. Graph additions and append-only history only; prior fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/cadmium.yaml",
@@ -13,7 +13,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9266710/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T042906Z-cadmium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/calcium.yaml",
@@ -23,7 +26,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9266710/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T042906Z-calcium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/cerium.yaml",
@@ -33,7 +39,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/28655819/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T042906Z-cerium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/lanthanum.yaml",
@@ -43,7 +52,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/28655819/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T042906Z-lanthanum-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/magnesium.yaml",
@@ -53,7 +65,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9578566/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T042906Z-magnesium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/pyrroloquinoline-quinone.yaml",
@@ -63,7 +78,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/8951033/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T042906Z-pyrroloquinoline-quinone-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -118,5 +136,25 @@
   "access_limitations": [
     "The three glucose-dehydrogenase studies are scoped to their inspected primary abstracts. The PedH study was inspected in full text.",
     "Selected artifacts are registered locally with pending Drive publication receipts; successful shared publication is not claimed."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083"
+  },
+  "independent_source_verification": {
+    "reference": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5487730/fullTextXML",
+    "artifact_id": "source:europepmc:PMC5487730-fullTextXML",
+    "artifact_sha256": "5fc01f95a2badfdafc46c095b412c6371ea7ea7cb28accd64d9c72b714e62248",
+    "artifact_record_sha256": "95ab9b96453165f9d73675e0fbf4e9e5e713d9c1b7961907a8754d7623fba997",
+    "publication_status": "pending",
+    "result": "Independent review confirms the Results/Figure 2 versus Methods metal-dose discrepancy in original article XML; it is not introduced by the text extraction. The graphs avoid an unresolved dose."
+  }
 }

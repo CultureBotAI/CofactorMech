@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after the upstream merge and batches 06 and 07; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 28,
     "edges": 47,
     "records_without_graphs": 95,
-    "graph_records_with_matching_independent_review": 21,
-    "graph_records_pending_independent_review": 6
+    "graph_records_with_matching_independent_review": 27,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -104,7 +104,9 @@
       "record_sha256": "c997efc94f442e1f7ae0312b959e66be07285ed438a0284897faac5c8a54202e",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T042906Z-cadmium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:calcium",
@@ -112,7 +114,9 @@
       "record_sha256": "24a46aa1ee7f5e65e01ae71a3628db441cc7f2e5df649f102e7b878b12a00590",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T042906Z-calcium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:cerium",
@@ -120,7 +124,9 @@
       "record_sha256": "55154f41ea68deb45de3d7cf7c94d2ad65b0ff4614cc1262f9693b279793d940",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T042906Z-cerium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:chlorophyll-a-prime",
@@ -558,7 +564,9 @@
       "record_sha256": "03540022be88def67eb2ed389a1fcc85a765ac1147df4460563ff39b879bbfd8",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T042906Z-lanthanum-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:magnesium",
@@ -566,7 +574,9 @@
       "record_sha256": "ba89e9126d5fc61f89af0ef03dd6b66724a7b74192244c2dacb0252648d4f980",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T042906Z-magnesium-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:manganese",
@@ -793,7 +803,9 @@
       "record_sha256": "f5affc872c4fc14dca9a598ebad6ef335c333a197c3652f93a3261efe8d29705",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T042906Z-pyrroloquinoline-quinone-causal-independent/review.yaml",
+      "reviewed_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:pyruvoyl-cofactor",
@@ -910,5 +922,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "c4f58d7fe538a14956e03a6524163221d096b7eb"
+  "inventory_input_revision": "c4f58d7fe538a14956e03a6524163221d096b7eb",
+  "scientific_input_revision": "6a9a8e18c931101d8050e7bd25f7cd0febb4c083"
 }
