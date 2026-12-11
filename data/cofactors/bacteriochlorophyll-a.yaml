@@ -58,6 +58,58 @@
       "action": "EDIT",
       "summary": "Add UniProt Q46393 bacteriochlorophyll a binding-site evidence and note CHEBI:38201 split (M9)",
       "history_file": "history/records/bacteriochlorophyll-a/2026-12-10T063047Z-antigravity-curator-239c36.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:01Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/bacteriochlorophyll-a/2026-12-11T050801Z-codex-causal-curator-73699e.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "bchla-chlorobaculum-fmo-pigment-binding",
+      "title": "Phytylated bacteriochlorophyll a binds the native FMO antenna",
+      "organism": "Chlorobaculum tepidum",
+      "context": "Purification and spectroscopy of wild-type FMO compared with a bchP mutant whose bacteriochlorophyll a has a geranylgeranyl rather than phytyl ester tail.",
+      "limitations": [
+        "The anchor is the phytylated bacteriochlorophyll a reference form. The geranylgeranyl ester in the mutant is a distinct chemical species and is not mapped to this anchor.",
+        "The mutant still assembles some FMO, so phytylated pigment is not asserted to be absolutely necessary for assembly.",
+        "Lower mature FMO abundance in the mutant and proposed apo-protein degradation do not by themselves establish a unique assembly/degradation mechanism. Those interpretations are not encoded as proven edges.",
+        "No individual pigment binding residue, exact occupancy count or electron-transfer reaction is inferred from the inspected primary abstract."
+      ],
+      "nodes": [
+        {
+          "id": "bchla",
+          "label": "Phytylated bacteriochlorophyll a",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:30033"
+        },
+        {
+          "id": "fmo",
+          "label": "Wild-type FMO light-harvesting protein",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "native-pigment-binding",
+          "subject": "bchla",
+          "relation": "BINDS",
+          "object": "fmo",
+          "statement": "Phytylated bacteriochlorophyll a is the bound pigment in the purified wild-type FMO preparation used as the comparator for the geranylgeranyl-pigment variant.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20521767/",
+              "title": "Characterization of an FMO variant of Chlorobaculum tepidum carrying bacteriochlorophyll a esterified by geranylgeraniol.",
+              "claim": "The study replaces the normal phytyl ester of FMO-bound BChl a with geranylgeraniol and compares the purified variant with wild-type FMO.",
+              "locator": "Abstract, wild-type pigment identity and purified FMO comparison"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

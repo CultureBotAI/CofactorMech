@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
+    "slug": "geranylgeranyl-bacteriochlorophyll-a"
+  },
+  "session": {
+    "id": "2026-12-11T050911Z-codex-causal-curator-864c33",
+    "timestamp": "2026-12-11T05:09:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "details": "Distinguish structural pigment binding, mixed-complex light harvesting and interpreted photochemical steps. Preserve all prior fields and history and state chemical identity and assay limitations."
+    }
+  ]
+}

@@ -79,6 +79,78 @@
       "action": "EDIT",
       "summary": "Assign the 16 alpha-beta units to LH1",
       "history_file": "history/records/geranylgeranyl-bacteriochlorophyll-a/2026-12-11T031805Z-codex-09ee0c.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:09:11Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/geranylgeranyl-bacteriochlorophyll-a/2026-12-11T050911Z-codex-causal-curator-864c33.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "gg-bchla-rhodospirillum-lh1-binding",
+      "title": "Geranylgeranyl bacteriochlorophyll a binds the bacterial LH1 antenna",
+      "organism": "Rhodospirillum rubrum",
+      "context": "Purified LH1-reaction-center complex resolved by cryo-EM at 2.76 angstrom resolution; the LH1 ring contains 16 alpha-beta polypeptide pairs.",
+      "limitations": [
+        "The pigment is geranylgeraniol-esterified bacteriochlorophyll a, not the phytyl ester. Both forms must remain chemically distinct.",
+        "Binding is supported by the cryo-EM structural analysis. No excitation-transfer rate, required growth phenotype or universal preference over phytylated pigment is inferred.",
+        "The observed tail-up conformation concerns beta-associated pigments in this LH1 preparation; it is not assigned to every alpha-associated pigment or to unrelated reaction centers."
+      ],
+      "nodes": [
+        {
+          "id": "bchlg",
+          "label": "Geranylgeranyl bacteriochlorophyll a",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:91131"
+        },
+        {
+          "id": "lh1beta",
+          "label": "LH1 beta polypeptide in the native antenna complex",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "lh1alpha",
+          "label": "LH1 alpha polypeptide in the native antenna complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "beta-binding",
+          "subject": "bchlg",
+          "relation": "BINDS",
+          "object": "lh1beta",
+          "statement": "Geranylgeranyl bacteriochlorophyll a is coordinated by LH1 beta polypeptides in the resolved native antenna ring.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/34323477/",
+              "title": "Cryo-EM Structure of the Photosynthetic LH1-RC Complex from Rhodospirillum rubrum.",
+              "claim": "The cryo-EM structure resolves geranylgeranyl BChl a coordinated by LH1 beta polypeptides and describes their tail-up side-chain conformation.",
+              "locator": "Abstract, beta-coordinated BChl aG and geranylgeraniol-tail conformation"
+            }
+          ]
+        },
+        {
+          "id": "alpha-binding",
+          "subject": "bchlg",
+          "relation": "BINDS",
+          "object": "lh1alpha",
+          "statement": "Geranylgeranyl bacteriochlorophyll a is also associated with LH1 alpha polypeptides in the resolved native antenna ring.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/34323477/",
+              "title": "Cryo-EM Structure of the Photosynthetic LH1-RC Complex from Rhodospirillum rubrum.",
+              "claim": "The structure identifies LH1 alpha-associated BChl aG macrocycles near the beta-associated pigment tails.",
+              "locator": "Abstract, LH1 alpha-associated BChl aG"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

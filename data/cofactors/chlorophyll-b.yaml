@@ -64,6 +64,79 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/chlorophyll-b/2026-12-10T053326Z-antigravity-curator-d32909.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:27Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/chlorophyll-b/2026-12-11T050827Z-codex-causal-curator-bec3e6.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "chlorophyll-b-prochloron-pcb-psii-light-harvesting",
+      "title": "Chlorophyll b-containing Pcb antenna feeds the Prochloron PSII complex",
+      "organism": "Prochloron didemni isolated directly from its ascidian host",
+      "context": "Characterization of an isolated Pcb-PSII supercomplex with ten Pcb subunits around a dimeric PSII core; fluorescence emission examines antenna energy transfer.",
+      "limitations": [
+        "Pcb binds chlorophyll a and chlorophyll b together. The reported fluorescence behavior is a property of the assembled antenna complex, not a test of free chlorophyll b sufficiency.",
+        "The estimate of 13 chlorophyll molecules per Pcb subunit is an assumption in the paper and is not encoded as experimentally resolved occupancy.",
+        "The proposed CP47/CP43 transfer route is model-based and is not included as an established atomic pathway.",
+        "This graph concerns Prochloron PSII-associated Pcb, not the PSI-associated Prochlorococcus antenna mentioned for comparison."
+      ],
+      "nodes": [
+        {
+          "id": "chlb",
+          "label": "Chlorophyll b",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:27888"
+        },
+        {
+          "id": "pcb",
+          "label": "Pcb chlorophyll a/b antenna in the Pcb-PSII supercomplex",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "transfer",
+          "label": "Excitation transfer from the Pcb antenna to PSII",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pcb-binding",
+          "subject": "chlb",
+          "relation": "BINDS",
+          "object": "pcb",
+          "statement": "Chlorophyll b is associated with the chlorophyll a/b-binding Pcb antenna retained in the isolated Prochloron Pcb-PSII supercomplex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/12837938/",
+              "title": "Structure of a photosystem II supercomplex isolated from Prochloron didemni retaining its chlorophyll a/b light-harvesting system.",
+              "claim": "The study characterizes a Prochloron Pcb-PSII supercomplex retaining its chlorophyll a/b antenna system.",
+              "locator": "Abstract, isolated Pcb-PSII supercomplex and Pcb chlorophyll a/b binding"
+            }
+          ]
+        },
+        {
+          "id": "antenna-transfer",
+          "subject": "pcb",
+          "relation": "ENABLES",
+          "object": "transfer",
+          "statement": "The assembled Pcb antenna supplies excitation to PSII, as interpreted from fluorescence emission measurements.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/12837938/",
+              "title": "Structure of a photosystem II supercomplex isolated from Prochloron didemni retaining its chlorophyll a/b light-harvesting system.",
+              "claim": "Fluorescence emission studies indicate efficient energy transfer from the Pcb antenna.",
+              "locator": "Abstract, fluorescence emission and antenna energy-transfer interpretation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

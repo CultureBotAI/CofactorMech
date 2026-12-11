@@ -58,6 +58,79 @@
       "action": "EDIT",
       "summary": "Cite isomer-resolved chlorophyll c2 in diatom antenna complexes",
       "history_file": "history/records/chlorophyll-c2/2026-12-10T224143Z-codex-reviewer-00e4a2.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:41Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/chlorophyll-c2/2026-12-11T050841Z-codex-causal-curator-ebd901.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "chlorophyll-c2-phaeodactylum-light-harvesting",
+      "title": "Chlorophyll c2 in a diatom light-harvesting pigment-protein complex",
+      "organism": "Phaeodactylum tricornutum (marine diatom)",
+      "context": "Major pigment-protein complex isolated from thylakoid fragments with 1% Triton X-100 at 4 degrees C and sucrose-gradient centrifugation; pigment analysis and absorption/fluorescence coupling.",
+      "limitations": [
+        "The isolated major complex contains chlorophyll a, c1, c2 and fucoxanthin together, bound to a 16.4/16.9 kDa apoprotein doublet. The graph does not assign a single apoprotein isoform or binding residue.",
+        "Energy transfer is a property of the mixed-pigment complex. The inspected abstract does not resolve separate c1 and c2 transfer rates, individual necessity or pigment-specific quantum yields.",
+        "Chlorophyll a is the fluorescence acceptor in the reported coupling measurement; chlorophyll c and fucoxanthin supply accessory absorption. Binding alone is not presented as proof that each pigment is individually sufficient for the entire process.",
+        "The graph is scoped to the purified diatom preparation and does not establish a universal microbial pigment requirement."
+      ],
+      "nodes": [
+        {
+          "id": "pigment",
+          "label": "Chlorophyll c2",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:38203"
+        },
+        {
+          "id": "lhc",
+          "label": "Purified major chlorophyll a/c-fucoxanthin protein complex",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "transfer",
+          "label": "Coupling of accessory-pigment absorption to chlorophyll a fluorescence",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pigment-binding",
+          "subject": "pigment",
+          "relation": "BINDS",
+          "object": "lhc",
+          "statement": "Chlorophyll c2 is bound within the isolated major chlorophyll a/c-fucoxanthin protein complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16664694/",
+              "title": "Light-Harvesting Function in the Diatom Phaeodactylum tricornutum: I. Isolation and Characterization of Pigment-Protein Complexes.",
+              "claim": "Pigment analysis resolves chlorophyll a, c1 and c2 with fucoxanthin in a complex bound to a 16.4/16.9 kDa apoprotein doublet.",
+              "locator": "Abstract, composition of the major pigment-protein complex"
+            }
+          ]
+        },
+        {
+          "id": "complex-light-harvesting",
+          "subject": "lhc",
+          "relation": "ENABLES",
+          "object": "transfer",
+          "statement": "The mixed-pigment complex supports excitation transfer from accessory-pigment absorption to chlorophyll a, inferred from their efficient absorption/fluorescence coupling.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16664694/",
+              "title": "Light-Harvesting Function in the Diatom Phaeodactylum tricornutum: I. Isolation and Characterization of Pigment-Protein Complexes.",
+              "claim": "Coupling of chlorophyll c and fucoxanthin absorption to chlorophyll a fluorescence supports the authors' light-harvesting interpretation for the complex.",
+              "locator": "Abstract, absorption-to-fluorescence coupling and light-harvesting interpretation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

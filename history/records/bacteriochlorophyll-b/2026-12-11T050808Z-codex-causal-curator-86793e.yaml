@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/bacteriochlorophyll-b.yaml",
+    "slug": "bacteriochlorophyll-b"
+  },
+  "session": {
+    "id": "2026-12-11T050808Z-codex-causal-curator-86793e",
+    "timestamp": "2026-12-11T05:08:08Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "details": "Distinguish structural pigment binding, mixed-complex light harvesting and interpreted photochemical steps. Preserve all prior fields and history and state chemical identity and assay limitations."
+    }
+  ]
+}

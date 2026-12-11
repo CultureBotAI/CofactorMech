@@ -1,0 +1,286 @@
+{
+  "batch_id": "2026-12-11-pigment-10",
+  "input_revision": "3fd4d0c486c8968dbb8f7e18f7b51eaa46254262",
+  "scope": "Thirteen previously graph-free microbial pigment records. Additions and append-only history only; prior fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_pending_independent_scientific_review",
+  "records": [
+    {
+      "path": "data/cofactors/3-hydroxyechinenone.yaml",
+      "record_sha256": "7bb69c390061486b5bf24f8aa3d107e690d3272888a8cfe9509ed7257d8fabdf",
+      "graph_ids": [
+        "hydroxyechinenone-synechocystis-ocp-photoactivation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18687902/",
+        "https://pubmed.ncbi.nlm.nih.gov/20368334/"
+      ]
+    },
+    {
+      "path": "data/cofactors/bacteriochlorophyll-a.yaml",
+      "record_sha256": "aaa47fc58015ab11348385f9f566e32462713359216e6c32cfdc20d01bb52a0d",
+      "graph_ids": [
+        "bchla-chlorobaculum-fmo-pigment-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20521767/"
+      ]
+    },
+    {
+      "path": "data/cofactors/bacteriochlorophyll-b.yaml",
+      "record_sha256": "2dcb23e2b47e2310b0ca79c8a0d38f1611a6315e86f88499d7c38b49229f3855",
+      "graph_ids": [
+        "bchlb-blastochloris-carotenoid-excitation-transfer"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/27218197/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-a.yaml",
+      "record_sha256": "41a8d6f84e4c88708cf65cc505884dec0a9e7cf0124471f932d525ae33dfc393",
+      "graph_ids": [
+        "chlorophyll-a-phaeodactylum-light-harvesting"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16664694/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-a-prime.yaml",
+      "record_sha256": "fcc68aba28d5ed3a197d2eaa86e1674836e051a8eed165197ae06a337aa18d85",
+      "graph_ids": [
+        "chlorophyll-a-prime-synechocystis-psi-core"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/12755700/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-b.yaml",
+      "record_sha256": "01d38928a340617b4f71ede86d819c3379b18fc564732f017582cd5529ce2052",
+      "graph_ids": [
+        "chlorophyll-b-prochloron-pcb-psii-light-harvesting"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/12837938/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-c1.yaml",
+      "record_sha256": "5f50633b378220753fb77722e2570bc4c52a2f4fde7d1e450ad5329a723cd313",
+      "graph_ids": [
+        "chlorophyll-c1-phaeodactylum-light-harvesting"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16664694/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-c2.yaml",
+      "record_sha256": "c21c92416fbeb3c1812043d7976573f33d91a2b9c5499fe163d5a6ccb4c8cecd",
+      "graph_ids": [
+        "chlorophyll-c2-phaeodactylum-light-harvesting"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16664694/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-d.yaml",
+      "record_sha256": "67b916869e17c94ff96681e47d041bef935a951d51358b74516b9c2a3e750244",
+      "graph_ids": [
+        "chlorophyll-d-acaryochloris-p740-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/33879791/"
+      ]
+    },
+    {
+      "path": "data/cofactors/chlorophyll-f.yaml",
+      "record_sha256": "d1cfa115a73c0ff0d4264b0cc5e9407c846e8eb32ed6620589325a02d48cbad1",
+      "graph_ids": [
+        "chlorophyll-f-cthermalis-far-red-charge-separation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/28122212/"
+      ]
+    },
+    {
+      "path": "data/cofactors/echinenone.yaml",
+      "record_sha256": "4fc31a0afc6a121f079a4e0fa244b38d021c808808ec9cc5471ea114bcefd871",
+      "graph_ids": [
+        "echinenone-synechocystis-ocp-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20368334/"
+      ]
+    },
+    {
+      "path": "data/cofactors/geranylgeranyl-bacteriochlorophyll-a.yaml",
+      "record_sha256": "42e5c8d8aafbe00c9092470c01636a9b3715ff1ce29fa999b62d85b3812a7a69",
+      "graph_ids": [
+        "gg-bchla-rhodospirillum-lh1-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/34323477/"
+      ]
+    },
+    {
+      "path": "data/cofactors/phylloquinone.yaml",
+      "record_sha256": "a384b08531ed0efb1b081c528349d6226ef0b5706ab96bb9d9ace148e820dc32",
+      "graph_ids": [
+        "phylloquinone-cyanobacterial-psi-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11418848/"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11418848/",
+      "artifact_id": "source:valency:pubmed-11418848-json",
+      "artifact_sha256": "9238c21cd7e2bf7bea8a6a3bab7c1bb1345ce1eb3122ef91821862aea37a0d0b",
+      "artifact_record_sha256": "89b9e27d4574ea41ac2b445b7ddc2da257576bd673d56c6612a681fc1ebf643b",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/28122212/",
+      "artifact_id": "source:valency:pubmed-28122212-json",
+      "artifact_sha256": "ae6e47ca8ffa53b2bd7bd483171256fdbfe05ec42f533c26bdd6b4502e5ae23f",
+      "artifact_record_sha256": "ad2f890d8f843ef648d04482c12fda2f4869b69d0de16455035f97a91b0a9f47",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/33879791/",
+      "artifact_id": "source:valency:pubmed-33879791-json",
+      "artifact_sha256": "97f7e923bf47b1f34d56972afa6e12b1887ec9d83a283874876967b2ce888088",
+      "artifact_record_sha256": "1dee019505d205886a63965e9dbc5a40db1c966fe30860a79b7c1d22b2a3e1b2",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16664694/",
+      "artifact_id": "source:valency:pubmed-16664694-json",
+      "artifact_sha256": "a6fe68e82971b829d48dfc0024e5b78d9f08ad8f8e8d902b512c3e891f9ce8dc",
+      "artifact_record_sha256": "b78d09c7619df28db22382f88bd2adb694a8b3a821a338cc684fdffea669b607",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/34323477/",
+      "artifact_id": "source:valency:pubmed-34323477-json",
+      "artifact_sha256": "bbb4e98f412c76e13e843544c7e43e718aaf6bff124bb5983283dbc635bb7d15",
+      "artifact_record_sha256": "6186fca9d5725b99965b7778a72236bd4efcd10e637dc20f7cf90d8fca745aeb",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18687902/",
+      "artifact_id": "source:valency:pubmed-18687902-json",
+      "artifact_sha256": "5ca25058445a5556e51a3a006db4fd4353697c1153d23481bc44da14791d65bf",
+      "artifact_record_sha256": "e5d40448f6f58a2c0b7ab210a58721cbbb489872ccadbf61c02689b232b40dbf",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20368334/",
+      "artifact_id": "source:valency:pubmed-20368334-json",
+      "artifact_sha256": "71503b743e7abbfcbae8cf5310927d0316a533bf7e50217f7bede379c15c8de2",
+      "artifact_record_sha256": "91f1bbf8e79ef8c992f2d8dc93f156141bff635212c5f90c3b930555adaf6895",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/12755700/",
+      "artifact_id": "source:valency:pubmed-12755700-json",
+      "artifact_sha256": "f43b96dee9e402fcedf8e250bf32d4f520b11af6ae15d1f00a8908966dde7637",
+      "artifact_record_sha256": "1bfe4fe5b0c50371da52974eb8b4321a33fc18062644f4e3e8c695eccef8cc9c",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/12837938/",
+      "artifact_id": "source:valency:pubmed-12837938-json",
+      "artifact_sha256": "0041df84419894ea4bd4746c78d2731936184a95b738338d7e0ed0b4c493c20f",
+      "artifact_record_sha256": "af36c3f9b43d35c146a939cf97ac651396ed65ba5cc0f6a289d7b012b168ca82",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/27218197/",
+      "artifact_id": "source:valency:pubmed-27218197-json",
+      "artifact_sha256": "1f5a48869a97bc76527beafc7b632f6481ce6795256c498db1f02ca618776f19",
+      "artifact_record_sha256": "42fb1eb1d245bd2017279c17daa0bd977e81d4efd778fedff8d7a3a6153ae814",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20521767/",
+      "artifact_id": "source:valency:pubmed-20521767-json",
+      "artifact_sha256": "70a210260052f711ccf7984dc7f41e6fda6776c8198a4b56d998cd692c4fcdaa",
+      "artifact_record_sha256": "4f60a14f5ef74a8628c803051bc49c3669eaee37ce157a59e6e90200e035d5c1",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5266252/fullTextXML",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/28122212/",
+      "artifact_id": "source:europepmc:PMC5266252-fullTextXML",
+      "artifact_sha256": "1a679729b2a1f91dc1ec1084a86c41c974cea03fbd1bf73f10c1f71ceb68a37b",
+      "artifact_record_sha256": "b69819f6f7c3757fdd5e8113cece935fb1b32a39f6a7ba4f74c6126f2577cc12",
+      "publication_status": "pending",
+      "inspected": "Original fullTextXML; sample preparation, FRL-PSI spectroscopy, model alternatives and limitations inspected."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954975/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/20521767/",
+      "artifact_id": "source:web:PMC3954975-selected-text",
+      "artifact_sha256": "e59a88ec723e13624fa11749058b52a0e133c1b68ed97d37859fe92f86ea0947",
+      "artifact_record_sha256": "5ca4996478ab38252585f552f97d3c2cd65b6bccb4ffc288e34c161cbbfb6ecd",
+      "publication_status": "pending",
+      "inspected": "Selected article passages on native FMO, mutant pigment identity, purification and assembly limits; not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC166436/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/12837938/",
+      "artifact_id": "source:web:PMC166436-selected-text",
+      "artifact_sha256": "5728133237137f96c99f1abe859156740ca0c62c728ed2485f826a07f609eb7b",
+      "artifact_record_sha256": "fd6494743c314ba9b9320bb01af9db7e9b640855ddfa0f69f80024be0f4d1fa0",
+      "publication_status": "pending",
+      "inspected": "Selected article passages on Prochloron Pcb-PSII isolation, fluorescence interpretation and model limitations; not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575289/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/18687902/",
+      "artifact_id": "source:web:PMC2575289-selected-text",
+      "artifact_sha256": "e1826f37dda0e294d1751b550dcc1a89dad5cb6a0d364109862a2fa196e368c9",
+      "artifact_record_sha256": "3064365f42fbccc80ccc745c647b8a421c3a523a1946468c01f367c03c962b94",
+      "publication_status": "pending",
+      "inspected": "Selected article text: OCP purification, pigment identity, photoactivation and mutant fluorescence observations; not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2881762/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/20368334/",
+      "artifact_id": "source:web:PMC2881762-selected-text",
+      "artifact_sha256": "215cae1ddb547da92db3f636e9f503b593776258070e618fdee5625c2fe26b28",
+      "artifact_record_sha256": "fed116f27ad47e2760726f9ae0f2ac3258629046e5d4227bb421812415ae5db4",
+      "publication_status": "pending",
+      "inspected": "Selected article text: echinenone structural binding, preparation differences, and R155L separation of photoactivation and quenching; not original HTML or a complete publisher article."
+    }
+  ],
+  "scientific_limits": [
+    "The diatom light-harvesting complex contains multiple pigment species. Individual c1/c2 rates or necessity are not inferred from aggregate coupling.",
+    "Chlorophyll f supports charge separation after preferential far-red excitation; exact pigment placement and elementary reaction sequence remain unresolved.",
+    "Chlorophyll d is distinct from its prime epimer, and geranylgeranyl BChl a from the phytyl ester. Their graphs encode measured binding.",
+    "Phylloquinone binding in thermophilic cyanobacterial PSI is structural evidence, without an inferred rate or universal requirement.",
+    "OCP photoactivation and cellular quenching are distinct responses. A functional wild-type protein context bounds the downstream interpretation; echinenone binding does not imply pure-pigment sufficiency."
+  ],
+  "access_limitations": [
+    "Primary abstracts support the structural/composition, FMO-comparator and BChl b excitation claims. Chlorophyll f uses original full text; OCP uses selected primary full-text passages. Additional Prochloron and FMO passages were inspected as bounded corroboration.",
+    "Selected artifacts are registered locally with receipt-specific publication status. Pending Drive publication is not successful sharing."
+  ]
+}

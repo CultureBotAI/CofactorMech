@@ -51,6 +51,57 @@
       "action": "EDIT",
       "summary": "Cite the chlorophyll d special pair in Acaryochloris photosystem I",
       "history_file": "history/records/chlorophyll-d/2026-12-10T224225Z-codex-reviewer-75dd82.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:49Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/chlorophyll-d/2026-12-11T050849Z-codex-causal-curator-ad305b.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "chlorophyll-d-acaryochloris-p740-binding",
+      "title": "Chlorophyll d occupies one partner of the cyanobacterial PSI P740 pair",
+      "organism": "Acaryochloris marina",
+      "context": "Cryo-electron microscopy of the isolated photosystem I reaction center at 2.58 angstrom resolution.",
+      "limitations": [
+        "The P740 special pair contains chlorophyll d and its distinct epimer chlorophyll d-prime. The anchor denotes only chlorophyll d.",
+        "The protein node denotes the PSI complex, with the P740 site stated explicitly; it does not denote the pigment pair as a protein.",
+        "The inspected primary abstract establishes structural occupancy. This graph does not assign a subunit-specific ligand, elementary electron-transfer rate or a causal growth phenotype from structure alone."
+      ],
+      "nodes": [
+        {
+          "id": "chld",
+          "label": "Chlorophyll d (non-prime partner)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:38199"
+        },
+        {
+          "id": "psi",
+          "label": "Acaryochloris marina PSI protein complex, P740 site",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "p740-binding",
+          "subject": "chld",
+          "relation": "BINDS",
+          "object": "psi",
+          "statement": "Chlorophyll d is bound at the PSI P740 special-pair site alongside a separate chlorophyll d-prime epimer.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/33879791/",
+              "title": "Structure of the far-red light utilizing photosystem I of Acaryochloris marina.",
+              "claim": "The 2.58 angstrom PSI structure resolves P740 as a dimer of chlorophyll d and chlorophyll d-prime.",
+              "locator": "Abstract, paired chlorophyll identity in the PSI structure"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

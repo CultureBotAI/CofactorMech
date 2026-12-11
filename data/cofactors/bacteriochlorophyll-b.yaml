@@ -44,6 +44,58 @@
       "action": "CREATE",
       "summary": "Curate (7R,8Z)-bacteriochlorophyll b with verified ChEBI and UniProt P06009 evidence",
       "history_file": "history/records/bacteriochlorophyll-b/2026-12-10T062856Z-antigravity-curator-d49d9f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:08Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/bacteriochlorophyll-b/2026-12-11T050808Z-codex-causal-curator-86793e.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "bchlb-blastochloris-carotenoid-excitation-transfer",
+      "title": "Bacteriochlorophyll b accepts carotenoid excitation in bacterial LH1-RC",
+      "organism": "Blastochloris viridis",
+      "context": "Steady-state absorption/fluorescence and ultrafast time-resolved spectroscopy of the isolated LH1-reaction-center complex at room and cryogenic temperatures.",
+      "limitations": [
+        "The anchor denotes the record's native bacteriochlorophyll b reference structure. The inspected abstract names BChl b but does not independently redetermine every stereocenter.",
+        "The transfer requires the assembled pigment-protein complex and its carotenoid donors, 1,2-dihydroneurosporene and 1,2-dihydrolycopene; free pigment sufficiency is not asserted.",
+        "The paper uses kinetic modeling to assign particular excited-state channels. This graph records the overall measured excitation transfer, without adopting every fitted microscopic rate.",
+        "No electron-transfer step, growth phenotype or universal efficiency is inferred from carotenoid-to-pigment excitation transfer."
+      ],
+      "nodes": [
+        {
+          "id": "bchlb",
+          "label": "Bacteriochlorophyll b in LH1-RC",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:30034"
+        },
+        {
+          "id": "transfer",
+          "label": "Carotenoid-to-bacteriochlorophyll b excitation transfer in LH1-RC",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "excitation-acceptor",
+          "subject": "bchlb",
+          "relation": "ENABLES",
+          "object": "transfer",
+          "statement": "Bacteriochlorophyll b acts as the excitation-energy acceptor for the two carotenoid species in the isolated LH1-RC complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/27218197/",
+              "title": "Carotenoid-to-Bacteriochlorophyll Energy Transfer in the LH1-RC Core Complex of a Bacteriochlorophyll b Containing Purple Photosynthetic Bacterium Blastochloris viridis.",
+              "claim": "Absorption and fluorescence measurements quantify carotenoid-to-BChl b energy transfer, complemented by transient absorption analysis.",
+              "locator": "Abstract, steady-state transfer efficiencies and transient-absorption measurements"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

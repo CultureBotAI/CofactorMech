@@ -51,6 +51,57 @@
       "action": "CREATE",
       "summary": "Curate chlorophyll a' with verified ChEBI and UniProt P0A405 Photosystem I evidence",
       "history_file": "history/records/chlorophyll-a-prime/2026-12-10T062906Z-antigravity-curator-515456.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:15Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/chlorophyll-a-prime/2026-12-11T050815Z-codex-causal-curator-42b761.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "chlorophyll-a-prime-synechocystis-psi-core",
+      "title": "Chlorophyll a-prime remains associated with the cyanobacterial PSI core",
+      "organism": "Synechocystis sp. PCC 6803",
+      "context": "Pigment extraction and reversed-phase HPLC of isolated PSI preparations compared with spectrophotometric P700 quantification; peripheral-subunit removal used to examine core-associated pigment.",
+      "limitations": [
+        "The anchor is the C13(2) epimer of monovinyl chlorophyll a. It is distinct from ordinary chlorophyll a and from divinyl chlorophyll a-prime.",
+        "The graph is scoped to the cyanobacterial preparation, not to the study's broader inference of universal occurrence.",
+        "HPLC stoichiometry and core retention establish association; no subunit-specific residue, atomic geometry, elementary electron-transfer rate or individual pigment necessity is inferred from these measurements."
+      ],
+      "nodes": [
+        {
+          "id": "chlap",
+          "label": "Chlorophyll a-prime",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:189419"
+        },
+        {
+          "id": "psi",
+          "label": "Isolated cyanobacterial PSI core protein complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "core-association",
+          "subject": "chlap",
+          "relation": "BINDS",
+          "object": "psi",
+          "statement": "Approximately one chlorophyll a-prime molecule per P700 remains associated with isolated PSI, including preparations depleted of peripheral subunits.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/12755700/",
+              "title": "Reversed-phase HPLC determination of chlorophyll a' and phylloquinone in Photosystem I of oxygenic photosynthetic organisms. Universal existence of one chlorophyll a' molecule in Photosystem I.",
+              "claim": "HPLC distinguishes chlorophyll a-prime and shows its retention in PSI after peripheral-subunit removal, with ratios near one per P700.",
+              "locator": "Abstract, PSI pigment stoichiometry and peripheral-subunit removal"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

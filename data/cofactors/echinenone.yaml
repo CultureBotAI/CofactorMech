@@ -64,6 +64,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/echinenone/2026-12-10T053747Z-antigravity-curator-5f9ec8.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:09:05Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/echinenone/2026-12-11T050905Z-codex-causal-curator-1a7bce.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "echinenone-synechocystis-ocp-binding",
+      "title": "Echinenone binds the orange carotenoid protein",
+      "organism": "Synechocystis sp. PCC 6803",
+      "context": "OCP isolated from an overexpressing His-tagged strain; pigment analysis and the 1.65 angstrom wild-type-sequence OCP crystal structure.",
+      "limitations": [
+        "Wild-type sequence does not mean a native-expression preparation: overexpressed OCP contains a mixture dominated by echinenone, while ordinary cultures predominantly contain hydroxyechinenone-bound OCP.",
+        "Echinenone was built into the structural electron density. The graph establishes its noncovalent binding and does not attribute the mixed preparation's entire photoprotective response to pure echinenone.",
+        "Echinenone, 3-prime-hydroxyechinenone and zeaxanthin are distinct pigments. Their occupancy fractions and mutant responses are not conflated.",
+        "The paper shows that photoconversion and fluorescence quenching can be decoupled; binding is not asserted to be sufficient for either response."
+      ],
+      "nodes": [
+        {
+          "id": "ecn",
+          "label": "Echinenone",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:4746"
+        },
+        {
+          "id": "ocp",
+          "label": "Wild-type-sequence OCP from an overexpressing strain",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ocp-ecn-binding",
+          "subject": "ecn",
+          "relation": "BINDS",
+          "object": "ocp",
+          "statement": "Echinenone is noncovalently bound across the N- and C-terminal domains of the structurally characterized OCP.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20368334/",
+              "title": "Structural determinants underlying photoprotection in the photoactive orange carotenoid protein of cyanobacteria.",
+              "claim": "Carotenoid-omitted electron-density maps permit building echinenone in each OCP monomer; Table 2 distinguishes pigment composition of native and overexpressing strains.",
+              "locator": "Results and Discussion: Carotenoid-Protein Interactions in the Synechocystis OCP; Table 2; Fig. 4"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

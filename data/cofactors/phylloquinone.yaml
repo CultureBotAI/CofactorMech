@@ -93,6 +93,57 @@
       "action": "EDIT",
       "summary": "Add experimental cyanobacterial Photosystem I UniProt P0A405 phylloquinone evidence (M9)",
       "history_file": "history/records/phylloquinone/2026-12-10T063114Z-antigravity-curator-cb253c.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:09:19Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/phylloquinone/2026-12-11T050919Z-codex-causal-curator-d6b3b5.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "phylloquinone-cyanobacterial-psi-binding",
+      "title": "Phylloquinone binds cyanobacterial photosystem I",
+      "organism": "Synechococcus elongatus, the thermophilic cyanobacterium named in the cited study",
+      "context": "Crystal structure of purified cyanobacterial photosystem I at 2.5 angstrom resolution, with 12 protein subunits and resolved cofactors.",
+      "limitations": [
+        "The inspected primary abstract identifies two phylloquinones within PSI; it does not by itself support an individual residue assignment or a measured electron-transfer step.",
+        "The graph therefore establishes cofactor binding to the PSI protein complex without assigning a particular branch, reaction rate, redox intermediate or universal essentiality.",
+        "The study's organism name is retained. This graph does not equate the thermophilic study organism with every strain currently named Synechococcus elongatus."
+      ],
+      "nodes": [
+        {
+          "id": "k1",
+          "label": "Phylloquinone",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18067"
+        },
+        {
+          "id": "psi",
+          "label": "Thermophilic cyanobacterial PSI protein complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "psi-quinone-binding",
+          "subject": "k1",
+          "relation": "BINDS",
+          "object": "psi",
+          "statement": "Phylloquinone is bound within the cyanobacterial PSI complex, with two molecules resolved in the structure.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11418848/",
+              "title": "Three-dimensional structure of cyanobacterial photosystem I at 2.5 A resolution.",
+              "claim": "The 2.5 angstrom crystal structure resolves two phylloquinones among the PSI cofactors.",
+              "locator": "Abstract, resolved PSI cofactor composition"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
