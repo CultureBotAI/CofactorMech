@@ -1,6 +1,6 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress",
+  "status": "in_progress_all_present_graph_additions_independently_reviewed",
   "scope": "122-record corpus after the upstream merge and batches 06 through 11; current exact-byte inventory, not a claim of completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
@@ -10,8 +10,8 @@
     "graphs": 57,
     "edges": 92,
     "records_without_graphs": 66,
-    "graph_records_with_matching_independent_review": 46,
-    "graph_records_pending_independent_review": 10
+    "graph_records_with_matching_independent_review": 56,
+    "graph_records_pending_independent_review": 0
   },
   "records": [
     {
@@ -291,7 +291,9 @@
       "record_sha256": "abe8403d4ebf8d47d67947761b40cfb11475e8a441cc87ccf5c466ac8aa21982",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-coenzyme-f430-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:coenzyme-m",
@@ -336,7 +338,9 @@
       "record_sha256": "31733b40a8fa0f508159b2dc61771ff989a91f4ccf9ae49c3c132aad78165a92",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-dipyrromethane-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:divinyl-chlorophyll-a-prime",
@@ -607,7 +611,9 @@
       "record_sha256": "93e7c41a696170694ae539c9c3f5cbf3b87eda3a9616d13acad8b724a64a6e25",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-l-topaquinone-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:lanthanum",
@@ -660,7 +666,9 @@
       "record_sha256": "6f3905f9d73c07e17d438340fbdb163105ca1c3e67928cca4bb03317089efc8d",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-mio-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:mo-bis-mgd",
@@ -811,7 +819,9 @@
       "record_sha256": "eb354163a274d04b9f33ba6f07a646560649696891e84dfe326aade665078e72",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-potassium-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:premycofactocin",
@@ -833,7 +843,9 @@
       "record_sha256": "9ecadf24833a5ffc1309e9444fb4d5ec6594e67fc4502c35a78095e071c38970",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-prenyl-fmnh2-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:pyridoxal-phosphate",
@@ -904,7 +916,9 @@
       "record_sha256": "884e1c8afcad808d1357b1aedb086ee3d85f33f9a197e82c193de5a57affac5b",
       "graph_count": 1,
       "edge_count": 2,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-s-adenosyl-l-methionine-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:siroheme",
@@ -919,7 +933,9 @@
       "record_sha256": "e46b63ccd9ddd3658a73225f5b7ada962ef345f15d3dba8026e63d53715a11c3",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-sodium-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:tetrahydrobiopterin",
@@ -948,7 +964,9 @@
       "record_sha256": "606d8bd00f3efa17ca333fc34638d943b8579734849292209c26a36b26f45da9",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-tetrahydromonapterin-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:thiamine-diphosphate",
@@ -964,7 +982,9 @@
       "record_sha256": "a7619b9ba5468b99e6f8884d1712f7f39860e35d5885dac41c267240f9672aa2",
       "graph_count": 1,
       "edge_count": 1,
-      "review_status": "pending_independent_scientific_review"
+      "independent_review": "reviews/structured/20261211T054024Z-ttq-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "record_id": "CofactorMech:w-bis-mgd",
@@ -989,5 +1009,6 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "c4d585fc750822c95f664b8e3bb4e97473cc0475"
+  "inventory_input_revision": "c4d585fc750822c95f664b8e3bb4e97473cc0475",
+  "scientific_input_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b"
 }

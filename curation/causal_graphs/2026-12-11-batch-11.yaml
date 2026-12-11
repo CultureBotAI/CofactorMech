@@ -3,7 +3,7 @@
   "input_revision": "c4d585fc750822c95f664b8e3bb4e97473cc0475",
   "scope": "Ten previously graph-free microbial enzyme-cofactor records. Additions and append-only history only; prior fields and cross-corpus links retained.",
   "curator": "codex",
-  "status": "curated_pending_independent_scientific_review",
+  "status": "curated_independently_reviewed",
   "records": [
     {
       "path": "data/cofactors/coenzyme-f430.yaml",
@@ -14,7 +14,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/11491299/",
         "https://pubmed.ncbi.nlm.nih.gov/9367957/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-coenzyme-f430-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/dipyrromethane-cofactor.yaml",
@@ -25,7 +28,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/3042456/",
         "https://pubmed.ncbi.nlm.nih.gov/3069132/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-dipyrromethane-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/l-topaquinone.yaml",
@@ -35,7 +41,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/9405045/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-l-topaquinone-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/mio-cofactor.yaml",
@@ -45,7 +54,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/10220322/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-mio-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/potassium.yaml",
@@ -55,7 +67,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/28768413/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-potassium-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/prenyl-fmnh2.yaml",
@@ -65,7 +80,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/26083743/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-prenyl-fmnh2-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/s-adenosyl-l-methionine.yaml",
@@ -76,7 +94,10 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/18852451/",
         "https://pubmed.ncbi.nlm.nih.gov/24338017/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-s-adenosyl-l-methionine-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/sodium.yaml",
@@ -86,7 +107,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/28768413/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-sodium-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/tetrahydromonapterin.yaml",
@@ -96,7 +120,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/19897652/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-tetrahydromonapterin-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     },
     {
       "path": "data/cofactors/ttq-cofactor.yaml",
@@ -106,7 +133,10 @@
       ],
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/1409575/"
-      ]
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-ttq-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
     }
   ],
   "sources": [
@@ -230,7 +260,7 @@
       "artifact_id": "source:tavily:PMC4988493-rendered-text",
       "artifact_sha256": "1a14fd4ff7518f4c711eac52148ce36d3fbf7e73efb61015e72aae2e3d5d1665",
       "artifact_record_sha256": "8c96a5d15f8698e745b1dab126f2c7459cb8d46cd7bd1593585db8f630f0e013",
-      "publication_status": "local_registration_verified_publication_in_progress",
+      "publication_status": "pending",
       "inspected": "Primary rendered article text returned through CBORG Tavily; relevant Methods/Results and figure captions inspected. Tool extraction, not original HTML."
     },
     {
@@ -266,5 +296,17 @@
   "access_limitations": [
     "Primary abstracts bound the MIO, TTQ, TPQ, F430 and dipyrromethane assertions. SAM additionally uses selected primary full-text passages; cation, tetrahydromonapterin and reduced-prenyl-FMN graphs use rendered primary text.",
     "Selected sources are registered locally with receipt-specific publication status. Pending Drive publication is not successful sharing."
-  ]
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b"
+  }
 }
