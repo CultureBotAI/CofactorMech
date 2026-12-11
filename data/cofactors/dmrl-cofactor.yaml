@@ -110,6 +110,57 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/dmrl-cofactor/2026-12-10T053701Z-antigravity-curator-353a51.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:47:32Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/dmrl-cofactor/2026-12-11T054732Z-codex-causal-curator-94ff2a.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "dmrl-lumazine-protein-binding",
+      "title": "DMRL binds the bacterial lumazine accessory protein",
+      "organism": "Photobacterium kishitanii LumP",
+      "context": "X-ray structures of LumP reconstituted with authentic DMRL and, separately, riboflavin and FMN analogues.",
+      "limitations": [
+        "The DMRL complex is distinguished from the separately crystallized riboflavin and FMN complexes.",
+        "The observed binding site lies in the N-terminal domain. The docking model with bacterial luciferase is not a directly observed protein complex or energy-transfer measurement.",
+        "This structural graph does not assert a turnover reaction, physiological growth dependence, or that LumP binding alone is sufficient to change light emission."
+      ],
+      "nodes": [
+        {
+          "id": "dmrl",
+          "label": "6,7-Dimethyl-8-(1-D-ribityl)lumazine",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17601"
+        },
+        {
+          "id": "lump",
+          "label": "P. kishitanii lumazine protein LumP",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "authentic-chromophore-binding",
+          "subject": "dmrl",
+          "relation": "BINDS",
+          "object": "lump",
+          "statement": "DMRL occupies the N-terminal ligand-binding cavity of P. kishitanii LumP in the authentic-chromophore crystal complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19854891/",
+              "title": "Crystal structures of the lumazine protein from Photobacterium kishitanii in complexes with the authentic chromophore, 6,7-dimethyl- 8-(1'-D-ribityl) lumazine, and its analogues, riboflavin and flavin mononucleotide, at high resolution.",
+              "claim": "The study resolves the DMRL complex at 2.00 angstrom and reports hydrogen-bonded chromophore association in the N-terminal domain.",
+              "locator": "Abstract, LumP-DMRL crystal structure and ligand-binding interactions"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

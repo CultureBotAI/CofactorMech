@@ -1,17 +1,17 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after the upstream merge and batches 06 through 11; current exact-byte inventory, not a claim of completion.",
+  "status": "in_progress",
+  "scope": "122-record corpus after the upstream merge and batches 06 through 12; exact-byte inventory, not completion.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
     "records": 122,
-    "records_with_graphs": 56,
-    "graphs": 57,
-    "edges": 92,
-    "records_without_graphs": 66,
+    "records_with_graphs": 66,
+    "graphs": 67,
+    "edges": 106,
+    "records_without_graphs": 56,
     "graph_records_with_matching_independent_review": 56,
-    "graph_records_pending_independent_review": 0
+    "graph_records_pending_independent_review": 10
   },
   "records": [
     {
@@ -366,9 +366,10 @@
     {
       "record_id": "CofactorMech:dmrl-cofactor",
       "path": "data/cofactors/dmrl-cofactor.yaml",
-      "record_sha256": "55c3a342eee8fd634c0f13383dbdac2331371cb1e43c5d6e1edd2a0cfeb3e75d",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "09065909a3bf9e6ac41cceba6d917a28a232a646f94e2e103294ca3d53aa5c32",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:echinenone",
@@ -405,9 +406,10 @@
     {
       "record_id": "CofactorMech:fadh2",
       "path": "data/cofactors/fadh2.yaml",
-      "record_sha256": "c41602246e35255377219118aaa982b50f8ff1f2da241aaebc0bc6bc36978dd3",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "81782152163aeddc352661b2cfe1c602823f509f041321185997d923c7a4dbe2",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:fe-coproporphyrin-iii",
@@ -468,9 +470,10 @@
     {
       "record_id": "CofactorMech:fmn-l-threonine",
       "path": "data/cofactors/fmn-l-threonine.yaml",
-      "record_sha256": "b458c7bc33c93fc203b992fd141565cd9e0145dd5c620e3628b8a434c0e4845f",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "144a989846e71f94be06513a89dc6a0e69ab07758fd869848bdadb31aa9bf5be",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:fmn",
@@ -483,16 +486,18 @@
     {
       "record_id": "CofactorMech:fmnh2",
       "path": "data/cofactors/fmnh2.yaml",
-      "record_sha256": "7dcb66e55a101f603e39dab6b9860623e124aa27d2f7c5f64cca9d88b9bc78df",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "3c46a6c0674cb900660a13fd1b3fca0b5deaf2f487a2ec8b9156d99e87706dd0",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:fo-deazariboflavin",
       "path": "data/cofactors/fo-deazariboflavin.yaml",
-      "record_sha256": "d3fc1ca63c139a719da0f69793403fca6fa95aa5bc08732d53ba10b80ab12f7f",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "64b8f4d5986ac0d04f34747eab23e21f0385982fad80aed7c896237ac796ceb8",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:geranylgeranyl-bacteriochlorophyll-a",
@@ -784,9 +789,10 @@
     {
       "record_id": "CofactorMech:nickel-pincer-nucleotide",
       "path": "data/cofactors/nickel-pincer-nucleotide.yaml",
-      "record_sha256": "93a90dbbd9f78b7ab89163e85f404e993cd62bb35b68a2f9e1708a0cac652fe6",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "36fc5afdd8eb91d767b8aa23a0124822d295244ba429b81ec00fc06f10f1a907",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:nickel",
@@ -833,9 +839,10 @@
     {
       "record_id": "CofactorMech:prenyl-fmn",
       "path": "data/cofactors/prenyl-fmn.yaml",
-      "record_sha256": "b80a78340c5c79e46b65f248b99d3c13c95d37258b923a9d0fd2ed46a575d6fa",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "4e19b492d8065529d12990a63999902ec6dc3830ec695b26336a50ef904e277d",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:prenyl-fmnh2",
@@ -906,9 +913,10 @@
     {
       "record_id": "CofactorMech:riboflavin",
       "path": "data/cofactors/riboflavin.yaml",
-      "record_sha256": "4d62b5155e6fcf761c4ecc399bd1a39690f483d3daa49762819630e8e98eb698",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "1c6f0c75594310a03abdcc365be696962c12847f295691087bd74b75ece74dce",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:s-adenosyl-l-methionine",
@@ -940,16 +948,18 @@
     {
       "record_id": "CofactorMech:tetrahydrobiopterin",
       "path": "data/cofactors/tetrahydrobiopterin.yaml",
-      "record_sha256": "895ad795ad44710329f95a41d695bba0aa3104a431b4fc39bea507b0a80ae447",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "145ef564e72c96d3f1c9c4aed18ab45cbbc8de4797383a508306f233a1a4ec91",
+      "graph_count": 1,
+      "edge_count": 2,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:tetrahydrodictyopterin",
       "path": "data/cofactors/tetrahydrodictyopterin.yaml",
-      "record_sha256": "9105da295f29e79088349f927ae81eb4955c6b85a5bd88b8076b57e018d30d04",
-      "graph_count": 0,
-      "edge_count": 0
+      "record_sha256": "a25c658ebc695bb55b36ffdeaf95532b90a5059455bd0c86bbb2917f51717f83",
+      "graph_count": 1,
+      "edge_count": 1,
+      "review_status": "pending_independent_scientific_review"
     },
     {
       "record_id": "CofactorMech:tetrahydrofolate",
@@ -1009,6 +1019,5 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "c4d585fc750822c95f664b8e3bb4e97473cc0475",
-  "scientific_input_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b"
+  "inventory_input_revision": "5509a0e9459361eea1ece0fe55b32e9082f347a0"
 }

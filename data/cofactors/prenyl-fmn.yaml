@@ -101,6 +101,80 @@
       "action": "EDIT",
       "summary": "Correct the prenyl-FMN ring count and cite the ChEBI classification",
       "history_file": "history/records/prenyl-fmn/2026-12-10T223847Z-codex-reviewer-7c670d.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:48:07Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/prenyl-fmn/2026-12-11T054807Z-codex-causal-curator-85126d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "iminium-prfmn-yeast-fdc1",
+      "title": "Oxidized prenyl-FMN associates with yeast Fdc1 that decarboxylates cinnamate",
+      "organism": "Saccharomyces cerevisiae Fdc1 expressed in Escherichia coli with UbiX",
+      "context": "Cofactor-containing recombinant Fdc1 structure and separate solution steady-state assays with cinnamic acid.",
+      "limitations": [
+        "The anchor denotes the oxidized N5-iminium scaffold in the record reference form. The binding experiment does not independently establish all protonation states; the record identifies CHEBI:87746 as its conjugate base.",
+        "The reduced prenyl-FMNH2 precursor, flavin radical and rearranged N5-ketimine isomer are distinct chemical states.",
+        "Crystal binding and solution decarboxylation are separate measurements on cofactor-containing Fdc1 preparations; binding alone is not taken as sufficient for catalysis.",
+        "The proposed 1,3-dipolar cycloaddition mechanism is not encoded as directly observed elementary steps.",
+        "The inspected rendered primary text includes the abstract, methods, extended-data captions and structure table; it does not include the complete main Results narrative."
+      ],
+      "nodes": [
+        {
+          "id": "prfmn",
+          "label": "Oxidized iminium prenyl-FMN reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:87749"
+        },
+        {
+          "id": "fdc1",
+          "label": "S. cerevisiae Fdc1 containing oxidized prenyl-FMN",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "decarboxylation",
+          "label": "Fdc1-catalyzed cinnamic-acid decarboxylation",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "bound-iminium-cofactor",
+          "subject": "prfmn",
+          "relation": "BINDS",
+          "object": "fdc1",
+          "statement": "The oxidized iminium prenyl-FMN scaffold is resolved in the active site of recombinant S. cerevisiae Fdc1.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/26083754/",
+              "title": "New cofactor supports α,β-unsaturated acid decarboxylation via 1,3-dipolar cycloaddition.",
+              "claim": "Extended-data structure views and the crystallographic table identify the S. cerevisiae cofactor-containing structure, PDB 4ZAC, at 1.65 angstrom resolution.",
+              "locator": "Extended Data Figure 3; Extended Data Table 1, S. cerevisiae Fdc1 / PDB 4ZAC"
+            }
+          ]
+        },
+        {
+          "id": "cinnamate-decarboxylation",
+          "subject": "fdc1",
+          "relation": "CATALYZES",
+          "object": "decarboxylation",
+          "statement": "UbiX-coexpressed S. cerevisiae Fdc1 catalyzes cinnamic-acid decarboxylation in solution steady-state assays.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/26083754/",
+              "title": "New cofactor supports α,β-unsaturated acid decarboxylation via 1,3-dipolar cycloaddition.",
+              "claim": "The S. cerevisiae Fdc1 extended-data panel reports steady-state kinetic measurements with cinnamic acid.",
+              "locator": "Extended Data Figure 2, right panel; Methods, UV-Vis decarboxylation assays"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

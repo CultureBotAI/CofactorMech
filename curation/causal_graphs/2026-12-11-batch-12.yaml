@@ -1,0 +1,242 @@
+{
+  "batch_id": "2026-12-11-flavin-npn-cofactors-12",
+  "input_revision": "5509a0e9459361eea1ece0fe55b32e9082f347a0",
+  "scope": "Ten previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_pending_independent_scientific_review",
+  "records": [
+    {
+      "path": "data/cofactors/dmrl-cofactor.yaml",
+      "record_sha256": "09065909a3bf9e6ac41cceba6d917a28a232a646f94e2e103294ca3d53aa5c32",
+      "graph_ids": [
+        "dmrl-lumazine-protein-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19854891/"
+      ]
+    },
+    {
+      "path": "data/cofactors/fadh2.yaml",
+      "record_sha256": "81782152163aeddc352661b2cfe1c602823f509f041321185997d923c7a4dbe2",
+      "graph_ids": [
+        "reduced-fad-hpab-hydroxylation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10653707/"
+      ]
+    },
+    {
+      "path": "data/cofactors/fmn-l-threonine.yaml",
+      "record_sha256": "144a989846e71f94be06513a89dc6a0e69ab07758fd869848bdadb31aa9bf5be",
+      "graph_ids": [
+        "fmn-threonine-nqr-covalent-association"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11163785/"
+      ]
+    },
+    {
+      "path": "data/cofactors/fmnh2.yaml",
+      "record_sha256": "3c46a6c0674cb900660a13fd1b3fca0b5deaf2f487a2ec8b9156d99e87706dd0",
+      "graph_ids": [
+        "reduced-fmn-frp-luciferase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9772191/"
+      ]
+    },
+    {
+      "path": "data/cofactors/fo-deazariboflavin.yaml",
+      "record_sha256": "64b8f4d5986ac0d04f34747eab23e21f0385982fad80aed7c896237ac796ceb8",
+      "graph_ids": [
+        "fo-cyanobacterial-photolyase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10896222/"
+      ]
+    },
+    {
+      "path": "data/cofactors/nickel-pincer-nucleotide.yaml",
+      "record_sha256": "36fc5afdd8eb91d767b8aa23a0124822d295244ba429b81ec00fc06f10f1a907",
+      "graph_ids": [
+        "free-npn-lara-activation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/29887527/"
+      ]
+    },
+    {
+      "path": "data/cofactors/prenyl-fmn.yaml",
+      "record_sha256": "4e19b492d8065529d12990a63999902ec6dc3830ec695b26336a50ef904e277d",
+      "graph_ids": [
+        "iminium-prfmn-yeast-fdc1"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/26083754/"
+      ]
+    },
+    {
+      "path": "data/cofactors/riboflavin.yaml",
+      "record_sha256": "1c6f0c75594310a03abdcc365be696962c12847f295691087bd74b75ece74dce",
+      "graph_ids": [
+        "riboflavin-nqrb-containing-complex"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20558724/"
+      ]
+    },
+    {
+      "path": "data/cofactors/tetrahydrobiopterin.yaml",
+      "record_sha256": "145ef564e72c96d3f1c9c4aed18ab45cbbc8de4797383a508306f233a1a4ec91",
+      "graph_ids": [
+        "bh4-bacterial-nos"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11856757/"
+      ]
+    },
+    {
+      "path": "data/cofactors/tetrahydrodictyopterin.yaml",
+      "record_sha256": "a25c658ebc695bb55b36ffdeaf95532b90a5059455bd0c86bbb2917f51717f83",
+      "graph_ids": [
+        "dh4-dictyostelium-pah-assay"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18835579/"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/29887527/",
+      "artifact_id": "source:valency:pubmed-29887527-json",
+      "artifact_sha256": "3b581d7e2e62ec25bead51939aa78bc4fa7d0aee480506ace6917d8642f3159f",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "026f1b1c1f4cd69f2c93024034d230c852c70a604c50ead8af48ed1b59a1d00f",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10653707/",
+      "artifact_id": "source:valency:pubmed-10653707-json",
+      "artifact_sha256": "43d91bb5c90db3f5eb5feb18a5dbc7211415487cfd7dcc2eb89c87b777019ec1",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "f423c61a889f53d508322d6d28fffa8e9c0e8ba16d4a8ed8aa37dc59ec97471f",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/26083754/",
+      "artifact_id": "source:valency:pubmed-26083754-json",
+      "artifact_sha256": "0ccf8a3210cd2600b4ccbba844f99e2f18936cb73d58b0733573c39980ada546",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "053c3c1cb37cea8fb463ba905aff6c73cbcad517ceda623e833544911ded772c",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20558724/",
+      "artifact_id": "source:valency:pubmed-20558724-json",
+      "artifact_sha256": "8ee28684d88ec7bdd2602eadecfe316bf951f3adaf470dbd19f4de7377949f37",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "852966001bf77dfc5f5bd9c4f77db923ca4527d079a829e745d2c541d5b92d2b",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11163785/",
+      "artifact_id": "source:valency:pubmed-11163785-json",
+      "artifact_sha256": "a9a0658eadc8e5d832525ea8212b6a81544094ded48ac6f9e4f2c95e8908f7ec",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "3c65c979e14cbb066b2d2e4d9d269d4bd28c4375a2d3fe3b0a5620c8b98736b0",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19854891/",
+      "artifact_id": "source:valency:pubmed-19854891-json",
+      "artifact_sha256": "bca82defbd1bfb4a2072014494ab11ac3e5dfb0bec77a65c450297901e6d92c7",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "fd1c89c55709fd5f4f5805bccd5499ab404f59fa568af9a375f5f71f553a5288",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+      "artifact_id": "source:valency:pubmed-10896222-json",
+      "artifact_sha256": "5331217823151d49bf1630c8b453c935390bef812a51492af398d777beead193",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "9768f3446ba20c0b77fc0536d1972ee6a50c1e4639e5a06427121a6860409bb3",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18835579/",
+      "artifact_id": "source:valency:pubmed-18835579-json",
+      "artifact_sha256": "b42981c7aeac2806c678833be7e9b1a7c9cb07695c02a16c3b92f37c68218d9e",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "e2b4dd5331e78b9b02f38c6546b547e88031c70f3463c72c5747c4b7f136496f",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/21871890/",
+      "artifact_id": "source:valency:pubmed-21871890-json",
+      "artifact_sha256": "195acd282b2e6105b9c846e512d7b41dceff3fbd728de2240b9459e75f185ba5",
+      "inspected": "Primary-study metadata and abstract",
+      "publication_status": "selected_local_file_registration_workflow_in_progress",
+      "registration_note": "The selected original source response is retained locally. Shared catalog lookup/get and subsequent ingestion are still running; durable library registration and Drive publication are not yet claimed."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11856757/",
+      "artifact_id": "source:valency:pubmed-11856757-json",
+      "artifact_sha256": "b6c7e4991915cc908ba6b9990343f30803fdda9596c38a3b6824eada417e65c0",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "9851848d798d430851c8b77f17af9fc7b4d01dce631a2c6376c442260d53bd5f",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9772191/",
+      "artifact_id": "source:valency:pubmed-9772191-json",
+      "artifact_sha256": "902c5091749ed29b141ff768f9f8f495ef7079d2844eff8384f3f6947474ad9f",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "ca64b4ca81b90f4487fb067321e775da5831d69116067d389d639acfacbfed9f",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://europepmc.org/articles/PMC6093250",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/29887527/",
+      "artifact_id": "source:tavily:PMC6093250-rendered-text",
+      "artifact_sha256": "883e949ad80b3b07704d6101cf8f94e3f1d3f16e599dc3099e39d7c938e7b093",
+      "artifact_record_sha256": "83efbe4543b8913be37fde2a4fd764c6b3b48aa748724e9bba67c2734de0bb00",
+      "publication_status": "pending",
+      "inspected": "Primary Results, Figure 4 and methods: thiol-stabilized free NPN activation of LarA_Tt after removal of biosynthetic proteins. Rendered text returned by CBORG Tavily, not original publisher HTML."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988494/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/26083754/",
+      "artifact_id": "source:tavily:PMC4988494-rendered-text",
+      "artifact_sha256": "27c866b9a9657e1db890f72b0aa39bfd74c945db95fe92676ddf7e9266ae2a66",
+      "artifact_record_sha256": "8902ab19b0c8bd721a0e63995f2dff43231c2714caf68abe73c291fa0e083e4e",
+      "publication_status": "pending",
+      "inspected": "Primary abstract, methods, Extended Data Figures 2 and 3 and Table 1: yeast Fdc1 iminium binding and cinnamate kinetics. The extraction omits the main Results narrative. Rendered text returned by CBORG Tavily, not original publisher HTML."
+    },
+    {
+      "reference": "https://europepmc.org/articles/PMC2930708",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/20558724/",
+      "artifact_id": "source:tavily:PMC2930708-rendered-text",
+      "artifact_sha256": "3011333b3d1754bb2b9616ed6d2602a21d85d6b29d909239fd6feb11e4e977f7",
+      "artifact_record_sha256": "28ec352501a86529e1c386587468293a8e80c02ae534a25463a7dfb11943bc9c",
+      "publication_status": "pending",
+      "inspected": "Primary Results, Figures 2 and 5 and Discussion: riboflavin association in NqrB-containing complexes, with explicit lack of isolated-NqrB sufficiency evidence. Rendered text returned by CBORG Tavily, not original publisher HTML."
+    }
+  ],
+  "scientific_limits": [
+    "Free NPN activates LarA_Tt in a mixed-protein in vitro experiment. It is not the complete lysine-linked L. plantarum LarA conjugate; thiol stabilization and unresolved protonation are stated.",
+    "FADH2 is a diffusible substrate for HpaB in the cited assays, including chemical-reduction controls. It is not a permanently bound cofactor and competes with autoxidation.",
+    "Oxidized iminium prenyl-FMN binding and yeast Fdc1 turnover are separate measurements. Reduced, radical and ketimine forms and exact protonation are distinguished; elementary cycloaddition steps are not asserted.",
+    "Riboflavin association is assigned to NqrB-containing complexes, without asserting isolated-NqrB sufficiency or fixing the bound redox state throughout respiration.",
+    "DMRL binds the bacterial lumazine accessory protein; luciferase docking is not evidence of directly measured energy transfer.",
+    "Fo association and CPD repair concern the complete photolyase, which also contains reduced FAD. Fo is distinguished from F420 and is not assigned the catalytic FAD role.",
+    "DH4 supports purified DictyoPAH, whereas later genetic evidence suggests BH4 preference in vivo. Missing C6 stereochemistry is not generalized to all isomers.",
+    "6R-BH4 binding and bacterial NOS single-turnover NO formation do not prove endogenous bacterial BH4 synthesis or natural partnership with a mammalian reductase.",
+    "FRP-associated reduced FMN use by luciferase is retained as the authors kinetic interpretation, distinct from released reduced-flavin product and comparator FRG kinetics.",
+    "FMN-L-threonine CHEBI:74347 is the free-amino-acid reference moiety; CHEBI:74346 is the peptide residue. Static covalent association and organism-specific residue numbering are explicit."
+  ],
+  "access_limitations": [
+    "FADH2, FMN-threonine, DMRL, Fo, DH4, BH4 and reduced-FMN assertions are bounded by inspected primary abstracts. NPN and riboflavin additionally use relevant rendered primary full-text sections. The prenyl-FMN extraction includes extended-data material but omits the main Results narrative.",
+    "Receipt-specific source-registration and publication states are reported individually. An in-progress workflow does not establish durable library registration; pending Drive publication is not successful sharing."
+  ]
+}

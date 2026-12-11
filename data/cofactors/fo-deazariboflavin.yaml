@@ -99,6 +99,78 @@
       "action": "EDIT",
       "summary": "Ground the cyanobacterial antenna assignment in PhrA mass spectrometry",
       "history_file": "history/records/fo-deazariboflavin/2026-12-10T224116Z-codex-reviewer-d66c9a.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:47:55Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/fo-deazariboflavin/2026-12-11T054755Z-codex-causal-curator-4a6fc4.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "fo-cyanobacterial-photolyase",
+      "title": "Fo is associated with cyanobacterial CPD-specific photolyase PhrA",
+      "organism": "Synechocystis sp. strain PCC 6803",
+      "context": "Overexpression and purification of PhrA from its cyanobacterial host, cofactor mass spectrometry, and photoproduct-specific DNA repair assays.",
+      "limitations": [
+        "Fo is 8-hydroxy-5-deazariboflavin, distinct from the polyglutamylated F420 form annotated in the linked UniProt record.",
+        "PhrA also contains reduced FAD. The graph does not assign the catalytic electron donation to Fo or assert that Fo alone is sufficient for DNA repair.",
+        "The cited abstract supports cofactor association and CPD-specific repair, not a resolved Fo-to-FAD energy-transfer rate or all bound-cofactor protonation states."
+      ],
+      "nodes": [
+        {
+          "id": "fo",
+          "label": "Fo deazaflavin reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:43034"
+        },
+        {
+          "id": "phra",
+          "label": "Synechocystis PCC 6803 PhrA containing Fo and reduced FAD",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "repair",
+          "label": "Photolyase repair of cyclobutane pyrimidine dimers in DNA",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "fo-association",
+          "subject": "fo",
+          "relation": "BINDS",
+          "object": "phra",
+          "statement": "Fo is associated with purified PhrA as a cofactor alongside reduced FAD.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+              "title": "PhrA, the major photoreactivating factor in the cyanobacterium Synechocystis sp. strain PCC 6803 codes for a cyclobutane-pyrimidine-dimer-specific DNA photolyase.",
+              "claim": "Mass spectrometry identifies 8-hydroxy-5-deazariboflavin and reduced FAD in PhrA purified from Synechocystis PCC 6803.",
+              "locator": "Abstract, purified PhrA cofactor mass spectrometry"
+            }
+          ]
+        },
+        {
+          "id": "cpd-repair",
+          "subject": "phra",
+          "relation": "CATALYZES",
+          "object": "repair",
+          "statement": "Purified cofactor-containing PhrA repairs cyclobutane pyrimidine dimers in DNA in the reported assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10896222/",
+              "title": "PhrA, the major photoreactivating factor in the cyanobacterium Synechocystis sp. strain PCC 6803 codes for a cyclobutane-pyrimidine-dimer-specific DNA photolyase.",
+              "claim": "PhrA repairs CPD lesions but not pyrimidine (6-4) pyrimidinone photoproducts.",
+              "locator": "Abstract, photoproduct-specific repair assay"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

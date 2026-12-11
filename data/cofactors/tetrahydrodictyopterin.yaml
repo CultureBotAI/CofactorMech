@@ -92,6 +92,58 @@
       "action": "EDIT",
       "summary": "Scope D. discoideum DH4 activity to the enzyme assay",
       "history_file": "history/records/tetrahydrodictyopterin/2026-12-10T224246Z-codex-04a7af.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:48:32Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/tetrahydrodictyopterin/2026-12-11T054832Z-codex-causal-curator-d383e6.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "dh4-dictyostelium-pah-assay",
+      "title": "Tetrahydrodictyopterin supports purified Dictyostelium phenylalanine hydroxylase",
+      "organism": "Dictyostelium discoideum DictyoPAH",
+      "context": "Characterization of purified phenylalanine hydroxylase with DH4 and BH4 as alternative supplied pterins.",
+      "limitations": [
+        "The graph is restricted to the purified-enzyme assay. Higher activity with DH4 in this preparation does not establish that DH4 is the preferred PAH cofactor in cells.",
+        "Genetic and pteridine measurements in D. discoideum Ax2 instead suggest preferential BH4 use in vivo and a mainly antioxidant role for DH4 (PMID 21871890).",
+        "The record preserves the D-threo side-chain stereochemistry of DH4; its ChEBI reference leaves C6 unspecified. This is not evidence that every C6 stereoisomer is equally active.",
+        "No allosteric activation model or general physiological growth requirement is inferred from the activity comparison."
+      ],
+      "nodes": [
+        {
+          "id": "dh4",
+          "label": "D-threo-tetrahydrodictyopterin reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:52447"
+        },
+        {
+          "id": "hydroxylation",
+          "label": "Purified DictyoPAH phenylalanine hydroxylase activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "assay-cofactor-activity",
+          "subject": "dh4",
+          "relation": "ENABLES",
+          "object": "hydroxylation",
+          "statement": "Supplied DH4 supports purified DictyoPAH activity and gives higher activity than BH4 in the reported enzyme characterization.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/18835579/",
+              "title": "The phylogeny of the aromatic amino acid hydroxylases revisited by characterizing phenylalanine hydroxylase from Dictyostelium discoideum.",
+              "claim": "The recombinant-enzyme study identifies DictyoPAH and reports greater activity with DH4 than with BH4.",
+              "locator": "Abstract, cofactor-dependent activity comparison"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
