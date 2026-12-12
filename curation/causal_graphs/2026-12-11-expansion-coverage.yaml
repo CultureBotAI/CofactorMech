@@ -1,7 +1,7 @@
 {
   "audit_id": "2026-12-11-expanded-causal-graph-coverage",
-  "status": "in_progress_all_present_graph_additions_independently_reviewed",
-  "scope": "122-record corpus after the upstream merge, batches 06 through 17, and batch 18 Mo-MCD preparation clarification; exact-byte inventory, not completion.",
+  "status": "campaign_closed_per_owner_with_documented_scientific_gaps",
+  "scope": "122-record corpus with all 116 graph-bearing record bytes independently reviewed; owner-directed campaign closeout retains three upstream-identity blocks and three unresolved exact-form evidence gaps. Scientific graph coverage remains incomplete.",
   "merge_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
   "inventory_method": "Recursive filesystem traversal including ignored files, corroborated with rg --files --no-ignore --hidden data/cofactors. Record hashes bind this snapshot.",
   "counts": {
@@ -11,7 +11,9 @@
     "edges": 161,
     "records_without_graphs": 6,
     "graph_records_with_matching_independent_review": 116,
-    "graph_records_pending_independent_review": 0
+    "graph_records_pending_independent_review": 0,
+    "blocked_upstream_identity": 3,
+    "unresolved_exact_form_evidence": 3
   },
   "records": [
     {
@@ -437,7 +439,9 @@
       "path": "data/cofactors/factor-iiim-cobamide.yaml",
       "record_sha256": "50c635a793cf9ea5f4b46f4d83a2d9357a2930098a377ff7b8d79432c0ec69b0",
       "graph_count": 0,
-      "edge_count": 0
+      "edge_count": 0,
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
     },
     {
       "record_id": "CofactorMech:fad",
@@ -600,14 +604,18 @@
       "path": "data/cofactors/heme-d-cis-diol.yaml",
       "record_sha256": "96b0e29c24ce239930099b2c46771e35dfced8cb4052428e43cf494ca34b6344",
       "graph_count": 0,
-      "edge_count": 0
+      "edge_count": 0,
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
     },
     {
       "record_id": "CofactorMech:heme-d-gamma-spirolactone",
       "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
       "record_sha256": "05d0f23a0ec5229219171cad5f409b2c8d9b5b372599666b31471e4fb5e8fd78",
       "graph_count": 0,
-      "edge_count": 0
+      "edge_count": 0,
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
     },
     {
       "record_id": "CofactorMech:iron-ii",
@@ -634,7 +642,9 @@
       "path": "data/cofactors/iron-iron-cofactor.yaml",
       "record_sha256": "9a2e073ba03e88130466c048144a85fa2c77bd88b782da24e7eae075bd1817cc",
       "graph_count": 0,
-      "edge_count": 0
+      "edge_count": 0,
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
     },
     {
       "record_id": "CofactorMech:iron-molybdenum-cofactor",
@@ -701,7 +711,9 @@
       "path": "data/cofactors/iron-vanadium-cofactor.yaml",
       "record_sha256": "e6e5f317d9f8027448478aab050dd3afcc4192983e92a3f2e524216e647f850a",
       "graph_count": 0,
-      "edge_count": 0
+      "edge_count": 0,
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
     },
     {
       "record_id": "CofactorMech:l-ascorbic-acid",
@@ -806,7 +818,9 @@
       "path": "data/cofactors/mo-mgd.yaml",
       "record_sha256": "318e726bd28a1f5d331e79de521c090c1f195580990c34a378b6297fa8b4c8f5",
       "graph_count": 0,
-      "edge_count": 0
+      "edge_count": 0,
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
     },
     {
       "record_id": "CofactorMech:mo-molybdopterin-sulfurated",
@@ -1189,6 +1203,8 @@
       "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml"
     }
   ],
-  "inventory_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
-  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b"
+  "inventory_input_revision": "eef6af15f476dfd0e14b935c8c36518bb338eec8",
+  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+  "owner_closeout_report": "curation/causal_graphs/2026-12-11-owner-closeout.md",
+  "external_chebi_requests": "UNPOSTED_BY_OWNER_DECISION"
 }
