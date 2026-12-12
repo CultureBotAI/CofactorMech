@@ -15,6 +15,8 @@ from urllib.parse import unquote, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from cofactormech.claw_facets.facets import Facets, verify
+from cofactormech.content_facets import PROFILE, record_vector
 from cofactormech.site_diagram import diagram_layout
 from cofactormech.validate import load, validate_repository
 
@@ -139,6 +141,9 @@ def build(root: Path) -> Path:
     count = validate_repository(root)
     if not count:
         raise ValueError("refusing to build an empty catalogue")
+    component = PACKAGE / "claw_facets"
+    verify(component)
+    facets = Facets(PROFILE)
     revision = subprocess.check_output(
         ["git", "-C", str(root), "rev-parse", "HEAD"], text=True).strip()
     inputs = sorted((root / CORPUS).glob("*.yaml"))
@@ -163,6 +168,7 @@ def build(root: Path) -> Path:
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", path.stem):
             raise ValueError(f"unsafe record route: {path.name}")
         record = dict(record, slug=path.stem, source_path=path.relative_to(root).as_posix())
+        record["content_vector"] = record_vector(record)
         records.append(record)
     records.sort(key=lambda r: (r["name"].casefold(), r["id"]))
     categories = Counter(c for r in records for c in r["categories"])
@@ -191,6 +197,8 @@ def build(root: Path) -> Path:
         for sub in ("records", "sources", "schema"):
             (stage / sub).mkdir()
         shutil.copytree(PACKAGE / "site_assets", stage / "assets")
+        for asset in ("record-facets.js", "record-facets.css"):
+            shutil.copyfile(component / asset, stage / "assets" / asset)
         (stage / ".site-generated").write_text(MARKER)
         (stage / ".nojekyll").write_text("")
         shutil.copyfile(root / "LICENSE", stage / "LICENSE.txt")
@@ -204,7 +212,9 @@ def build(root: Path) -> Path:
             shutil.copyfile(root / record["source_path"],
                             stage / "sources" / (record["slug"] + ".yaml"))
         (stage / "index.html").write_text(env.get_template("catalogue.html").render(
-            **common, records=records, categories=dict(sorted(categories.items())),
+            **common, profile=PROFILE, facets=facets,
+            content_counts=facets.counts(r["content_vector"] for r in records),
+            records=records, categories=dict(sorted(categories.items())),
             prefix="", catalogue=True))
         manifest = {"project": PROJECT, "revision": revision, "record_count": count,
                     "categories": dict(sorted(categories.items())),
