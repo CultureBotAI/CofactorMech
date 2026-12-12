@@ -1,0 +1,243 @@
+{
+  "audit_id": "2026-12-10-causal-graph-coverage",
+  "status": "historical_pre_expansion_graph_additions_independently_reviewed",
+  "scope": "The 14 maintained data/cofactors records at revision f2ca8dd421794e398ca9a05d396fd6df9358f025, before merging the 122-record upstream corpus. This is a historical coverage snapshot, not current expanded-corpus coverage. Prior cross-corpus relations are outside the scientific review scope.",
+  "inventory_method": "Recursive filesystem traversal, including ignored files, corroborated by rg --files --no-ignore --hidden data/cofactors and native corpus validation.",
+  "counts": {
+    "records": 14,
+    "graphs": 14,
+    "edges": 27,
+    "records_without_graphs": 0,
+    "graph_additions_without_matching_independent_review": 0
+  },
+  "records": [
+    {
+      "record_id": "CofactorMech:biotin",
+      "path": "data/cofactors/biotin.yaml",
+      "record_sha256": "064f68c9dadd9801d0b7bdc0d6b6dab50235d25319cf81910a94e51ab56a2bee",
+      "graphs": [
+        {
+          "id": "biotin-ecoli-bccp-maturation",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-biotin-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:cobalamin",
+      "path": "data/cofactors/cobalamin.yaml",
+      "record_sha256": "1754196d1d63c2f1e2d60ae9f9304d22f03dde77b2600a615f95ca9efb46368a",
+      "graphs": [
+        {
+          "id": "cobalamin-salmonella-pduo",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-cobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:cobalt",
+      "path": "data/cofactors/cobalt.yaml",
+      "record_sha256": "5e6384848e7d4421275e501adc3cf951488a0dde6976c04167e5d9dc4d20780f",
+      "graphs": [
+        {
+          "id": "cobalt-metap-in-vitro",
+          "edge_count": 3
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T084448Z-cobalt-causal-independent/review.yaml",
+      "reviewed_revision": "ccead6ac3a9dcdb394a2baeaea19422e8f76133e",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-a",
+      "path": "data/cofactors/coenzyme-a.yaml",
+      "record_sha256": "cc137cc4c0297fcbfd6aebc63275c407199f15bbee4b784e0f2b1a2a4a4113fd",
+      "graphs": [
+        {
+          "id": "coa-mthermophila-acetyl-transfer",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-coenzyme-a-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:coenzyme-m",
+      "path": "data/cofactors/coenzyme-m.yaml",
+      "record_sha256": "20de438d0bb1e72aba4cdec72fcd0dd24074cf15af3eeb02b1548a4e01992283",
+      "graphs": [
+        {
+          "id": "com-mbarkeri-methylation",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-coenzyme-m-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:copper",
+      "path": "data/cofactors/copper.yaml",
+      "record_sha256": "3df7ed9816b0bb3af1c860b6fcd8b107f761fb017b9e5198893dd6fc5abfc371",
+      "graphs": [
+        {
+          "id": "copper-ecoli-cuznsod",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085405Z-copper-causal-independent/review.yaml",
+      "reviewed_revision": "ce713586927a147cb60ac29d95efbbed007b87ea",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:fad",
+      "path": "data/cofactors/fad.yaml",
+      "record_sha256": "31c731c4c04c330852cfc99ffee65180e972da0344e13e115c44c9eb38311f5e",
+      "graphs": [
+        {
+          "id": "fad-pcepacia-salicylate-hydroxylase",
+          "edge_count": 1
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-fad-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:fmn",
+      "path": "data/cofactors/fmn.yaml",
+      "record_sha256": "64614448240e37ce3039d2d57e6e70ac7d210f86bda65a8875ad92bfa71bc902",
+      "graphs": [
+        {
+          "id": "fmn-ecoli-nfsa-product-scope",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-fmn-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:manganese",
+      "path": "data/cofactors/manganese.yaml",
+      "record_sha256": "9957b602ebab8367461113a4940cf7730d828d5f3097566cf0277ae40aa16610",
+      "graphs": [
+        {
+          "id": "manganese-ecoli-sod",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085405Z-manganese-causal-independent/review.yaml",
+      "reviewed_revision": "ce713586927a147cb60ac29d95efbbed007b87ea",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:nad",
+      "path": "data/cofactors/nad.yaml",
+      "record_sha256": "d01cd35956c541963613bdc80a653a3fbdf03bed9ea3c21f5e35b71fcfb9e707",
+      "graphs": [
+        {
+          "id": "nad-bsubtilis-glucose-dehydrogenase",
+          "edge_count": 1
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-nad-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:nickel",
+      "path": "data/cofactors/nickel.yaml",
+      "record_sha256": "898c171e002d95370d657192e788f7f2cc11b121f9f105134adc91ec7f398a0d",
+      "graphs": [
+        {
+          "id": "nickel-urease-activation",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T084448Z-nickel-causal-independent/review.yaml",
+      "reviewed_revision": "ccead6ac3a9dcdb394a2baeaea19422e8f76133e",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:pyridoxal-phosphate",
+      "path": "data/cofactors/pyridoxal-phosphate.yaml",
+      "record_sha256": "2ca73b62317c24610a560bfb079486ec2ef2220e81b2a95b3b4a14ebf21d4a9f",
+      "graphs": [
+        {
+          "id": "plp-bstearothermophilus-alanine-racemase",
+          "edge_count": 2
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-pyridoxal-phosphate-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:thiamine-diphosphate",
+      "path": "data/cofactors/thiamine-diphosphate.yaml",
+      "record_sha256": "bb81734ea838a47399643756d6af987a4efbd735863d1fb0795517651ba5a888",
+      "graphs": [
+        {
+          "id": "thdp-zymomonas-reactivation",
+          "edge_count": 1
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T085953Z-thiamine-diphosphate-causal-independent/review.yaml",
+      "reviewed_revision": "7b5c5ac903c491ee8b6210e89877372ea13f880d",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    },
+    {
+      "record_id": "CofactorMech:zinc",
+      "path": "data/cofactors/zinc.yaml",
+      "record_sha256": "9599e4ad96174da643a08f3d6cca546e616c225c648ef13e397fa9505b96472b",
+      "graphs": [
+        {
+          "id": "zinc-vibrio-carbonic-anhydrase",
+          "edge_count": 3
+        }
+      ],
+      "independent_review": "reviews/structured/20261210T084448Z-zinc-causal-independent/review.yaml",
+      "reviewed_revision": "ccead6ac3a9dcdb394a2baeaea19422e8f76133e",
+      "verdict": "pass_with_limitations",
+      "review_scope": "/causal_graphs additions only"
+    }
+  ],
+  "scientific_limits": [
+    "Evidence scope is declared separately for each graph. Most additions rely on explicit primary-study abstracts; zinc, manganese and cobalamin also use inspected full text.",
+    "One-edge activity graphs are bounded causal observations, not complete catalytic mechanisms.",
+    "Reference chemical forms do not assert unresolved bound protonation; the cobalamin graph uses a verified cob(I)alamin class member and a distinct adenosylcobalamin product.",
+    "Passing structural checks does not constitute scientific review; independent review bundles are linked per record."
+  ],
+  "validation": {
+    "native": "just check: 243 passed, 3 skipped; data/history validation and seed audit passed",
+    "vendored": "just check-vendored: all 22 governed artifacts match the pinned revision",
+    "catalogue": "just build-site and just check-site: 14 records, 15 pages, bound hashes and links valid",
+    "regression": "Fresh-process negative controls and independent replication fail when semantic graph validation or literal history argument forwarding is removed"
+  },
+  "operational_limits": [
+    "GitHub-hosted checks were queued at the audit; local validation is recorded separately.",
+    "Selected source artifacts are registered durably in the private library. Publication attempts remain pending and are not described as shared.",
+    "Draft PR23 remains unmerged."
+  ],
+  "inventory_revision": "f2ca8dd421794e398ca9a05d396fd6df9358f025"
+}

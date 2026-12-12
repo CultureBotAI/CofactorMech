@@ -1,0 +1,178 @@
+{
+  "closeout_id": "2026-12-11-owner-directed-causal-closeout",
+  "status": "closed_per_owner_with_documented_scientific_gaps",
+  "input_revision": "eef6af15f476dfd0e14b935c8c36518bb338eec8",
+  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+  "owner_decision": {
+    "source": "Explicit owner instruction in this conversation, 2026-12-11 Pacific time",
+    "external_chebi_requests": "UNPOSTED_BY_OWNER_DECISION",
+    "identity_corrections": "Block the three affected records pending upstream ChEBI identity correction; preserve uncertainty and do not invent identities.",
+    "exact_form_followup": "Investigate both heme-d records and Mo-MGD; document evidence and remaining gaps.",
+    "campaign_completion": "Finish the causal goal with PR23 still a draft; scientific coverage gaps remain documented.",
+    "pr_must_remain_draft": true,
+    "merge_authorized": false
+  },
+  "coverage": {
+    "records": 122,
+    "records_with_graphs": 116,
+    "graphs": 117,
+    "edges": 161,
+    "records_without_graphs": 6,
+    "graph_records_with_matching_independent_review": 116,
+    "graph_records_pending_independent_review": 0,
+    "blocked_upstream_identity": 3,
+    "unresolved_exact_form_evidence": 3
+  },
+  "scientific_coverage_complete": false,
+  "new_graphs_added_in_closeout": 0,
+  "record_dispositions": [
+    {
+      "record_id": "CofactorMech:factor-iiim-cobamide",
+      "path": "data/cofactors/factor-iiim-cobamide.yaml",
+      "record_sha256": "50c635a793cf9ea5f4b46f4d83a2d9357a2930098a377ff7b8d79432c0ec69b0",
+      "graph_count": 0,
+      "edge_count": 0,
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-cis-diol",
+      "path": "data/cofactors/heme-d-cis-diol.yaml",
+      "record_sha256": "96b0e29c24ce239930099b2c46771e35dfced8cb4052428e43cf494ca34b6344",
+      "graph_count": 0,
+      "edge_count": 0,
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-gamma-spirolactone",
+      "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+      "record_sha256": "05d0f23a0ec5229219171cad5f409b2c8d9b5b372599666b31471e4fb5e8fd78",
+      "graph_count": 0,
+      "edge_count": 0,
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
+    },
+    {
+      "record_id": "CofactorMech:iron-iron-cofactor",
+      "path": "data/cofactors/iron-iron-cofactor.yaml",
+      "record_sha256": "9a2e073ba03e88130466c048144a85fa2c77bd88b782da24e7eae075bd1817cc",
+      "graph_count": 0,
+      "edge_count": 0,
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
+    },
+    {
+      "record_id": "CofactorMech:iron-vanadium-cofactor",
+      "path": "data/cofactors/iron-vanadium-cofactor.yaml",
+      "record_sha256": "e6e5f317d9f8027448478aab050dd3afcc4192983e92a3f2e524216e647f850a",
+      "graph_count": 0,
+      "edge_count": 0,
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
+    },
+    {
+      "record_id": "CofactorMech:mo-mgd",
+      "path": "data/cofactors/mo-mgd.yaml",
+      "record_sha256": "318e726bd28a1f5d331e79de521c090c1f195580990c34a378b6297fa8b4c8f5",
+      "graph_count": 0,
+      "edge_count": 0,
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE",
+      "disposition_report": "curation/causal_graphs/2026-12-11-owner-closeout.md"
+    }
+  ],
+  "report": "curation/causal_graphs/2026-12-11-owner-closeout.md",
+  "independent_report_review": "curation/causal_graphs/2026-12-11-owner-closeout-review.json",
+  "sources": [
+    {
+      "artifact_id": "doi:10.1021/bi00089a035",
+      "reference": "https://doi.org/10.1021/bi00089a035",
+      "source_url": "https://www.loewenlabs.com/peter/wp-content/themes/atahualpa/Manuscripts/biochemistry_32_10159.pdf",
+      "kind": "pdf",
+      "rights": "unknown",
+      "artifact_sha256": "1592928bab34e15ce54592271071cee0faec28f056df3d48efb34124d647158b",
+      "artifact_record_sha256": "1b234d1d4a8d3b85d23817a1f6dfc84edb60980405dc848f682dfea14ae4bd6e",
+      "publication_status": "pending",
+      "ingest_actual_exit_code": 2,
+      "inspected": "Complete six-page author-hosted primary PDF; Results Azide Binding to HPII p. 10161 and Figure 8 p. 10163. Figures 1 and 8 pages also visually inspected. Positive reduced-enzyme evidence; treated ring connectivity not independently resolved.",
+      "original_receipt_durable_hashes_match": true
+    },
+    {
+      "artifact_id": "doi:10.1126/sciadv.aec9946",
+      "reference": "https://doi.org/10.1126/sciadv.aec9946",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13189123/fullTextXML",
+      "kind": "fulltext",
+      "rights": "open-access",
+      "artifact_sha256": "56b896fc6fd3e9c336fbea5c0d053c510bcbde574d2081d302ed3375936abd60",
+      "artifact_record_sha256": "ed4c4125707be2496797e7867c52c455dfb5ad37a6bdbf08dfc21e840085be6a",
+      "publication_status": "pending",
+      "ingest_actual_exit_code": 2,
+      "inspected": "Complete main-article primary XML; Results paragraph linked to supplementary Figure S6 and Methods heme spectra. Authors report trans spirolactone; no independent reconstruction or visual re-analysis of supplementary Figure S6.",
+      "original_receipt_durable_hashes_match": true
+    },
+    {
+      "artifact_id": "source:web:doi-10.1074-jbc.M110.146332-selected-primary",
+      "reference": "https://doi.org/10.1074/jbc.M110.146332",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2962468/",
+      "kind": "artifact",
+      "rights": "unknown",
+      "artifact_sha256": "9938351d72bff9565c90c535f261165b3255ba6a6e5a84675b83d9d72a3b1d1e",
+      "artifact_record_sha256": "7745b31a3382926c1f58357eb7decea0a79fa8c9e547fc72623339ef9f299459",
+      "publication_status": "pending",
+      "ingest_actual_exit_code": 2,
+      "inspected": "Original rendered web responses covering selected Methods, Table 1 and Results Glycolaldehyde Oxidoreductase and Glycolaldehyde Dehydrogenase; not original HTML/XML/PDF or complete full-text inspection.",
+      "original_receipt_durable_hashes_match": true
+    }
+  ],
+  "reused_evidence_manifests": [
+    {
+      "path": "curation/causal_graphs/2026-12-11-remaining-evidence-gaps.yaml",
+      "sha256": "7de72c3f56d9892956faefa4923bc1dbc2277ef85c5c736eb3812194cf59d135"
+    },
+    {
+      "path": "curation/causal_graphs/2026-12-11-remaining-evidence-followup.yaml",
+      "sha256": "9c458e223dd75c9dea0be7caff9e052890fc0ffa8e2924a03238981133a4c2c8"
+    }
+  ],
+  "access_limits": [
+    "CBORG Valency request failed because the configured service quota was exhausted; no further paid CBORG calls were attempted.",
+    "Nunn 2010 local catalog lookup was empty; fulltext retrieval failed. EuropePMC XML returned HTTP 500 twice. Rendered selected primary sections were inspected instead.",
+    "Loewen 1993 local catalog lookup was empty; an author-hosted original PDF was acquired while the configured Drive retrieval was still live. The configured retrieval subsequently returned actual exit 1; the original source and completed lookup outcome are retained privately.",
+    "The van der Velden 2026 catalog lookup was empty and configured fulltext retrieval returned exit 1; original primary XML was then acquired successfully from Europe PMC.",
+    "Publication states describe verified local ingestion receipts; pending is not a claim of successful Drive sharing."
+  ],
+  "validation": {
+    "input_revision": "eef6af15f476dfd0e14b935c8c36518bb338eec8",
+    "native_inputs_unchanged_during_checks": true,
+    "full_local_gates": "passed",
+    "native_exit_code": 0,
+    "tests_passed": 309,
+    "tests_skipped": 3,
+    "schema_exit_code": 0,
+    "vendored_exit_code": 0,
+    "governed_artifacts": 22,
+    "build_site_exit_code": 0,
+    "check_site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "coverage_review_hash_verification_exit_code": 0,
+    "matching_graph_record_reviews": 116,
+    "existing_cumulative_record_review_count": 127,
+    "review_scope": "Existing causal-graph addition reviews; no new formal native-record review is claimed for this documentation-only closeout.",
+    "log_sha256": {
+      "native": "7e3ffe7477847753e8694c3ca55e1d0ea9f8960920bf13c0d3ce55c35f7ac913",
+      "schema": "84d2ee9c99e3d535294939f7958be82f1defab05179e6de92ad21dbf41aab19c",
+      "vendored": "b1f169d103aaefa930745468bcca171e5867b9cc49e4e74311e458097e3252a6",
+      "site_build": "f9714611d02a9d8eb2134cc7b473d2bd8a30855d77530464042fb4efda805bb8",
+      "site_check": "db5817a3a6954daf721c1f1d37837d66548ebc388a43f293c6d1d21e8dac2a94"
+    },
+    "hosted_ci": "Final pushed-head checks are verified separately and reported on PR23."
+  },
+  "preservation": {
+    "native_records_and_history": "byte_unchanged_from_scientific_input_revision",
+    "schema_and_governed_files": "unchanged",
+    "external_identifiers": "unchanged",
+    "merged_diagram_changes": "Preserved by fast-forward to eef6af15f476dfd0e14b935c8c36518bb338eec8.",
+    "earlier_gap_reports": "Retained as historical evidence; this owner decision supersedes their administrative completion/permission language."
+  }
+}

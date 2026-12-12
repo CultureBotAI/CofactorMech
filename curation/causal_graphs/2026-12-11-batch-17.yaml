@@ -1,0 +1,87 @@
+{
+  "batch_id": "2026-12-11-microbial-cofactor-expansion-17",
+  "input_revision": "c8c6f2a4636fe3c131d5cdad78107ff1677d8f2b",
+  "scope": "One previously graph-free microbial Mo-MCD record. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/mo-mcd.yaml",
+      "record_sha256": "8aed628b507d9fa4ec2c4609b7b1db71ba835662aefe6e1ee7309fd428463aa8",
+      "graph_ids": [
+        "mo-mcd-native-dgaor-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11713686/",
+        "https://pubmed.ncbi.nlm.nih.gov/25344343/"
+      ],
+      "independent_review": "reviews/structured/20261211T075329Z-mo-mcd-causal-independent/review.yaml",
+      "reviewed_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11713686/",
+      "artifact_id": "source:valency:pubmed-11713686-json",
+      "artifact_sha256": "81f801662ccbbde78667b0bfc3ae376ec3a34934b19b9a6b7b7f908971af502c",
+      "inspected": "Primary oxidized DgAOR crystal-study metadata and abstract, including water preference.",
+      "artifact_record_sha256": "0b201e61d8305bc7b238c426d9253d49ded19b0f5b8829650ccbfb495b109604",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/25344343/",
+      "artifact_id": "source:valency:pubmed-25344343-json",
+      "artifact_sha256": "a0ada8b91b9d8a4a1e93c7fb9f2ee5622ccbf11531e7ea3447a5d864a383d228",
+      "inspected": "Original primary-study metadata response.",
+      "artifact_record_sha256": "02e0804c9f5126ca6b170dc037c1f6e4177cd10b2a98e716363105b55481e714",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.rcsb.org/structure/1VLB",
+      "artifact_id": "source:tavily:PMC3877041-1VLB",
+      "artifact_sha256": "25f092e7cf9e044d34b489223d34cf5b013607fe649b7691e15edb85f45c886a",
+      "inspected": "Official native structure1VLB and primary2013 context; modified2013 preparations excluded from exact-state edge.",
+      "artifact_record_sha256": "0aa1a92d60918933223975a80edeeda51ce9cd8d793ad9145e0a4c9521030c1a",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://doi.org/10.1007/s00775-014-1204-8",
+      "artifact_id": "source:tavily:doi-10.1007-s00775-014-1204-8",
+      "artifact_sha256": "47f84d29bb04e82202b729bea8c0147d10ffabb8c7e60e6c7c4bd7e93cac5664",
+      "inspected": "Primary author-repository full text; Methods p235 and Figure3a p237 distinguish nativeMoVI from reducedMoV and specify twooxo+OHx.",
+      "artifact_record_sha256": "a4bf9eaaf09dca36551f42dc3af63bf095acaa4f9b849ea7587b9dd74200ade2",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71353",
+      "artifact_id": "source:tavily:CHEBI189420-71353",
+      "artifact_sha256": "76273d5715d1132627a0f808ff46c4c4485fe91533c1e86919a9a172806a2826",
+      "inspected": "Official MoVI dioxohydroxo MCD reference identity; other pigmententry notused inthisbatch.",
+      "artifact_record_sha256": "90ba31e36ace4c7f2a2a22340373ce7d89e64d811c46ea29792201082c2c217f",
+      "publication_status": "pending"
+    }
+  ],
+  "scientific_limits": [
+    "The whole MCD association is supported by the native oxidized crystal structure. The 2015 primary study supplies the explicit Mo(VI), dioxo and OHx reference assignment; its QM model truncates the dinucleotide tail.",
+    "The 2001 primary study favors water over hydroxide, while the 2015 model uses hydroxo/OHx. Protonation and whole-cofactor charge remain unresolved.",
+    "The PCD dictionary Mo(V)-aqua name is not taken as a measured enzyme oxidation state. The source-attributed Mo(VI) assignment and the dictionary disagreement remain explicit.",
+    "Reduced, inhibited, activated and peroxide-modified preparations are excluded. No binding constant, electron-transfer rate or elementary aldehyde-hydroxylation mechanism is asserted."
+  ],
+  "access_limitations": [
+    "Primary abstracts and selected primary Results/Methods support scoped associations. Reference-scaffold stereo/protonation precision is distinguished from experimentally resolved detail.",
+    "Original rendered source responses are private. Durable local library registration and successful Drive publication remain distinct states."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "ff2f0b388743834ad1b065ac90c3d4970831ab0c"
+  }
+}

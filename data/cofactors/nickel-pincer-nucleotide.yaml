@@ -87,6 +87,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/nickel-pincer-nucleotide/2026-12-10T053219Z-antigravity-curator-cfbe86.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:48:01Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/nickel-pincer-nucleotide/2026-12-11T054801Z-codex-causal-curator-9356d2.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "free-npn-lara-activation",
+      "title": "Biosynthesized free NPN activates bacterial lactate racemase",
+      "organism": "Thermoanaerobacterium thermosaccharolyticum LarA with Lactobacillus plantarum cofactor-biosynthesis proteins",
+      "context": "In vitro cofactor biosynthesis, heat removal of LarB/LarC/LarE, and activation of purified LarA_Tt followed by an L-lactate to D-lactate activity assay.",
+      "limitations": [
+        "The anchor denotes the free NPN reference compound, not the lysine-linked thioamide conjugate found in L. plantarum LarA.",
+        "Cysteine or beta-mercaptoethanol protects the cofactor during heat removal of the biosynthetic proteins. The proposed fourth nickel ligand is not assigned as a measured structure.",
+        "The experiment does not determine every protonation state of the NPN reference compound or establish physiological cofactor transfer between species.",
+        "This graph addresses measured reconstitution of LarA_Tt activity; no elementary hydride-transfer or proton-transfer mechanism is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "npn",
+          "label": "Free nickel-pincer nucleotide reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:137399"
+        },
+        {
+          "id": "activation",
+          "label": "NPN-dependent activation of LarA_Tt for L-lactate to D-lactate conversion",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "restores-racemase-activity",
+          "subject": "npn",
+          "relation": "ENABLES",
+          "object": "activation",
+          "statement": "Thiol-stabilized NPN produced in vitro restores lactate-racemase activity to LarA_Tt after the biosynthetic proteins are heat-denatured and removed.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/29887527/",
+              "title": "Biosynthesis of the nickel-pincer nucleotide cofactor of lactate racemase requires a CTP-dependent cyclometallase.",
+              "claim": "The protein-depleted NPN preparation activates LarA_Tt; activity is measured as D-lactate formed from L-lactate.",
+              "locator": "Results, Characterization of the LarA activation by NPN; Figure 4a-b; Experimental procedures, activity assays"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

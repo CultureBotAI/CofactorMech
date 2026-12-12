@@ -94,6 +94,85 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/iron-sulfur-4fe-4s/2026-12-10T053118Z-antigravity-curator-39ce25.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:36Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-sulfur-4fe-4s/2026-12-11T060536Z-codex-causal-curator-e572bf.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:19Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-4fe-4s/2026-12-12T040919Z-codex-pr23-curator-e4a2e7.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cubane-ecoli-pfl-activase",
+      "title": "[4Fe-4S] cluster associates with bacterial PFL activase that generates the PFL radical",
+      "organism": "Escherichia coli",
+      "context": "PFL-activase crystallography and a separate anaerobic EPR assay of full-length PFL activation using photoreduced activase and SAM.",
+      "limitations": [
+        "CHEBI:49883 is the cubane cluster class. Crystal association and radical generation in a reduced [4Fe-4S](1+) preparation are separate observations, not an assignment of all samples to the same oxidation state.",
+        "The anchor denotes the inorganic cluster core within the protein, not a free cluster sufficient for radical generation.",
+        "The EPR activation assay requires SAM and reduced activase. Structural docking of full-length PFL and proposed inner-sphere electron transfer are not encoded as directly observed elementary steps."
+      ],
+      "nodes": [
+        {
+          "id": "cluster",
+          "label": "Protein-bound cubane [4Fe-4S] cluster",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:49883"
+        },
+        {
+          "id": "pfla",
+          "label": "E. coli PFL activating enzyme",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "activation",
+          "label": "Anaerobic formation of the PFL glycyl radical",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "activase-cluster-association",
+          "subject": "cluster",
+          "relation": "BINDS",
+          "object": "pfla",
+          "statement": "The [4Fe-4S] cluster is resolved within the active-site region of E. coli PFL activating enzyme.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+              "title": "Structural basis for glycyl radical formation by pyruvate formate-lyase activating enzyme.",
+              "claim": "The structure positions the cluster at the top of the partial barrel, with its unique iron coordinated by SAM in the peptide-bound structure.",
+              "locator": "Results, AdoMet Radical Core; Figures 1 and 2A"
+            }
+          ]
+        },
+        {
+          "id": "pfl-glycyl-radical-generation",
+          "subject": "pfla",
+          "relation": "CATALYZES",
+          "object": "activation",
+          "statement": "Photoreduced PFL activase generates a glycyl radical on PFL in an anaerobic assay containing SAM.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/24338017/",
+              "title": "Pyruvate formate-lyase and its activation by pyruvate formate-lyase activating enzyme.",
+              "claim": "EPR detects the PFL radical after incubation with reduced activase and SAM; pyruvate or oxamate increases the measured yield.",
+              "locator": "Results, PFL Activation; Figure 4 and accompanying EPR measurements"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

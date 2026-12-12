@@ -101,6 +101,64 @@
       "action": "EDIT",
       "summary": "Distinguish methane formation from methane activation by F430-containing MCR",
       "history_file": "history/records/coenzyme-f430/2026-12-10T224249Z-codex-reviewer-362c48.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:17Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/coenzyme-f430/2026-12-11T052817Z-codex-causal-curator-541388.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "f430-inactive-methanogen-mcr-binding",
+      "title": "F430 is bound in the inactive nickel(II) methyl-coenzyme M reductase complex",
+      "organism": "Methanobacterium thermoautotrophicum (organism name in the 1997 study)",
+      "context": "Structural analysis of inactive MCR-ox1-silent and MCR-silent preparations, with the nickel(II) state distinguished from active nickel(I) enzyme.",
+      "limitations": [
+        "The anchor uses the record reference F430 structure with nickel(II). The active nickel(I) form is a distinct redox state and is not assigned this anchor identifier.",
+        "Binding in an inactive preparation does not establish methane formation or methane activation by that preparation.",
+        "The radical and organonickel sequence proposed in the original structural study is not encoded as a directly observed catalytic mechanism.",
+        "The historical organism name is retained; no modern strain mapping is inferred from the inspected abstracts. Carboxyl-group protonation is not independently established by the binding experiment."
+      ],
+      "nodes": [
+        {
+          "id": "f430",
+          "label": "Nickel(II) F430 reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:28265"
+        },
+        {
+          "id": "mcr",
+          "label": "Inactive methyl-coenzyme M reductase alpha2-beta2-gamma2 complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "complex-binding",
+          "subject": "f430",
+          "relation": "BINDS",
+          "object": "mcr",
+          "statement": "Two F430 molecules are embedded at the subunit interfaces of the inactive methyl-coenzyme M reductase complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9367957/",
+              "title": "Crystal structure of methyl-coenzyme M reductase: the key enzyme of biological methane formation.",
+              "claim": "The 1.45 angstrom inactive MCR-ox1-silent structure places two F430 molecules in the enzyme complex, each at an active-site subunit interface.",
+              "locator": "Abstract, inactive MCR-ox1-silent structure and two coenzyme sites"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11491299/",
+              "title": "On the mechanism of biological methane formation: structural evidence for conformational changes in methyl-coenzyme M reductase upon substrate binding.",
+              "claim": "The refined MCR-ox1-silent and MCR-silent structures are explicitly assigned to inactive nickel(II) enzyme, distinct from active nickel(I) F430.",
+              "locator": "Abstract, nickel oxidation states and inactive structural preparations"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

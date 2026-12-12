@@ -78,6 +78,58 @@
       "action": "EDIT",
       "summary": "Scope thermitase sodium binding to the observed cation occupancy",
       "history_file": "history/records/sodium/2026-12-10T224443Z-codex-423822.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:57Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/sodium/2026-12-11T052857Z-codex-causal-curator-e19398.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "sodium-ecoli-pfl-activase-site",
+      "title": "Sodium occupies a monovalent-cation site in bacterial PFL activase",
+      "organism": "Escherichia coli",
+      "context": "Re-refinement of PFL activating enzyme structures and ENDOR spectroscopy of the as-isolated enzyme in solution.",
+      "limitations": [
+        "The cofactor anchor is the sodium ion, not sodium chloride as a complete salt.",
+        "Sodium is the most likely ion in the crystallographic site and is detected by sodium-23 ENDOR in the solution preparation. This does not establish sodium as the preferred physiological activator.",
+        "Potassium supports greater activity in the same study. Sodium binding alone does not establish optimal activity or a sodium-specific cellular requirement.",
+        "The graph does not assign a measured rate to an individual SAM bond-cleavage step."
+      ],
+      "nodes": [
+        {
+          "id": "na",
+          "label": "Sodium ion",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29101"
+        },
+        {
+          "id": "pfla",
+          "label": "SAM-containing PFL activating enzyme",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cation-site",
+          "subject": "na",
+          "relation": "BINDS",
+          "object": "pfla",
+          "statement": "Sodium occupies the monovalent-cation site of the isolated activase, where protein oxygens and a SAM carboxylate oxygen form the coordination environment.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/28768413/",
+              "title": "Monovalent Cation Activation of the Radical SAM Enzyme Pyruvate Formate-Lyase Activating Enzyme.",
+              "claim": "Crystallographic refinement favors sodium at the monovalent-cation site, and sodium-23 ENDOR confirms occupation of that site in the solution preparation.",
+              "locator": "Abstract; Results, crystallographic cation assignment and sodium ENDOR; Discussion, five-oxygen coordination"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

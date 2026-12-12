@@ -1,0 +1,27 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cobalt.yaml",
+    "slug": "cobalt"
+  },
+  "session": {
+    "id": "2026-12-10T083339Z-codex-fe2e26",
+    "timestamp": "2026-12-10T08:33:39Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add in vitro cobalt-supported MetAP causal graph",
+      "details": "Read primary-study abstracts PMID 10460163 and 10736182 through CBORG Valency; cross-checked PMID 10460163 on PubMed. Curate binding, anaerobic peptide cleavage and excess-metal inhibition; retain the authors evidence favoring physiological iron and avoid a cellular cobalt requirement. Existing links and history retained."
+    }
+  ]
+}

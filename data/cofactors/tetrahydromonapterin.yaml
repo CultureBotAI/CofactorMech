@@ -86,6 +86,59 @@
       "action": "EDIT",
       "summary": "Add experimental E. coli FolM UniProt P0AFS3 evidence and tighten description (M9)",
       "history_file": "history/records/tetrahydromonapterin/2026-12-10T063136Z-antigravity-curator-cffb12.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:29:03Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/tetrahydromonapterin/2026-12-11T052903Z-codex-causal-curator-ea9908.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "tetrahydromonapterin-pseudomonas-phha",
+      "title": "Tetrahydromonapterin supports bacterial PhhA-dependent tyrosine synthesis",
+      "organism": "Pseudomonas aeruginosa PAO1; heterologous confirmation in Escherichia coli",
+      "context": "folX/folM loss and complementation, pterin profiling and tyrosine-prototrophy assays; P. aeruginosa tyrA deletion makes the PhhA route necessary for tyrosine provision.",
+      "limitations": [
+        "The record reference leaves the pterin C6 configuration unspecified. The graph does not broaden the physiological result to every possible stereoisomer or to tetrahydrobiopterin.",
+        "The cofactor assignment is inferred from selective loss of monapterin production, gene complementation and PhhA-dependent growth. It is not a direct structural binding or purified-cofactor add-back measurement.",
+        "Pterin profiles were measured after oxidation to aromatic forms; those profiles alone do not directly measure the reduction state of secreted pterin.",
+        "Wild-type E. coli lacks PhhA. Its heterologous rescue is not asserted to be a native E. coli phenylalanine-hydroxylation pathway.",
+        "The conditional tyrosine requirement in tyrA-deficient cells is not generalized to all growth conditions or all bacteria."
+      ],
+      "nodes": [
+        {
+          "id": "h4mpt",
+          "label": "Tetrahydromonapterin physiological cofactor",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:71177"
+        },
+        {
+          "id": "tyrosine",
+          "label": "PhhA-dependent conversion of phenylalanine to tyrosine",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "physiological-cofactor",
+          "subject": "h4mpt",
+          "relation": "ENABLES",
+          "object": "tyrosine",
+          "statement": "The authors conclude that tetrahydromonapterin is the physiological cofactor supporting PhhA-dependent tyrosine synthesis in the tested bacterial systems.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19897652/",
+              "title": "FolX and FolM are essential for tetrahydromonapterin synthesis in Escherichia coli and Pseudomonas aeruginosa.",
+              "claim": "Loss of folX abolishes monapterin production and tyrosine prototrophy in tyrA-deficient P. aeruginosa; heterologous PhhA/PhhB rescue in E. coli also requires folX/folM and is restored by gene complementation.",
+              "locator": "Results, folX/folM requirement for PhhA function; Figures 3D and 5; pterin-profile analytical limits in Figure 3A"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

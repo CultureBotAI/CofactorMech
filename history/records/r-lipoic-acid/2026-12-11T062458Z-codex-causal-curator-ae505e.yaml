@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/r-lipoic-acid.yaml",
+    "slug": "r-lipoic-acid"
+  },
+  "session": {
+    "id": "2026-12-11T062458Z-codex-causal-curator-ae505e",
+    "timestamp": "2026-12-11T06:24:58Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish oxidized and reduced cofactor forms, modified-enzyme reconstitution, and free R-lipoate supply leading to protein-bound cofactor incorporation. Preserve all prior fields and history and state exact chemical-form and assay limitations."
+    }
+  ]
+}

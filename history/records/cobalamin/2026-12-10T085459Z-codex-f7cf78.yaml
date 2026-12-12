@@ -1,0 +1,27 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cobalamin.yaml",
+    "slug": "cobalamin"
+  },
+  "session": {
+    "id": "2026-12-10T085459Z-codex-f7cf78",
+    "timestamp": "2026-12-10T08:54:59Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add a cob(I)alamin adenosylation causal graph",
+      "details": "Scope the cobalamin class to its verified cob(I)alamin member; connect measured PduO adenosylation to a separately measured AdoCbl supplementation phenotype. Preserve existing chemical identity, links and history. Provenance: curation/causal_graphs/2026-12-10-batch-05.yaml."
+    }
+  ]
+}

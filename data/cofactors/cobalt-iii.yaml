@@ -79,6 +79,79 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/cobalt-iii/2026-12-10T053056Z-antigravity-curator-9eabe8.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:25:10Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/cobalt-iii/2026-12-11T062510Z-codex-causal-curator-a52cc0.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cobalt-nitrile-hydratase-active-center",
+      "title": "A cobalt(III)-assigned bacterial nitrile hydratase hydrates an aromatic nitrile",
+      "organism": "Pseudomonas putida NRRL-18668 nitrile hydratase",
+      "context": "Purified-enzyme substrate assays, visible absorption/circular dichroism spectra and EPR analysis after chemical reduction.",
+      "limitations": [
+        "The native Co(III) assignment is the authors spectroscopic interpretation; chemical reduction gives a distinct Co(II)-assigned EPR species.",
+        "The metal center is non-corrin and is not a cobalamin cofactor. The graph does not infer exact cysteine oxidation states or coordination geometry from a different nitrile hydratase.",
+        "Catalytic activity concerns the native purified cobalt-containing preparation. It does not establish that free Co(III) alone reconstitutes activity or that the reduced Co(II) preparation is equivalent.",
+        "The substrate assay supports nitrile hydration, not a directly observed elementary water-activation or bond-cleavage mechanism."
+      ],
+      "nodes": [
+        {
+          "id": "coiii",
+          "label": "Native non-corrin cobalt center assigned as Co(III)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:49415"
+        },
+        {
+          "id": "nhase",
+          "label": "P. putida NRRL-18668 cobalt-containing nitrile hydratase",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "hydration",
+          "label": "Hydration of 2(S)-(4-chlorophenyl)-3-methylbutyronitrile",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "native-trivalent-cobalt-assignment",
+          "subject": "coiii",
+          "relation": "BINDS",
+          "object": "nhase",
+          "statement": "The authors assign the cobalt center of native nitrile hydratase as non-corrin low-spin Co(III) from its spectroscopy and reduction response.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9154927/",
+              "title": "A stereoselective cobalt-containing nitrile hydratase.",
+              "claim": "Visible and circular-dichroism spectra support the native Co(III) assignment, while chemical reduction produces a low-spin Co(II)-type EPR signature.",
+              "locator": "Abstract, native cobalt spectroscopy and chemical-reduction comparison"
+            }
+          ]
+        },
+        {
+          "id": "aromatic-nitrile-hydration",
+          "subject": "nhase",
+          "relation": "CATALYZES",
+          "object": "hydration",
+          "statement": "The purified native nitrile hydratase catalyzes hydration of the tested S-enantiomeric aromatic nitrile.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9154927/",
+              "title": "A stereoselective cobalt-containing nitrile hydratase.",
+              "claim": "Purified-enzyme activity assays directly compare hydration of the S and R substrate enantiomers.",
+              "locator": "Abstract, purified-enzyme stereoselective hydration assay"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

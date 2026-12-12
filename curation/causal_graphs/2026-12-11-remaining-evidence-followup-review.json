@@ -1,0 +1,70 @@
+{
+  "review_type": "independent_exact_draft_and_manifest_advisory",
+  "finished_at": "2026-12-11T08:11:12.179945+00:00",
+  "reviewer": "Codex independent_graph_review sub-agent",
+  "independence": "Did not author or edit the parent report or manifest. Earlier scientific advisory and source scrutiny were independent; no native record edits were made.",
+  "source_revision": "e3866836c906c19ded112a4ae2e62ea0d181ae28",
+  "reviewed_report": {
+    "path": ".temp/causal-expansion-20261211/remaining-evidence-followup-draft.md",
+    "sha256": "5ce4d7ca1501f32a852e69f8e9d9054ee15f4bc35fac0f8badf136628c155ea6"
+  },
+  "reviewed_manifest": {
+    "path": ".temp/causal-expansion-20261211/remaining-evidence-followup-manifest-draft.yaml",
+    "sha256": "9c458e223dd75c9dea0be7caff9e052890fc0ffa8e2924a03238981133a4c2c8"
+  },
+  "scope": "Exact report text and accompanying source/record manifest; three graph-free records and two proposed source routes only. Not a reassessment of their legacy record claims or linked corpora.",
+  "verdict": "supported_with_scope_limits",
+  "confirmed_findings": [],
+  "formal_record_review": false,
+  "counts_toward_record_review_coverage": false,
+  "checks": {
+    "report_hash_matches_manifest": true,
+    "three_record_hashes_match_pinned_git_blobs": true,
+    "current_record_bytes_equal_pin": true,
+    "three_original_receipt_durable_object_hashes_match": true,
+    "pending_publication_labels_match_receipts": true,
+    "scientific_record_and_history_tree_unchanged_since_last_review_pin": true
+  },
+  "assessments": [
+    "Heme section preserves the distinction between the extracted ferrous preparation, ferric native protein, and demetalized derivative structure; it does not infer intact Fe(II) cis-diol or cis-lactone identity by combining unlike preparations.",
+    "Mo-MGD section accurately reports the now-inspected original PDF and its sample-specific EPR/cofactor findings without upgrading them to an exact Mo(VI) terminal-ligand model.",
+    "Source manifest distinguishes rendered primary responses from the original licensed PDF, keeps matching hashes and pending-publication status, and excludes discovery-only indexed text from the selected evidence.",
+    "Coverage remains116/122 at the unchanged checkpoint. The three examined records and the three other unresolved records are correctly distinguished, with no universal absence claim."
+  ],
+  "limits": [
+    "This is an advisory document/source review, not a new formal scientific record-review bundle; retained formal review count remains125.",
+    "Scientific assessment is bounded to the listed inspected primary sources; no comprehensive global absence search was performed.",
+    "No raw experimental data or original Dawson/Chiu page-image reanalysis is claimed.",
+    "External correction drafts were not sent or posted by this reviewer."
+  ],
+  "source_assessment": {
+    "path": ".temp/causal-expansion-20261211/review-batch-17/followup-six-gaps-advisory.json",
+    "sha256": "ffa15b04d69bbaff6778ed136faddaf3ed4ca07b510f7d5c2965cf88c4d08f8e"
+  },
+  "selected_sources": [
+    {
+      "source": ".temp/causal-expansion-20261211/followup-dawson1991-primary.json",
+      "sha256": "3dabc96b326543fedef2c6d0807020c6b4a0e95608063a775599b86d40aa91c6",
+      "record_sha256": "d4377f3397b78426bae41f597d0ca8deefb39a7ee025cef1bcaaedc5b19586a0",
+      "original_equals_durable_object": true,
+      "receipt_status": "pending",
+      "receipt": ".temp/causal-expansion-20261211/followup-dawson1991-primary-receipt.json"
+    },
+    {
+      "source": ".temp/causal-expansion-20261211/chiu1989-primary.json",
+      "sha256": "4498a7618990c4bb05e5daab23737f698e4c04051c900d1082e8c827332fdfb3",
+      "record_sha256": "4cd55672af3c4cb572451442e92b4ad0f42f7fc11b98ec9799413aa0b5ad8fb1",
+      "original_equals_durable_object": true,
+      "receipt_status": "pending",
+      "receipt": ".temp/causal-expansion-20261211/chiu1989-primary-receipt.json"
+    },
+    {
+      "source": ".temp/causal-expansion-20261211/followup-kardinahl1999-wiley.pdf",
+      "sha256": "375c371b9ab3a40441407f36e7fb7a130f361f100b20e1aee1207062631cbac0",
+      "record_sha256": "4ed816cf36d9838181299c83b28560c6b5a0ea5a21c2e9222ea79ced3c16c635",
+      "original_equals_durable_object": true,
+      "receipt_status": "pending",
+      "receipt": ".temp/causal-expansion-20261211/followup-kardinahl1999-wiley-receipt.json"
+    }
+  ]
+}

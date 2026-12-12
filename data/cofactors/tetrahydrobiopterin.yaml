@@ -119,6 +119,79 @@
       "action": "EDIT",
       "summary": "Scope description strictly to retained human NOS1 and bacterial NOS evidence (Major-3)",
       "history_file": "history/records/tetrahydrobiopterin/2026-12-10T083220Z-antigravity-curator-45c13c.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:48:21Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/tetrahydrobiopterin/2026-12-11T054821Z-codex-causal-curator-92cd8f.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "bh4-bacterial-nos",
+      "title": "6R-tetrahydrobiopterin binds bacterial nitric oxide synthase",
+      "organism": "Bacillus subtilis nitric oxide synthase, purified recombinant protein",
+      "context": "Pterin-binding and single-turnover stopped-flow experiments; multiple-turnover reconstitution uses a mammalian NOS reductase domain.",
+      "limitations": [
+        "The supplied cofactor is 6R-tetrahydrobiopterin. This experiment does not establish bacterial synthesis of BH4 or its exclusive physiological use instead of other tetrahydropterins.",
+        "Mammalian reductase participation belongs to the multiple-turnover reconstitution and is not treated as a native bacterial protein interaction.",
+        "NO generation in the single-turnover experiment is distinguished from accumulated nitrite in the multiple-turnover assay.",
+        "Cofactor electron donation is a kinetic interpretation in the source; the graph does not encode an elementary electron-transfer step."
+      ],
+      "nodes": [
+        {
+          "id": "bh4",
+          "label": "(6R)-L-erythro-tetrahydrobiopterin",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:59560"
+        },
+        {
+          "id": "bsnos",
+          "label": "B. subtilis nitric oxide synthase with supplied reduced pterin",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "no-formation",
+          "label": "Single-turnover formation of NO from N-hydroxy-L-arginine",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pterin-binding",
+          "subject": "bh4",
+          "relation": "BINDS",
+          "object": "bsnos",
+          "statement": "6R-tetrahydrobiopterin binds purified B. subtilis nitric oxide synthase.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11856757/",
+              "title": "Direct evidence for nitric oxide production by a nitric-oxide synthase-like protein from Bacillus subtilis.",
+              "claim": "The characterized bacterial enzyme binds 6R-tetrahydrobiopterin with affinity similar to mammalian NOS.",
+              "locator": "Abstract, cofactor-binding characterization"
+            }
+          ]
+        },
+        {
+          "id": "no-forming-reaction",
+          "subject": "bsnos",
+          "relation": "CATALYZES",
+          "object": "no-formation",
+          "statement": "Reduced-pterin-containing bsNOS generates an NO product from N-hydroxy-L-arginine in the stopped-flow single-turnover experiment.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11856757/",
+              "title": "Direct evidence for nitric oxide production by a nitric-oxide synthase-like protein from Bacillus subtilis.",
+              "claim": "Decay of the oxygenated ferrous-heme intermediate is coupled to transient ferric-heme-NO formation and subsequent NO dissociation; NO formation requires bound tetrahydropteridine.",
+              "locator": "Abstract, single-turnover stopped-flow results"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

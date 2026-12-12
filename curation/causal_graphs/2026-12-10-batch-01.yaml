@@ -1,0 +1,50 @@
+batch_id: 2026-12-10-metal-mechanisms-01
+scope: Native causal graphs for nickel and cobalt; other record fields retained.
+input_revision: 1af737829b74a619610a7ee81972357d7fe178fd
+curator: codex
+status: curated_pending_independent_scientific_review
+records:
+  - path: data/cofactors/nickel.yaml
+    graph_id: nickel-urease-activation
+    scientific_scope: Purified bacterial urease; nickel binding and CO2-dependent activation are distinct observations.
+    sources:
+      - reference: https://pubmed.ncbi.nlm.nih.gov/7855593/
+        inspected: Primary-study abstract through CBORG Valency; bibliographic identity additionally found by web search.
+        supports: Conditional activation with both nickel and carbon dioxide.
+        artifact_id: source:valency:pubmed-7855593-json
+        artifact_sha256: e5f01b8467192022ba02e09b95f240302bf06b488f3ee05958445c00281cca6e
+      - reference: https://pubmed.ncbi.nlm.nih.gov/8611523/
+        inspected: Primary-study abstract through CBORG Valency and PubMed web page.
+        supports: Nickel occupancy in inactive preparations; activity after nickel/CO2 treatment.
+        artifact_id: source:valency:pubmed-8611523-json
+        artifact_sha256: 2a7a13539eca2dbd76bd4c78eeb249e5f30d5ce08bce4b93e2e1a6d34ee6e512
+  - path: data/cofactors/cobalt.yaml
+    graph_id: cobalt-metap-in-vitro
+    scientific_scope: Purified E. coli MetAP with cobalt supplied in vitro; physiological cobalt dependence is explicitly excluded.
+    sources:
+      - reference: https://pubmed.ncbi.nlm.nih.gov/10460163/
+        inspected: Primary-study abstract through CBORG Valency and PubMed web page.
+        supports: Anaerobic cobalt-supported peptide cleavage and evidence favoring physiological Fe(II).
+        artifact_id: source:valency:pubmed-10460163-json
+        artifact_sha256: 07e604d48746acc8daf36fb495659d713120448d6a7d75e7bf5468a5a7ec481d
+      - reference: https://pubmed.ncbi.nlm.nih.gov/10736182/
+        inspected: Primary-study abstract through CBORG Valency.
+        supports: First and second cobalt-binding events; inhibition by excess added metal.
+        artifact_id: source:valency:pubmed-10736182-json
+        artifact_sha256: b8347f6bcc7a67655004c810d1621a098ea3aa17d51b56b94bf8c29ebaf00faa
+access_limitations:
+  - Full text was not inspected for these four selected studies; assertions are bounded to observations explicitly reported in the abstracts.
+  - Shared-literature catalog lookups returned no local matches; Drive retrieval was blocked by concurrent-transfer contention. The four selected artifacts were subsequently ingested durably, with publication pending (exit 2), not reported as shared.
+  - Tavily extraction of PubMed pages failed; extraction of the related UreE PMC article succeeded but that paper was not used for these graph edges.
+  - The pinned kg-microbe-sources CLI has no fulltext subcommand. No undeployed adapter was assumed available.
+implementation_evidence:
+  issue: https://github.com/CultureBotAI/CofactorMech/issues/21
+  writer_fix_issue: https://github.com/CultureBotAI/CofactorMech/issues/22
+  regression_tests: tests/test_native.py
+  rendering_tests: tests/test_site.py
+  negative_controls:
+    - mutation: Remove validate_causal_graphs(record) from an isolated source copy.
+      result: Fresh pytest process failed 11 malformed-graph cases; 6 schema-shape cases remained protected by LinkML.
+    - mutation: Restore raw variadic interpolation in an isolated justfile copy.
+      result: Fresh pytest process failed the literal-argument preservation regression.
+  interpretation: Structural checks and mutation controls are not an independent scientific review.

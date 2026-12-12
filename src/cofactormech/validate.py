@@ -101,9 +101,70 @@ def validate_history(record: dict) -> None:
     relative_path(record["target"]["path"])
 
 
+def validate_causal_graphs(record: dict) -> None:
+    """Check graph integrity, not the scientific truth of the cited mechanisms."""
+    graph_ids = set()
+    chemical_kinds = {"COFACTOR", "CHEMICAL"}
+    allowed = {
+        "BINDS": (chemical_kinds, {"PROTEIN"}),
+        "CATALYZES": ({"PROTEIN"}, {"PROCESS"}),
+        "PRODUCES": ({"PROCESS"}, chemical_kinds),
+        "CONVERTED_TO": (chemical_kinds, chemical_kinds),
+        "ENABLES": (chemical_kinds | {"PROTEIN", "PROCESS"}, {"PROCESS"}),
+        "INHIBITS": (chemical_kinds | {"PROTEIN", "PROCESS"}, {"PROCESS"}),
+    }
+    for graph in record.get("causal_graphs", []):
+        if graph["id"] in graph_ids:
+            raise ValueError("duplicate causal graph ID")
+        graph_ids.add(graph["id"])
+        nodes = {node["id"]: node for node in graph["nodes"]}
+        if len(nodes) != len(graph["nodes"]):
+            raise ValueError("duplicate causal node ID")
+        anchors = [n for n in nodes.values() if n["kind"] == "COFACTOR"]
+        if len(anchors) != 1:
+            raise ValueError("causal graph needs exactly one cofactor anchor")
+        anchor = anchors[0]
+        if anchor.get("reference_chemical_id", anchor.get("chemical_id")) != record["chemical_id"]:
+            raise ValueError("cofactor anchor must identify the owning record's chemical")
+        for node in nodes.values():
+            if node.get("chemical_id") and node["kind"] not in chemical_kinds:
+                raise ValueError("only chemical causal nodes may have chemical_id")
+            if "reference_chemical_id" in node:
+                if node["kind"] != "COFACTOR":
+                    raise ValueError("only the cofactor anchor may identify a record reference")
+                if node["reference_chemical_id"] == node.get("chemical_id"):
+                    raise ValueError("use chemical_id alone when the participant matches the record reference")
+        edge_ids, triples = set(), set()
+        successors = {node: set() for node in nodes}
+        for edge in graph["edges"]:
+            subject, obj = edge["subject"], edge["object"]
+            if subject not in nodes or obj not in nodes:
+                raise ValueError("causal edge endpoint is not a local node")
+            if subject == obj:
+                raise ValueError("causal self edges are not supported")
+            triple = (subject, edge["relation"], obj)
+            if edge["id"] in edge_ids or triple in triples:
+                raise ValueError("duplicate causal edge ID or relation")
+            edge_ids.add(edge["id"])
+            triples.add(triple)
+            source_kinds, target_kinds = allowed[edge["relation"]]
+            if nodes[subject]["kind"] not in source_kinds or nodes[obj]["kind"] not in target_kinds:
+                raise ValueError("causal relation is incompatible with node kinds")
+            successors[subject].add(obj)
+        reached, pending = set(), [anchors[0]["id"]]
+        while pending:
+            node = pending.pop()
+            if node not in reached:
+                reached.add(node)
+                pending.extend(successors[node] - reached)
+        if reached != set(nodes):
+            raise ValueError("every causal node must be reachable from the cofactor anchor")
+
+
 def validate_record(record: dict) -> None:
     validator().validate(record)
     _nonempty(record)
+    validate_causal_graphs(record)
     if len(record["categories"]) != len(set(record["categories"])):
         raise ValueError("duplicate cofactor category")
     links = record.get("related_records", [])

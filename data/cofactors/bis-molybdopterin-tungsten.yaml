@@ -79,6 +79,57 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/bis-molybdopterin-tungsten/2026-12-10T053421Z-antigravity-curator-4ddf0c.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:55:31Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/bis-molybdopterin-tungsten/2026-12-11T065531Z-codex-causal-curator-92a444.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "tungstopterin-pfuriosus-aor-binding",
+      "title": "Tungstopterin associates with archaeal aldehyde ferredoxin oxidoreductase",
+      "organism": "Pyrococcus furiosus aldehyde ferredoxin oxidoreductase",
+      "context": "Crystallographic characterization at 2.3 angstrom resolution, PDB 1AOR.",
+      "limitations": [
+        "The anchor denotes the magnesium-containing bis-pyranopterin tungsten reference scaffold; it is distinct from tungsten-bis-MGD, whose pterins carry guanine nucleotides.",
+        "The graph covers the bound cofactor structure. It does not assign every protonation state, a tungsten redox transition or an elementary aldehyde-oxidation mechanism.",
+        "The separate iron-sulfur cluster is not part of the tungstopterin anchor. Structural association alone is not treated as a catalytic reconstitution assay."
+      ],
+      "nodes": [
+        {
+          "id": "wco",
+          "label": "Protein-associated bis(molybdopterin)tungsten reference scaffold",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:30402"
+        },
+        {
+          "id": "aor",
+          "label": "P. furiosus aldehyde ferredoxin oxidoreductase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "aor-tungstopterin-binding",
+          "subject": "wco",
+          "relation": "BINDS",
+          "object": "aor",
+          "statement": "Each AOR subunit contains a tungsten cofactor coordinated by the dithiolene sulfur atoms of two cyclized pyranopterins.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7878465/",
+              "title": "Structure of a hyperthermophilic tungstopterin enzyme, aldehyde ferredoxin oxidoreductase.",
+              "claim": "The crystal structure directly locates the bis-pterin tungsten cofactor in each AOR subunit.",
+              "locator": "Abstract, 2.3 angstrom structure and cofactor coordination; associated PDB 1AOR"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

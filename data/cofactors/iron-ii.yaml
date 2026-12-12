@@ -122,6 +122,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/iron-ii/2026-12-10T053024Z-antigravity-curator-8c70c4.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:25:27Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-ii/2026-12-11T062527Z-codex-causal-curator-91cde8.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferrous-iron-ecoli-taud-binding",
+      "title": "Ferrous iron occupies the bacterial taurine-dioxygenase active site",
+      "organism": "Escherichia coli taurine/alpha-ketoglutarate dioxygenase TauD",
+      "context": "X-ray structure of the enzyme complexed with Fe(II), taurine and alpha-ketoglutarate.",
+      "limitations": [
+        "The anchor is protein-coordinated Fe(II), not a defined iron salt or evidence of cellular iron bioavailability.",
+        "The graph concerns the ferrous substrate-bound preparation. Ferric and high-valent catalytic intermediates are distinct states and are not assigned from this structure.",
+        "The TauD structure is experimental; the TfdA structure discussed in the paper is a model and is not treated as a second measured binding interaction.",
+        "The inspected primary abstract supports metal association. Sulfur assimilation, individual oxygen-activation steps and enzyme oligomeric state are not asserted by this graph."
+      ],
+      "nodes": [
+        {
+          "id": "feii",
+          "label": "Enzyme-associated ferrous iron",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29033"
+        },
+        {
+          "id": "taud",
+          "label": "E. coli TauD containing taurine and alpha-ketoglutarate",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "taud-ferrous-coordination",
+          "subject": "feii",
+          "relation": "BINDS",
+          "object": "taud",
+          "statement": "Ferrous iron is coordinated in the substrate-bound active site of E. coli TauD.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11955067/",
+              "title": "X-ray crystal structure of Escherichia coli taurine/alpha-ketoglutarate dioxygenase complexed to ferrous iron and substrates.",
+              "claim": "The crystal structure resolves TauD complexed with Fe(II) and both substrates and identifies the metal-ligand environment.",
+              "locator": "Abstract, experimental TauD complex and metal-ligand assignments"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

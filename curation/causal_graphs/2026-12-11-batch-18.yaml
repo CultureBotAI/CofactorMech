@@ -1,0 +1,100 @@
+{
+  "batch": "18",
+  "status": "corrected_independently_reviewed_all_gates_passed",
+  "parent_checkpoint": "7e8779c082089d356c5764e13a10ac19e7d41e7f",
+  "issue": "https://github.com/CultureBotAI/CofactorMech/issues/62",
+  "scope": "Clarify the existing Mo-MCD graph experimental preparation; no new graph, identity migration or cross-corpus relation.",
+  "records": [
+    {
+      "record_id": "CofactorMech:mo-mcd",
+      "path": "data/cofactors/mo-mcd.yaml",
+      "sha256": "68fba353e53eb1852732ee2fefa0e8e348cdb11a0896181f3bdbc8d769e07751",
+      "history_file": "history/records/mo-mcd/2026-12-11T081818Z-codex-causal-curator-ce4f49.yaml",
+      "history_sha256": "e5f04e81311942e334f01aee3956c4db3fd02859454790bb0e9e35a2c75197e6",
+      "independent_review_status": "completed",
+      "independent_review": "reviews/structured/20261211T083008Z-mo-mcd-preparation-resolved/review.yaml",
+      "reviewed_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "artifact_id": "source:valency:pubmed-11713686-json",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11713686/",
+      "artifact_sha256": "81f801662ccbbde78667b0bfc3ae376ec3a34934b19b9a6b7b7f908971af502c",
+      "artifact_record_sha256": "0b201e61d8305bc7b238c426d9253d49ded19b0f5b8829650ccbfb495b109604",
+      "publication_status": "pending",
+      "inspected": "Primary oxidized DgAOR crystal-study metadata and abstract, including water preference."
+    },
+    {
+      "artifact_id": "source:valency:pubmed-25344343-json",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/25344343/",
+      "artifact_sha256": "a0ada8b91b9d8a4a1e93c7fb9f2ee5622ccbf11531e7ea3447a5d864a383d228",
+      "artifact_record_sha256": "02e0804c9f5126ca6b170dc037c1f6e4177cd10b2a98e716363105b55481e714",
+      "publication_status": "pending",
+      "inspected": "Original primary-study metadata response."
+    },
+    {
+      "artifact_id": "source:tavily:PMC3877041-1VLB",
+      "reference": "https://www.rcsb.org/structure/1VLB",
+      "artifact_sha256": "25f092e7cf9e044d34b489223d34cf5b013607fe649b7691e15edb85f45c886a",
+      "artifact_record_sha256": "0aa1a92d60918933223975a80edeeda51ce9cd8d793ad9145e0a4c9521030c1a",
+      "publication_status": "pending",
+      "inspected": "Official native structure1VLB and primary2013 context; modified2013 preparations excluded from exact-state edge."
+    },
+    {
+      "artifact_id": "source:tavily:doi-10.1007-s00775-014-1204-8",
+      "reference": "https://doi.org/10.1007/s00775-014-1204-8",
+      "artifact_sha256": "47f84d29bb04e82202b729bea8c0147d10ffabb8c7e60e6c7c4bd7e93cac5664",
+      "artifact_record_sha256": "a4bf9eaaf09dca36551f42dc3af63bf095acaa4f9b849ea7587b9dd74200ade2",
+      "publication_status": "pending",
+      "inspected": "Primary author-repository full text; Methods p235 and Figure3a p237 distinguish nativeMoVI from reducedMoV and specify twooxo+OHx."
+    },
+    {
+      "artifact_id": "source:tavily:CHEBI189420-71353",
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:71353",
+      "artifact_sha256": "76273d5715d1132627a0f808ff46c4c4485fe91533c1e86919a9a172806a2826",
+      "artifact_record_sha256": "90ba31e36ace4c7f2a2a22340373ce7d89e64d811c46ea29792201082c2c217f",
+      "publication_status": "pending",
+      "inspected": "Official MoVI dioxohydroxo MCD reference identity; other pigmententry notused inthisbatch."
+    },
+    {
+      "artifact_id": "source:tavily:doi-10.1371-journal.pone.0147333",
+      "reference": "https://doi.org/10.1371/journal.pone.0147333",
+      "artifact_sha256": "3a7fa7aba967a0d5bce3133b5aab3ab2300e3c7173756fefe43ce7088e6b250f",
+      "artifact_record_sha256": "45f4f78149a9e38cd57891d1be642e2eac280bba0d85a7c44fe7542fb25a1237",
+      "publication_status": "pending",
+      "inspected": "Primary Figure2C and active-site discussion disclose isopropanol-bound1VLB; GAOR2 itself is MCD, not MGD."
+    }
+  ],
+  "validation": {
+    "history_dry_run_exit_code": 0,
+    "history_apply_exit_code": 0,
+    "full_gates": "passed",
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "schema_exit_code": 0,
+    "vendored_first_attempt_exit_code": 1,
+    "vendored_first_attempt_reason": "Pinned artifact fetch read timeout",
+    "vendored_retry_exit_code": 0,
+    "vendored_artifacts": 22,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "cumulative_valid_reviews": 127,
+    "cumulative_check_exit_code": 0,
+    "cumulative_review_scope": "declared_scopes_only",
+    "hosted_checks": "all_success_deploy_skipped"
+  },
+  "preservation": "Existing fields outside causal_graphs preserved; previous curation events remain an exact prefix; original graph and edge IDs preserved.",
+  "coverage": {
+    "records": 122,
+    "records_with_graphs": 116,
+    "graphs": 117,
+    "edges": 161,
+    "records_without_graphs": 6
+  },
+  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+  "finding_review": "reviews/structured/20261211T082527Z-mo-mcd-preparation-finding/review.yaml"
+}

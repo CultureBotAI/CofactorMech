@@ -424,6 +424,7 @@ dependencies = [
     { name = "linkml" },
     { name = "linkml-runtime" },
     { name = "pyyaml" },
+    { name = "regex" },
 ]
 
 [package.dev-dependencies]
@@ -440,6 +441,7 @@ requires-dist = [
     { name = "linkml", specifier = ">=1.10" },
     { name = "linkml-runtime", specifier = ">=1.10" },
     { name = "pyyaml", specifier = ">=6" },
+    { name = "regex" },
 ]
 
 [package.metadata.requires-dev]

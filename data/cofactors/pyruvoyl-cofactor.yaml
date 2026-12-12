@@ -79,6 +79,65 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/pyruvoyl-cofactor/2026-12-10T053631Z-antigravity-curator-f78f90.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:06:04Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/pyruvoyl-cofactor/2026-12-11T060604Z-codex-causal-curator-ceaa00.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:08:43Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/pyruvoyl-cofactor/2026-12-12T040843Z-codex-pr23-curator-102d76.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "lactobacillus-hdc-pyruvoyl-association",
+      "title": "A covalent pyruvoyl group occupies the bacterial histidine-decarboxylase active site",
+      "organism": "Lactobacillus 30a, using the primary study organism designation",
+      "context": "Refined 2.5 angstrom crystal structure of mature pyruvoyl-dependent histidine decarboxylase.",
+      "limitations": [
+        "CHEBI:15361 denotes free pyruvate in ChEBI, but this record explicitly uses it as the reference for the covalent pyruvoyl prosthetic group. The graph concerns that protein-derived group, not binding of free pyruvate or the entire protein conjugate.",
+        "BINDS represents static covalent incorporation in the mature enzyme. It is not reversible recruitment of a diffusible cofactor.",
+        "The graph is bounded by the inspected primary abstract. Structural placement is not treated as a direct kinetic measurement of electron withdrawal, and the autocatalytic maturation mechanism is not expanded into elementary reaction steps."
+      ],
+      "nodes": [
+        {
+          "id": "pyruvoyl",
+          "label": "N-terminal pyruvoyl group in mature histidine decarboxylase",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:15361",
+          "chemical_id": "CHEBI:45360"
+        },
+        {
+          "id": "hdc",
+          "label": "Mature Lactobacillus 30a histidine decarboxylase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pyruvoyl-incorporation",
+          "subject": "pyruvoyl",
+          "relation": "BINDS",
+          "object": "hdc",
+          "statement": "The mature histidine decarboxylase contains the pyruvoyl group at its intersubunit active-site region.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8464063/",
+              "title": "Refined structure of the pyruvoyl-dependent histidine decarboxylase from Lactobacillus 30a.",
+              "claim": "The refined enzyme structure describes alpha/beta-chain organization and placement of the pyruvoyl cofactor at the active site.",
+              "locator": "Abstract, refined structure, chain cleavage and active-site organization"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

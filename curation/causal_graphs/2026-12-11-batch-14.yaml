@@ -1,0 +1,221 @@
+{
+  "batch_id": "2026-12-11-redox-and-metal-cofactors-14",
+  "input_revision": "57af8e246f7a6b3a4060e728a0f493ff9e3962ee",
+  "scope": "Eight previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/6-hydroxy-fad.yaml",
+      "record_sha256": "683c695a1d366d5ed0f89228787b32aab26a20909af14b47f99366a13151eea3",
+      "graph_ids": [
+        "six-hydroxy-fad-reconstituted-phbh"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/3571246/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-6-hydroxy-fad-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/cobalt-iii.yaml",
+      "record_sha256": "5d27c54677192f488527a140a6b4decc4d92f7e160d3516be0dac148588c2401",
+      "graph_ids": [
+        "cobalt-nitrile-hydratase-active-center"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9154927/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-cobalt-iii-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/copper-i.yaml",
+      "record_sha256": "628f28f117fc89b2d6a8facd56f05c55ac8707d5f9acb9aa2ad74c1f5ca14392",
+      "graph_ids": [
+        "cuprous-copper-cusf-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19381697/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-copper-i-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/iron-ii.yaml",
+      "record_sha256": "dad802252efda92d91b9bb9f15d20b4630933b3c68825ed5f53e437daa0153c4",
+      "graph_ids": [
+        "ferrous-iron-ecoli-taud-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11955067/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-iron-ii-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/iron-iii.yaml",
+      "record_sha256": "bd737b42fc875b7ccfc9093edad169e5f7e61f145bd9525bf19eb2bc9e6e3934",
+      "graph_ids": [
+        "ferric-iron-acinetobacter-pcd-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10891075/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-iron-iii-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/premycofactocin.yaml",
+      "record_sha256": "b8bc972fcaec1de0db2d0907cacd07b2319f15883117896ee97849e0158f5440",
+      "graph_ids": [
+        "pmft-mycobacterial-carveol-oxidation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/31381312/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-premycofactocin-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/pyrroloquinoline-quinol.yaml",
+      "record_sha256": "c33f10bebb8072db75d32b89eb04a1d726e681ae81b195e6e8c165cfefab6ab2",
+      "graph_ids": [
+        "reduced-pqq-bacterial-gdh-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10508152/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-pyrroloquinoline-quinol-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/r-lipoic-acid.yaml",
+      "record_sha256": "6731b6699df9160a604668638cb4e1a7b7cadc5f7d71f76fbf36b46e81d95d4a",
+      "graph_ids": [
+        "r-lipoate-ecoli-cofactor-incorporation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/1515058/"
+      ],
+      "independent_review": "reviews/structured/20261211T065029Z-r-lipoic-acid-causal-independent/review.yaml",
+      "reviewed_revision": "18947670df7727e0d177784cca9e60157a88fd10",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/31381312/",
+      "artifact_id": "source:valency:pubmed-31381312-json",
+      "artifact_sha256": "81a5a3424a77488bf1380197893216891129aea5d62d621cd1e7e9dc06bb686a",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "3a5720d586e88d936f5f7a044d77d872cad73993e173c863bfe58595f1d62cef",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/3571246/",
+      "artifact_id": "source:valency:pubmed-3571246-json",
+      "artifact_sha256": "27af233255933219839434b91dfe9ce62ac109df4d8aa545de06b684a68584e6",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "04815f05e1e5722ee29d02fe5341ecb2e267ee0342239df7fc6b4a7393ae6f22",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10508152/",
+      "artifact_id": "source:valency:pubmed-10508152-json",
+      "artifact_sha256": "485141ccf55b0c58470e0e5bfe44cd1633834a16b58b3d07fc167f2922778e00",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "862917627436dd282c26347a88b0a293ab165c3a6269f1000b9bc7214d96eebe",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1515058/",
+      "artifact_id": "source:valency:pubmed-1515058-json",
+      "artifact_sha256": "6cf9db0bef3e812820f63434976385393289dce41be82fb8e756faf0359ab56d",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "b123eaaac6af1c5a31727f2d75c8a3676799ea59f98e52bcf561e63bb3242bd8",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11955067/",
+      "artifact_id": "source:valency:pubmed-11955067-json",
+      "artifact_sha256": "a4d6ebc69a26bc6bfd86aa9d90fa04feee94f1543b962d0eade6ea462aea8991",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "7d72989dd64c2940aa729323ff1b8c2d5d37f61138b5591d1d3e26b95c521efe",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10891075/",
+      "artifact_id": "source:valency:pubmed-10891075-json",
+      "artifact_sha256": "6e59d8758b7228d2533eafff82588adb8ae774f62ef78847f9c7ae56b2cca6fc",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "e47a930afb0a63c435754c9dd37922de3d63eebd7fd590fac94f602f3f755741",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19381697/",
+      "artifact_id": "source:valency:pubmed-19381697-json",
+      "artifact_sha256": "a3007e83f7721d3077eb7410aceed370ca410b00f034b165659ba08961b53e20",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "0617eb8e62bd7b0d9ae5161c654ac9842bebe0caf86504708b8c5e77f0d4760c",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9154927/",
+      "artifact_id": "source:valency:pubmed-9154927-json",
+      "artifact_sha256": "6e93d622cc4b03a171b43e10b7e485d90f03244d21a589fc4176576bfabaf225",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "cc3596caf25224b727dc241e88ef86796e5072956dc449812ffb79c4a95fea17",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6716157/",
+      "artifact_id": "source:tavily:PMC6716157-rendered-text",
+      "artifact_sha256": "e1fae65a56bcf9c2405ca36f4c4d3f68f0aaec17beec152d75aecbae645db0f3",
+      "inspected": "Primary PMFT Results, Figure 6 and methods inspected in rendered text returned by Tavily; not original publisher HTML.",
+      "artifact_record_sha256": "6569d3f9ad8dc7d7240ff8eaab8b4c071253d14431ad4e3bffe8ad29d5c653b7",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pure.rug.nl/ws/files/3173771/1999EMBOJOubrie.pdf",
+      "artifact_id": "source:tavily:PMID10508152-rug-rendered-text",
+      "artifact_sha256": "d66a61d222f8e35bc19c68c03c8dec140150c0664e0b15dc1c6282856a36e9f8",
+      "inspected": "Primary reduced-PQQ structure Results, Figures 4-6 and glucose-soaking/refinement methods inspected in Tavily-rendered university-hosted text; not original PDF bytes.",
+      "artifact_record_sha256": "d10fd296ff024ad9e17c0742d5ea75d42b01cc36e4a587a2c97d7c9b228f9802",
+      "publication_status": "pending"
+    }
+  ],
+  "scientific_limits": [
+    "PMFT is the oxidized unglycosylated core used in a purified MsCDH assay. Carvone detection and a mass consistent with PMFTH2 support the conditional activity claim without fixing every physiological cofactor pool.",
+    "6-Hydroxy-FAD substitutes for native FAD in an experimentally modified bacterial enzyme. Reduced activity and uncoupling are distinguished from normal cofactor usage and from transient C4a-hydroxyflavin.",
+    "The PQQH2 graph is the glucose-containing bacterial crystal complex. The source assigns reduced PQQ after glucose soaking; individual protonation states and a hydride trajectory are not directly observed.",
+    "Free R-lipoic acid is supplied to cells and detected as a covalently incorporated lipoyl group. Cellular supply, protein-bound chemical form and direct ligase chemistry are kept distinct.",
+    "Ferrous TauD association concerns the measured substrate-bound structure, not the modeled TfdA protein or an assigned high-valent intermediate.",
+    "Ferric PCD coordination is limited to the native pH 8.5 structure; the paper reports altered ligation in other conditions.",
+    "Cu(I) associates with native CusF in a trafficking context. The graph distinguishes W44 variants, oxidation states and binding from measured efflux.",
+    "The cobalt(III) oxidation-state assignment is retained as author interpretation of spectroscopy, while native NHase substrate hydration is a direct experimental edge."
+  ],
+  "access_limitations": [
+    "PMFT and PQQH2 include inspected primary Results/methods text. The other six records are bounded by inspected primary abstracts and their explicit context.",
+    "Exact source hashes and registration states are listed individually. A running workflow is not durable registration; pending Drive publication is not successful sharing."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "18947670df7727e0d177784cca9e60157a88fd10"
+  }
+}

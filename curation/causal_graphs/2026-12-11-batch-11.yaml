@@ -1,0 +1,312 @@
+{
+  "batch_id": "2026-12-11-enzyme-cofactors-11",
+  "input_revision": "c4d585fc750822c95f664b8e3bb4e97473cc0475",
+  "scope": "Ten previously graph-free microbial enzyme-cofactor records. Additions and append-only history only; prior fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/coenzyme-f430.yaml",
+      "record_sha256": "abe8403d4ebf8d47d67947761b40cfb11475e8a441cc87ccf5c466ac8aa21982",
+      "graph_ids": [
+        "f430-inactive-methanogen-mcr-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11491299/",
+        "https://pubmed.ncbi.nlm.nih.gov/9367957/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-coenzyme-f430-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/dipyrromethane-cofactor.yaml",
+      "record_sha256": "31733b40a8fa0f508159b2dc61771ff989a91f4ccf9ae49c3c132aad78165a92",
+      "graph_ids": [
+        "dipyrromethane-ecoli-hemc-primer"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/3042456/",
+        "https://pubmed.ncbi.nlm.nih.gov/3069132/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-dipyrromethane-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/l-topaquinone.yaml",
+      "record_sha256": "93e7c41a696170694ae539c9c3f5cbf3b87eda3a9616d13acad8b724a64a6e25",
+      "graph_ids": [
+        "tpq-arthrobacter-amine-oxidase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9405045/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-l-topaquinone-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/mio-cofactor.yaml",
+      "record_sha256": "6f3905f9d73c07e17d438340fbdb163105ca1c3e67928cca4bb03317089efc8d",
+      "graph_ids": [
+        "mio-pseudomonas-histidase-active-site"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10220322/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-mio-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/potassium.yaml",
+      "record_sha256": "eb354163a274d04b9f33ba6f07a646560649696891e84dfe326aade665078e72",
+      "graph_ids": [
+        "potassium-ecoli-pfl-activation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/28768413/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-potassium-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/prenyl-fmnh2.yaml",
+      "record_sha256": "9ecadf24833a5ffc1309e9444fb4d5ec6594e67fc4502c35a78095e071c38970",
+      "graph_ids": [
+        "reduced-prfmn-ubix-fdc1-reconstitution"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/26083743/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-prenyl-fmnh2-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/s-adenosyl-l-methionine.yaml",
+      "record_sha256": "884e1c8afcad808d1357b1aedb086ee3d85f33f9a197e82c193de5a57affac5b",
+      "graph_ids": [
+        "sam-ecoli-pfl-activase-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+        "https://pubmed.ncbi.nlm.nih.gov/24338017/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-s-adenosyl-l-methionine-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/sodium.yaml",
+      "record_sha256": "e46b63ccd9ddd3658a73225f5b7ada962ef345f15d3dba8026e63d53715a11c3",
+      "graph_ids": [
+        "sodium-ecoli-pfl-activase-site"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/28768413/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-sodium-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/tetrahydromonapterin.yaml",
+      "record_sha256": "606d8bd00f3efa17ca333fc34638d943b8579734849292209c26a36b26f45da9",
+      "graph_ids": [
+        "tetrahydromonapterin-pseudomonas-phha"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19897652/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-tetrahydromonapterin-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/ttq-cofactor.yaml",
+      "record_sha256": "a7619b9ba5468b99e6f8884d1712f7f39860e35d5885dac41c267240f9672aa2",
+      "graph_ids": [
+        "ttq-paracoccus-madh-light-subunit"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/1409575/"
+      ],
+      "independent_review": "reviews/structured/20261211T054024Z-ttq-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10220322/",
+      "artifact_id": "source:valency:pubmed-10220322-json",
+      "artifact_sha256": "2c8d592624b90e72700c2f25e8c312d89160622a53c9b06a73045fefdb05b990",
+      "artifact_record_sha256": "0721980d47243d9efbfc25a3e0ca93c9b0ff683719a52858ad0fe764c2d14041",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1409575/",
+      "artifact_id": "source:valency:pubmed-1409575-json",
+      "artifact_sha256": "f0768e52b345ba4c4161bee228a8cfb059d7078369ed283bb622f180020eca83",
+      "artifact_record_sha256": "71a92ceedfffa889c04dd4e8f8422f01d23cd8401535849fb1cfe57f45260e4d",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9405045/",
+      "artifact_id": "source:valency:pubmed-9405045-json",
+      "artifact_sha256": "6e4e9da78fd09863b129726f6d365733af518365e9b6a32d74f1b0dacfb2f6cf",
+      "artifact_record_sha256": "f2cbc73231ef5c72c4a7441e9229a0ac03b146100cd1550962f42abf667dbaa6",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9367957/",
+      "artifact_id": "source:valency:pubmed-9367957-json",
+      "artifact_sha256": "c98845f02681195615efb42bba87fc691de4cd94ac17caff828ccb986abccd5a",
+      "artifact_record_sha256": "5ecc1cdf3a584f8a2a3a39ed88d8cd07c54219048c64eea74847bdcb4f1e98cc",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11491299/",
+      "artifact_id": "source:valency:pubmed-11491299-json",
+      "artifact_sha256": "c892a7782fd486dd714c98fa30f14e9a5f073cfd82015d67c9296962fb221af7",
+      "artifact_record_sha256": "e5aad3af787072fd82577355baca8505f875f72c99011ee4ea306ee536228545",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+      "artifact_id": "source:valency:pubmed-18852451-json",
+      "artifact_sha256": "987e4336ec5fd52d4b3aa223ec4af084c5ca525ecf78c2dc28ae01b993764221",
+      "artifact_record_sha256": "3a7e35d42461bea17ca987c621e9d11ee09716ba7f7a4fb759881b93163191e6",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24338017/",
+      "artifact_id": "source:valency:pubmed-24338017-json",
+      "artifact_sha256": "f67cb4467ecc48154206a4069240c2ae8f315abf54b19738565e3daa27236a87",
+      "artifact_record_sha256": "151e0b40373b500012292e70cf5d5c8993470dfd997695e621366122105c8685",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/3042456/",
+      "artifact_id": "source:valency:pubmed-3042456-json",
+      "artifact_sha256": "674945f6b534308cc0713b357fe8aa5706e09b0c93d9b2c0efa3d124b4a08c64",
+      "artifact_record_sha256": "24cf3363f2ec043c48651b22fdb0ff07b620bd948d5cf2cbf5937a858cf6e9b5",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/3069132/",
+      "artifact_id": "source:valency:pubmed-3069132-json",
+      "artifact_sha256": "913ef6cfb2879d3d0153dcd1409fde36eb8fd75ca337e6a29a951cb4238b2b6a",
+      "artifact_record_sha256": "ad494495aee94d185444316318876224e035469d817baa277568aaaecdcacbab",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19897652/",
+      "artifact_id": "source:valency:pubmed-19897652-json",
+      "artifact_sha256": "2fddf0cdd241ec7f8c6165b04b9094f43b3d1d4ed150a2a5edb988a677e30805",
+      "artifact_record_sha256": "c9d1a6108f90cf3d7c88cbe6ad18054a44f989de34cb29b75efeb7864ec0dec4",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/26083743/",
+      "artifact_id": "source:valency:pubmed-26083743-json",
+      "artifact_sha256": "ea4011400427ca25e880af6da9a8a102fed41c057c485dd596b4c93941f675e2",
+      "artifact_record_sha256": "68e8df80418afee7ae16a4e7b421b40e5eb1e7987119c62f6a05afb43c6f18e0",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/28768413/",
+      "artifact_id": "source:valency:pubmed-28768413-json",
+      "artifact_sha256": "a599a9f4f54f09771e8d90cea55765ee1a14b7a83030ed95921cfb33b9663ba6",
+      "artifact_record_sha256": "ad061779b2455274da628f1aff404750495dbf76be0cd110e0cdc18a013ff123",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2571006/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+      "artifact_id": "source:web:PMC2571006-selected-text",
+      "artifact_sha256": "e1588e77eef9192b85c23d415c809f148fea548e61ff47bf8139544cd79daa2a",
+      "artifact_record_sha256": "a3a298d0f50f2f867c7895923549cc307c5b89002e89e509525ee1b0c5163812",
+      "publication_status": "pending",
+      "inspected": "Selected primary Results and Figure 2 passages establish SAM binding in the peptide-bound E. coli PFL activase structure; substrate-free disorder and docking limits retained. Tool-selected rendered text, not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3937645/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/24338017/",
+      "artifact_id": "source:web:PMC3937645-selected-text",
+      "artifact_sha256": "72cc48cc052d831f746ea5f66671f7079b5f880822af0174a0090e10a8e39b84",
+      "artifact_record_sha256": "5158076a5cb864a808a9647a7bc79f0241c5ff8b8f732de8d9fb77aa7981f1af",
+      "publication_status": "pending",
+      "inspected": "Selected primary Methods/Results and Figure 4 passages establish EPR-detected glycyl-radical formation in anaerobic SAM-containing assays of photoreduced activase and full-length PFL. Tool-selected rendered text, not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988493/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/26083743/",
+      "artifact_id": "source:tavily:PMC4988493-rendered-text",
+      "artifact_sha256": "1a14fd4ff7518f4c711eac52148ce36d3fbf7e73efb61015e72aae2e3d5d1665",
+      "artifact_record_sha256": "8c96a5d15f8698e745b1dab126f2c7459cb8d46cd7bd1593585db8f630f0e013",
+      "publication_status": "pending",
+      "inspected": "Primary rendered article text returned through CBORG Tavily; relevant Methods/Results and figure captions inspected. Tool extraction, not original HTML."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2805310/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/19897652/",
+      "artifact_id": "source:tavily:PMC2805310-rendered-text",
+      "artifact_sha256": "9a3ec51439104c2ba9f7788cbbc706fe7889e0d238fa48fca4de626d46bab491",
+      "artifact_record_sha256": "6a91f7497a6b9113fae83c5a443444b1149067e20dc6274d6a2c2b154d888878",
+      "publication_status": "pending",
+      "inspected": "Primary rendered article text returned through CBORG Tavily; relevant Methods/Results and figure captions inspected. Tool extraction, not original HTML."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5579537/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/28768413/",
+      "artifact_id": "source:tavily:PMC5579537-rendered-text",
+      "artifact_sha256": "3cd4235a82a9f2490ec6378840759d620c2bf18256b6153bfda55f44778f4104",
+      "artifact_record_sha256": "e5e17d9c985614aedf631a6d12df322f167c6f95237cb56b5275eac6eeebcf15",
+      "publication_status": "pending",
+      "inspected": "Primary rendered article text returned through CBORG Tavily; relevant Methods/Results and figure captions inspected. Tool extraction, not original HTML."
+    }
+  ],
+  "scientific_limits": [
+    "MIO, TTQ and TPQ are protein-derived groups. TTQ uses mature crystallographic residue numbering without overwriting existing UniProt numbering.",
+    "MIO electrophilic action remains an author interpretation; modeled substrate geometry is not a directly observed elementary reaction.",
+    "TPQ binding occurs in active and inactive holoenzyme, with ring orientation unresolved in the cited structure.",
+    "The F430 graph is restricted to nickel(II) binding in inactive MCR. Neither the active nickel(I) state nor methane conversion is assigned to that structural preparation.",
+    "SAM structural binding and EPR-detected full-length PFL activation are separate experiments; radical generation requires reduced activase and appropriate anaerobic conditions.",
+    "Dipyrromethane is an enzyme-associated covalently linked primer. The record reference moiety is distinguished from the complete cysteine-linked protein conjugate and is not treated as a freely consumed substrate.",
+    "Sodium site occupancy and potassium stimulation of the coupled PFL assay are distinct measurements. Potassium is not inferred to occupy the sodium crystal site or to be uniquely effective among monocations.",
+    "Tetrahydromonapterin-dependent PhhA function is an author interpretation of selective pterin loss and genetic complementation; the graph retains strain, pathway and analytical limits.",
+    "Reduced prenyl-FMN binds UbiX as product and supports Fdc1 reconstitution after oxygen exposure. It is not equated to the active oxidized iminium or to the radical form."
+  ],
+  "access_limitations": [
+    "Primary abstracts bound the MIO, TTQ, TPQ, F430 and dipyrromethane assertions. SAM additionally uses selected primary full-text passages; cation, tetrahydromonapterin and reduced-prenyl-FMN graphs use rendered primary text.",
+    "Selected sources are registered locally with receipt-specific publication status. Pending Drive publication is not successful sharing."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "dff0393aaaabb9258407bce928514b6b09d04e0b"
+  }
+}

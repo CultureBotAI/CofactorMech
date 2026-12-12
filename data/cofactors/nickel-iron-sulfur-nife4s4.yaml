@@ -79,6 +79,64 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/nickel-iron-sulfur-nife4s4/2026-12-10T053146Z-antigravity-curator-d649a7.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:58:45Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s4/2026-12-11T065845Z-codex-causal-curator-e4d85f.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:41Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s4/2026-12-12T040941Z-codex-pr23-curator-d602a8.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nife4s4-rrubrum-codh-binding",
+      "title": "A four-sulfide nickel-iron cluster associates with bacterial carbon monoxide dehydrogenase",
+      "organism": "Rhodospirillum rubrum carbon monoxide dehydrogenase",
+      "context": "X-ray structure at 2.8 angstrom resolution with anomalous-dispersion analysis of the C-cluster metal sites.",
+      "limitations": [
+        "The reference is the NiFe4S4 C-cluster core: a NiFe3S4 cubane plus a mononuclear iron site. Separate electron-transfer iron-sulfur clusters are not included in this anchor.",
+        "The four-sulfide assignment concerns this preparation and species. A five-sulfide C-cluster reported for Carboxydothermus is a distinct observed configuration.",
+        "This graph does not assign all formal metal oxidation states, hydrogen caps of the reference structure, cluster assembly steps, or a universal catalytic geometry."
+      ],
+      "nodes": [
+        {
+          "id": "ccluster",
+          "label": "Protein-associated NiFe4S4 C-cluster core",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:47739"
+        },
+        {
+          "id": "codh",
+          "label": "R. rubrum nickel-iron carbon monoxide dehydrogenase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "four-sulfide-ccluster-association",
+          "subject": "ccluster",
+          "relation": "BINDS",
+          "object": "codh",
+          "statement": "The enzyme C-cluster contains a NiFe3S4 cubane linked to a mononuclear iron site through cysteine and a cubane sulfide.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11593006/",
+              "title": "Life on carbon monoxide: X-ray structure of Rhodospirillum rubrum Ni-Fe-S carbon monoxide dehydrogenase.",
+              "claim": "The crystal structure and anomalous-dispersion measurements locate the C-cluster and distinguish its metal sites from the separate iron-sulfur clusters.",
+              "locator": "Abstract, C-cluster composition, anomalous dispersion, and Cys531 bridge"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

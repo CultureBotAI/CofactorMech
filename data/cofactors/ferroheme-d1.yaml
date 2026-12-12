@@ -89,6 +89,58 @@
       "action": "EDIT",
       "summary": "Retain UniProt P24474 /features/11 projection and align PathwayMech pointer claim (M8, M9)",
       "history_file": "history/records/ferroheme-d1/2026-12-10T063031Z-antigravity-curator-89436b.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:56:35Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/ferroheme-d1/2026-12-11T065635Z-codex-causal-curator-dffa69.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferrous-heme-d1-pseudomonas-nir",
+      "title": "Ferrous heme d1 associates with reduced bacterial nitrite reductase",
+      "organism": "Pseudomonas aeruginosa cytochrome cd1 nitrite reductase",
+      "context": "Crystal structures of reduced nitrite reductase, including an NO-free preparation and a separate NO-bound complex.",
+      "limitations": [
+        "The anchor is reduced heme d1 in the enzyme; oxidized ferric heme d1 and the distinct heme c center are not interchangeable with this species.",
+        "The binding edge concerns the reduced NO-free preparation. The separate NO complex is not used to claim an observed nitrite-reduction trajectory.",
+        "Species-dependent axial ligation is retained: structural changes in Paracoccus nitrite reductase are not assigned to the Pseudomonas enzyme.",
+        "The graph does not establish all carboxyl protonation states or catalytic sufficiency of free ferroheme d1."
+      ],
+      "nodes": [
+        {
+          "id": "d1",
+          "label": "Protein-associated ferroheme d1 reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:61147"
+        },
+        {
+          "id": "nir",
+          "label": "Reduced P. aeruginosa cytochrome cd1 nitrite reductase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "reduced-d1-association",
+          "subject": "d1",
+          "relation": "BINDS",
+          "object": "nir",
+          "statement": "Reduced nitrite reductase retains heme d1 at its active site, with the oxidized-state hydroxide ligand removed.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9760233/",
+              "title": "Conformational changes occurring upon reduction and NO binding in nitrite reductase from Pseudomonas aeruginosa.",
+              "claim": "The study reports reduced NO-free and NO-bound structures and compares the d1-site coordination with the oxidized enzyme.",
+              "locator": "Abstract, reduced NiR-Pa structures and hydroxide/Tyr10 changes"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

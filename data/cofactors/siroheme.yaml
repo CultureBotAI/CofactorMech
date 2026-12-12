@@ -110,6 +110,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/siroheme/2026-12-10T053242Z-antigravity-curator-9709e4.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:58:59Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/siroheme/2026-12-11T065859Z-codex-causal-curator-b69af6.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferrous-siroheme-ecoli-sirhp",
+      "title": "Ferrous siroheme associates with bacterial sulfite reductase hemoprotein",
+      "organism": "Escherichia coli sulfite reductase hemoprotein SiRHP",
+      "context": "Crystallographic redox-state series monitored by single-crystal EPR, including the intermediately reduced preparation with predominantly ferrous siroheme.",
+      "limitations": [
+        "The anchor denotes the ferrous siroheme reference scaffold in the reduced population; the oxidized ferric siroheme preparation is a distinct state.",
+        "The intermediately reduced crystal contains predominantly ferrous siroheme and predominantly oxidized cubane. It is not claimed to be a homogeneous single redox state.",
+        "The protein supplies a cysteine thiolate linking siroheme to a separate iron-sulfur cluster. That cluster is not part of the siroheme chemical anchor.",
+        "Exact carboxyl protonation and the complete six-electron substrate-reduction mechanism are not established by this structural association edge."
+      ],
+      "nodes": [
+        {
+          "id": "siro",
+          "label": "Protein-associated ferrous siroheme reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:28599"
+        },
+        {
+          "id": "sirhp",
+          "label": "Intermediately reduced E. coli SiRHP",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "reduced-siroheme-association",
+          "subject": "siro",
+          "relation": "BINDS",
+          "object": "sirhp",
+          "statement": "SiRHP retains predominantly ferrous siroheme in the intermediately reduced crystal, connected through a protein cysteine to its separate cubane cluster.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9315848/",
+              "title": "Structures of the siroheme- and Fe4S4-containing active center of sulfite reductase in different states of oxidation: heme activation via reduction-gated exogenous ligand exchange.",
+              "claim": "Crystallography and EPR distinguish siroheme and cubane oxidation states while resolving the persistent cysteine bridge.",
+              "locator": "Abstract, redox-state structures, bridging cysteine, and intermediately reduced enzyme"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

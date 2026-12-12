@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/lanthanum.yaml",
+    "slug": "lanthanum"
+  },
+  "session": {
+    "id": "2026-12-11T041805Z-codex-causal-curator-6d61d9",
+    "timestamp": "2026-12-11T04:18:05Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimentally scoped microbial quinoprotein causal graph",
+      "details": "Add conditional reconstitution or purified-enzyme activity evidence with exact chemical identity and explicit limitations. Preserve prior fields and history; distinguish in vitro metal substitution from physiological requirements."
+    }
+  ]
+}

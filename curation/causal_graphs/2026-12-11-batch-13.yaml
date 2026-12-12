@@ -1,0 +1,254 @@
+{
+  "batch_id": "2026-12-11-cluster-and-organic-cofactors-13",
+  "input_revision": "f375ca57e69718a9d20d586451c6f2e3421be986",
+  "scope": "Eight previously graph-free microbial cofactor records: five iron-sulfur and three organic cofactors. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/iron-sulfur-2fe-2s.yaml",
+      "record_sha256": "4c2f837940a717bf0d5b11ced7a7243c0833fedd6e5a7903a00d57a1caaf256d",
+      "graph_ids": [
+        "cyanobacterial-2fe2s-ferredoxin"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/1902376/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-2fe-2s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/iron-sulfur-3fe-4s.yaml",
+      "record_sha256": "84f39eba0dbbd129e9f37c0dea8dba1a469b1579de1dd2f554e1b9efdce73726",
+      "graph_ids": [
+        "desulfovibrio-3fe4s-ferredoxin"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/2920839/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-3fe-4s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/iron-sulfur-4fe-4s.yaml",
+      "record_sha256": "813d9f4c4425157c98d57eafb524e52fd866c4aa5c1b44c00ebe143da3a4dcf5",
+      "graph_ids": [
+        "cubane-ecoli-pfl-activase"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+        "https://pubmed.ncbi.nlm.nih.gov/24338017/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-4fe-4s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/iron-sulfur-8fe-7s.yaml",
+      "record_sha256": "142a7c2672cae6028652cb2eed4555a980423423d3d747bb0c98e2ff50e6a0f0",
+      "graph_ids": [
+        "nitrogenase-p-cluster-association"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9063865/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-8fe-7s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/iron-sulfur-oxygen-4fe-2o-2s.yaml",
+      "record_sha256": "20a3a9536ddb83770a8cc783c31b44db29d25033c42fb481c9ec43ddeb9b08fd",
+      "graph_ids": [
+        "desulfovibrio-hybrid-cluster-association"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11106482/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-iron-sulfur-oxygen-4fe-2o-2s-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/myo-inositol-hexakisphosphate.yaml",
+      "record_sha256": "a2775dd37863a32fa782e5172773fc99c077735057b3ebe416ac3d86d0470a61",
+      "graph_ids": [
+        "ip6-yeast-adat1-editing"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16141067/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-myo-inositol-hexakisphosphate-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/pyruvoyl-cofactor.yaml",
+      "record_sha256": "7a61cdc49614465b8730ef2b3115c1b83468996926d8d650134a7c93c013434c",
+      "graph_ids": [
+        "lactobacillus-hdc-pyruvoyl-association"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8464063/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-pyruvoyl-cofactor-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/tetrahydrofolate.yaml",
+      "record_sha256": "2fa82738953e3ac9c17df188d096f5616f5b949a68cda29f2684a989f65d23bd",
+      "graph_ids": [
+        "thf-bacterial-nos-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/12220171/"
+      ],
+      "independent_review": "reviews/structured/20261211T062034Z-tetrahydrofolate-causal-independent/review.yaml",
+      "reviewed_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1902376/",
+      "artifact_id": "source:valency:pubmed-1902376-json",
+      "artifact_sha256": "70ea73049ef19acb3d8275af8a195f9da553b732373543e05f598dce66081ffa",
+      "artifact_record_sha256": "2996340bfa2ce51111ad0ceb0edf054dbd302178edd08d44e47a8fcf22900b85",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/2920839/",
+      "artifact_id": "source:valency:pubmed-2920839-json",
+      "artifact_sha256": "5439b8fde9a75274dfe53cf9079230e5be3d3311619cc39a3956b80004451df9",
+      "artifact_record_sha256": "84dcbf5cef06a3ef12e18ceeaf1d87bd6fd1eefae71c6bc79904f18e07644640",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11106482/",
+      "artifact_id": "source:valency:pubmed-11106482-json",
+      "artifact_sha256": "f518e23cec2abb0cdefad78b93fcc1fd2252c2793a07d3169b0c54db9014ae8d",
+      "artifact_record_sha256": "7d15f830cebb34f297a29718340f8c92cb4c06e2698d2281ad83c58f746b194e",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9063865/",
+      "artifact_id": "source:valency:pubmed-9063865-json",
+      "artifact_sha256": "447c8464f43eb2376602bb28bd40905b34e7cfdd26c64e9930970fb5ceb44c5a",
+      "artifact_record_sha256": "9774834c670088551e6f81b1d506cfeea95722c4326a148b6d6168faa0c20599",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+      "artifact_id": "source:valency:pubmed-18852451-json",
+      "artifact_sha256": "987e4336ec5fd52d4b3aa223ec4af084c5ca525ecf78c2dc28ae01b993764221",
+      "artifact_record_sha256": "3a7e35d42461bea17ca987c621e9d11ee09716ba7f7a4fb759881b93163191e6",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24338017/",
+      "artifact_id": "source:valency:pubmed-24338017-json",
+      "artifact_sha256": "f67cb4467ecc48154206a4069240c2ae8f315abf54b19738565e3daa27236a87",
+      "artifact_record_sha256": "151e0b40373b500012292e70cf5d5c8993470dfd997695e621366122105c8685",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/12220171/",
+      "artifact_id": "source:valency:pubmed-12220171-json",
+      "artifact_sha256": "aeafae2ecddaa94977bfd26901d95aca5391aae9d51820214580e02cacfed51b",
+      "artifact_record_sha256": "10bbc75e9307803058329b58504119cb3ecb9bfab354ab0a10914939048c07d5",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8464063/",
+      "artifact_id": "source:valency:pubmed-8464063-json",
+      "artifact_sha256": "52392bacba016f6488ddf335afdde3a9904396328d04c6c8cfefdd4c72a675d4",
+      "artifact_record_sha256": "200428dc1575de980df39c16be267ae39a58b299eb501fc184f75be80783abe1",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16141067/",
+      "artifact_id": "source:valency:pubmed-16141067-json",
+      "artifact_sha256": "c5807d970be34a14fca99395686c5aebdc4f6d86e164f31cb92d773211092182",
+      "artifact_record_sha256": "add634ae3af7a14a54319afa5322d60ed758c4434d44d2fefd29a29aa5a603d4",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2571006/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+      "artifact_id": "source:web:PMC2571006-selected-text",
+      "artifact_sha256": "e1588e77eef9192b85c23d415c809f148fea548e61ff47bf8139544cd79daa2a",
+      "artifact_record_sha256": "a3a298d0f50f2f867c7895923549cc307c5b89002e89e509525ee1b0c5163812",
+      "publication_status": "pending",
+      "inspected": "Selected primary Results and Figure 2 passages establish SAM binding in the peptide-bound E. coli PFL activase structure; substrate-free disorder and docking limits retained. Tool-selected rendered text, not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3937645/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/24338017/",
+      "artifact_id": "source:web:PMC3937645-selected-text",
+      "artifact_sha256": "72cc48cc052d831f746ea5f66671f7079b5f880822af0174a0090e10a8e39b84",
+      "artifact_record_sha256": "5158076a5cb864a808a9647a7bc79f0241c5ff8b8f732de8d9fb77aa7981f1af",
+      "publication_status": "pending",
+      "inspected": "Selected primary Methods/Results and Figure 4 passages establish EPR-detected glycyl-radical formation in anaerobic SAM-containing assays of photoreduced activase and full-length PFL. Tool-selected rendered text, not original HTML or a complete publisher article."
+    },
+    {
+      "reference": "https://www.rcsb.org/structure/1M7V",
+      "artifact_id": "source:web:1M7V-THG-rendered-evidence",
+      "artifact_sha256": "ad09d3490049e1bec821e8929652f039926b47c3ba6b014945a5ab68d1517dac",
+      "inspected": "Rendered PDB1M7V and CCD THG evidence for exact 6S monoglutamate identity; not original HTML.",
+      "publication_status": "pending",
+      "registration_note": "The final durable local receipt was verified after the scientific-input commit; Drive publication remains pending.",
+      "artifact_record_sha256": "3b74b7206a0f9c87a8ae444aa1cb4030ba293f0e372f1e141f4f6af8362b5c5a"
+    },
+    {
+      "reference": "https://donaldlab.cs.duke.edu/Teaching/Topics09/files/papers/macbeth-inositol.pdf",
+      "artifact_id": "source:tavily:PMC1850959-duke-rendered-text",
+      "artifact_sha256": "78c9de6e4b0211961bb808c8ee96d85126cd3fe5a00411d22ea74e794899125e",
+      "inspected": "Rendered primary article text from a university-hosted copy; yeast ADAT1 Results and Figures 6/7 inspected. Not original PDF bytes.",
+      "artifact_record_sha256": "0856c209fc03a0b5f73888e1b15d1b2647d87eba4cfb36579aef879514e97ecf",
+      "publication_status": "pending"
+    }
+  ],
+  "scientific_limits": [
+    "THF binding uses the deposited 6S monoglutamate THG ligand identity. Native reductase partnership, complete NO mechanism and exclusive physiological pterin usage are not inferred.",
+    "The pyruvoyl graph follows the existing explicit free-pyruvate-reference/protein-moiety convention and encodes static incorporation, not recruitment of free pyruvate.",
+    "IP6 partially rescues yeast ADAT1 editing in deficient extracts. The human ADAR2 crystal structure and complete protein sufficiency are not assigned to yeast.",
+    "The two-iron and three-iron graphs describe crystallographic coordination in oxidized cyanobacterial or sulfate-reducing bacterial ferredoxins; neither asserts an electron-transfer partner or assembly reaction.",
+    "The cubane graph joins a measured PFL-activase structure to a separately measured anaerobic, reduced-activase/SAM EPR activation assay. Generic cluster identity does not equate the oxidation state of both preparations.",
+    "The P-cluster graph denotes the eight-iron/seven-inorganic-sulfur core, not the inconsistent ligand-inclusive legacy ChEBI formula. Redox-dependent ligation is stated without asserting measured electron/proton transfer.",
+    "The HCP graph distinguishes the asymmetric [4Fe-2S-2O] core from the conventional cubane and from its complete coordination sphere, which includes an unresolved additional bridge. The cited paper does not determine HCP function."
+  ],
+  "identity_evidence": {
+    "path": "data/provenance/seed_sources.json",
+    "git_revision": "5509a0e9459361eea1ece0fe55b32e9082f347a0",
+    "source_url": "https://github.com/CultureBotAI/CofactorMech/blob/5509a0e9459361eea1ece0fe55b32e9082f347a0/data/provenance/seed_sources.json",
+    "scope": "Pinned issuing-ChEBI projections for CHEBI:190135, CHEBI:21137, CHEBI:49883, CHEBI:21143 and CHEBI:60519; generic parents and reference-core limitations."
+  },
+  "access_limitations": [
+    "The four new cluster structure assertions and pyruvoyl placement are bounded by inspected primary abstracts. THF additionally has deposited ligand-identity evidence, and IP6 uses the primary yeast Results and Figures 6/7. The PFL-activase graph additionally reuses registered rendered primary structure and EPR Results sections from batch 11.",
+    "Selected source states and exact hashes are listed individually. An in-progress workflow does not establish durable local registration; pending Drive publication does not establish successful sharing."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "64c8d4af8eac9a9690be10231c7c7188eb06ba78"
+  }
+}

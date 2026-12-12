@@ -1,0 +1,104 @@
+{
+  "batch_id": "2026-12-11-thiol-08",
+  "input_revision": "b09830199c220c22a9d935236b3c41de92878773",
+  "scope": "Three previously graph-free thiol cofactor records. Additions and append-only history only; prior fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/bacillithiol.yaml",
+      "record_sha256": "d1bb5f86f149c4b628f17942d1157137921245926615c447f866d95226e22b15",
+      "graph_ids": [
+        "bacillithiol-bsubtilis-acidification-protection"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/24330391/"
+      ],
+      "independent_review": "reviews/structured/20261211T044038Z-bacillithiol-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/glutathione.yaml",
+      "record_sha256": "05d3dc50acfc6c43a3b536f0fd6ab2f71373b8fc1e2a44a6d5fdb775b1c1dabb",
+      "graph_ids": [
+        "glutathione-ecoli-formaldehyde-oxidation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/1731906/"
+      ],
+      "independent_review": "reviews/structured/20261211T044038Z-glutathione-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/mycothiol.yaml",
+      "record_sha256": "b32b4770fd5b8610d5c78123b9d903036ab8948e80661f9210df8341968b3479",
+      "graph_ids": [
+        "mycothiol-cglutamicum-maleylpyruvate-isomerization"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16481315/"
+      ],
+      "independent_review": "reviews/structured/20261211T044038Z-mycothiol-causal-independent/review.yaml",
+      "reviewed_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16481315/",
+      "artifact_id": "source:valency:pubmed-16481315-json",
+      "artifact_sha256": "983472f28ac75a148f3aeda358537c10ec6d7233d8ae552026058d9173ede9fd",
+      "artifact_record_sha256": "32268e35f185100188da2a9745c080e9d6e08be592f470b1c56d4c98ec52919d",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/24330391/",
+      "artifact_id": "source:valency:pubmed-24330391-json",
+      "artifact_sha256": "dd40b698445f9a84c8f3bcf277ebd186d65fefdf0fff9f33672d106e75616ec3",
+      "artifact_record_sha256": "a5ffeb0959b033e95f1429cbb69d40855cdfeef18c95aa7cadc397271178941b",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/1731906/",
+      "artifact_id": "source:valency:pubmed-1731906-json",
+      "artifact_sha256": "fe4c5748ce142da139d37c101a1d8db584b0c58b4932faf42fbe2a527921687b",
+      "artifact_record_sha256": "54b4f9a44392580ce535bfe38d1eb0452816a1f0907679c5f969555233530faf",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://onlinelibrary.wiley.com/doi/10.1111/mmi.12489",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/24330391/",
+      "artifact_id": "source:web:pmc3945468-wiley-selected-text",
+      "artifact_sha256": "3995145ed2d7a3c4c5875c67891980bf58bd6e5410413523f51089c8bc5ab384",
+      "artifact_record_sha256": "d5893ae4e83f58770e7714a6e27738c457787b1e3792b540a537a0a23a5e203c",
+      "publication_status": "pending",
+      "inspected": "Publisher Results, Figures 2-5 and relevant context in a selected-text web response; not original HTML or complete publisher article."
+    }
+  ],
+  "scientific_limits": [
+    "Mycothiol supports the purified NCgl2918 isomerase; enzyme activity is not extrapolated to supplementation-dependent cellular growth.",
+    "Free glutathione is distinct from its S-(hydroxymethyl) adduct, the substrate undergoing oxidation in the NAD+-dependent assay.",
+    "Bacillithiol dependence was tested genetically. The acidification-to-survival edge is the authors interpretation of separate benzoate rescue experiments; no direct S-lactoyl-BSH gating or complete glyoxalase mechanism is asserted."
+  ],
+  "access_limitations": [
+    "Mycothiol and glutathione edges are scoped to inspected primary abstracts. Bacillithiol uses the inspected publisher Results and figures in a selected-text response.",
+    "Source artifacts are retained locally and registered through the shared literature workflow. Publication status is recorded per receipt; pending does not mean shared."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "01b37411830657e1fb3aecbae460bbdbf677f3a4"
+  }
+}

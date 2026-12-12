@@ -65,6 +65,63 @@
       "action": "CREATE",
       "summary": "Curate sulfurated Mo-molybdopterin cofactor with verified ChEBI and UniProt Q9UV64 evidence",
       "history_file": "history/records/mo-molybdopterin-sulfurated/2026-12-10T062932Z-antigravity-curator-09243b.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:55:54Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/mo-molybdopterin-sulfurated/2026-12-11T065554Z-codex-causal-curator-74ec2d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "sulfurated-moco-xdhc-association",
+      "title": "Sulfurated molybdenum cofactor associates with a bacterial maturation protein",
+      "organism": "Rhodobacter capsulatus XdhC and xanthine dehydrogenase maturation system",
+      "context": "Purified XdhC cofactor-binding and XDH maturation experiments.",
+      "limitations": [
+        "The anchor denotes the sulfurated mono-pterin molybdenum reference form; it is distinct from desulfo Moco and nucleotide-modified MGD or MCD.",
+        "XdhC is a cofactor-binding maturation protein, not a subunit of purified XDH. The graph does not equate its binding interaction with the catalytic XDH active site.",
+        "The inspected primary abstract supports sulfurated-cofactor binding and stabilization but does not resolve every ligand protonation state or an elementary sulfur-transfer mechanism."
+      ],
+      "nodes": [
+        {
+          "id": "smoco",
+          "label": "Sulfurated molybdenum cofactor reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:83233"
+        },
+        {
+          "id": "xdhc",
+          "label": "R. capsulatus XdhC maturation protein",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "xdhc-sulfurated-cofactor-binding",
+          "subject": "smoco",
+          "relation": "BINDS",
+          "object": "xdhc",
+          "statement": "XdhC binds molybdenum cofactor and stabilizes its sulfurated form during XDH maturation.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/16597619/",
+              "title": "Rhodobacter capsulatus XdhC is involved in molybdenum cofactor binding and insertion into xanthine dehydrogenase.",
+              "claim": "Purified XdhC binds stoichiometric cofactor, and the study identifies its requirement for stabilizing the sulfurated form.",
+              "locator": "Abstract, purified XdhC binding and sulfurated-Moco stabilization experiments"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/17649978/",
+              "title": "Identification of a Rhodobacter capsulatus L-cysteine desulfurase that sulfurates the molybdenum cofactor when bound to XdhC and before its insertion into xanthine dehydrogenase.",
+              "claim": "The experiments demonstrate that Moco is sulfurated while bound to XdhC before insertion into XDH.",
+              "locator": "Abstract, NifS4-dependent sulfuration of XdhC-bound cofactor"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

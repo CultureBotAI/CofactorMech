@@ -115,6 +115,80 @@
       "action": "EDIT",
       "summary": "Correct aminopropyl donor chemistry and SAM exemplar strain attribution",
       "history_file": "history/records/s-adenosyl-l-methionine/2026-12-10T224407Z-codex-f02bb4.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:51Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/s-adenosyl-l-methionine/2026-12-11T052851Z-codex-causal-curator-f54744.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "sam-ecoli-pfl-activase-binding",
+      "title": "SAM binds PFL activase and participates in bacterial glycyl-radical activation",
+      "organism": "Escherichia coli",
+      "context": "Crystallography of E. coli PFL activase with a seven-residue peptide, complemented by a separate anaerobic EPR study of full-length PFL activation using photoreduced activase, SAM, and varied PFL substrates.",
+      "limitations": [
+        "SAM is distinct from decarboxylated SAM used by spermidine synthase and from the 5-prime-deoxyadenosyl radical formed after cleavage.",
+        "The record uses the SAM zwitterion reference. Crystallography here does not independently resolve every protonation state.",
+        "The fully ordered SAM observation concerns the peptide-bound structure. Only the amino-acid portion is well ordered in the substrate-free model.",
+        "Full-length PFL docking and proposed radical-generation geometry are not converted into experimentally observed protein-protein interactions or elementary reaction steps.",
+        "The activation assay requires reduced [4Fe-4S](1+) activase and SAM. It does not establish free SAM sufficiency, and calculated in vivo complex occupancy is not treated as an experimental measurement."
+      ],
+      "nodes": [
+        {
+          "id": "sam",
+          "label": "S-adenosyl-L-methionine reference zwitterion",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:59789"
+        },
+        {
+          "id": "pfla",
+          "label": "Iron-sulfur-containing PFL activating enzyme",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "pfl-activation",
+          "label": "Formation of the PFL glycyl radical under anaerobic conditions",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cluster-site-binding",
+          "subject": "sam",
+          "relation": "BINDS",
+          "object": "pfla",
+          "statement": "SAM binds at the activase active site through protein contacts and coordination of its amino nitrogen and carboxyl oxygen to the unique iron of the enzyme-bound cluster.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/18852451/",
+              "title": "Structural basis for glycyl radical formation by pyruvate formate-lyase activating enzyme.",
+              "claim": "The peptide-bound structure resolves SAM at the iron-sulfur active site, including amino-nitrogen/carboxyl-oxygen coordination and protein contacts.",
+              "locator": "Results, PFL-AE Overall Fold and AdoMet Radical Core; Figure 2A-B"
+            }
+          ]
+        },
+        {
+          "id": "glycyl-radical-activation",
+          "subject": "pfla",
+          "relation": "CATALYZES",
+          "object": "pfl-activation",
+          "statement": "In an anaerobic assay containing SAM, photoreduced PFL activase generates the glycyl radical on PFL; pyruvate or oxamate increases the measured radical yield.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/24338017/",
+              "title": "Pyruvate formate-lyase and its activation by pyruvate formate-lyase activating enzyme.",
+              "claim": "EPR measurements detect PFL glycyl-radical formation after mixing PFL with reduced activase and SAM, with higher yields in the presence of pyruvate or oxamate.",
+              "locator": "Results, PFL Activation; Figure 4 and accompanying EPR measurements"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

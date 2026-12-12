@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cobalt-iii.yaml",
+    "slug": "cobalt-iii"
+  },
+  "session": {
+    "id": "2026-12-11T062510Z-codex-causal-curator-a52cc0",
+    "timestamp": "2026-12-11T06:25:10Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish ferrous, ferric, cuprous and cobalt(III)-assigned protein-associated states. Keep structural association, spectroscopic assignment, and measured substrate hydration separate. Preserve all prior fields and history and state exact chemical-form and assay limitations."
+    }
+  ]
+}

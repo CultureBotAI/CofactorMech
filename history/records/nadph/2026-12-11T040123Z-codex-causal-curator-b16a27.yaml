@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nadph.yaml",
+    "slug": "nadph"
+  },
+  "session": {
+    "id": "2026-12-11T040123Z-codex-causal-curator-b16a27",
+    "timestamp": "2026-12-11T04:01:23Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add experimentally scoped bacterial nicotinamide causal graph",
+      "details": "Add organism- and assay-bounded directed graph evidence; preserve existing scientific fields and history. Distinguish chemical identity, redox/ligand states and measured endpoints; see edge-level primary sources and explicit limitations."
+    }
+  ]
+}

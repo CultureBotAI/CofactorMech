@@ -64,6 +64,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/cob-i-alamin/2026-12-10T053449Z-antigravity-curator-492f83.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:00:50Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial corrinoid causal graph",
+      "history_file": "history/records/cob-i-alamin/2026-12-11T040050Z-codex-causal-curator-1af8d2.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cobi-salmonella-pduo-adenosylation",
+      "title": "PduO converts cob(I)alamin to adenosylcobalamin",
+      "organism": "Salmonella enterica serovar Typhimurium PduO expressed in Escherichia coli",
+      "context": "Partially purified recombinant PduO inclusion bodies; anaerobic assay at 37 degrees C and pH 8 with ATP, Mg2+ and titanium(III) citrate.",
+      "limitations": [
+        "Cob(I)alamin was generated in the assay by reducing hydroxocobalamin. The Co(I) state was identified spectroscopically, but the ChEBI reference-form protonation state was not resolved.",
+        "The product is adenosylcobalamin, a distinct organometallic chemical; the graph does not equate it with cob(I)alamin or the oxidation-unspecified cobalamin class.",
+        "This graph represents in vitro adenosylation and does not establish uptake or a growth benefit from supplying free cob(I)alamin."
+      ],
+      "nodes": [
+        {
+          "id": "cobi",
+          "label": "Cob(I)alamin generated in the assay (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:15982"
+        },
+        {
+          "id": "adocbl",
+          "label": "Adenosylcobalamin product",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:18408"
+        }
+      ],
+      "edges": [
+        {
+          "id": "adenosylation",
+          "subject": "cobi",
+          "relation": "CONVERTED_TO",
+          "object": "adocbl",
+          "statement": "PduO catalyzes conversion of the spectroscopically identified cob(I)alamin substrate to adenosylcobalamin when ATP is present under the reported assay conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+              "title": "Functional genomic, biochemical, and genetic characterization of the Salmonella pduO gene, an ATP:cob(I)alamin adenosyltransferase gene.",
+              "claim": "Component-omission assays, UV-visible spectra and product photolysis identify substrate and product.",
+              "locator": "Methods: ATP:cob(I)alamin adenosyltransferase assays; Results: PduO adenosyltransferase activity; Figure 5"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

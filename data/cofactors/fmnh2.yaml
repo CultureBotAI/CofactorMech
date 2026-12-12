@@ -110,6 +110,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/fmnh2/2026-12-10T053511Z-antigravity-curator-84afe9.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:47:49Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/fmnh2/2026-12-11T054749Z-codex-causal-curator-547f85.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "reduced-fmn-frp-luciferase",
+      "title": "FRP-associated reduced FMN supports bacterial luciferase light emission",
+      "organism": "Vibrio harveyi NADPH-FMN oxidoreductase FRP and luciferase",
+      "context": "Comparison of single-enzyme NADPH oxidation and luciferase-coupled light-emission kinetics, including FMN inhibition and a 2-thioFMN cofactor-replacement control.",
+      "limitations": [
+        "The reduced FMN cofactor of FRP is distinguished from reduced flavin product released by the reductase and from the synthetic 2-thioFMN control.",
+        "Preferential use of the FRP-associated reduced cofactor is the authors' kinetic interpretation, not a directly visualized cofactor-transfer trajectory.",
+        "The interpretation is restricted to the V. harveyi enzyme pair. The Photobacterium fischeri reductase comparator shows different kinetic behavior.",
+        "No oxygenated-flavin intermediate identity, donor-acceptor structure, physiological flux or exact reduced-flavin protonation distribution is assigned from the abstract."
+      ],
+      "nodes": [
+        {
+          "id": "fmnh2",
+          "label": "FRP-associated two-electron-reduced FMN reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16048"
+        },
+        {
+          "id": "light",
+          "label": "Luciferase light emission in the FRP-coupled assay",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cofactor-use-for-light",
+          "subject": "fmnh2",
+          "relation": "ENABLES",
+          "object": "light",
+          "statement": "The authors interpret the coupled kinetics and cofactor-replacement experiments as preferential use of FRP-associated reduced FMN by luciferase for light emission.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9772191/",
+              "title": "Mechanism of reduced flavin transfer from Vibrio harveyi NADPH-FMN oxidoreductase to luciferase.",
+              "claim": "Light-emission kinetics differ from isolated FRP NADPH-oxidation kinetics; FMN inhibition and the 2-thioFMN control support preferential utilization of the reduced FRP cofactor.",
+              "locator": "Abstract, coupled kinetics, FMN inhibition and 2-thioFMN cofactor replacement"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

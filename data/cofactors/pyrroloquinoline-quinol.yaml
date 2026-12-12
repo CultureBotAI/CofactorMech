@@ -58,6 +58,58 @@
       "action": "EDIT",
       "summary": "Cite the reduced PQQ structure in soluble glucose dehydrogenase",
       "history_file": "history/records/pyrroloquinoline-quinol/2026-12-10T224243Z-codex-reviewer-743ba7.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:24:47Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/pyrroloquinoline-quinol/2026-12-11T062447Z-codex-causal-curator-ff1051.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "reduced-pqq-bacterial-gdh-binding",
+      "title": "Reduced PQQ associates with bacterial soluble glucose dehydrogenase",
+      "organism": "Acinetobacter calcoaceticus soluble quinoprotein glucose dehydrogenase",
+      "context": "Crystal structure of the ternary enzyme/reduced-PQQ/glucose complex refined at 1.9 angstrom resolution.",
+      "limitations": [
+        "The anchor is the two-electron-reduced quinol reference form, not oxidized PQQ, a semiquinone radical or a covalent cofactor-inhibitor adduct.",
+        "The glucose-containing crystal was prepared from apoenzyme through PQQ and glucose soaking; the source assigns reduced PQQ in the resulting structure.",
+        "Protein contacts and the associated calcium site concern the bound cofactor. Individual carboxyl protonation states are not independently established by this graph.",
+        "The static complex does not directly observe a hydride trajectory, physiological electron acceptor or complete catalytic cycle."
+      ],
+      "nodes": [
+        {
+          "id": "pqqh2",
+          "label": "Reduced pyrroloquinoline quinol reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18356"
+        },
+        {
+          "id": "sgdh",
+          "label": "A. calcoaceticus soluble glucose dehydrogenase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "reduced-cofactor-association",
+          "subject": "pqqh2",
+          "relation": "BINDS",
+          "object": "sgdh",
+          "statement": "Reduced PQQ is resolved in the active site of the glucose-containing soluble glucose-dehydrogenase structure.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10508152/",
+              "title": "Structure and mechanism of soluble quinoprotein glucose dehydrogenase.",
+              "claim": "The refined ternary complex contains two reduced-PQQ molecules with glucose in the bacterial enzyme dimer.",
+              "locator": "Results, structure determination and cofactor binding; Figures 4-6; Methods, glucose soaking and refinement; PDB 1CQ1"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -125,6 +125,59 @@
       "action": "EDIT",
       "summary": "Scope the bound NADPH example to the experimentally annotated oxidoreductase",
       "history_file": "history/records/nadph/2026-12-10T224054Z-codex-reviewer-820475.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:01:23Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped bacterial nicotinamide causal graph",
+      "history_file": "history/records/nadph/2026-12-11T040123Z-codex-causal-curator-b16a27.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nadph-ecoli-nfsa-nitrofurazone",
+      "title": "NADPH supports nitrofurazone reduction by bacterial NfsA",
+      "organism": "Escherichia coli NfsA, purified recombinant enzyme",
+      "context": "Steady-state assays with NADPH, 100 micromolar nitrofurazone, FMN-containing NfsA, 10 mM Tris-HCl pH 7.0 and 4.5% DMSO at 25 degrees C.",
+      "limitations": [
+        "The ChEBI anchor identifies the named assay reagent in its reference form; solution and enzyme-bound protonation states were not independently assigned.",
+        "NADH and NADPH were compared as distinct electron donors. Their apparent catalytic rates at saturation were similar, whereas NADPH had a much lower apparent Km; the preference is not a fixed fold difference at every concentration.",
+        "The graph denotes measured substrate-reduction activity, without assigning a final product from this kinetic assay alone.",
+        "The proposed alternating-site mechanism and product-release limitation are not represented as direct experimental causal edges.",
+        "The assay does not establish the physiological electron donor, intracellular flux, or an antibiotic susceptibility phenotype."
+      ],
+      "nodes": [
+        {
+          "id": "nadph",
+          "label": "NADPH supplied electron donor (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16474"
+        },
+        {
+          "id": "reduction",
+          "label": "NfsA-catalyzed nitrofurazone reduction",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "donor-dependent-reduction",
+          "subject": "nadph",
+          "relation": "ENABLES",
+          "object": "reduction",
+          "statement": "With the FMN-containing enzyme, NADPH supplies reducing equivalents for nitrofurazone reduction, with measured dependence of initial rate on donor concentration.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/35648111/",
+              "title": "The 3D-structure, kinetics and dynamics of the E. coli nitroreductase NfsA with NADP+ provide glimpses of its catalytic mechanism.",
+              "claim": "Initial-rate curves compare NADH and NADPH at fixed nitrofurazone concentration; both support turnover with distinct apparent kinetic parameters.",
+              "locator": "Methods: steady-state kinetics; Results: NADP(H) kinetics; Figure 2A and Table 1"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

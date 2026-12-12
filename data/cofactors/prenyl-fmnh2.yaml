@@ -78,6 +78,80 @@
       "action": "CREATE",
       "summary": "Curate prenyl-FMNH2 with verified ChEBI, UniProt P0AG03, and PTM concept links",
       "history_file": "history/records/prenyl-fmnh2/2026-12-10T062830Z-antigravity-curator-48e096.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:45Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/prenyl-fmnh2/2026-12-11T052845Z-codex-causal-curator-931f9e.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "reduced-prfmn-ubix-fdc1-reconstitution",
+      "title": "Reduced prenyl-FMN is a UbiX product supporting oxygen-dependent Fdc1 reconstitution",
+      "organism": "Pseudomonas aeruginosa UbiX and Aspergillus niger Fdc1, expressed in Escherichia coli",
+      "context": "Kinetic crystallography of UbiX and an in vitro assay transferring its reduced prenylated-flavin product to apo-Fdc1 before oxygen exposure.",
+      "limitations": [
+        "The anchor is reduced prenyl-FMNH2. It is distinct from the purple radical and the oxidized iminium/ketimine species.",
+        "Reduced cofactor supply is a prerequisite in the reconstitution experiment; it does not make the reduced form the catalytically active oxidized Fdc1 cofactor.",
+        "Fdc1 decarboxylase activity appeared only after oxygen exposure. The proposed detailed oxidative maturation sequence is not encoded as directly measured elementary chemistry.",
+        "The protein-bound product structure identifies the reduced tetracyclic scaffold without independently resolving all phosphate protonation states.",
+        "This is a mixed-protein in vitro experiment. It does not establish interspecies transfer in a microbial community."
+      ],
+      "nodes": [
+        {
+          "id": "prfmnh2",
+          "label": "Reduced prenyl-FMNH2 reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:87531"
+        },
+        {
+          "id": "ubix",
+          "label": "P. aeruginosa UbiX product complex",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "reconstitution",
+          "label": "Oxygen-dependent reconstitution of A. niger Fdc1 decarboxylase activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "product-binding",
+          "subject": "prfmnh2",
+          "relation": "BINDS",
+          "object": "ubix",
+          "statement": "The reduced prenylated-flavin product remains associated with UbiX in crystals frozen shortly after reduction of the enzyme-substrate complex.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/26083743/",
+              "title": "UbiX is a flavin prenyltransferase required for bacterial ubiquinone biosynthesis.",
+              "claim": "The 1.9 angstrom structure after 20-30 seconds resolves the reduced prenylated-flavin product; longer aerobic incubation instead produces the radical state.",
+              "locator": "Main text, kinetic crystallography; Extended Data Figure 7"
+            }
+          ]
+        },
+        {
+          "id": "reconstitution-precursor",
+          "subject": "prfmnh2",
+          "relation": "ENABLES",
+          "object": "reconstitution",
+          "statement": "Anaerobic supply of reduced prenylated flavin to apo-Fdc1 followed by oxygen exposure restores decarboxylase activity in vitro.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/26083743/",
+              "title": "UbiX is a flavin prenyltransferase required for bacterial ubiquinone biosynthesis.",
+              "claim": "Reduced-product preparations support Fdc1 activation after oxygen exposure, whereas incubation with the radical-product preparation does not restore activity.",
+              "locator": "Main text, Fdc1 reconstitution; Figure 1e and Extended Data Figure 5a"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

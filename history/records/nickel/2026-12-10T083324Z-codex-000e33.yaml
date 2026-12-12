@@ -1,0 +1,27 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nickel.yaml",
+    "slug": "nickel"
+  },
+  "session": {
+    "id": "2026-12-10T083324Z-codex-000e33",
+    "timestamp": "2026-12-10T08:33:24Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add scoped nickel-dependent urease causal graph",
+      "details": "Read primary-study abstracts PMID 7855593 and 8611523 through CBORG Valency; cross-checked 8611523 on PubMed. Distinguish binding from CO2-dependent partial activation. Existing cross-corpus links and history retained."
+    }
+  ]
+}

@@ -64,6 +64,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/divinyl-chlorophyll-a/2026-12-10T053331Z-antigravity-curator-836e05.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:12Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/divinyl-chlorophyll-a/2026-12-11T071912Z-codex-causal-curator-8ec296.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "divinyl-chlorophyll-a-prochlorococcus-antenna",
+      "title": "Divinyl chlorophyll a associates with cyanobacterial antenna preparations",
+      "organism": "Prochlorococcus marinus MIT9313 PcbB-containing antenna preparations",
+      "context": "Detergent-solubilized thylakoid fractionation with native/denaturing electrophoresis, protein mass spectrometry, pigment chromatography/mass spectrometry and fraction absorption measurements.",
+      "limitations": [
+        "Divinyl chlorophyll a is distinct from its monovinyl analogue and from the other divinyl chlorophyll. The graph uses the named reference form, not an assertion that every stereochemical feature or minor epimer was independently resolved.",
+        "The association is scoped to PcbB-containing antenna oligomer preparations. The enriched fractions contain other proteins and do not establish an atomic binding pocket or occupancy of a particular chlorophyll site.",
+        "Pigment identity in the thylakoid extract and pigment distribution among separated protein fractions are complementary measurements, not site-specific mass spectrometry of every bound pigment.",
+        "No elementary excitation transfer, charge separation, or photosynthetic sufficiency is inferred from cofactor association."
+      ],
+      "nodes": [
+        {
+          "id": "chlorophyll",
+          "label": "Antenna-associated divinyl chlorophyll a reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:73113"
+        },
+        {
+          "id": "antenna",
+          "label": "PcbB-containing P. marinus MIT9313 antenna oligomers",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "divinyl-a-antenna-association",
+          "subject": "chlorophyll",
+          "relation": "BINDS",
+          "object": "antenna",
+          "statement": "Divinyl chlorophyll a is associated with the PcbB-containing antenna preparations separated from MIT9313 thylakoids.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/30627680/",
+              "title": "The distribution of divinyl chlorophylls a and b and the presence of ferredoxin-NADP+ reductase in Prochlorococcus marinus MIT9313 thylakoid membranes.",
+              "claim": "Pigment identification and absorption of fractionated thylakoid preparations support divinyl chlorophyll a/b association with antenna oligomers, with enrichment rather than absolute purity.",
+              "locator": "Methods, pigment analysis and sucrose fractionation; Results, pigment characterization and antenna-rich fractions; Figures 2-4"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

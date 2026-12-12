@@ -44,6 +44,58 @@
       "action": "CREATE",
       "summary": "Curate chlorophyll f with verified ChEBI and UniProt P0DOC9 ChlF evidence",
       "history_file": "history/records/chlorophyll-f/2026-12-10T062917Z-antigravity-curator-2839eb.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:08:57Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/chlorophyll-f/2026-12-11T050857Z-codex-causal-curator-41f5e8.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "chlorophyll-f-cthermalis-far-red-charge-separation",
+      "title": "Far-red chlorophyll f excitation supports photosystem I charge separation",
+      "organism": "Chroococcidiopsis thermalis PCC 7203",
+      "context": "Visible transient-absorption spectroscopy of purified PSI from cells grown under 750 nm far-red light; preferential chlorophyll f excitation with 740 nm pulses compared with 670/700 nm excitation and white-light-grown PSI.",
+      "limitations": [
+        "Charge separation and assignment of long-lived spectra are interpreted from transient absorption and kinetic modeling; they do not directly locate chlorophyll f at an individual reaction-center site.",
+        "The authors discuss alternative antenna and reaction-center arrangements. Neither a particular A0/A position nor a unique sequence of primary radical pairs is asserted here.",
+        "The approximately 150 ps excited-population decay is assigned to trapping by charge separation. It is not encoded as a universal rate constant for chlorophyll f.",
+        "The process requires intact PSI, other pigments and electron carriers, redox conditions and excitation light. Free chlorophyll f alone is not sufficient."
+      ],
+      "nodes": [
+        {
+          "id": "chlf",
+          "label": "Chlorophyll f in far-red-acclimated PSI",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:61290"
+        },
+        {
+          "id": "separation",
+          "label": "PSI charge separation following preferential 740 nm chlorophyll f excitation",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "far-red-photochemistry",
+          "subject": "chlf",
+          "relation": "ENABLES",
+          "object": "separation",
+          "statement": "Preferential excitation of chlorophyll f in far-red-grown PSI feeds efficient charge separation, as interpreted from long-lived transient-absorption signals and excitation-decay kinetics.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/28122212/",
+              "title": "Femtosecond Visible Transient Absorption Spectroscopy of Chlorophyll f-Containing Photosystem I.",
+              "claim": "740 nm excitation yields long-lived spectra comparable with other pump wavelengths; rapid chlorophyll f decay is assigned to charge-separation trapping, while pigment positions remain unresolved.",
+              "locator": "Results: FRL-grown PSI (Figs. 7-9); Discussion: Possible role of Chl f in FRL-PSI"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -110,6 +110,57 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/tetrahydrofolate/2026-12-10T053549Z-antigravity-curator-0466b4.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:06:11Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/tetrahydrofolate/2026-12-11T060611Z-codex-causal-curator-12363f.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "thf-bacterial-nos-binding",
+      "title": "(6S)-Tetrahydrofolate associates with bacterial nitric oxide synthase",
+      "organism": "Bacillus subtilis nitric oxide synthase expressed in Escherichia coli",
+      "context": "Crystal structures of the isolated heme protein with tetrahydrofolate and either L-arginine or N-hydroxy-L-arginine.",
+      "limitations": [
+        "The anchor is the monoglutamate (6S)-tetrahydrofolate reference compound, corresponding to the deposited THG ligand; reduced pterin and glutamate stereochemistry are distinct from other folate forms.",
+        "The binding structures do not independently resolve every protonation state or establish that THF is the exclusive physiological pterin cofactor.",
+        "The native reductase partner, complete catalytic electron-transfer sequence and in vivo purpose of NO production are not established by these structures."
+      ],
+      "nodes": [
+        {
+          "id": "thf",
+          "label": "(6S)-Tetrahydrofolate reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:15635"
+        },
+        {
+          "id": "nos",
+          "label": "B. subtilis nitric oxide synthase heme protein",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "nos-pterin-association",
+          "subject": "thf",
+          "relation": "BINDS",
+          "object": "nos",
+          "statement": "Tetrahydrofolate is resolved in complexes of B. subtilis NOS with L-arginine or N-hydroxy-L-arginine.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/12220171/",
+              "title": "Structure of a nitric oxide synthase heme protein from Bacillus subtilis.",
+              "claim": "The reported structures identify bound tetrahydrofolate and its pterin-side-chain contacts in bacterial NOS.",
+              "locator": "Abstract, substrate/pterin complexes; associated PDB structures 1M7V and 1M7Z, THG ligand"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

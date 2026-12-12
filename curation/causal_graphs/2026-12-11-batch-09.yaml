@@ -1,0 +1,104 @@
+{
+  "batch_id": "2026-12-11-coenzyme-09",
+  "input_revision": "dba21d9eddccd96a0cb0635d5dfd102c9e835a70",
+  "scope": "Three previously graph-free cofactor records: coenzyme B, oxidized F420 and PMP. Additions and append-only history only; prior fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/coenzyme-b.yaml",
+      "record_sha256": "08f8ce0078473ad9d4b974afc7b20e77582a754a80a08096638f323771ef6fc1",
+      "graph_ids": [
+        "cob-mmarburgensis-productive-mcr-complex"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/25691570/"
+      ],
+      "independent_review": "reviews/structured/20261211T050209Z-coenzyme-b-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/coenzyme-f420.yaml",
+      "record_sha256": "8d0c88ca891adc3fb9ba593795a08aac7bfabcf777a279e15e3b278a96aba98f",
+      "graph_ids": [
+        "f420-msmegmatis-glucose-6-phosphate-oxidation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8631674/"
+      ],
+      "independent_review": "reviews/structured/20261211T050209Z-coenzyme-f420-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/pyridoxamine-5-phosphate.yaml",
+      "record_sha256": "26ec80ec2611e2cccba27a85324b67051c29361f10504696d999ef0c4894c8cf",
+      "graph_ids": [
+        "pmp-ecoli-pdxh-aerobic-oxidation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/7860596/"
+      ],
+      "independent_review": "reviews/structured/20261211T050209Z-pyridoxamine-5-phosphate-causal-independent/review.yaml",
+      "reviewed_revision": "afb52b8b07260b943ad00f310068515974343845",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/25691570/",
+      "artifact_id": "source:valency:pubmed-25691570-json",
+      "artifact_sha256": "f908e85c09fa0bba9719fa8412b04cba3c78ee39681779ac025cf300e3aab09b",
+      "artifact_record_sha256": "867471f21cbc250a8defbd9e0799182972299dcc7f5105cd311bd38b4a5e4b7a",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8631674/",
+      "artifact_id": "source:valency:pubmed-8631674-json",
+      "artifact_sha256": "17bf2e1f78f66d08bf803af114178cecd6d6184445f9c2c6108d5fdce1ebaeaf",
+      "artifact_record_sha256": "bd7dae9e2546c849a07b23664d47e4a1eb7f6d0ae30e5884c839443011b05ac2",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/7860596/",
+      "artifact_id": "source:valency:pubmed-7860596-json",
+      "artifact_sha256": "44ed136699f2d450cadbe289bdd2616dbb189065449fea85fc12c09298635119",
+      "artifact_record_sha256": "d33f2a8420ca436943ce520e4d223ab95c6efea97719dd7205a32a27faf9bfb5",
+      "publication_status": "pending",
+      "inspected": "Primary-study metadata and abstract"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392240/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/25691570/",
+      "artifact_id": "source:web:PMC4392240-selected-text",
+      "artifact_sha256": "2a97a965f1a021653767e795ac3ddbaf9b9c80739ac9148ddc5ba5499b3b4a6c",
+      "artifact_record_sha256": "e63e2b13a9907c8a081a990cda7dccd543e1614263cb541a5c9e8f46aee04f0d",
+      "publication_status": "pending",
+      "inspected": "Selected primary article text: native substrate binding, MCR activity and rapid kinetic procedures; not original HTML or complete publisher article."
+    }
+  ],
+  "scientific_limits": [
+    "F420 is the oxidized electron acceptor in purified M. smegmatis FGD assays. Reduced F420H2 and Fo are distinct species; no particular glutamyl-chain length is assigned.",
+    "PMP is a substrate of FMN-containing PdxH in the selected assay, not its bound catalytic cofactor. The authors favor PNP as the physiological substrate.",
+    "CoB binds productively after methyl-SCoM is already bound to active MCR; the reverse binding order is inhibitory. Detailed nickel intermediates and atomic electron transfer are not encoded."
+  ],
+  "access_limitations": [
+    "F420 and PMP graphs are scoped to inspected primary abstracts. CoB uses the primary abstract and selected full-text passages from PMC.",
+    "Selected artifacts are registered locally with receipt-specific publication status. Pending Drive publication is not successful sharing."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "afb52b8b07260b943ad00f310068515974343845"
+  }
+}

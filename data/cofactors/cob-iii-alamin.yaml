@@ -51,6 +51,66 @@
       "action": "EDIT",
       "summary": "Harmonize cob(III)alamin category to PROSTHETIC_GROUP matching cob(I)/(II)alamin (R2-m2)",
       "history_file": "history/records/cob-iii-alamin/2026-12-10T065519Z-antigravity-curator-12469f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:06Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/cob-iii-alamin/2026-12-11T071906Z-codex-causal-curator-bafd83.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:07:34Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/cob-iii-alamin/2026-12-12T040734Z-codex-pr23-curator-5843d7.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cobiii-salmonella-pdus-reduction",
+      "title": "PduS reduces the Co(III) cobalamin center of hydroxocobalamin",
+      "organism": "Salmonella enterica PduS expressed in Escherichia coli",
+      "context": "Anaerobically purified His6-tagged PduS with NADH and hydroxocobalamin in a spectrophotometric reduction assay.",
+      "limitations": [
+        "The anchor denotes the Co(III) cobalamin reference core within hydroxocobalamin, the actual assay substrate. The hydroxyl axial ligand is not part of the bare reference formula and is not silently equated with cyanide or an adenosyl ligand.",
+        "The product is cob(II)alamin, not cob(I)alamin or adenosylcobalamin. Subsequent reduction and adenosylation are distinct reactions.",
+        "The measured relation is an in vitro reduction with NADH. It does not establish binding geometry, the full ligand/protonation trajectory, or a growth benefit from supplying an isolated reference core."
+      ],
+      "nodes": [
+        {
+          "id": "cobiii",
+          "label": "Hydroxocobalamin supplied to the PduS assay",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:28911",
+          "chemical_id": "CHEBI:27786"
+        },
+        {
+          "id": "cobii",
+          "label": "Cob(II)alamin reduction product",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:16304"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cobiii-to-cobii",
+          "subject": "cobiii",
+          "relation": "CONVERTED_TO",
+          "object": "cobii",
+          "statement": "Purified PduS with NADH reduces hydroxocobalamin, carrying the Co(III) cobalamin center, to cob(II)alamin in the reported solution assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20656910/",
+              "title": "Characterization of the PduS cobalamin reductase of Salmonella enterica and its role in the Pdu microcompartment.",
+              "claim": "The cob(III)alamin reductase assay monitors hydroxocobalamin conversion to cob(II)alamin by the change in absorbance at 525 nm.",
+              "locator": "Methods, cobalamin reductase assays; Results, purification and activity; Table 2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

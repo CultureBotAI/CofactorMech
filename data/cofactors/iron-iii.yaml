@@ -101,6 +101,57 @@
       "action": "EDIT",
       "summary": "Remove spurious ChEBI database_accessions MetaCyc enzyme-complex citation (M1)",
       "history_file": "history/records/iron-iii/2026-12-10T062948Z-antigravity-curator-518fd6.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:25:35Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-iii/2026-12-11T062535Z-codex-causal-curator-b98cae.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferric-iron-acinetobacter-pcd-binding",
+      "title": "Ferric iron is coordinated in bacterial protocatechuate dioxygenase",
+      "organism": "Acinetobacter strain ADP1 protocatechuate 3,4-dioxygenase",
+      "context": "Crystallographic and optical characterization of the native enzyme and ligand complexes, including the native preparation at pH 8.5.",
+      "limitations": [
+        "The anchor is the enzyme-coordinated non-heme Fe(III) center, not free aqueous ferric ion or a heme/iron-sulfur cluster.",
+        "The stated five-coordinate environment concerns the native pH 8.5 structure; acidification and added substrate or inhibitors alter its coordination.",
+        "Static coordination does not itself measure oxygen activation, aromatic-ring cleavage or universal catalytic sufficiency of ferric iron."
+      ],
+      "nodes": [
+        {
+          "id": "feiii",
+          "label": "Protein-associated non-heme ferric iron",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29034"
+        },
+        {
+          "id": "pcd",
+          "label": "Acinetobacter ADP1 protocatechuate 3,4-dioxygenase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pcd-ferric-coordination",
+          "subject": "feiii",
+          "relation": "BINDS",
+          "object": "pcd",
+          "statement": "The native enzyme at pH 8.5 coordinates Fe(III) through two tyrosine and two histidine residues plus a hydroxide ligand.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10891075/",
+              "title": "Structure of Acinetobacter strain ADP1 protocatechuate 3, 4-dioxygenase at 2.2 A resolution: implications for the mechanism of an intradiol dioxygenase.",
+              "claim": "The structure assigns the ferric active-site ligands and distinguishes the pH-dependent and exogenous-ligand complexes.",
+              "locator": "Abstract, native pH 8.5 ferric-site coordination and comparison with other complexes"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

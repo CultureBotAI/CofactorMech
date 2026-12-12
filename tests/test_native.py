@@ -6,6 +6,7 @@ from copy import deepcopy
 from pathlib import Path
 
 import pytest
+from jsonschema import ValidationError
 from kg_microbe_history.scaffold import build_record
 
 from cofactormech.cli import new_history
@@ -49,6 +50,130 @@ def link(record):
 def test_valid_overlap_and_provisional_link(record, link):
     record["related_records"] = [link]
     validate_record(record)
+
+
+@pytest.fixture
+def graph(record):
+    graph = {
+        "id": "fixture-mechanism", "title": "Synthetic mechanism",
+        "organism": "Synthetic test organism", "context": "In vitro fixture",
+        "limitations": ["Synthetic validation data, not scientific evidence."],
+        "nodes": [
+            {"id": "cofactor", "kind": "COFACTOR", "label": "Fixture cofactor",
+             "chemical_id": record["chemical_id"]},
+            {"id": "reaction", "kind": "PROCESS", "label": "Fixture reaction"},
+        ],
+        "edges": [{"id": "enables", "subject": "cofactor", "relation": "ENABLES",
+                   "object": "reaction", "statement": "Synthetic conditional mechanism",
+                   "evidence_type": "DIRECT_EXPERIMENT", "evidence": deepcopy(record["evidence"])}],
+    }
+    record["causal_graphs"] = [graph]
+    return graph
+
+
+def test_valid_causal_graph(record, graph):
+    validate_record(record)
+
+
+@pytest.mark.parametrize("participant", [None, "CHEBI:999"])
+def test_anchor_can_distinguish_record_reference_from_participant(record, graph, participant):
+    anchor = graph["nodes"][0]
+    anchor["reference_chemical_id"] = anchor.pop("chemical_id")
+    if participant is not None:
+        anchor["chemical_id"] = participant
+    validate_record(record)
+
+
+@pytest.mark.parametrize("invalid", ["other_record", "redundant", "non_anchor", "line_feed"])
+def test_anchor_reference_is_specific_to_owning_record(record, graph, invalid):
+    anchor, process = graph["nodes"]
+    anchor["reference_chemical_id"] = anchor.pop("chemical_id")
+    if invalid == "other_record":
+        anchor["reference_chemical_id"] = "CHEBI:999"
+    elif invalid == "redundant":
+        anchor["chemical_id"] = record["chemical_id"]
+    elif invalid == "non_anchor":
+        process["reference_chemical_id"] = record["chemical_id"]
+    else:
+        anchor["reference_chemical_id"] += "\n"
+    with pytest.raises((ValidationError, ValueError)):
+        validate_record(record)
+
+
+@pytest.mark.parametrize("location", ["graph", "node", "edge", "chemical_id"])
+def test_causal_graph_identifiers_reject_trailing_line_feed(record, graph, location):
+    product = graph["nodes"][1]
+    product.update(id="fixture-product", kind="CHEMICAL", chemical_id="CHEBI:2")
+    edge = graph["edges"][0]
+    edge.update(relation="CONVERTED_TO", object=product["id"])
+    validate_record(record)
+
+    target = {"graph": graph, "node": product, "edge": edge, "chemical_id": product}[location]
+    slot = "chemical_id" if location == "chemical_id" else "id"
+    target[slot] += "\n"
+    if location == "node":
+        edge["object"] = product["id"]
+    with pytest.raises(ValidationError) as error:
+        validate_record(record)
+    assert error.value.validator == "pattern"
+    assert error.value.instance == target[slot]
+
+
+@pytest.mark.parametrize("location", ["graph", "node", "edge", "evidence"])
+def test_causal_graph_schema_is_closed(record, graph, location):
+    targets = {"graph": graph, "node": graph["nodes"][0], "edge": graph["edges"][0],
+               "evidence": graph["edges"][0]["evidence"][0]}
+    targets[location]["unsupported"] = "reject"
+    with pytest.raises(Exception, match="Additional properties"):
+        validate_record(record)
+
+
+@pytest.mark.parametrize("mutation", [
+    "duplicate_graph", "duplicate_node", "duplicate_edge", "duplicate_triple",
+    "missing_anchor", "wrong_species", "dangling", "self_edge", "wrong_direction",
+    "disconnected", "no_edges", "no_evidence", "no_context", "no_limits",
+    "empty_graphs", "protein_chemical_id", "unknown_evidence_type",
+])
+def test_causal_graph_invalid_mutations(record, graph, mutation):
+    edge = graph["edges"][0]
+    if mutation == "duplicate_graph":
+        record["causal_graphs"].append(deepcopy(graph))
+    elif mutation == "duplicate_node":
+        graph["nodes"].append(deepcopy(graph["nodes"][0]))
+    elif mutation in {"duplicate_edge", "duplicate_triple"}:
+        other = deepcopy(edge)
+        if mutation == "duplicate_triple":
+            other["id"] = "other-edge"
+        graph["edges"].append(other)
+    elif mutation == "missing_anchor":
+        graph["nodes"][0]["kind"] = "CHEMICAL"
+    elif mutation == "wrong_species":
+        graph["nodes"][0]["chemical_id"] = "CHEBI:999"
+    elif mutation == "dangling":
+        edge["object"] = "absent"
+    elif mutation == "self_edge":
+        edge["object"] = edge["subject"]
+    elif mutation == "wrong_direction":
+        edge["subject"], edge["object"] = edge["object"], edge["subject"]
+    elif mutation == "disconnected":
+        graph["nodes"].append({"id": "orphan", "kind": "PROCESS", "label": "Orphan"})
+    elif mutation == "no_edges":
+        graph["edges"] = []
+    elif mutation == "no_evidence":
+        edge["evidence"] = []
+    elif mutation == "no_context":
+        del graph["context"]
+    elif mutation == "no_limits":
+        graph["limitations"] = []
+    elif mutation == "empty_graphs":
+        record["causal_graphs"] = []
+    elif mutation == "protein_chemical_id":
+        graph["nodes"][1].update(kind="PROTEIN", chemical_id="CHEBI:1")
+        edge["relation"] = "BINDS"
+    elif mutation == "unknown_evidence_type":
+        edge["evidence_type"] = "GUESS"
+    with pytest.raises(Exception):
+        validate_record(record)
 
 
 @pytest.mark.parametrize("location", ["root", "evidence", "history", "link"])
@@ -133,7 +258,7 @@ def repo(tmp_path):
     return root
 
 
-def test_history_writer_dry_run_apply_and_append_only(repo, record):
+def test_history_writer_dry_run_apply_and_append_only(repo, record, graph):
     import json
     record.pop("curation_history")
     source = repo / "input.yaml"
@@ -165,6 +290,26 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record):
     assert len(list((repo / "history").rglob("*.yaml"))) == 2
 
 
+@pytest.mark.parametrize(("model", "tool"), [(None, "Codex"), ("fixture-model", None)])
+def test_new_ai_history_requires_model_and_harness(repo, record, model, tool):
+    import json
+    record.pop("curation_history")
+    source = repo / "input.yaml"
+    source.write_text(json.dumps(record))
+    args = Namespace(record="data/cofactors/fixture.yaml", input=str(source), actor="fixture agent",
+                     actor_type="ai_agent", summary="Create fixture", details="Fixture only",
+                     action="CREATE", model=model, agent_tool=tool, apply=True)
+    with pytest.raises(ValueError, match="both --model and --agent-tool"):
+        new_history(repo, args)
+    assert not (repo / args.record).exists()
+    assert not list((repo / "history").rglob("*.yaml"))
+    args.model, args.agent_tool = "fixture-model", "Codex"
+    result = new_history(repo, args)
+    history = next(Path(path) for path in result["created"] if "history" in Path(path).parts)
+    actor, = load(history.read_text())["session"]["actors"]
+    assert (actor["type"], actor["model"], actor["agent_tool"]) == ("ai_agent", "fixture-model", "Codex")
+
+
 def test_history_writer_invalid_input_changes_nothing(repo, record):
     import json
     record.pop("curation_history")
@@ -178,6 +323,30 @@ def test_history_writer_invalid_input_changes_nothing(repo, record):
         new_history(repo, args)
     assert not (repo / args.record).exists()
     assert not list((repo / "history").rglob("*.yaml"))
+
+
+def test_history_recipe_preserves_argument_boundaries(tmp_path):
+    import json
+    import os
+    import shutil
+    import sys
+
+    root = Path(__file__).resolve().parents[1]
+    shutil.copyfile(root / "justfile", tmp_path / "justfile")
+    command = tmp_path / "uv"
+    command.write_text(f"#!{sys.executable}\nimport json, sys\n"
+                       "from pathlib import Path\n"
+                       "Path('received.json').write_text(json.dumps(sys.argv[1:]))\n")
+    command.chmod(0o755)
+    args = ["--summary", "Keep spaces; and literal $(touch injected) and `touch injected2`",
+            "--details", "Quoted 'text' with \"double quotes\"\nand newlines", "--actor", "curator"]
+    subprocess.run(["just", "new-history", *args], cwd=tmp_path, check=True,
+                   env={**os.environ, "PATH": str(tmp_path) + os.pathsep + os.environ["PATH"]},
+                   capture_output=True)
+    assert json.loads((tmp_path / "received.json").read_text()) == [
+        "run", "--locked", "cofactormech", "new-history", *args]
+    assert not (tmp_path / "injected").exists()
+    assert not (tmp_path / "injected2").exists()
 
 
 def test_native_ci_runs_required_gate_on_pr_push_and_merge_group():

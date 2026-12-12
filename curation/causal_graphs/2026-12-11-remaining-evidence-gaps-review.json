@@ -1,0 +1,72 @@
+{
+  "review_type": "independent_advisory_evidence_gap_report",
+  "finished_at": "2026-12-11T07:46:36.677519+00:00",
+  "source_commit": "ff2f0b388743834ad1b065ac90c3d4970831ab0c",
+  "report": ".temp/causal-expansion-20261211/remaining-six-gaps-draft.md",
+  "report_sha256": "d99580f51f898c8646254c92779270bf132c2236f1c8ee03a46575c2ac633b6a",
+  "scope": "The proposed six-record evidence-gap report and its coverage/identity reasoning only. Not a full scientific review of the six legacy records or their cross-corpus links; no claim of exhaustive worldwide absence.",
+  "independence": "Reviewer did not author or edit the report, records, source projections, or history.",
+  "verdict": "supported_with_explicit_scope_limits",
+  "confirmed_findings": [],
+  "population": {
+    "tracked_native_records_at_pin": 122,
+    "records_with_graphs": 116,
+    "graphs": 117,
+    "edges": 161,
+    "graph_free_slugs": [
+      "factor-iiim-cobamide",
+      "heme-d-cis-diol",
+      "heme-d-gamma-spirolactone",
+      "iron-iron-cofactor",
+      "iron-vanadium-cofactor",
+      "mo-mgd"
+    ]
+  },
+  "population_method": "Enumerated tracked data/cofactors YAML blobs at the immutable scientific commit; this is the committed corpus, not a filesystem-absence claim.",
+  "assessments": {
+    "iron-iron-cofactor": "The current retained official ChEBI response has C7H12Fe8NO7S9 and a P-cluster definition, whereas the successful primary 2023 Nature Catalysis extraction identifies eight Fe, nine S, central carbide and homocitrate and distinguishes the P-cluster. Exact identity conflict supports withholding the proposed native cofactor graph.",
+    "iron-vanadium-cofactor": "The official ChEBI response has C7H12Fe7NO7S9V, an unresolved-X definition and nitrogen depiction. PMID28692069 independently supports V7Fe8SC with homocitrate and a bridging ligand described as likely carbonate. The report preserves that qualification and correctly treats composition as more than protonation.",
+    "factor-iiim-cobamide": "The pinned native description and evidence explicitly disclose C5 native lower-base versus C6/base-on ChEBI depiction. The inspected PMID32503839 abstract supports regiospecific lower-ligand biosynthesis; the report does not falsely make it new direct evidence for Co(I) or CoFeSP binding. Existing redox citations are identified as previously curated context, not independently re-reviewed here.",
+    "heme-d-cis-diol": "The pinned selected ChEBI projection classifies CHEBI62811 as ferroheme and diol. The inspected primary 1996 catalase rendered full text identifies cis-hydroxy spirolactone in both organisms and revises the earlier open-diol inference. Those native structures cannot establish a defined Fe(II) open cis-diol preparation.",
+    "heme-d-gamma-spirolactone": "The pinned selected ChEBI projection classifies CHEBI47459 as ferroheme. The primary 1996 study supports the cis-lactone scaffold but describes resting catalase as Fe(III). A generic reduced pyridine spectrum without resolved ring connectivity does not jointly establish Fe(II) and retained native lactone. This is an inspected-evidence gap, not an assertion that a reduced lactone cannot exist.",
+    "mo-mgd": "The successful official CHEBI71343 response defines the mono-MGD dioxo-hydroxo Mo(VI) reference. PMID10095793 abstract identifies MGD by chemical cleavage/TLC and Mo-containing aldehyde oxidoreductase, with preparation-dependent EPR signals, but does not specify the exact terminal coordination asserted by this reference. The report appropriately seeks an explicit experiment or primary author model instead of substituting sulfido or bis-MGD forms."
+  },
+  "sources": [
+    {
+      "path": ".temp/causal-expansion-20261211/remaining-six-primary-evidence.json",
+      "sha256": "078f3ef5716173c10d741590d2c47e8fb194cd2c52b2d1de89048ab9329090e9"
+    },
+    {
+      "path": ".temp/causal-expansion-20261211/valency-28692069.json",
+      "sha256": "2e863f900469d08eca8d6feb6194c7c353be0c6facded1ed7b5aae57bb65fb3f"
+    },
+    {
+      "path": ".temp/causal-expansion-20261211/valency-32503839.json",
+      "sha256": "3155732b7619421254e64eb85779dd4731e6c34cb5c135021346990c0d3cdf63"
+    },
+    {
+      "path": ".temp/causal-expansion-20261211/heme-d-1996-primary.json",
+      "sha256": "852508b4c787d175a97afa5fc75921bd905e19a779b5f28dd0f4465741ade18b"
+    },
+    {
+      "path": ".temp/causal-expansion-20261211/gap-mgd-identity-web.json",
+      "sha256": "d25cbb297341ac76ba585072abf478773a03ae88743fb5567a408d8568e9dad4"
+    },
+    {
+      "path": ".temp/causal-expansion-20261211/batch18-thf-lipoamide-metallocluster-chebi.json",
+      "sha256": "3e954556e77da477d5243d1c0c56c3bb858accfeb3ec9cee14ec3aa25efae522"
+    },
+    {
+      "path": ".temp/causal-expansion-20261211/valency-10095793.json",
+      "sha256": "028e54df096e066dab7750239c661f6e76865242340b17286bb1648e70170e82"
+    }
+  ],
+  "pinned_projection_sha256": "a90545e6cec930f2c338d8b88ea98223fc75d93a3f9957029e20755a456af0f4",
+  "access_limits": [
+    "Failed PMC7397103 and PMC5563456 entries in the primary extraction were excluded; the corresponding successful PubMed abstracts were read.",
+    "Failed live heme ChEBI opens were excluded; heme classification was verified from the pinned selected factual projections with original retrieval dates and source hashes.",
+    "Rendered primary text was inspected, not original PDF image geometry or raw structure/spectroscopy data.",
+    "Source registration receipts for the new gap-report artifacts were not audited in this advisory; the final evidence manifest must claim only verified local registrations and must distinguish pending Drive publication.",
+    "No additional supported exact-identity route was identified within these inspected sources. This is not an exhaustive search result."
+  ]
+}

@@ -132,6 +132,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor riboflavin discovered in exhaustion audit",
       "history_file": "history/records/riboflavin/2026-12-10T054042Z-antigravity-curator-ca5717.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:48:14Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/riboflavin/2026-12-11T054814Z-codex-causal-curator-88b029.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "riboflavin-nqrb-containing-complex",
+      "title": "Riboflavin association depends on NqrB in bacterial Na+-NQR",
+      "organism": "Vibrio cholerae Na+-NQR and defined subcomplexes expressed in a chromosomal nqr deletion host",
+      "context": "Flavin extraction, HPLC, direct TLC of purified complex, and subunit deletion comparisons.",
+      "limitations": [
+        "The protein node is NqrB within the membrane complex. The study did not establish that isolated NqrB is sufficient to bind riboflavin.",
+        "Unphosphorylated riboflavin is distinguished from FAD and the covalently attached FMN-threonine group.",
+        "The extracted riboflavin identity and cofactor association do not fix the bound cofactor redox state throughout the respiratory cycle.",
+        "The graph does not assert that riboflavin binding alone proves electron transfer, sodium pumping, or direct contact with the residues examined by mutagenesis."
+      ],
+      "nodes": [
+        {
+          "id": "riboflavin",
+          "label": "Unphosphorylated riboflavin reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17015"
+        },
+        {
+          "id": "nqrb",
+          "label": "NqrB-containing V. cholerae Na+-NQR membrane complex",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "complex-association",
+          "subject": "riboflavin",
+          "relation": "BINDS",
+          "object": "nqrb",
+          "statement": "Riboflavin associates noncovalently with Na+-NQR preparations that retain NqrB; removing NqrB eliminates the membrane-associated riboflavin signal in the tested subcomplexes.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20558724/",
+              "title": "Localization and function of the membrane-bound riboflavin in the Na+-translocating NADH:quinone oxidoreductase (Na+-NQR) from Vibrio cholerae.",
+              "claim": "Direct TLC excludes liberation of riboflavin from FMN during acid extraction, and HPLC comparisons localize riboflavin association to NqrB-containing subcomplexes.",
+              "locator": "Results, noncovalently bound flavin analysis and subcomplex comparison; Figures 2 and 5; Discussion, NqrB sufficiency limitation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

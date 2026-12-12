@@ -3,6 +3,7 @@ import hashlib
 import json
 import shutil
 import subprocess
+from html import unescape
 from pathlib import Path
 
 import pytest
@@ -46,6 +47,28 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
         assert record["id"] in detail
         for link in record.get("related_records", []):
             assert link["status"] in detail and link["source_version"] in detail
+        graphs = record.get("causal_graphs", [])
+        assert detail.count('class="causal-diagram"') == len(graphs)
+        for graph_num, graph in enumerate(graphs, 1):
+            readable = unescape(detail)
+            assert graph["organism"] in readable
+            for node in graph["nodes"]:
+                anchor = f"record-graph-{graph_num}-node-{node['id']}"
+                assert f'href="#{anchor}"' in detail and f'id="{anchor}"' in detail
+                definition = detail.split(f'<li id="{anchor}">', 1)[1].split("</li>", 1)[0]
+                for field, caption in (("chemical_id", "Participant"), ("reference_chemical_id", "Record reference")):
+                    if field in node:
+                        assert f"{caption} <code>{node[field]}</code>" in definition
+                    else:
+                        assert f"{caption} <code>" not in definition
+            for edge_num, edge in enumerate(graph["edges"], 1):
+                assert f'href="#record-graph-{graph_num}-edge-{edge_num}"' in detail
+                assert f'id="record-graph-{graph_num}-edge-{edge_num}"' in detail
+                assert edge["statement"] in readable
+                for item in edge["evidence"]:
+                    assert item["reference"] in readable
+            for limitation in graph["limitations"]:
+                assert limitation in readable
     build(root)
     assert bytes_tree(output) == first
 
@@ -99,6 +122,35 @@ def test_unsafe_reference_never_becomes_link(url):
                                             reference=url, locator="a&b", source_license="CC0")])
     assert "<script>" not in content and "<img" not in content and "href=" not in content
     assert "&lt;script&gt;" in content
+
+
+def test_evidence_licence_label_requires_a_recorded_licence():
+    citation = dict(title="Example", reference="https://example.org/study",
+                    locator="Figure 2", claim="Reported observation.")
+    evidence = render_environment().get_template("evidence.html").module.evidence
+    assert "<span>Figure 2</span></p>" in evidence([citation])
+    assert "<span>Figure 2</span> · Source licence: CC0</p>" in evidence(
+        [dict(citation, source_license="CC0")])
+
+
+@pytest.mark.parametrize(("head", "valid"), [
+    ("", False), ("<title> \n </title>", False),
+    ("<template><title>Template title</title></template>", False), ("<title>Example</title>", True),
+])
+def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_path, head, valid):
+    page = '<html lang="en"><head>{}</head><body><main><h1>Example</h1>{}</main></body></html>'
+    index = tmp_path / "index.html"
+    index.write_text(page.format("<title>Catalogue</title>", ""))
+    record = tmp_path / "record.html"
+    record.write_text(page.format(head, "<svg><title>Diagram</title></svg>"))
+    manifest = {"record_count": 1, "files_sha256": {
+        path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (record, index)}}
+    (tmp_path / "site-manifest.json").write_text(json.dumps(manifest))
+    if valid:
+        assert check_site(tmp_path)["pages"] == 2
+    else:
+        with pytest.raises(ValueError, match="incomplete page landmarks"):
+            check_site(tmp_path)
 
 
 def test_link_and_manifest_binding(built):

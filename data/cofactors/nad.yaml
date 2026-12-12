@@ -87,6 +87,58 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/nad/2026-11-09T014227Z-cofactor-stream-c-12d87d.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:54:37Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/nad/2026-12-10T085437Z-codex-01fb0d.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nad-bsubtilis-glucose-dehydrogenase",
+      "title": "NAD+ supports glucose dehydrogenase activity in a bacterial enzyme assay",
+      "organism": "Bacillus subtilis glucose dehydrogenase expressed in Escherichia coli",
+      "context": "Purified recombinant enzyme from plasmid prL7; kinetic characterization with NAD+ and D-glucose at pH 8.0.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "The anchor is oxidized NAD+, not NADH or NADP+.",
+        "The graph concerns glucose dehydrogenase activity with D-glucose and does not establish a whole-cell redox or growth effect.",
+        "Kinetic constants do not independently establish the atomic binding geometry."
+      ],
+      "nodes": [
+        {
+          "id": "nad",
+          "label": "NAD+ supplied to the glucose dehydrogenase assay (reference form)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:15846"
+        },
+        {
+          "id": "glucose-dehydrogenase",
+          "label": "NAD+-dependent glucose dehydrogenase activity with D-glucose",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "nad-dependent-activity",
+          "subject": "nad",
+          "relation": "ENABLES",
+          "object": "glucose-dehydrogenase",
+          "statement": "Purified B. subtilis glucose dehydrogenase uses NAD+ with D-glucose, with measured dependence on both assay substrates.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/1900201/",
+              "title": "Glucose dehydrogenase from Bacillus subtilis expressed in Escherichia coli. I: Purification, characterization and comparison with glucose dehydrogenase from Bacillus megaterium.",
+              "claim": "Limiting Michaelis constants are reported for NAD+ and D-glucose at pH 8.0.",
+              "locator": "Abstract, kinetic characterization"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

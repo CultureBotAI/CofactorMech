@@ -1,0 +1,123 @@
+{
+  "batch_id": "2026-12-10-organic-cofactors-04",
+  "scope": "Eight microbial biochemical causal graphs; prior chemical identities and cross-corpus links retained.",
+  "input_revision": "2e09b4ce05035285ec343d8fd0eaa6eb31538358",
+  "curator": "codex",
+  "status": "curated_pending_independent_scientific_review",
+  "records": [
+    {
+      "path": "data/cofactors/thiamine-diphosphate.yaml",
+      "graph_id": "thdp-zymomonas-reactivation",
+      "scientific_scope": "Purified pyruvate decarboxylase stripped of cofactors by dipicolinic-acid dialysis, then reconstituted with thiamine diphosphate and Mg2+.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/2049073/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-2049073-json",
+          "artifact_sha256": "87a59d5efe8463c814179736d715e8720d5a7a6205ccfd92d9241c9e8d0eedcd"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/pyridoxal-phosphate.yaml",
+      "graph_id": "plp-bstearothermophilus-alanine-racemase",
+      "scientific_scope": "Purified recombinant alanine racemase; PLP resolution/reconstitution and D- to L-alanine activity assays, with maximal reported activity at 50 degrees C.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/3015202/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-3015202-json",
+          "artifact_sha256": "b326d27b16ae0004b1ca4b61c06672d82c248675148ad09ee4d2cd067fdc2cdf"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/biotin.yaml",
+      "graph_id": "biotin-ecoli-bccp-maturation",
+      "scientific_scope": "Overexpressed C-terminal 87-residue biotin carboxyl carrier protein domain (BCCP87); lysate biotinylation with ATP and biotin, and conversion of isolated apo-domain with purified biotin ligase.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/7945216/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-7945216-json",
+          "artifact_sha256": "9210f0a8b3e1dfe98fb63a3087886af9bc588a2d9dae3b7047990e55658a498c"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/fad.yaml",
+      "graph_id": "fad-pcepacia-salicylate-hydroxylase",
+      "scientific_scope": "Purified salicylate hydroxylase apoenzyme prepared by dialysis; FAD-binding and hydroxylase-activity recovery measurements at 6 and 23 degrees C.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/6693380/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-6693380-json",
+          "artifact_sha256": "3ddcf5a49bf20ee768a360ba58246171930f4595d236a6c22b8550b08ac0ab07"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/fmn.yaml",
+      "graph_id": "fmn-ecoli-nfsa-product-scope",
+      "scientific_scope": "Purified NfsA reconstituted with native FMN or redox-tuned variants; the graph represents the native-FMN condition with 4-nitroacetophenone.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/41779958/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-41779958-json",
+          "artifact_sha256": "5e95a34740b4ac9eef303973fed7f4ca36c39f436678e93f62c3a5559a559e89"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/coenzyme-m.yaml",
+      "graph_id": "com-mbarkeri-methylation",
+      "scientific_scope": "Biochemical characterization of the two methylcobamide:coenzyme M methyltransferases with methylcobalamin as methyl donor.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-8702528-json",
+          "artifact_sha256": "17d06dac3bd63991d192a738f0d758d63f280fed76d24dad43888897726c4510"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/coenzyme-a.yaml",
+      "graph_id": "coa-mthermophila-acetyl-transfer",
+      "scientific_scope": "Kinetic characterization of recombinant phosphotransacetylase and site-specific variants; the graph represents the unaltered enzyme reaction in the acetyl-CoA-forming direction.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/9401029/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-9401029-json",
+          "artifact_sha256": "de0c11e9cbae74abe3cb6974cb7b9e895587407d6dfd187f828bef368d49b770"
+        }
+      ]
+    },
+    {
+      "path": "data/cofactors/nad.yaml",
+      "graph_id": "nad-bsubtilis-glucose-dehydrogenase",
+      "scientific_scope": "Purified recombinant enzyme from plasmid prL7; kinetic characterization with NAD+ and D-glucose at pH 8.0.",
+      "sources": [
+        {
+          "reference": "https://pubmed.ncbi.nlm.nih.gov/1900201/",
+          "inspected": "Primary-study abstract",
+          "artifact_id": "source:valency:pubmed-1900201-json",
+          "artifact_sha256": "0e217db106f640f2a92f02486117f22929d4f3cc95c1fbda8befa36956864aee"
+        }
+      ]
+    }
+  ],
+  "scientific_limits": [
+    "Every edge is restricted to the named assay or preparation.",
+    "Reference-form ChEBI anchors do not assert resolved solution or bound protonation.",
+    "No unmeasured whole-cell phenotype or complete pathway flux is inferred."
+  ],
+  "access_limitations": [
+    "Selected primary abstracts were read via CBORG Valency and cross-checked where accessible through PubMed/PMC and Tavily.",
+    "PMC HTML for the ThDP and CoA studies exposed abstracts and scanned/PDF full-text links, not machine-readable experimental sections; the graphs cite abstracts only.",
+    "Shared-literature retrieval and artifact publication receipts are retained privately; pending publication is not reported as shared."
+  ]
+}

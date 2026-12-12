@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/iron-sulfur-3fe-4s.yaml",
+    "slug": "iron-sulfur-3fe-4s"
+  },
+  "session": {
+    "id": "2026-12-11T060528Z-codex-causal-curator-078097",
+    "timestamp": "2026-12-11T06:05:28Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish inorganic cluster cores, protein ligands and observed redox states. Scope structural associations separately from the PFL activase EPR assay and yeast IP6 rescue; distinguish free reference moieties from protein conjugates. Preserve all prior fields and history and state exact chemical-form and assay limitations."
+    }
+  ]
+}

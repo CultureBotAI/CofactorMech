@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/cob-ii-alamin.yaml",
+    "slug": "cob-ii-alamin"
+  },
+  "session": {
+    "id": "2026-12-11T071900Z-codex-causal-curator-944879",
+    "timestamp": "2026-12-11T07:19:00Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish cobalamin oxidation-state transformations and their trapping assays from ligand/core equivalence, and divinyl pigments in enriched antenna preparations from atomic binding-site claims. Preserve all prior fields and history, and retain exact species, chemical-form, and assay limitations."
+    }
+  ]
+}

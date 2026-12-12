@@ -94,6 +94,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/magnesium/2026-12-10T053018Z-antigravity-curator-ef9f29.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:18:13Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add experimentally scoped microbial quinoprotein causal graph",
+      "history_file": "history/records/magnesium/2026-12-11T041813Z-codex-causal-curator-f7038c.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "magnesium-acalcoaceticus-mgdh-reconstitution",
+      "title": "Mg2+ supports PQQ-dependent reconstitution of membrane glucose dehydrogenase",
+      "organism": "Acinetobacter calcoaceticus membrane-integrated glucose dehydrogenase expressed in Escherichia coli",
+      "context": "Apoenzyme solubilized with Triton X-100 and purified; reconstitution with stoichiometric PQQ in the presence of Mg2+, evaluated in the enzyme activity assay.",
+      "limitations": [
+        "This membrane-integrated enzyme is distinct from the soluble glucose dehydrogenase that uses calcium in the companion studies.",
+        "PQQ and the assay electron-acceptor conditions are required; magnesium alone is not asserted sufficient to restore activity.",
+        "The study distinguishes anomalous and normal holoenzyme preparations with different reactivity outside the dye-linked assay. Recovery in that assay is not equated with unrestricted glucose turnover.",
+        "The graph does not assert atomic magnesium coordination, a physiological magnesium requirement, or a cellular growth phenotype."
+      ],
+      "nodes": [
+        {
+          "id": "magnesium",
+          "label": "Supplied Mg2+",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:18420"
+        },
+        {
+          "id": "reconstitution",
+          "label": "PQQ-dependent recovery of membrane glucose dehydrogenase assay activity",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "magnesium-supported-reconstitution",
+          "subject": "magnesium",
+          "relation": "ENABLES",
+          "object": "reconstitution",
+          "statement": "In the presence of Mg2+, stoichiometric PQQ reconstitutes the purified apoenzyme to full activity in the reported assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9578566/",
+              "title": "Reconstitution of membrane-integrated quinoprotein glucose dehydrogenase apoenzyme with PQQ and the holoenzyme's mechanism of action.",
+              "claim": "The purified apoenzyme is reconstituted with PQQ and magnesium; the source separately describes unusual glucose reactivity outside assay conditions.",
+              "locator": "Abstract, apoenzyme reconstitution and distinction between assay activity and holoenzyme reactivity"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

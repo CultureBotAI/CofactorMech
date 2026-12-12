@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from cofactormech.site_diagram import diagram_layout
 from cofactormech.validate import load, validate_repository
 
 PROJECT = "CofactorMech"
@@ -49,7 +50,7 @@ def label(value: str) -> str:
 def render_environment() -> Environment:
     env = Environment(loader=FileSystemLoader(PACKAGE / "site_templates"),
                       autoescape=select_autoescape(["html"]))
-    env.filters.update(label=label, safe_url=safe_url)
+    env.filters.update(label=label, safe_url=safe_url, diagram_layout=diagram_layout)
     return env
 
 
@@ -62,6 +63,7 @@ class PageParser(HTMLParser):
         self.h1_count = 0
         self.language = None
         self.title = False
+        self._head_elements = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -73,10 +75,25 @@ class PageParser(HTMLParser):
             self.language = attrs.get("lang")
         self.main_count += tag == "main"
         self.h1_count += tag == "h1"
-        self.title |= tag == "title"
+        if tag == "head":
+            self._head_elements = []
+        elif tag == "body":
+            self._head_elements = None
+        elif self._head_elements is not None and tag not in {"base", "link", "meta"}:
+            self._head_elements.append(tag)
         for attr in ("href", "src"):
             if attrs.get(attr):
                 self.links.append(attrs[attr])
+
+    def handle_endtag(self, tag):
+        if tag == "head":
+            self._head_elements = None
+        elif self._head_elements and self._head_elements[-1] == tag:
+            self._head_elements.pop()
+
+    def handle_data(self, data):
+        if self._head_elements == ["title"] and data.strip():
+            self.title = True
 
 
 def check_site(output: Path) -> dict:

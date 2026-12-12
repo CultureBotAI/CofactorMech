@@ -24,8 +24,9 @@ test: prepare-review-sources
 check-vendored:
     bash scripts/check_vendored_sync.sh
 
+[positional-arguments]
 new-history *args:
-    uv run --locked cofactormech new-history {{args}}
+    uv run --locked cofactormech new-history "$@"
 
 validate-history:
     uv run --locked cofactormech validate

@@ -60,6 +60,65 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/iron-sulfur-8fe-7s/2026-12-10T053135Z-antigravity-curator-e1a1e3.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:43Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-sulfur-8fe-7s/2026-12-11T060543Z-codex-causal-curator-d175e8.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:30Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-8fe-7s/2026-12-12T040930Z-codex-pr23-curator-14e537.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nitrogenase-p-cluster-association",
+      "title": "The eight-iron seven-sulfur P-cluster associates with bacterial MoFe protein",
+      "organism": "Azotobacter vinelandii",
+      "context": "MoFe-protein structures refined at 2.0 angstrom in oxidized and native/dithionite-reduced preparations, with EPR characterization of the crystals.",
+      "limitations": [
+        "The CHEBI:21143 anchor denotes the named eight-iron/seven-inorganic-sulfur P-cluster core. Its legacy ligand-inclusive formula is not used as an independent measurement of core composition or of protein-ligand stoichiometry in both states.",
+        "The P-cluster is distinct from the FeMo cofactor in the same protein. Both redox preparations contain an eight-iron/seven-sulfur core, but their protein coordination differs.",
+        "The oxidized structure additionally coordinates Ser-beta188 oxygen and the Cys-alpha88 backbone amide; these contacts are absent in the native state.",
+        "The primary abstract supports static structures and redox assignments. Its proposed coupling of electron and proton transfer is not encoded as a directly measured catalytic step."
+      ],
+      "nodes": [
+        {
+          "id": "p-cluster",
+          "label": "Protein-bound [8Fe-7S] P-cluster core",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:21143"
+        },
+        {
+          "id": "mofe",
+          "label": "A. vinelandii nitrogenase MoFe protein",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "p-cluster-protein-association",
+          "subject": "p-cluster",
+          "relation": "BINDS",
+          "object": "mofe",
+          "statement": "An eight-iron/seven-sulfur P-cluster is coordinated within A. vinelandii MoFe protein in the reported oxidized and native structures.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9063865/",
+              "title": "Redox-dependent structural changes in the nitrogenase P-cluster.",
+              "claim": "EPR-characterized crystal structures resolve the P-cluster core in both states and show redox-dependent changes in protein coordination.",
+              "locator": "Abstract, two oxidation-state structures and P-cluster composition"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

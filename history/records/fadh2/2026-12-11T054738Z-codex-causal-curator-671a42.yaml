@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/fadh2.yaml",
+    "slug": "fadh2"
+  },
+  "session": {
+    "id": "2026-12-11T054738Z-codex-causal-curator-671a42",
+    "timestamp": "2026-12-11T05:47:38Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "details": "Distinguish reduced-flavin supply, oxidized prenyl-FMN, free NPN activation and protein-associated flavin groups. Preserve all prior fields and history and state exact chemical-form and assay limitations."
+    }
+  ]
+}

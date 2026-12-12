@@ -85,6 +85,58 @@
       "action": "EDIT",
       "summary": "Ground F420 hydride transfer in archaeal Mtd and qualify its PhrA annotation",
       "history_file": "history/records/coenzyme-f420/2026-12-10T224102Z-codex-reviewer-5c5733.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:45:54Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial coenzyme causal graph",
+      "history_file": "history/records/coenzyme-f420/2026-12-11T044554Z-codex-causal-curator-2045d3.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "f420-msmegmatis-glucose-6-phosphate-oxidation",
+      "title": "Oxidized F420 accepts electrons during bacterial glucose-6-phosphate oxidation",
+      "organism": "Mycobacterium smegmatis F420-dependent glucose-6-phosphate dehydrogenase",
+      "context": "Purified native enzyme assayed with glucose-6-phosphate and F420; cofactor specificity and apparent substrate affinities characterized.",
+      "limitations": [
+        "The anchor denotes the oxidized polyglutamylated F420 reference family. The inspected abstract does not assign a particular glutamyl-chain length or solution protonation.",
+        "Oxidized F420 is the electron acceptor in this assay; reduced F420H2 and the unmodified Fo chromophore are distinct species.",
+        "Glucose-6-phosphate and the purified enzyme are required. The graph does not assign an unmeasured cellular growth phenotype or downstream product stoichiometry.",
+        "The reported inability to use NAD or NADP concerns this preparation; it does not establish universal cofactor selectivity for every homolog."
+      ],
+      "nodes": [
+        {
+          "id": "f420",
+          "label": "Oxidized F420 (reference family)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:133980"
+        },
+        {
+          "id": "oxidation",
+          "label": "Purified FGD-catalyzed glucose-6-phosphate oxidation",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "f420-electron-acceptor",
+          "subject": "f420",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "F420 serves as the electron acceptor supporting glucose-6-phosphate dehydrogenase activity in the purified M. smegmatis enzyme assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8631674/",
+              "title": "Purification of a novel coenzyme F420-dependent glucose-6-phosphate dehydrogenase from Mycobacterium smegmatis.",
+              "claim": "The purified enzyme depends on F420 as electron acceptor; cofactor and glucose-6-phosphate affinities were measured.",
+              "locator": "Abstract, F420 electron-acceptor specificity and purified enzyme kinetics"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

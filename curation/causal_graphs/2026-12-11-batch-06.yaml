@@ -1,0 +1,186 @@
+{
+  "batch_id": "2026-12-11-corrinoid-nicotinamide-06",
+  "input_revision": "f45ae0fd918df07a80557efd22e5d8606ecb50af",
+  "scope": "Eight graphs across seven previously graph-free records; graph additions and append-only history only. Existing record identity and cross-corpus links are retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/adenosylcobalamin.yaml",
+      "record_sha256": "7c70534793a9fe45c468365e47a0852b4b8cc2f336f725abbfcab729e08f0c51",
+      "graph_ids": [
+        "adocbl-kpneumoniae-reactivation",
+        "adocbl-salmonella-double-mutant-growth"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+        "https://pubmed.ncbi.nlm.nih.gov/11470792/"
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-adenosylcobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/adenosylpseudocobalamin.yaml",
+      "record_sha256": "e082ba888f770661850b1de0f8d04a69f29fbda8300d55309a480b800d430766",
+      "graph_ids": [
+        "adopseudocbl-rsphaeroides-cbiz-cleavage"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19889098/"
+      ],
+      "independent_review": "reviews/structured/20261211T041256Z-adenosylpseudocobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/cob-i-alamin.yaml",
+      "record_sha256": "10b4d72b98f5aad25a237ded59abab2b93c4a044749c1e9bc07276b4a81e28af",
+      "graph_ids": [
+        "cobi-salmonella-pduo-adenosylation"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11160088/"
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-cob-i-alamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/methylcobalamin.yaml",
+      "record_sha256": "718d9610983543bf021ab578ed04c4344dfbf86c8f6d447c1aef81d33ad2cad7",
+      "graph_ids": [
+        "methylcbl-mbarkeri-methyl-transfer"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8702528/"
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-methylcobalamin-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/nadh.yaml",
+      "record_sha256": "c228354a78813e38bd10421ca71a0b3f641e7e81b26189004b5c00e4c8aa9a6b",
+      "graph_ids": [
+        "nadh-ecoli-nfsa-nitrofurazone"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/35648111/"
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-nadh-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/nadp.yaml",
+      "record_sha256": "2d1261505218c559a1ecbe1e1ae7dd8796e83e20eb29496cee5308edd54dbf26",
+      "graph_ids": [
+        "nadp-ecoli-nfsa-product-inhibition"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/35648111/"
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-nadp-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/nadph.yaml",
+      "record_sha256": "d2dd38870a3f3efcddb056da55c06552709a056b50cd7aef8a0277f7a9106a09",
+      "graph_ids": [
+        "nadph-ecoli-nfsa-nitrofurazone"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/35648111/"
+      ],
+      "independent_review": "reviews/structured/20261211T041154Z-nadph-causal-independent/review.yaml",
+      "reviewed_revision": "48d2a331486389bff6a692edc742e15df736a990",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+      "artifact_id": "source:valency:pubmed-11160088-json",
+      "artifact_sha256": "c7f5a08cc74de766e0df7297be2e47aa8ab99bf2aada9439d860f7e306b11dca",
+      "inspected": "Primary-study abstract and metadata",
+      "publication_status": "reused_registered_artifact; current_publication_not_reverified"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11470792/",
+      "artifact_id": "source:valency:pubmed-11470792-json",
+      "artifact_sha256": "e1441b101dc9199c13f6b1196959854065dd3b5ba65f2af515a67e825d2b5452",
+      "inspected": "Primary-study abstract and metadata",
+      "publication_status": "reused_registered_artifact; current_publication_not_reverified"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+      "artifact_id": "source:valency:pubmed-8702528-json",
+      "artifact_sha256": "17d06dac3bd63991d192a738f0d758d63f280fed76d24dad43888897726c4510",
+      "inspected": "Primary-study abstract and metadata",
+      "publication_status": "reused_registered_artifact; current_publication_not_reverified"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19889098/",
+      "artifact_id": "source:valency:pubmed-19889098-json",
+      "artifact_sha256": "ef18854843e51f4d47fb0822aece4871feca0c3f095ab771a78816e38de14dbf",
+      "inspected": "Primary-study abstract and metadata",
+      "publication_status": "pending",
+      "artifact_record_sha256": "4eff0b305e8a166353409289ccd5f8d8b4495307aea893ed8594116c566768c3"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/35648111/",
+      "artifact_id": "source:valency:pubmed-35648111-json",
+      "artifact_sha256": "c22cf0b6c4a7c674a879ebe3118f472274499ec556a8acc0137d390e3fb959bc",
+      "inspected": "Primary-study abstract and metadata",
+      "artifact_record_sha256": "fb86447ab81c3abd9b9352a745e509161cdf4db35d32b2f2f112ef94a0f1d4d6",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC95042/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/11160088/",
+      "artifact_sha256": "8c281d95e59d2d3a3cd680871ca8c7d752a60f3cbfda16b5e067261df3f37c49",
+      "inspected": "Full text: relevant methods, results and figure/table captions; no extrapolation from discussion models to direct experimental edges.",
+      "publication_status": "retained_previous_acquisition; publication_not_reverified"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062942/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/19889098/",
+      "artifact_id": "source:tavily:PMC3062942-text",
+      "artifact_sha256": "061613823f64012e95c93030713f64133e4f5e351a2ba700f3d9b314ae0e5716",
+      "inspected": "Full text: relevant methods, results and figure/table captions; no extrapolation from discussion models to direct experimental edges.",
+      "artifact_record_sha256": "fce94d662aa2388478fba9a60ae6f84c40bfa4f23ce37606da3cb7ac87b25381",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9912195/",
+      "publication_reference": "https://pubmed.ncbi.nlm.nih.gov/35648111/",
+      "artifact_id": "source:tavily:PMC9912195-text",
+      "artifact_sha256": "8c8060662f54c50a67a6e5f1d5e623521bdb3bc26bb60d9bbe0a9fd1baee9dba",
+      "inspected": "Full text: relevant methods, results and figure/table captions; no extrapolation from discussion models to direct experimental edges.",
+      "artifact_record_sha256": "17a0e43b95133a5a96a770d068f737dcdd05b3526148b402117c5f5d3ca99dd5",
+      "publication_status": "pending"
+    }
+  ],
+  "scientific_limits": [
+    "Chemical species, redox states, ligand changes and unresolved reference-form protonation remain explicit.",
+    "Purified-enzyme assays are not extrapolated to intracellular flux or growth; the separately measured Salmonella supplementation experiment is identified.",
+    "NADP+ inhibition and partial structural binding are distinct from NADH/NADPH reducing activity. Molecular dynamics and proposed alternating-site models are excluded from direct-experiment edges."
+  ],
+  "access_limitations": [
+    "Selected full text is retained privately. Shared-library pending receipts mean durable local acquisition, not successful Drive publication."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "48d2a331486389bff6a692edc742e15df736a990"
+  }
+}

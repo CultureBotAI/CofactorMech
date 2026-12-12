@@ -64,6 +64,107 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/3-hydroxyechinenone/2026-12-10T053742Z-antigravity-curator-4facc5.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:07:55Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial photosynthetic pigment causal graph",
+      "history_file": "history/records/3-hydroxyechinenone/2026-12-11T050755Z-codex-causal-curator-d8fb56.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "hydroxyechinenone-synechocystis-ocp-photoactivation",
+      "title": "OCP-bound hydroxyechinenone participates in blue-green light photoactivation",
+      "organism": "Synechocystis sp. PCC 6803",
+      "context": "Purified His-tagged OCP predominantly containing 3-prime-hydroxyechinenone, spectroscopy under blue-green illumination, and fluorescence-quenching comparisons of wild type and OCP mutants.",
+      "limitations": [
+        "The anchor is 3-prime-hydroxyechinenone (CHEBI:80214), not echinenone or a differently hydroxylated carotenoid. The purification is described as mainly containing this pigment, not as a chemically pure free-pigment intervention.",
+        "Photoactivation is measured in pigment-bound OCP. Neither free pigment sufficiency nor a unique atomic rearrangement or cis-trans reaction is claimed.",
+        "The connection from photoactivation to cellular fluorescence quenching is the authors' interpretation of spectroscopy and mutant comparisons. Phycobilisomes and a functional protein interaction surface are also required.",
+        "Photoconversion is not universally sufficient for quenching: the later R155L study separates these responses. The downstream edge is restricted to the functional wild-type OCP context.",
+        "The graph does not encode the 2008 paper's proposed atomic quenching pathway or its hypothesized phycobilisome docking site as established mechanism."
+      ],
+      "nodes": [
+        {
+          "id": "hecn",
+          "label": "3-prime-Hydroxyechinenone",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:80214"
+        },
+        {
+          "id": "ocp",
+          "label": "Functional wild-type-sequence orange carotenoid protein",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "activation",
+          "label": "Blue-green-light-induced orange-to-red OCP photoconversion",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "quenching",
+          "label": "OCP-dependent phycobilisome-associated fluorescence quenching in cells",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ocp-binding",
+          "subject": "hecn",
+          "relation": "BINDS",
+          "object": "ocp",
+          "statement": "3-prime-Hydroxyechinenone is the predominant carotenoid bound by the isolated Synechocystis OCP preparation.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/18687902/",
+              "title": "A photoactive carotenoid protein acting as light intensity sensor.",
+              "claim": "Purified His-tagged OCP mainly binds hydroxyechinenone; spectroscopy examines its bound-carotenoid state.",
+              "locator": "Results, OCP isolation and pigment identity; Fig. 4 and accompanying Raman analysis"
+            }
+          ]
+        },
+        {
+          "id": "protein-photoactivation",
+          "subject": "ocp",
+          "relation": "ENABLES",
+          "object": "activation",
+          "statement": "Pigment-bound OCP undergoes reversible orange-to-red photoconversion under blue-green illumination.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/18687902/",
+              "title": "A photoactive carotenoid protein acting as light intensity sensor.",
+              "claim": "Visible absorption and time-resolved spectroscopy show light-induced photoconversion and dark recovery in purified OCP.",
+              "locator": "Results, Fig. 2 and Fig. 5"
+            }
+          ]
+        },
+        {
+          "id": "activation-quenching",
+          "subject": "activation",
+          "relation": "ENABLES",
+          "object": "quenching",
+          "statement": "Accumulation of photoactivated red OCP enables the quenching response in the functional wild-type protein context, as inferred from cellular spectra and OCP mutant comparisons.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/18687902/",
+              "title": "A photoactive carotenoid protein acting as light intensity sensor.",
+              "claim": "Red OCP accumulates under quenching conditions; the W110S mutant strongly impairs photoconversion and fluorescence quenching despite abundant protein.",
+              "locator": "Results, Fig. 1C and Fig. 3B-D; Discussion, active red OCP interpretation"
+            },
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/20368334/",
+              "title": "Structural determinants underlying photoprotection in the photoactive orange carotenoid protein of cyanobacteria.",
+              "claim": "The R155L OCP mutant photoconverts but does not induce fluorescence quenching, bounding the earlier active-red-form interpretation to a functional protein context.",
+              "locator": "Results and Discussion: Additional Structural Implications for Function of the OCP; Fig. 6"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

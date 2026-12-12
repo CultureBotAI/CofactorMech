@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/adenosylcobalamin.yaml",
+    "slug": "adenosylcobalamin"
+  },
+  "session": {
+    "id": "2026-12-11T040057Z-codex-causal-curator-970ce2",
+    "timestamp": "2026-12-11T04:00:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-causal-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add evidence-backed microbial corrinoid causal graph",
+      "details": "Add organism- and assay-bounded directed graph evidence; preserve existing scientific fields and history. Distinguish chemical identity, redox/ligand states and measured endpoints; see edge-level primary sources and explicit limitations."
+    }
+  ]
+}

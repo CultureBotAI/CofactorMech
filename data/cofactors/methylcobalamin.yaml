@@ -95,6 +95,101 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/methylcobalamin/2026-12-10T053432Z-antigravity-curator-e49167.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:01:11Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial corrinoid causal graph",
+      "history_file": "history/records/methylcobalamin/2026-12-11T040111Z-codex-causal-curator-9417cc.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "methylcbl-mbarkeri-methyl-transfer",
+      "title": "Methylcobalamin donates its methyl group in an archaeal methyltransferase assay",
+      "organism": "Methanosarcina barkeri MT2-A and MT2-M methyltransferase isozymes",
+      "context": "In vitro biochemical characterization with free methylcobalamin and coenzyme M as assay substrates.",
+      "limitations": [
+        "The assay uses free methylcobalamin; this graph does not equate it with every protein-bound methylcobamide carrier.",
+        "The measured apparent Km for methylcobalamin is a kinetic parameter, not an independently measured binding affinity.",
+        "Cob(I)alamin is the identified corrinoid product; the reference-form identifiers do not assign unresolved phosphate protonation.",
+        "Coenzyme M and active MT2 are required. The graph does not establish methane production or whole-cell flux."
+      ],
+      "nodes": [
+        {
+          "id": "methylcbl",
+          "label": "Methylcobalamin methyl donor",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:28115"
+        },
+        {
+          "id": "transfer",
+          "label": "MT2-catalyzed methyl transfer to coenzyme M",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "methyl-com",
+          "label": "S-methyl-coenzyme M",
+          "kind": "CHEMICAL"
+        },
+        {
+          "id": "cobi",
+          "label": "Cob(I)alamin corrinoid product (reference form)",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:15982"
+        }
+      ],
+      "edges": [
+        {
+          "id": "methyl-donor",
+          "subject": "methylcbl",
+          "relation": "ENABLES",
+          "object": "transfer",
+          "statement": "Methylcobalamin supplies the methyl group in the coenzyme-M methylation assays of both MT2 isozymes.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+              "title": "Methylcobamide:coenzyme M methyltransferase isozymes from Methanosarcina barkeri. Physicochemical characterization, cloning, sequence analysis, and heterologous gene expression.",
+              "claim": "Both enzymes catalyze S-methylation of coenzyme M with methylcobalamin as donor.",
+              "locator": "Abstract, methylation and methylcobalamin kinetic measurements"
+            }
+          ]
+        },
+        {
+          "id": "acceptor-product",
+          "subject": "transfer",
+          "relation": "PRODUCES",
+          "object": "methyl-com",
+          "statement": "Methyl transfer S-methylates the coenzyme M acceptor.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+              "title": "Methylcobamide:coenzyme M methyltransferase isozymes from Methanosarcina barkeri. Physicochemical characterization, cloning, sequence analysis, and heterologous gene expression.",
+              "claim": "The assayed reaction is S-methylation of 2-thioethanesulfonate.",
+              "locator": "Abstract, coenzyme M S-methylation"
+            }
+          ]
+        },
+        {
+          "id": "corrinoid-product",
+          "subject": "transfer",
+          "relation": "PRODUCES",
+          "object": "cobi",
+          "statement": "The major identified corrinoid product is cob(I)alamin after loss of the methyl group.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/8702528/",
+              "title": "Methylcobamide:coenzyme M methyltransferase isozymes from Methanosarcina barkeri. Physicochemical characterization, cloning, sequence analysis, and heterologous gene expression.",
+              "claim": "Product identification supports heterolytic cleavage of the donor carbon-cobalt bond.",
+              "locator": "Abstract, cob(I)alamin product identification"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

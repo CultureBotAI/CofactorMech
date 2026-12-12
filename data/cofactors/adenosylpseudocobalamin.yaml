@@ -93,6 +93,79 @@
       "action": "EDIT",
       "summary": "Scope the coenzyme category and cyano-form growth experiments",
       "history_file": "history/records/adenosylpseudocobalamin/2026-12-11T031926Z-codex-9cc9f6.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T04:01:03Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial corrinoid causal graph",
+      "history_file": "history/records/adenosylpseudocobalamin/2026-12-11T040103Z-codex-causal-curator-ada811.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "adopseudocbl-rsphaeroides-cbiz-cleavage",
+      "title": "Bacterial CbiZ cleaves adenosylpseudocobalamin during cobamide remodeling",
+      "organism": "Rhodobacter sphaeroides CbiZ expressed as a recombinant tagged fusion",
+      "context": "Purified N-terminal His6/MBP-CbiZ fusion assayed with 30 micromolar adenosylpseudocobalamin, DTT and CHES buffer at pH 10 and 50 degrees C for 10 minutes.",
+      "limitations": [
+        "Activity was measured with the tagged fusion; removing the tags produced insoluble inactive protein.",
+        "The HPLC work-up converted corrinoids to cyano derivatives. The product node denotes the measured cobyric-acid scaffold, without claiming that this analysis independently resolved its original upper ligand.",
+        "The same paper used cyano corrinoids in growth experiments. This graph does not transfer that phenotype directly to adenosylpseudocobalamin supplementation.",
+        "CbiZ initiates remodeling; its purified reaction is not asserted to complete conversion to adenosylcobalamin."
+      ],
+      "nodes": [
+        {
+          "id": "adopseudo",
+          "label": "Adenosylpseudocobalamin substrate",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:48573"
+        },
+        {
+          "id": "cleavage",
+          "label": "MBP-CbiZ-catalyzed amidohydrolysis",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "cby",
+          "label": "Cobyric-acid corrinoid product identified after cyanation",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "substrate-cleavage",
+          "subject": "adopseudo",
+          "relation": "ENABLES",
+          "object": "cleavage",
+          "statement": "Adenosylpseudocobalamin is a substrate for the purified fusion enzyme in the reported amidohydrolase assay.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19889098/",
+              "title": "The cobinamide amidohydrolase (cobyric acid-forming) CbiZ enzyme: a critical activity of the cobamide remodelling system of Rhodobacter sphaeroides.",
+              "claim": "The enzyme produces cobyric acid from adenosylpseudocobalamin at a measured rate; adenosylcobalamin is not cleaved under the tested conditions.",
+              "locator": "Results: Purified CbiZ cleaves AdopseudoCbl, but not AdoCbl; Figure 3D"
+            }
+          ]
+        },
+        {
+          "id": "cobyric-product",
+          "subject": "cleavage",
+          "relation": "PRODUCES",
+          "object": "cby",
+          "statement": "The cleavage reaction yields a cobyric-acid corrinoid product identified by HPLC after cyano derivatization against an authentic standard.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19889098/",
+              "title": "The cobinamide amidohydrolase (cobyric acid-forming) CbiZ enzyme: a critical activity of the cobamide remodelling system of Rhodobacter sphaeroides.",
+              "claim": "Post-reaction cyanation and chromatographic comparison establish the cobyric-acid product scaffold.",
+              "locator": "Methods: amidohydrolase activity assays and HPLC analysis of products; Figure 3D"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

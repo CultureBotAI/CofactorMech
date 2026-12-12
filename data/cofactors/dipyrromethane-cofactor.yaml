@@ -110,6 +110,86 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/dipyrromethane-cofactor/2026-12-10T053538Z-antigravity-curator-12c3b1.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:28:23Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/dipyrromethane-cofactor/2026-12-11T052823Z-codex-causal-curator-ffd48a.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:07:56Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/dipyrromethane-cofactor/2026-12-12T040756Z-codex-pr23-curator-f59744.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "dipyrromethane-ecoli-hemc-primer",
+      "title": "Enzyme-linked dipyrromethane serves as the bacterial HemC substrate primer",
+      "organism": "Escherichia coli",
+      "context": "Isotopic labeling and NMR of porphobilinogen deaminase, followed by labeled enzyme-intermediate and substrate-analogue experiments.",
+      "limitations": [
+        "CHEBI:42121 is the record reference dipyrromethane structure. The measured enzyme-associated form is covalently cysteine-linked; this graph does not describe a free cofactor add-back or assert that the complete protein conjugate has the same chemical identifier.",
+        "The 1988 binding-site study suggests Cys242 from protein chemistry. The graph records cysteine linkage without making that specific residue assignment more certain than reported.",
+        "The cofactor remains enzyme-associated during turnover and is not treated as the tetrapyrrole product or as a freely consumed pyrrole substrate.",
+        "The paper proposes a broader catalytic scheme. Only the experimentally supported covalent association and substrate-intermediate formation are encoded."
+      ],
+      "nodes": [
+        {
+          "id": "dpm",
+          "label": "Cysteine-linked dipyrromethane cofactor",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:42121"
+        },
+        {
+          "id": "hemc",
+          "label": "Porphobilinogen deaminase with cysteine-linked dipyrromethane",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "intermediate",
+          "label": "Formation of covalent porphobilinogen-derived enzyme intermediates",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cysteine-linkage",
+          "subject": "dpm",
+          "relation": "BINDS",
+          "object": "hemc",
+          "statement": "The dipyrromethane cofactor moiety is covalently linked to a cysteine residue of bacterial porphobilinogen deaminase.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/3042456/",
+              "title": "Identification of a cysteine residue as the binding site for the dipyrromethane cofactor at the active site of Escherichia coli porphobilinogen deaminase.",
+              "claim": "Isotope labeling and carbon NMR identify a dipyrromethane structure and chemical shifts consistent with a cysteine linkage.",
+              "locator": "Abstract, carbon-13 labeling/NMR and cysteine linkage"
+            }
+          ]
+        },
+        {
+          "id": "substrate-primer",
+          "subject": "hemc",
+          "relation": "CATALYZES",
+          "object": "intermediate",
+          "statement": "The enzyme-linked dipyrromethane binds porphobilinogen-derived pyrrole units to form covalent enzyme-intermediate complexes.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/3069132/",
+              "title": "Investigation into the nature of substrate binding to the dipyrromethane cofactor of Escherichia coli porphobilinogen deaminase.",
+              "claim": "Regiospecific labeling, stable intermediate complexes and alpha-bromoporphobilinogen experiments support covalent substrate binding through the enzyme-linked cofactor.",
+              "locator": "Abstract, labeled intermediate complexes and alpha-bromoporphobilinogen experiments"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

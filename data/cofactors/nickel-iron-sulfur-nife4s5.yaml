@@ -71,6 +71,64 @@
       "action": "EDIT",
       "summary": "Restrict the five-sulfur cluster to the observed CODH structure",
       "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-10T224341Z-codex-reviewer-a2005f.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:58:52Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-11T065852Z-codex-causal-curator-f42809.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:52Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-12T040952Z-codex-pr23-curator-96e0c5.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "nife4s5-chydrogenoformans-codh-binding",
+      "title": "A five-sulfide nickel-iron cluster associates with bacterial carbon monoxide dehydrogenase",
+      "organism": "Carboxydothermus hydrogenoformans nickel-containing carbon monoxide dehydrogenase",
+      "context": "Crystal structure of the reduced enzyme at 1.6 angstrom resolution.",
+      "limitations": [
+        "The graph is limited to the observed NiFe4S5 C-cluster configuration in this reduced preparation. It does not treat the five-sulfide and four-sulfide forms as one unchanged chemical species.",
+        "The reference describes the cluster core. Protein ligands, unresolved protonation, and formal oxidation states of individual metal atoms are not inferred from its neutral reference formula.",
+        "The Ni-coordination geometry is structural evidence. No measured CO-oxidation rate, universal native-state assignment, or elementary reaction sequence is asserted."
+      ],
+      "nodes": [
+        {
+          "id": "ccluster",
+          "label": "Protein-associated NiFe4S5 C-cluster core",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:177874"
+        },
+        {
+          "id": "codh",
+          "label": "Reduced C. hydrogenoformans carbon monoxide dehydrogenase",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "five-sulfide-ccluster-association",
+          "subject": "ccluster",
+          "relation": "BINDS",
+          "object": "codh",
+          "statement": "The reduced enzyme structure contains NiFe4S5 C-clusters whose nickel has four sulfur ligands in an approximately square-planar arrangement.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11509720/",
+              "title": "Crystal structure of a carbon monoxide dehydrogenase reveals a [Ni-4Fe-5S] cluster.",
+              "claim": "The structure resolves the five-sulfide C-clusters separately from the cubane electron-transfer clusters.",
+              "locator": "Abstract, reduced-enzyme structure and C-cluster ligation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

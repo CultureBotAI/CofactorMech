@@ -51,6 +51,58 @@
       "action": "CREATE",
       "summary": "Curate FADH2 with verified ChEBI and UniProt A0A1E7MYN1 microbial evidence",
       "history_file": "history/records/fadh2/2026-12-10T062825Z-antigravity-curator-d38d11.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:47:38Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/fadh2/2026-12-11T054738Z-codex-causal-curator-671a42.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "reduced-fad-hpab-hydroxylation",
+      "title": "Reduced FAD supports HpaB-dependent phenolic-substrate oxidation",
+      "organism": "Escherichia coli W HpaB with E. coli Fre or chemically reduced FAD",
+      "context": "Purified-component experiments supplying reduced FAD enzymatically or chemically to HpaB in the presence of oxygen and 4-hydroxyphenylacetate.",
+      "limitations": [
+        "FADH2 is a diffusible reduced substrate in this system, not a permanently bound prosthetic group or oxidized FAD.",
+        "Fre is the experimental flavin-supplying reductase; the experiment does not establish an obligatory HpaB-Fre complex or replace the native HpaC pathway.",
+        "Reduced flavin also undergoes competing oxygen-dependent autoxidation. Efficient coupling depends on the assay concentrations.",
+        "The primary abstract supports the supplied-flavin oxidation relation; the exact oxygenated intermediate and phosphate protonation state are not assigned."
+      ],
+      "nodes": [
+        {
+          "id": "fadh2",
+          "label": "Two-electron-reduced FAD reference form",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17877"
+        },
+        {
+          "id": "oxidation",
+          "label": "Oxygen-dependent oxidation of 4-hydroxyphenylacetate by HpaB",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "supports-hpab-oxidation",
+          "subject": "fadh2",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "Enzymatically or chemically produced FADH2 supports HpaB-dependent oxidation of 4-hydroxyphenylacetate in the presence of oxygen.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/10653707/",
+              "title": "Characterization of 4-hydroxyphenylacetate 3-hydroxylase (HpaB) of Escherichia coli as a reduced flavin adenine dinucleotide-utilizing monooxygenase.",
+              "claim": "The study reports substrate oxidation with either Fre-generated or chemically produced reduced FAD and distinguishes productive oxidation from flavin autoxidation.",
+              "locator": "Abstract, reduced-FAD supply and HpaB oxidation experiments"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

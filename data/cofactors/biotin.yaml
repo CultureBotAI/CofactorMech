@@ -95,6 +95,78 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/biotin/2026-11-09T014227Z-cofactor-stream-c-a1fed0.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:53:37Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "history_file": "history/records/biotin/2026-12-10T085337Z-codex-c5496a.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "biotin-ecoli-bccp-maturation",
+      "title": "Biotin-dependent maturation of an E. coli carrier-protein domain",
+      "organism": "Escherichia coli",
+      "context": "Overexpressed C-terminal 87-residue biotin carboxyl carrier protein domain (BCCP87); lysate biotinylation with ATP and biotin, and conversion of isolated apo-domain with purified biotin ligase.",
+      "limitations": [
+        "The ChEBI anchor is the reference chemical form of the named assay reagent; the study does not resolve its solution or enzyme-bound protonation state.",
+        "The product node denotes the protein-attached biotin moiety, distinct from free biotin.",
+        "The study concerns an isolated carrier domain; this graph does not assert acetyl-CoA carboxylase turnover or fatty-acid synthesis."
+      ],
+      "nodes": [
+        {
+          "id": "biotin",
+          "label": "Free biotin supplied for ligase-dependent attachment",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:15956"
+        },
+        {
+          "id": "biotinylation",
+          "label": "ATP- and biotin-ligase-dependent BCCP87 biotinylation",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "attached-biotin",
+          "label": "Biotin moiety attached to BCCP87",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "biotin-supply",
+          "subject": "biotin",
+          "relation": "ENABLES",
+          "object": "biotinylation",
+          "statement": "Adding biotin and ATP to lysates containing the overexpressed domain and biotin ligase allows biotinylation to reach completion.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7945216/",
+              "title": "Expression, biotinylation and purification of a biotin-domain peptide from the biotin carboxy carrier protein of Escherichia coli acetyl-CoA carboxylase.",
+              "claim": "ATP/biotin addition and radiolabeled biotin incorporation demonstrate the attachment reaction.",
+              "locator": "Abstract, lysate completion and [3H]biotin labeling"
+            }
+          ]
+        },
+        {
+          "id": "bound-biotin-product",
+          "subject": "biotinylation",
+          "relation": "PRODUCES",
+          "object": "attached-biotin",
+          "statement": "The reaction converts apo-BCCP87 into a biotinylated domain carrying the supplied biotin.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/7945216/",
+              "title": "Expression, biotinylation and purification of a biotin-domain peptide from the biotin carboxy carrier protein of Escherichia coli acetyl-CoA carboxylase.",
+              "claim": "Apo and biotinylated forms were separated; purified ligase converted the apo-domain to the biotinylated form.",
+              "locator": "Abstract, apo-domain separation and ligase conversion"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

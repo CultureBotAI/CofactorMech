@@ -160,6 +160,98 @@
       "action": "CREATE",
       "summary": "Curate initial source-backed cofactor and scoped cross-corpus links",
       "history_file": "history/records/zinc/2026-11-09T014228Z-cofactor-stream-c-35063f.yaml"
+    },
+    {
+      "timestamp": "2026-12-10T08:38:02Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Add zinc-associated bacterial carbonic anhydrase graph",
+      "history_file": "history/records/zinc/2026-12-10T083802Z-codex-bf8629.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "zinc-vibrio-carbonic-anhydrase",
+      "title": "Zinc-associated carbon dioxide hydration by VchCA beta",
+      "organism": "Vibrio cholerae",
+      "context": "Recombinant VchCA beta (WP_002051193.1): crystallography and purified-enzyme stopped-flow assays at pH 8.3 and 25 degrees C.",
+      "limitations": [
+        "The crystal captures a closed coordination site; an open catalytic conformation in solution is an interpretation.",
+        "The study does not establish zinc-supplementation effects, cellular growth requirements or antimicrobial efficacy."
+      ],
+      "nodes": [
+        {
+          "id": "zinc",
+          "label": "zinc(2+)",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:29105"
+        },
+        {
+          "id": "vchca",
+          "label": "VchCA beta carbonic anhydrase",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "hydration",
+          "label": "Carbon dioxide hydration",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "bicarbonate",
+          "label": "Bicarbonate",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "zinc-coordination",
+          "subject": "zinc",
+          "relation": "BINDS",
+          "object": "vchca",
+          "statement": "The catalytic zinc site coordinates Cys42, Asp44, His98 and Cys101 in the crystal.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://doi.org/10.1107/S1399004715018635",
+              "title": "Crystal structure and kinetic studies of a tetrameric type II β-carbonic anhydrase from the pathogenic bacterium Vibrio cholerae.",
+              "claim": "Crystallography identifies the protein-bound zinc site.",
+              "locator": "Section 3.1 and Figure 3, active-site coordination"
+            }
+          ]
+        },
+        {
+          "id": "vchca-catalysis",
+          "subject": "vchca",
+          "relation": "CATALYZES",
+          "object": "hydration",
+          "statement": "Purified VchCA beta accelerates CO2 hydration under the reported alkaline assay conditions.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://doi.org/10.1107/S1399004715018635",
+              "title": "Crystal structure and kinetic studies of a tetrameric type II β-carbonic anhydrase from the pathogenic bacterium Vibrio cholerae.",
+              "claim": "Stopped-flow measurements subtract uncatalyzed rates.",
+              "locator": "Sections 2.3 and 3.2; Table 2, VchCA beta row"
+            }
+          ]
+        },
+        {
+          "id": "bicarbonate-production",
+          "subject": "hydration",
+          "relation": "PRODUCES",
+          "object": "bicarbonate",
+          "statement": "The assayed hydration reaction converts CO2 and water to bicarbonate and a proton.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://doi.org/10.1107/S1399004715018635",
+              "title": "Crystal structure and kinetic studies of a tetrameric type II β-carbonic anhydrase from the pathogenic bacterium Vibrio cholerae.",
+              "claim": "Kinetic characterization measures the bicarbonate-forming reaction.",
+              "locator": "Section 3.2, reaction definition and stopped-flow assay"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

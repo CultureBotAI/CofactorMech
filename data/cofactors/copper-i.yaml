@@ -101,6 +101,58 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/copper-i/2026-12-10T053051Z-antigravity-curator-bb9dcc.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:25:19Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/copper-i/2026-12-11T062519Z-codex-causal-curator-3b1b46.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "cuprous-copper-cusf-binding",
+      "title": "Cuprous copper associates with the bacterial metallochaperone CusF",
+      "organism": "Escherichia coli periplasmic CusF",
+      "context": "NMR, X-ray absorption and metal-competition experiments comparing native CusF with variants at Trp44.",
+      "limitations": [
+        "The graph concerns Cu(I) coordinated in a trafficking protein, not free copper bioavailability or a catalytic copper-oxidase active site.",
+        "Cu(II) and Ag(I) are distinct species. The reported comparison does not equate their binding behavior with the cuprous state.",
+        "The native site has two methionine and one histidine ligands with an adjacent tryptophan interaction. A fourth methionine ligand is introduced in a variant and is not assigned to native CusF.",
+        "This association experiment does not directly measure cellular efflux, transfer to a specific acceptor protein or an enzymatic reaction."
+      ],
+      "nodes": [
+        {
+          "id": "cui",
+          "label": "Protein-associated cuprous copper",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:49552"
+        },
+        {
+          "id": "cusf",
+          "label": "Native E. coli CusF containing Trp44",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "cusf-cuprous-association",
+          "subject": "cui",
+          "relation": "BINDS",
+          "object": "cusf",
+          "statement": "Cu(I) is bound by the native CusF metal site, whose Trp44 environment protects the bound ion from oxidation and adventitious ligands.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/19381697/",
+              "title": "Tryptophan Cu(I)-pi interaction fine-tunes the metal binding properties of the bacterial metallochaperone CusF.",
+              "claim": "NMR, X-ray absorption and competition measurements characterize cuprous binding and distinguish native CusF from Trp44 variants.",
+              "locator": "Abstract, native-site coordination, X-ray absorption and variant comparisons"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

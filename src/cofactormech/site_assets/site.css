@@ -58,3 +58,15 @@ form>div{flex-basis:100%}
 .category-grid{grid-template-columns:1fr}
 }
 
+
+.causal-diagram { margin: 1rem 0; }
+.causal-diagram figcaption { margin-bottom: .5rem; }
+.causal-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: .6rem; background: var(--card); }
+.causal-scroll svg { display: block; margin: 0 auto; }
+.causal-scroll marker path { fill: var(--link); }
+.causal-arrow path { fill: none; stroke: var(--link); stroke-width: 1.6; }
+.causal-scroll text { font: 13px ui-monospace, monospace; }
+.causal-arrow text { fill: var(--link); text-decoration: underline; }
+.causal-box rect { fill: var(--accent); stroke: var(--link); stroke-width: 1.3; }
+.causal-box text { fill: var(--ink); white-space: pre; }
+.causal-scroll a:focus-visible rect, .causal-scroll a:focus-visible > path { stroke: var(--focus); stroke-width: 3; }

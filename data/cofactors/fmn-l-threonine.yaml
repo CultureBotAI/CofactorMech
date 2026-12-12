@@ -44,6 +44,87 @@
       "action": "CREATE",
       "summary": "Curate FMN-L-threonine with verified ChEBI and UniProt A5F5Y7 NqrC evidence",
       "history_file": "history/records/fmn-l-threonine/2026-12-10T062835Z-antigravity-curator-cad6de.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T05:47:44Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/fmn-l-threonine/2026-12-11T054744Z-codex-causal-curator-b72089.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:08:20Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/fmn-l-threonine/2026-12-12T040820Z-codex-pr23-curator-4e7387.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "fmn-threonine-nqr-covalent-association",
+      "title": "Threonine-linked FMN is a covalent group in bacterial NqrB and NqrC",
+      "organism": "Vibrio alginolyticus Na+-translocating NADH-quinone reductase",
+      "context": "MALDI-TOF and post-source decay analysis of fluorescent peptides derived from the NqrB and NqrC subunits.",
+      "limitations": [
+        "The anchor CHEBI:74347 is the free-amino-acid FMN-L-threonine reference moiety; CHEBI:74346 is the corresponding peptide residue. The graph represents that moiety within NqrB/NqrC, not a free compound added to enzyme or the entire protein conjugate.",
+        "BINDS represents the observed static covalent association. It does not assert reversible binding of free FMN-L-threonine.",
+        "Residues Thr235 and Thr223 refer to V. alginolyticus NqrB and NqrC, respectively, and are not transferred to V. cholerae numbering.",
+        "The primary abstract directly supports chemical linkage identification; no flavin-transferase reaction, respiratory electron-transfer step or physiological redox-state distribution is inferred."
+      ],
+      "nodes": [
+        {
+          "id": "fmn-thr",
+          "label": "FMN-L-threonine residue in NqrB or NqrC",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:74347",
+          "chemical_id": "CHEBI:74346"
+        },
+        {
+          "id": "nqrb",
+          "label": "V. alginolyticus NqrB with FMN-linked Thr235",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "nqrc",
+          "label": "V. alginolyticus NqrC with FMN-linked Thr223",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "nqrb-linkage",
+          "subject": "fmn-thr",
+          "relation": "BINDS",
+          "object": "nqrb",
+          "statement": "The FMN-threonine group is covalently incorporated in NqrB through the FMN phosphate and the Thr235 side chain.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11163785/",
+              "title": "FMN is covalently attached to a threonine residue in the NqrB and NqrC subunits of Na(+)-translocating NADH-quinone reductase from Vibrio alginolyticus.",
+              "claim": "Mass spectrometry identifies FMN, and fragmentation assigns the phosphoester attachment to NqrB Thr235.",
+              "locator": "Abstract, MALDI-TOF and post-source decay analysis"
+            }
+          ]
+        },
+        {
+          "id": "nqrc-linkage",
+          "subject": "fmn-thr",
+          "relation": "BINDS",
+          "object": "nqrc",
+          "statement": "The FMN-threonine group is covalently incorporated in NqrC through the FMN phosphate and the Thr223 side chain.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11163785/",
+              "title": "FMN is covalently attached to a threonine residue in the NqrB and NqrC subunits of Na(+)-translocating NADH-quinone reductase from Vibrio alginolyticus.",
+              "claim": "Mass spectrometry identifies FMN, and fragmentation assigns the phosphoester attachment to NqrC Thr223.",
+              "locator": "Abstract, MALDI-TOF and post-source decay analysis"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

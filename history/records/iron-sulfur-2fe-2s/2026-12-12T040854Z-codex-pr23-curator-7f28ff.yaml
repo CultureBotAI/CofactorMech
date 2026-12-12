@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/iron-sulfur-2fe-2s.yaml",
+    "slug": "iron-sulfur-2fe-2s"
+  },
+  "session": {
+    "id": "2026-12-12T040854Z-codex-pr23-curator-7f28ff",
+    "timestamp": "2026-12-12T04:08:54Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-pr23-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "details": "Encode the distinction documented by the existing evidence and graph limitations. See PR 23 issue 74. Preserve edge evidence, experimental scope and the owning record identifier."
+    }
+  ]
+}

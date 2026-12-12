@@ -72,6 +72,58 @@
       "action": "EDIT",
       "summary": "Identify the lysyl-residue redox pair and distinguish the free chemical anchors",
       "history_file": "history/records/r-dihydrolipoamide/2026-12-10T224425Z-codex-f7083a.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:19:49Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/r-dihydrolipoamide/2026-12-11T071949Z-codex-causal-curator-e53358.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "r-dihydrolipoamide-modeled-dehydrogenase",
+      "title": "Authors model R-dihydrolipoamide binding in bacterial dihydrolipoamide dehydrogenase",
+      "organism": "Azotobacter vinelandii dihydrolipoamide dehydrogenase structural model",
+      "context": "Molecular modeling, energy minimization and docking based on substrate-free crystallographic structure PDB3LAD.",
+      "limitations": [
+        "This is a computationally proposed substrate association. The cited crystal structure was determined without bound substrate; no measured binding affinity or crystallographic R-dihydrolipoamide complex is asserted.",
+        "The anchor is the free R primary amide, distinct from free dihydrolipoic acid and the separately modeled lipoyllysine arm of an enzyme complex.",
+        "The modeled R and S enantiomers had nearly equal binding energies. The authors attribute stereospecificity mainly to catalytic geometry; the graph does not claim stereoselective binding.",
+        "The inspected primary abstract supports the model description. Catalytic turnover, physiological free-amide use and exact chemical reaction intermediates are outside the edge."
+      ],
+      "nodes": [
+        {
+          "id": "r-dihydrolipoamide",
+          "label": "Free R-dihydrolipoamide substrate reference form in the model",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:43711"
+        },
+        {
+          "id": "dehydrogenase",
+          "label": "A. vinelandii dihydrolipoamide dehydrogenase modeled from substrate-free PDB3LAD",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "modeled-r-amide-association",
+          "subject": "r-dihydrolipoamide",
+          "relation": "BINDS",
+          "object": "dehydrogenase",
+          "statement": "The authors model R-dihydrolipoamide association with the active site of A. vinelandii dihydrolipoamide dehydrogenase using the substrate-free 3LAD structure as a template.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9383983/",
+              "title": "Receptor site and stereospecifity of dihydrolipoamide dehydrogenase for R- and S-lipoamide: a molecular modeling study.",
+              "claim": "Molecular modeling and energy minimization place R-dihydrolipoamide at the active site; the study separately extends its model to lipoyllysine and does not report a substrate-bound crystal structure.",
+              "locator": "Abstract, R-dihydrolipoamide model, stereochemical comparison and separate lipoyllysine extension"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

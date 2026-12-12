@@ -1,0 +1,27 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/coenzyme-m.yaml",
+    "slug": "coenzyme-m"
+  },
+  "session": {
+    "id": "2026-12-10T085413Z-codex-5b4afc",
+    "timestamp": "2026-12-10T08:54:13Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Add a source-scoped microbial cofactor causal graph",
+      "details": "Curate primary-study assay observations with edge-level evidence, explicit organism and chemical-form limits; preserve prior identity, links and history. Provenance: curation/causal_graphs/2026-12-10-batch-04.yaml."
+    }
+  ]
+}

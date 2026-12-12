@@ -117,6 +117,65 @@
       "action": "EDIT",
       "summary": "Separate ECO:0000269 and ECO:0000305 PMIDs on B0CN28 heme c citation (M2)",
       "history_file": "history/records/ferroheme-c/2026-12-10T063004Z-antigravity-curator-a160b3.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T07:18:47Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/ferroheme-c/2026-12-11T071847Z-codex-causal-curator-32715d.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:08:08Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/ferroheme-c/2026-12-12T040808Z-codex-pr23-curator-ba263a.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "ferroheme-c-bacterial-c551",
+      "title": "Ferrous heme c is associated with bacterial cytochrome c551",
+      "organism": "Pseudomonas aeruginosa cytochrome c551",
+      "context": "Two-dimensional proton NMR of Fe(II) cytochrome c551 with structure calculations both including and excluding explicit heme-peptide covalent constraints.",
+      "limitations": [
+        "CHEBI:60562 represents the ferrous heme-c reference core bearing sulfanylethyl substituents. In the protein, these sulfur atoms participate in cysteine-linked thioethers; the anchor is a reference moiety, not an isolated free-thiol molecule added to the protein.",
+        "The study explicitly examines the Fe(II) protein. It does not establish redox behavior, partner-specific electron transfer, or catalytic sufficiency.",
+        "Structure ensembles calculated with and without covalent linkage constraints have similar global folds. The graph does not claim that this comparison independently proves the chemical identity of every covalent bond.",
+        "Peripheral carboxyl protonation and full protein-conjugate charge are not determined by the reference formula."
+      ],
+      "nodes": [
+        {
+          "id": "heme",
+          "label": "Cysteine-linked ferrous heme c",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:60562"
+        },
+        {
+          "id": "cytc",
+          "label": "P. aeruginosa Fe(II) cytochrome c551",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "heme-c551-association",
+          "subject": "heme",
+          "relation": "BINDS",
+          "object": "cytc",
+          "statement": "Ferrous heme c forms the prosthetic group of the cytochrome c551 preparation examined by solution NMR.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/1654086/",
+              "title": "Solution structure of Fe(II) cytochrome c551 from Pseudomonas aeruginosa as determined by two-dimensional 1H NMR.",
+              "claim": "The Fe(II) cytochrome c551 solution structure includes the heme group and compares calculations with and without heme-peptide covalent constraints.",
+              "locator": "Abstract, Fe(II) preparation and heme-containing NMR structure ensembles"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

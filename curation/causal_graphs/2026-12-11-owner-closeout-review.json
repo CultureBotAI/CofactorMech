@@ -1,0 +1,200 @@
+{
+  "audit_id": "2026-12-11-owner-closeout-independent-review",
+  "reviewed_at": "2026-12-12T03:50:49.343373+00:00",
+  "reviewer": "Codex independent_graph_review agent",
+  "independence": "Did not author or edit the native records, owner report, coverage inventory or closeout manifest. Independently scrutinized sources and dispositions, supplied one retained primary-text response, and reviewed the curator-authored final files.",
+  "kind": "independent_report_disposition_audit",
+  "verdict": "supported_with_scope_limits",
+  "confirmed_findings": [],
+  "input_revision": "eef6af15f476dfd0e14b935c8c36518bb338eec8",
+  "scientific_input_revision": "2f9b2bdfffc246d1db21e4e38fa16d34da0dee0b",
+  "inputs": [
+    {
+      "path": "curation/causal_graphs/2026-12-11-owner-closeout.md",
+      "sha256": "3c2e3628955ed0aa2af109019d8ad883335b7b7fe56144b933016cd0f62a4554"
+    },
+    {
+      "path": "curation/causal_graphs/2026-12-11-owner-closeout.yaml",
+      "sha256": "04643ee962b668f24e42c7f165f33ddbb2cddafa5711688708897c5d053299d5"
+    },
+    {
+      "path": "curation/causal_graphs/2026-12-11-expansion-coverage.yaml",
+      "sha256": "7f3076f4cec6f665c30febe45c0291dffe92e3ab65e10cf9106b55bf54736833"
+    }
+  ],
+  "scope": "Final owner-directed report, manifest, six-record dispositions and exact-byte coverage metadata; primary-source interpretation and provenance assessed within their stated access limits.",
+  "formal_native_record_review": false,
+  "counts_toward_formal_record_review_coverage": false,
+  "new_native_record_certification": false,
+  "owner_decision": {
+    "upstream_identity_blocks": [
+      "iron-iron-cofactor",
+      "iron-vanadium-cofactor",
+      "factor-iiim-cobamide"
+    ],
+    "unresolved_exact_form_records": [
+      "heme-d-cis-diol",
+      "heme-d-gamma-spirolactone",
+      "mo-mgd"
+    ],
+    "external_requests": "UNPOSTED_BY_OWNER_DECISION",
+    "pr_must_remain_draft": true,
+    "merge_authorized": false,
+    "full_scientific_coverage_claimed": false
+  },
+  "assessments": [
+    {
+      "area": "owner_closeout",
+      "outcome": "supported",
+      "summary": "The report separates the owner-authorized campaign endpoint from incomplete scientific graph coverage and explicitly supersedes only the administrative completion and posting language of historical reports."
+    },
+    {
+      "area": "upstream_identity",
+      "outcome": "supported",
+      "summary": "The three identity discrepancies remain blocked without substituting structures, inventing identifiers or changing native mappings. The retained earlier evidence reports supply the bounded chemical rationale."
+    },
+    {
+      "area": "exact_form_evidence",
+      "outcome": "supported_with_limits",
+      "summary": "Positive reduction and enzyme-activity observations are preserved without promoting them to unestablished exact-form assignments. The report distinguishes preparations, source models and stereochemistry, and does not claim universal absence of qualifying evidence."
+    },
+    {
+      "area": "source_scope",
+      "outcome": "supported",
+      "summary": "The complete original PDF, main-article XML and selected rendered primary sections are distinguished accurately. Source acquisition failures are separated from subsequent successful access, and pending publication is not represented as successful sharing."
+    },
+    {
+      "area": "preservation_and_coverage",
+      "outcome": "supported",
+      "summary": "Ignored-inclusive inventory and current record hashes match all 122 coverage rows. All 116 graph-bearing rows retain their prior review links and matching pinned input hashes; only the intended six zero-graph dispositions are added. Native records and history remain unchanged."
+    },
+    {
+      "area": "validation",
+      "outcome": "supported",
+      "summary": "All final local gates have actual successful exits and matching retained log hashes. These structural results are separate from the source-based disposition assessment."
+    }
+  ],
+  "coverage": {
+    "records": 122,
+    "records_with_graphs": 116,
+    "graphs": 117,
+    "edges": 161,
+    "records_without_graphs": 6,
+    "graph_records_with_matching_independent_review": 116,
+    "graph_records_pending_independent_review": 0,
+    "blocked_upstream_identity": 3,
+    "unresolved_exact_form_evidence": 3
+  },
+  "dispositions": [
+    {
+      "record_id": "CofactorMech:factor-iiim-cobamide",
+      "path": "data/cofactors/factor-iiim-cobamide.yaml",
+      "sha256": "50c635a793cf9ea5f4b46f4d83a2d9357a2930098a377ff7b8d79432c0ec69b0",
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-cis-diol",
+      "path": "data/cofactors/heme-d-cis-diol.yaml",
+      "sha256": "96b0e29c24ce239930099b2c46771e35dfced8cb4052428e43cf494ca34b6344",
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE"
+    },
+    {
+      "record_id": "CofactorMech:heme-d-gamma-spirolactone",
+      "path": "data/cofactors/heme-d-gamma-spirolactone.yaml",
+      "sha256": "05d0f23a0ec5229219171cad5f409b2c8d9b5b372599666b31471e4fb5e8fd78",
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE"
+    },
+    {
+      "record_id": "CofactorMech:iron-iron-cofactor",
+      "path": "data/cofactors/iron-iron-cofactor.yaml",
+      "sha256": "9a2e073ba03e88130466c048144a85fa2c77bd88b782da24e7eae075bd1817cc",
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY"
+    },
+    {
+      "record_id": "CofactorMech:iron-vanadium-cofactor",
+      "path": "data/cofactors/iron-vanadium-cofactor.yaml",
+      "sha256": "e6e5f317d9f8027448478aab050dd3afcc4192983e92a3f2e524216e647f850a",
+      "disposition": "BLOCKED_UPSTREAM_IDENTITY"
+    },
+    {
+      "record_id": "CofactorMech:mo-mgd",
+      "path": "data/cofactors/mo-mgd.yaml",
+      "sha256": "318e726bd28a1f5d331e79de521c090c1f195580990c34a378b6297fa8b4c8f5",
+      "disposition": "UNRESOLVED_EXACT_FORM_EVIDENCE"
+    }
+  ],
+  "source_verification": [
+    {
+      "artifact_id": "doi:10.1021/bi00089a035",
+      "reference": "https://doi.org/10.1021/bi00089a035",
+      "artifact_sha256": "1592928bab34e15ce54592271071cee0faec28f056df3d48efb34124d647158b",
+      "artifact_record_sha256": "1b234d1d4a8d3b85d23817a1f6dfc84edb60980405dc848f682dfea14ae4bd6e",
+      "source_kind": "pdf",
+      "inspected": "Complete six-page author-hosted primary PDF; Results Azide Binding to HPII p. 10161 and Figure 8 p. 10163. Figures 1 and 8 pages also visually inspected. Positive reduced-enzyme evidence; treated ring connectivity not independently resolved.",
+      "original_receipt_durable_bytes_match": true,
+      "publication_status": "pending"
+    },
+    {
+      "artifact_id": "doi:10.1126/sciadv.aec9946",
+      "reference": "https://doi.org/10.1126/sciadv.aec9946",
+      "artifact_sha256": "56b896fc6fd3e9c336fbea5c0d053c510bcbde574d2081d302ed3375936abd60",
+      "artifact_record_sha256": "ed4c4125707be2496797e7867c52c455dfb5ad37a6bdbf08dfc21e840085be6a",
+      "source_kind": "fulltext",
+      "inspected": "Complete main-article primary XML; Results paragraph linked to supplementary Figure S6 and Methods heme spectra. Authors report trans spirolactone; no independent reconstruction or visual re-analysis of supplementary Figure S6.",
+      "original_receipt_durable_bytes_match": true,
+      "publication_status": "pending"
+    },
+    {
+      "artifact_id": "source:web:doi-10.1074-jbc.M110.146332-selected-primary",
+      "reference": "https://doi.org/10.1074/jbc.M110.146332",
+      "artifact_sha256": "9938351d72bff9565c90c535f261165b3255ba6a6e5a84675b83d9d72a3b1d1e",
+      "artifact_record_sha256": "7745b31a3382926c1f58357eb7decea0a79fa8c9e547fc72623339ef9f299459",
+      "source_kind": "artifact",
+      "inspected": "Original rendered web responses covering selected Methods, Table 1 and Results Glycolaldehyde Oxidoreductase and Glycolaldehyde Dehydrogenase; not original HTML/XML/PDF or complete full-text inspection.",
+      "original_receipt_durable_bytes_match": true,
+      "publication_status": "pending"
+    }
+  ],
+  "reused_evidence_manifests": [
+    {
+      "path": "curation/causal_graphs/2026-12-11-remaining-evidence-gaps.yaml",
+      "sha256": "7de72c3f56d9892956faefa4923bc1dbc2277ef85c5c736eb3812194cf59d135"
+    },
+    {
+      "path": "curation/causal_graphs/2026-12-11-remaining-evidence-followup.yaml",
+      "sha256": "9c458e223dd75c9dea0be7caff9e052890fc0ffa8e2924a03238981133a4c2c8"
+    }
+  ],
+  "validation": {
+    "native_session": 92278,
+    "native_actual_exit_code": 0,
+    "tests_passed": 309,
+    "tests_skipped": 3,
+    "pytest_seconds": 935.7,
+    "schema_actual_exit_code": 0,
+    "vendored_actual_exit_code": 0,
+    "governed_artifacts": 22,
+    "site_build_actual_exit_code": 0,
+    "site_check_actual_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "log_sha256": {
+      "native": "7e3ffe7477847753e8694c3ca55e1d0ea9f8960920bf13c0d3ce55c35f7ac913",
+      "schema": "84d2ee9c99e3d535294939f7958be82f1defab05179e6de92ad21dbf41aab19c",
+      "vendored": "b1f169d103aaefa930745468bcca171e5867b9cc49e4e74311e458097e3252a6",
+      "site_build": "f9714611d02a9d8eb2134cc7b473d2bd8a30855d77530464042fb4efda805bb8",
+      "site_check": "db5817a3a6954daf721c1f1d37837d66548ebc388a43f293c6d1d21e8dac2a94"
+    },
+    "existing_formal_review_bundles": 127,
+    "new_formal_review_bundles": 0
+  },
+  "limitations": [
+    "This is a report/disposition audit, not a new formal review of native records or legacy cross-corpus relations.",
+    "No 122/122 graph coverage or universal literature-absence claim is made; three upstream identity blocks and three exact-form evidence gaps remain.",
+    "The 2026 supplemental density panels were not independently visually re-analysed. The 2010 source was inspected through bounded rendered primary sections, not complete original XML/HTML/PDF.",
+    "The 1993 original PDF and Figures 1/8 pages were inspected, but the underlying spectra or structures were not reprocessed.",
+    "All three new selected source registrations are durable locally with Drive publication pending.",
+    "Final pushed-head hosted checks and PR state are verified separately by the curator after publication; this audit does not attest future remote state."
+  ],
+  "reviewer_actions": "Read-only scientific and metadata review plus the explicitly requested retained audit and private source/advisory artifacts. No native edit, Git mutation, GitHub action, merge or external ChEBI contact."
+}

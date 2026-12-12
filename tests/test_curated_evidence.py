@@ -1,5 +1,6 @@
 """Regression checks for cofactor identities, evidence placement and qualified links."""
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -17,6 +18,13 @@ def paper_sources():
 
 def record(slug):
     return json.loads((ROOT / "data/cofactors" / f"{slug}.yaml").read_text())
+
+
+def test_pr23_coverage_addendum_links_to_the_six_initial_findings():
+    report = (ROOT / "curation/causal_graphs/2026-12-12-pr23-review.md").read_text()
+    destinations = set(re.findall(r"\[[^\]]+\]\(([^)]+)\)", report))
+    for number in range(70, 76):
+        assert f"https://github.com/CultureBotAI/CofactorMech/issues/{number}" in destinations
 
 
 @pytest.mark.parametrize("slug,pmid,context", [

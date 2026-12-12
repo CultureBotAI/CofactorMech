@@ -75,6 +75,64 @@
       "action": "CREATE",
       "summary": "Curate microbiology-domain cofactor with verified ChEBI, UniProt and cross-corpus links",
       "history_file": "history/records/iron-sulfur-3fe-4s/2026-12-10T053129Z-antigravity-curator-a90d10.yaml"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:28Z",
+      "curator": "codex-causal-curator",
+      "action": "EDIT",
+      "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
+      "history_file": "history/records/iron-sulfur-3fe-4s/2026-12-11T060528Z-codex-causal-curator-078097.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:08Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-3fe-4s/2026-12-12T040908Z-codex-pr23-curator-2f61e1.yaml"
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "desulfovibrio-3fe4s-ferredoxin",
+      "title": "Oxidized [3Fe-4S] cluster is coordinated in bacterial ferredoxin II",
+      "organism": "Desulfovibrio gigas",
+      "context": "Crystal structure of oxidized ferredoxin II refined at 1.7 angstrom resolution.",
+      "limitations": [
+        "The generic CHEBI:21137 cluster anchor is instantiated here by the oxidized protein-bound cluster; other oxidation states are not experimentally interchanged in this graph.",
+        "The three-iron cluster is distinct from a four-iron cubane, and Cys11 is explicitly not a ligand in the reported structure.",
+        "Only static coordination described in the primary abstract is encoded. No electron-transfer partner, assembly mechanism or iron-loss reaction is inferred."
+      ],
+      "nodes": [
+        {
+          "id": "cluster",
+          "label": "Oxidized protein-bound [3Fe-4S] cluster",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:21137"
+        },
+        {
+          "id": "ferredoxin",
+          "label": "D. gigas ferredoxin II",
+          "kind": "PROTEIN"
+        }
+      ],
+      "edges": [
+        {
+          "id": "three-cysteine-coordination",
+          "subject": "cluster",
+          "relation": "BINDS",
+          "object": "ferredoxin",
+          "statement": "The [3Fe-4S] cluster is coordinated by Cys8, Cys14 and Cys50 in oxidized D. gigas ferredoxin II.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/2920839/",
+              "title": "The crystal structure of the three-iron ferredoxin II from Desulfovibrio gigas.",
+              "claim": "The refined structure identifies the three cluster-binding cysteines and distinguishes unbound Cys11.",
+              "locator": "Abstract, cluster composition and cysteine ligation"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

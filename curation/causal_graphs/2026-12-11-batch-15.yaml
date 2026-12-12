@@ -1,0 +1,296 @@
+{
+  "batch_id": "2026-12-11-molybdenum-tungsten-heme-clusters-15",
+  "input_revision": "9fa04433d907c92463815b9be0f89e1084559f1b",
+  "scope": "Ten previously graph-free microbial cofactor records. Graph additions and append-only history; all earlier fields and cross-corpus links retained.",
+  "curator": "codex",
+  "status": "curated_independently_reviewed",
+  "records": [
+    {
+      "path": "data/cofactors/bis-molybdopterin-tungsten.yaml",
+      "record_sha256": "bbf021f4165ba8811d45c8bf8e37b0bec3a5f8c0bcf862591a6366d545232165",
+      "graph_ids": [
+        "tungstopterin-pfuriosus-aor-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/7878465/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-bis-molybdopterin-tungsten-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/fe-coproporphyrin-iii.yaml",
+      "record_sha256": "76cd4983d48234a9eeb9a73afb0e93eaee75de02ca48cf91637bc6eef2b2a981",
+      "graph_ids": [
+        "ferrous-coproheme-sahemq-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/26083961/",
+        "https://pubmed.ncbi.nlm.nih.gov/27982566/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-fe-coproporphyrin-iii-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/ferroheme-d1.yaml",
+      "record_sha256": "688916c5c6b63fe9125dccbb4d28088cc8c742e5609586f82bf272d87f41c07d",
+      "graph_ids": [
+        "ferrous-heme-d1-pseudomonas-nir"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9760233/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-ferroheme-d1-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/mo-bis-mgd.yaml",
+      "record_sha256": "0fea1f4ae156e0206a7a2fe248e1d13d2a288009d3cdbcebd5869d78ab28b513",
+      "graph_ids": [
+        "monooxo-moco-rsphaeroides-dmsor"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8658134/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-mo-bis-mgd-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/mo-molybdopterin-sulfurated.yaml",
+      "record_sha256": "c14b8315973d2562020b6ecc0128dbc81b8a4f8b75ec9969bc0da44fd5feb5bc",
+      "graph_ids": [
+        "sulfurated-moco-xdhc-association"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16597619/",
+        "https://pubmed.ncbi.nlm.nih.gov/17649978/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-mo-molybdopterin-sulfurated-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/mo-se-mcd.yaml",
+      "record_sha256": "e405ae48dd0a35e6ba01a725044537101d5aa376a9c44e5de1cbbda2040d9546",
+      "graph_ids": [
+        "selenido-moco-ebarkeri-ndh"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19549881/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-mo-se-mcd-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/nickel-iron-sulfur-nife4s4.yaml",
+      "record_sha256": "d897ffffc8bac3811f9d80e83d07e7099216e6cdaa144157eb23d8404848cdc8",
+      "graph_ids": [
+        "nife4s4-rrubrum-codh-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11593006/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-nickel-iron-sulfur-nife4s4-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/nickel-iron-sulfur-nife4s5.yaml",
+      "record_sha256": "2f75739e751bec3de85331182bc67b94e7b41d002409fddb544393cd544bcdcc",
+      "graph_ids": [
+        "nife4s5-chydrogenoformans-codh-binding"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11509720/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-nickel-iron-sulfur-nife4s5-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/siroheme.yaml",
+      "record_sha256": "5c868a6337fe3d1d6c314defce543488cdfeabb579c147205cc9e96404c1aa37",
+      "graph_ids": [
+        "ferrous-siroheme-ecoli-sirhp"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/9315848/"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-siroheme-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    },
+    {
+      "path": "data/cofactors/w-bis-mgd.yaml",
+      "record_sha256": "0caff0f328133e3ac058a01d5d79cc4f7ed2db647b3df6fa96e45f9cc18476e3",
+      "graph_ids": [
+        "tungsten-substituted-rcapsulatus-dmsor"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10835270/",
+        "https://www.rcsb.org/structure/1E18"
+      ],
+      "independent_review": "reviews/structured/20261211T071431Z-w-bis-mgd-causal-independent/review.yaml",
+      "reviewed_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119",
+      "verdict": "pass_with_limitations"
+    }
+  ],
+  "sources": [
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/7878465/",
+      "artifact_id": "source:valency:pubmed-7878465-json",
+      "artifact_sha256": "40ee9a7a95a10ef4b613026aba8e33b40eb7eee682f088823a31d8edf91f745e",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "1cf170901b81cdb89e2b1e0c3f340aa13db3444a508e8b15ef2c3b974bdb101d",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/19549881/",
+      "artifact_id": "source:valency:pubmed-19549881-json",
+      "artifact_sha256": "de0f56f6ac77215f70b09af7fb9d227db15e674d2c603b86c923eeccdc514823",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "3674771ce86032218970a729a38f21aad6afbd46da45f4ef97f32f01418a8af3",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/10835270/",
+      "artifact_id": "source:valency:pubmed-10835270-json",
+      "artifact_sha256": "3fd4669bd3755ec2c8aeb6e0c946a9588f3c96f0ef5191f439b9ebfd04efd9cf",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "17ffe0f8cdf1474393aa95b1edcb919fcdb8a9850d2e71d70786404dd7dbbba4",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/8658134/",
+      "artifact_id": "source:valency:pubmed-8658134-json",
+      "artifact_sha256": "e18a8e3deb04e2fbb7cf3fbd190aa44cfe9b18535d75bb0f20f8b870a62593dc",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "f44ae345d826529f949d05dabe50c12ec43fa7106fa97de8cd21136c0e84dd81",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/16597619/",
+      "artifact_id": "source:valency:pubmed-16597619-json",
+      "artifact_sha256": "31fca3aed64eecd94364ecc4993442d8378c3dcf276f30787663cdf50ef5c303",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "49137b301fbe0813a437b3b6190f114b051dfe1d793a09df8f10e04b5af3cc16",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17649978/",
+      "artifact_id": "source:valency:pubmed-17649978-json",
+      "artifact_sha256": "3531093c1df954262bf62c980d9fcac280f6363a3a3252e0fa2a3c21ea8fe00e",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "8a3682ccd5557946bda14155816002339f78e869ff007b3c08cff938632ce063",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9760233/",
+      "artifact_id": "source:valency:pubmed-9760233-json",
+      "artifact_sha256": "5dd41ace9675aab46ba462c01cc29ed103baaabb9146af492bfd619c0fccc5b6",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "ee45ad6aed12117b387c405b0a8218d5c0925586f57d8d077536702706541aeb",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9315848/",
+      "artifact_id": "source:valency:pubmed-9315848-json",
+      "artifact_sha256": "2db2fa672015bdd4b74c710ccb58eb915fbef59a9126e536b098997ae71a1199",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "9cba0b6365914bc8f53fed551bec4fc420175f2304484c8ede6971430b5086d7",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11593006/",
+      "artifact_id": "source:valency:pubmed-11593006-json",
+      "artifact_sha256": "4620da6db63638c69562455b92e0160d0e61e84834830baae02515f3df06923c",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "3517c20b83cc2db3dd8cf250ed6872f1c3defab93eac6cc0063e5a9662e799b5",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11509720/",
+      "artifact_id": "source:valency:pubmed-11509720-json",
+      "artifact_sha256": "430ab57168c68b74049e2a1c1bc472b27694cdfed4a5a48b2df0e2cb02dab023",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "9925e36036d291f31c8d12215e8f875c551aaf66e118c1c9bffb7a7ff0914712",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/27982566/",
+      "artifact_id": "source:valency:pubmed-27982566-json",
+      "artifact_sha256": "f97a6f40ab572065e60b199ff9d28d1d8c4b718076ae80263eb193b3298a5328",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "b01488f8b3b32426535f2b4aeda455d3e820d323e20055a1c9b147cab29eee92",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/26083961/",
+      "artifact_id": "source:valency:pubmed-26083961-json",
+      "artifact_sha256": "82bbc83238464530f3b28f3a260bd4a9393988ccdc50fe374f430a1962ee68f2",
+      "inspected": "Primary-study metadata and abstract",
+      "artifact_record_sha256": "5fd701e379f776f27ff75c0c988d64e28082104708945053f74fff70b7560cc9",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2708692/",
+      "artifact_id": "source:tavily:PMC2708692-rendered-text",
+      "artifact_sha256": "aede5a2e2d2e252a17405fb679295be9fa66fe547116345d22696736f654a4a2",
+      "inspected": "Primary Mo-Se NDH Results, Figures 1-2 and activity methods; Tavily-rendered text, not original HTML.",
+      "artifact_record_sha256": "1f3745aec73920d511e92fc8c21ae6448ce067a1f7c8357367cba86a4795eefc",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.rcsb.org/structure/1E18",
+      "artifact_id": "source:web:1E18-DC9-rendered-evidence",
+      "artifact_sha256": "2c66703be9182f4bbb29daae0915b2c4d5854975eb06affb325927777ded5dc2",
+      "inspected": "RCSB 1E18 version 2.0 and CCD DC9 establish the oxotungsten bis-MGD scaffold; web-rendered evidence.",
+      "artifact_record_sha256": "890ce07972ad0509b65aace68f5419f55d63a064cc3464272ebfa42cf1b15c48",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5368639/",
+      "artifact_id": "source:tavily:PMC5368639-rendered-text",
+      "artifact_sha256": "8431ae2ab5f1751ea86b894e23bde06f30e020a9c8a6d6253f045722aab53458",
+      "inspected": "Primary ferrous coproheme complex spectroscopy, Figure 6 and preparation methods; Tavily-rendered text.",
+      "artifact_record_sha256": "43d5acd7437e521ae3bdd99036fd19d095507557c86c8fc215a4b2d2d5e7eb45",
+      "publication_status": "pending"
+    },
+    {
+      "reference": "https://www.rcsb.org/structure/1AOR",
+      "artifact_id": "source:web:1AOR-siroheme-rendered-evidence",
+      "artifact_sha256": "e0697358921740cc450f4bbe79378abdd5e9ba54a3c9de9c9773d89bef0b70c9",
+      "inspected": "RCSB 1AOR version 2.0 resolves tungstopterin and magnesium; ChEBI28599 identifies the ferrous siroheme reference. Combined web-rendered evidence.",
+      "artifact_record_sha256": "98f88a20daf07a8328d20b662fd2e7cf93075d45fb517e376e4695bcd37e6793",
+      "publication_status": "pending"
+    }
+  ],
+  "scientific_limits": [
+    "Tungstopterin is the Mg-associated non-MGD bis-pterin core; W-DMSOR uses the distinct oxotungsten bis-MGD scaffold in an experimentally substituted enzyme.",
+    "Oxidized Mo-bis-MGD and sulfurated mono-MPT cofactor are distinct reference forms. XdhC binding is a maturation interaction, not an XDH subunit assignment.",
+    "Mo-Se NDH structural association and solution NADP+ reduction are separate measurements. The proposed hydride-transfer mechanism is not a directly observed edge.",
+    "Ferroheme d1, siroheme and coproheme graphs are bounded to reduced preparations. Predominantly ferrous siroheme does not imply a homogeneous redox population.",
+    "NiFe4S4 and NiFe4S5 are separate observed C-cluster configurations in specified species/preparations, not interchangeable universal active sites.",
+    "Coproheme is consumed as a substrate in heme biosynthesis; its ferrous complex is distinguished from ferric intermediates and products."
+  ],
+  "access_limitations": [
+    "Mo-Se NDH and ferrous coproheme include inspected primary Results/methods. Other edges are bounded by primary abstracts and exact structural identity checks.",
+    "Original source response bytes and truthful acquisition provenance are retained privately. Durable local registration and successful Drive publication are distinct states."
+  ],
+  "validation": {
+    "native_exit_code": 0,
+    "tests_passed": 300,
+    "tests_skipped": 3,
+    "vendored_exit_code": 0,
+    "vendored_artifacts": 22,
+    "schema_exit_code": 0,
+    "site_exit_code": 0,
+    "site_records": 122,
+    "site_pages": 123,
+    "scientific_input_revision": "f0b46c77693bbe9f642ece2329e4f070e54c6119"
+  }
+}

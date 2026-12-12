@@ -33,6 +33,8 @@ def repository_root() -> Path:
 
 
 def new_history(root: Path, args) -> dict:
+    if args.actor_type == "ai_agent" and not (args.model and args.agent_tool):
+        raise ValueError("AI history requires both --model and --agent-tool")
     target_path = relative_path(args.record)
     if target_path.parts[:2] != ("data", "cofactors") or len(target_path.parts) != 3:
         raise ValueError("record must name data/cofactors/<slug>.yaml")
