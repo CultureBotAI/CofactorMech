@@ -14,7 +14,7 @@ from cofactormech.site_diagram import diagram_layout
 def test_graph_links_and_direction():
     nodes = [{"id": key, "label": label} for key, label in
              (("later", "Final <state>"), ("first", "Initial state"), ("other", "Other state"))]
-    edges = [{"subject": a, "object": b, "relation": relation} for a, b, relation in
+    edges = [{"subject": a, "object": b, "relation": relation, "evidence_type": "DIRECT_EXPERIMENT"} for a, b, relation in
              (("first", "later", "CONVERTED_TO"), ("other", "later", "INHIBITS"),
               ("first", "later", "INHIBITS"), ("later", "first", "CONVERTED_TO"))]
     graph = {"id": "example", "title": "Example graph", "nodes": nodes, "edges": edges}
@@ -53,7 +53,7 @@ def test_graph_links_and_direction():
 
 def test_wide_label_and_nested_relationship_routes():
     nodes = [{"id": key, "label": "Ａ" * 22 if key == "a" else key} for key in "abcd"]
-    edges = [{"subject": a, "object": b, "relation": "ENABLES"}
+    edges = [{"subject": a, "object": b, "relation": "ENABLES", "evidence_type": "DIRECT_EXPERIMENT"}
              for a, b in (("a", "d"), ("b", "c"), ("a", "b"))]
     layout = diagram_layout({"nodes": nodes, "edges": edges})
     lines = layout["nodes"][0]["lines"]
@@ -61,6 +61,27 @@ def test_wide_label_and_nested_relationship_routes():
     assert all(len(line) <= 11 for line in lines)
     outer, inner, _ = layout["edges"]
     assert outer["bend"] > inner["bend"]
+
+
+def test_interpreted_edges_qualify_visible_and_accessible_relations():
+    graph = {
+        "title": "Example", "nodes": [{"id": key, "label": key} for key in "abc"],
+        "edges": [
+            {"subject": "a", "object": "b", "relation": "ENABLES", "evidence_type": "DIRECT_EXPERIMENT"},
+            {"subject": "b", "object": "c", "relation": "ENABLES", "evidence_type": "AUTHOR_INTERPRETATION"},
+        ],
+    }
+    markup = render_environment().get_template("causal_diagram.html").render(graph=graph, prefix="sample")
+    arrows = ElementTree.fromstring(markup).findall("{*}div/{*}svg/{*}a[@class='causal-arrow']")
+    expected = [("a", "Enables", "b"), ("b", "Enables (author interpretation)", "c")]
+    for arrow, (subject, relation, target) in zip(arrows, expected, strict=True):
+        assert arrow.find("{*}text").text == relation
+        title = arrow.find("{*}title")
+        assert arrow.get("aria-labelledby") == title.get("id")
+        assert title.text == f"{subject} — {relation} → {target}. Read edge details."
+    interpreted_width = diagram_layout(graph)["width"]
+    graph["edges"][1]["evidence_type"] = "DIRECT_EXPERIMENT"
+    assert interpreted_width > diagram_layout(graph)["width"]
 
 
 def test_verifier_rejects_swapped_existing_fragments_and_optimized_python(tmp_path):
@@ -87,7 +108,7 @@ def test_graphemes_survive_wrapping(cluster, prefix):
 
 def test_region_names_distinguish_repeated_graph_titles():
     graph = {"title": "Repeated title", "nodes": [{"id": key, "label": key} for key in "ab"],
-             "edges": [{"subject": "a", "object": "b", "relation": "ENABLES"}]}
+             "edges": [{"subject": "a", "object": "b", "relation": "ENABLES", "evidence_type": "DIRECT_EXPERIMENT"}]}
     template = render_environment().get_template("causal_diagram.html")
     regions = [ElementTree.fromstring(template.render(graph=graph, prefix=f"g{i}", diagram_number=i)).find("div")
                for i in (1, 2)]

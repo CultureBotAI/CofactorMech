@@ -58,8 +58,9 @@ def main():
     parser.add_argument("--executable", type=Path)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
-    counts = dict(records=0, records_with_graphs=0, graphs=0, nodes=0, edges=0)
+    counts = dict(records=0, records_with_graphs=0, graphs=0, nodes=0, edges=0, interpreted_edges=0)
     example = None
+    interpreted_example = None
     for source in sorted((ROOT / "data/cofactors").glob("*.yaml")):
         record = yaml.safe_load(source.read_text())
         graphs = record.get("causal_graphs", [])
@@ -88,7 +89,15 @@ def main():
                 path = link.find("{*}path")
                 assert (path.get("data-source"), path.get("data-target")) == (native["subject"], native["object"])
                 assert path.get("marker-end") == f"url(#{prefix}-arrow)"
-                assert link.find("{*}text").text == native["relation"].replace("_", " ").capitalize()
+                relation = native["relation"].replace("_", " ").capitalize()
+                if native["evidence_type"] == "AUTHOR_INTERPRETATION":
+                    relation += " (author interpretation)"
+                    counts["interpreted_edges"] += 1
+                    if interpreted_example is None:
+                        labels = {node["id"]: node["label"] for node in graph["nodes"]}
+                        name = f"{labels[native['subject']]} — {relation} → {labels[native['object']]}. Read edge details."
+                        interpreted_example = page, graph_number, position, name, relation
+                assert link.find("{*}text").text == relation
             counts["graphs"] += 1
             counts["nodes"] += len(nodes)
             counts["edges"] += len(edges)
@@ -98,7 +107,8 @@ def main():
     wide_label_graph = {"title": "Wide labels", "nodes": [{"id": "a", "label": "Ａ" * 22},
                                                            {"id": "b", "label": "Ａ123456789e\u0301 👩‍🔬"},
                                                            {"id": "c", "label": "🇨🇦" * 22}],
-                        "edges": [{"subject": "a", "object": "b", "relation": "CONVERTED_TO"}]}
+                        "edges": [{"subject": "a", "object": "b", "relation": "CONVERTED_TO",
+                                   "evidence_type": "DIRECT_EXPERIMENT"}]}
     synthetic = render_environment().get_template("causal_diagram.html").render(graph=wide_label_graph, prefix="wide")
     source, target, _ = wide_label_graph["nodes"]
     edge_name = f"{source['label']} — Converted to → {target['label']}. Read edge details."
@@ -111,6 +121,14 @@ def main():
             page.set_content(f"<!doctype html><style>{styles}</style>{synthetic}")
             verify_label_bounds(page.locator(".causal-diagram"))
             assert page.get_by_role("link", name=edge_name, exact=True).count() == 1
+            if interpreted_example:
+                record_page, graph_number, edge_number, name, relation = interpreted_example
+                page.goto(record_page.as_uri())
+                figure = page.locator(".causal-diagram").nth(graph_number - 1)
+                arrow = figure.get_by_role("link", name=name, exact=True)
+                assert arrow.get_attribute("href") == f"#record-graph-{graph_number}-edge-{edge_number}"
+                assert arrow.locator("text").text_content() == relation
+                verify_label_bounds(figure)
             page.goto(example[1].as_uri())
             assert page.evaluate("document.documentElement.scrollWidth") <= width
             figures = page.locator(".causal-diagram")
@@ -135,6 +153,9 @@ def main():
             context.close()
         browser.close()
     counts.update(representative=str(example[1].relative_to(ROOT)), widths=[1280, 390], javascript=False)
+    if interpreted_example:
+        page_path, graph_number, edge_number, _, _ = interpreted_example
+        counts["interpreted_example"] = f"{page_path.relative_to(ROOT)}#record-graph-{graph_number}-edge-{edge_number}"
     (args.output / "verification.json").write_text(json.dumps(counts, indent=2) + "\n")
     print(json.dumps(counts))
 

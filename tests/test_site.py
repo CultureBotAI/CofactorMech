@@ -118,6 +118,35 @@ def test_unsafe_reference_never_becomes_link(url):
     assert "&lt;script&gt;" in content
 
 
+def test_evidence_licence_label_requires_a_recorded_licence():
+    citation = dict(title="Example", reference="https://example.org/study",
+                    locator="Figure 2", claim="Reported observation.")
+    evidence = render_environment().get_template("evidence.html").module.evidence
+    assert "<span>Figure 2</span></p>" in evidence([citation])
+    assert "<span>Figure 2</span> · Source licence: CC0</p>" in evidence(
+        [dict(citation, source_license="CC0")])
+
+
+@pytest.mark.parametrize(("head", "valid"), [
+    ("", False), ("<title> \n </title>", False),
+    ("<template><title>Template title</title></template>", False), ("<title>Example</title>", True),
+])
+def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_path, head, valid):
+    page = '<html lang="en"><head>{}</head><body><main><h1>Example</h1>{}</main></body></html>'
+    index = tmp_path / "index.html"
+    index.write_text(page.format("<title>Catalogue</title>", ""))
+    record = tmp_path / "record.html"
+    record.write_text(page.format(head, "<svg><title>Diagram</title></svg>"))
+    manifest = {"record_count": 1, "files_sha256": {
+        path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (record, index)}}
+    (tmp_path / "site-manifest.json").write_text(json.dumps(manifest))
+    if valid:
+        assert check_site(tmp_path)["pages"] == 2
+    else:
+        with pytest.raises(ValueError, match="incomplete page landmarks"):
+            check_site(tmp_path)
+
+
 def test_link_and_manifest_binding(built):
     _, output = built
     manifest = json.loads((output / "site-manifest.json").read_text())

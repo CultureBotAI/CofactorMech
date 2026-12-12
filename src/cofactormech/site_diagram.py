@@ -41,6 +41,8 @@ def diagram_layout(graph):
     for position, edge in enumerate(graph["edges"], 1):
         source, target = edge["subject"], edge["object"]
         relation = edge["relation"].replace("_", " ").capitalize()
+        if edge["evidence_type"] == "AUTHOR_INTERPRETATION":
+            relation += " (author interpretation)"
         edges.append(dict(source=source, target=target, relation=relation, position=position,
                           source_label=labels[source], target_label=labels[target]))
         incident[source].append((position, "source"))
