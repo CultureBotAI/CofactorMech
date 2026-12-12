@@ -148,18 +148,28 @@ def exercise(page, url, source, keys):
 
 def exercise_degraded(browser, url, rows, keys):
     first = next(iter(rows))
-    for failure in ("missing asset", "incompatible component", "history unavailable"):
-        page = browser.new_page()
+    components = {
+        "incompatible component": "throw Error('version mismatch')",
+        "missing matching method": "return {}",
+        "noncallable matcher": "return {matching(){return null}}",
+        "selection error": "return {matching(s){if(Object.keys(s).length)throw Error('selection');return () => true}}",
+        "vector error": "return {matching(){return () => {throw Error('vector')}}}",
+    }
+    for failure in ("missing asset", *components, "history unavailable"):
+        page = browser.new_page(viewport={"width": 320, "height": 800})
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
         if failure == "missing asset":
             page.route("**/record-facets.js", lambda route: route.abort())
-        elif failure == "incompatible component":
+        elif failure in components:
             page.route("**/record-facets.js", lambda route: route.fulfill(
                 content_type="application/javascript",
-                body="window.MechContentFacets={create(){throw Error('version mismatch')}};"))
+                body="window.MechContentFacets={create(){" + components[failure] + "}};"))
         else:
             page.add_init_script("history.replaceState = () => { throw new DOMException('unavailable', 'SecurityError'); };")
-        page.goto(url + "?content-" + keys[0] + "=unassessed")
+        page.goto(url + "?context=pilot&content-" + keys[0] + "=unassessed#catalogue-title")
         assert page.locator("#controls").is_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), failure
         disabled = failure != "history unavailable"
         assert page.locator("#content-unavailable").is_visible() == disabled
         assert page.locator(".content-panel").is_visible() != disabled
@@ -167,15 +177,34 @@ def exercise_degraded(browser, url, rows, keys):
             assert page.locator("[data-record]:visible").count() == len(rows)
         else:
             assert page.locator("[data-record]:visible").count() == 0
-            page.locator("[data-content-filter]").first.select_option("")
+            control = page.locator("[data-content-filter]").first
+            assert control.locator("option[data-empty-bookmark]:checked").count() == 1
+            control.select_option("present")
+            expected = {rid for rid, flags in rows.items() if flags[keys[0]]}
+            assert set(page.locator("[data-record]:visible small").all_text_contents()) == expected
+            assert not control.locator("option[data-empty-bookmark]").count()
+            control.select_option("")
+        categories = page.locator("[data-record]").evaluate_all("""rows => Object.fromEntries(rows.map(
+            row => [row.querySelector('small').textContent, row.dataset.categories.split('|')]))""")
+        category = categories[first][0]
+        category_ids = {rid for rid, values in categories.items() if category in values}
+        assert 0 < len(category_ids) < len(rows)
+        page.locator("#category").select_option(category)
+        assert set(page.locator("[data-record]:visible small").all_text_contents()) == category_ids
         page.locator("#query").fill(first)
         assert page.locator("[data-record]:visible small").all_text_contents() == [first]
         page.locator("#query").fill("no-matching-record-fixture")
         assert page.locator("#no-results").is_visible()
         page.get_by_role("button", name="Reset filters").click()
         assert page.locator("[data-record]:visible").count() == len(rows)
+        assert page.locator("#query").evaluate("el => el === document.activeElement")
+        assert not page.locator("option[data-empty-bookmark]").count()
         if disabled:
             assert "content-" not in page.url
+        else:
+            assert "content-" + keys[0] + "=unassessed" in page.url
+        assert "context=pilot" in page.url and page.url.endswith("#catalogue-title")
+        assert not errors, (failure, errors)
         page.close()
 
 

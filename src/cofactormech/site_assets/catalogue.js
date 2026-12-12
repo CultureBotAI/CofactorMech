@@ -13,28 +13,43 @@
   try {
     const profile = document.getElementById("content-profile");
     if (panel && profile && window.MechContentFacets) {
-      stateNames = new Map(Object.entries(JSON.parse(profile.dataset.stateLabels)));
-      reader = window.MechContentFacets.create(JSON.parse(profile.textContent));
+      const names = new Map(Object.entries(JSON.parse(profile.dataset.stateLabels)));
+      const candidate = window.MechContentFacets.create(JSON.parse(profile.textContent));
+      if (typeof candidate?.matching === "function" && typeof candidate.matching({}) === "function") {
+        reader = candidate;
+        stateNames = names;
+      }
     }
   } catch {
     // The static signed rows and the native catalogue controls remain available.
   }
   const nativeControls = [category];
-  if (!reader) {
+  function disableContent() {
+    reader = null;
     if (panel) panel.hidden = true;
     document.getElementById("content-unavailable").hidden = false;
   }
+  if (!reader) disableContent();
 
   function apply() {
     const term = query.value.trim().toLocaleLowerCase();
     for (const option of form.querySelectorAll("option[data-empty-bookmark]:not(:checked)")) option.remove();
-    const selection = Object.fromEntries(contentControls.map(control => [control.dataset.contentFilter, control.value]));
-    const matchesContent = reader ? reader.matching(selection) : () => true;
+    let contentRows = null;
+    if (reader) {
+      try {
+        const selection = Object.fromEntries(contentControls.map(control => [control.dataset.contentFilter, control.value]));
+        const matches = reader.matching(selection);
+        if (typeof matches !== "function") throw new TypeError("Content matcher unavailable");
+        contentRows = new Set(rows.filter(row => matches(row.dataset.contentVector)));
+      } catch {
+        disableContent();
+      }
+    }
     let count = 0;
     for (const row of rows) {
       const matches = row.dataset.search.toLocaleLowerCase().includes(term)
         && (!category.value || row.dataset.categories.split("|").includes(category.value))
-        && matchesContent(row.dataset.contentVector);
+        && (!contentRows || contentRows.has(row));
       row.hidden = !matches;
       count += Number(matches);
     }
