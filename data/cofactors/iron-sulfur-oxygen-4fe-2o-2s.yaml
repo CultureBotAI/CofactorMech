@@ -86,6 +86,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/iron-sulfur-oxygen-4fe-2o-2s/2026-12-11T060551Z-codex-causal-curator-5dfadb.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:10:03Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-oxygen-4fe-2o-2s/2026-12-12T041003Z-codex-pr23-curator-2d5ca1.yaml"
     }
   ],
   "causal_graphs": [
@@ -104,7 +111,7 @@
           "id": "hybrid",
           "label": "Protein-associated [4Fe-2S-2O] hybrid-cluster core",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:60519"
+          "reference_chemical_id": "CHEBI:60519"
         },
         {
           "id": "hcp",

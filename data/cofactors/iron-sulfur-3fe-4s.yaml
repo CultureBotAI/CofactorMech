@@ -82,6 +82,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/iron-sulfur-3fe-4s/2026-12-11T060528Z-codex-causal-curator-078097.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:08Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-3fe-4s/2026-12-12T040908Z-codex-pr23-curator-2f61e1.yaml"
     }
   ],
   "causal_graphs": [
@@ -100,7 +107,7 @@
           "id": "cluster",
           "label": "Oxidized protein-bound [3Fe-4S] cluster",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:21137"
+          "reference_chemical_id": "CHEBI:21137"
         },
         {
           "id": "ferredoxin",

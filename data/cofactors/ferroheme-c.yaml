@@ -124,6 +124,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/ferroheme-c/2026-12-11T071847Z-codex-causal-curator-32715d.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:08:08Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/ferroheme-c/2026-12-12T040808Z-codex-pr23-curator-ba263a.yaml"
     }
   ],
   "causal_graphs": [
@@ -141,9 +148,9 @@
       "nodes": [
         {
           "id": "heme",
-          "label": "Protein-associated ferrous heme-c reference moiety",
+          "label": "Cysteine-linked ferrous heme c",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:60562"
+          "reference_chemical_id": "CHEBI:60562"
         },
         {
           "id": "cytc",

@@ -78,6 +78,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-11T065852Z-codex-causal-curator-f42809.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:52Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/nickel-iron-sulfur-nife4s5/2026-12-12T040952Z-codex-pr23-curator-96e0c5.yaml"
     }
   ],
   "causal_graphs": [
@@ -96,7 +103,7 @@
           "id": "ccluster",
           "label": "Protein-associated NiFe4S5 C-cluster core",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:177874"
+          "reference_chemical_id": "CHEBI:177874"
         },
         {
           "id": "codh",

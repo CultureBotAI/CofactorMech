@@ -86,6 +86,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/pyruvoyl-cofactor/2026-12-11T060604Z-codex-causal-curator-ceaa00.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:08:43Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/pyruvoyl-cofactor/2026-12-12T040843Z-codex-pr23-curator-102d76.yaml"
     }
   ],
   "causal_graphs": [
@@ -102,9 +109,10 @@
       "nodes": [
         {
           "id": "pyruvoyl",
-          "label": "Protein-associated pyruvoyl reference moiety",
+          "label": "N-terminal pyruvoyl group in mature histidine decarboxylase",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:15361"
+          "reference_chemical_id": "CHEBI:15361",
+          "chemical_id": "CHEBI:45360"
         },
         {
           "id": "hdc",

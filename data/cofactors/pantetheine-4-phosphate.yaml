@@ -124,6 +124,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/pantetheine-4-phosphate/2026-12-11T071828Z-codex-causal-curator-0f49cd.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:08:32Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/pantetheine-4-phosphate/2026-12-12T040832Z-codex-pr23-curator-ed33df.yaml"
     }
   ],
   "causal_graphs": [
@@ -140,9 +147,9 @@
       "nodes": [
         {
           "id": "ppant",
-          "label": "ACP-bound phosphopantetheine reference moiety",
+          "label": "Ser36-linked phosphopantetheine arm of ACP",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:16858"
+          "reference_chemical_id": "CHEBI:16858"
         },
         {
           "id": "acp",

@@ -79,6 +79,13 @@
       "action": "EDIT",
       "summary": "Add a cob(I)alamin adenosylation causal graph",
       "history_file": "history/records/cobalamin/2026-12-10T085459Z-codex-f7cf78.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:07:46Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/cobalamin/2026-12-12T040746Z-codex-pr23-curator-5202b9.yaml"
     }
   ],
   "causal_graphs": [
@@ -97,9 +104,10 @@
       "nodes": [
         {
           "id": "cobalamin",
-          "label": "Cobalamin class: assayed cob(I)alamin member (CHEBI:15982)",
+          "label": "Cob(I)alamin assayed in the adenosylation reaction",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:30411"
+          "reference_chemical_id": "CHEBI:30411",
+          "chemical_id": "CHEBI:15982"
         },
         {
           "id": "adocbl",

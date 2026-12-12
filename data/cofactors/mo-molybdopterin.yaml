@@ -397,6 +397,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/mo-molybdopterin/2026-12-11T071930Z-codex-causal-curator-47f8ae.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:10:20Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/mo-molybdopterin/2026-12-12T041020Z-codex-pr23-curator-ff9ff8.yaml"
     }
   ],
   "causal_graphs": [
@@ -414,9 +421,9 @@
       "nodes": [
         {
           "id": "moco",
-          "label": "Dioxo-hydroxo molybdopterin reference scaffold",
+          "label": "Dioxo-hydroxo molybdopterin modeled in the inactive desulfo enzyme",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:71306"
+          "reference_chemical_id": "CHEBI:71306"
         },
         {
           "id": "xdh",

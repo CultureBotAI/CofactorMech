@@ -67,6 +67,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/iron-sulfur-8fe-7s/2026-12-11T060543Z-codex-causal-curator-d175e8.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:30Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-8fe-7s/2026-12-12T040930Z-codex-pr23-curator-14e537.yaml"
     }
   ],
   "causal_graphs": [
@@ -86,7 +93,7 @@
           "id": "p-cluster",
           "label": "Protein-bound [8Fe-7S] P-cluster core",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:21143"
+          "reference_chemical_id": "CHEBI:21143"
         },
         {
           "id": "mofe",

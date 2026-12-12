@@ -101,6 +101,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/iron-sulfur-4fe-4s/2026-12-11T060536Z-codex-causal-curator-e572bf.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:19Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/iron-sulfur-4fe-4s/2026-12-12T040919Z-codex-pr23-curator-e4a2e7.yaml"
     }
   ],
   "causal_graphs": [
@@ -119,7 +126,7 @@
           "id": "cluster",
           "label": "Protein-bound cubane [4Fe-4S] cluster",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:49883"
+          "reference_chemical_id": "CHEBI:49883"
         },
         {
           "id": "pfla",

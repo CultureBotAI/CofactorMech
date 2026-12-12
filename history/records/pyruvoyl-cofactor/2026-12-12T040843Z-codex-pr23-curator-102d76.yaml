@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/pyruvoyl-cofactor.yaml",
+    "slug": "pyruvoyl-cofactor"
+  },
+  "session": {
+    "id": "2026-12-12T040843Z-codex-pr23-curator-102d76",
+    "timestamp": "2026-12-12T04:08:43Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-pr23-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "details": "Encode the distinction documented by the existing evidence and graph limitations. See PR 23 issue 74. Preserve edge evidence, experimental scope and the owning record identifier."
+    }
+  ]
+}

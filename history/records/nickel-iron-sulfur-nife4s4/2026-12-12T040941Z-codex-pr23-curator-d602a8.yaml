@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/nickel-iron-sulfur-nife4s4.yaml",
+    "slug": "nickel-iron-sulfur-nife4s4"
+  },
+  "session": {
+    "id": "2026-12-12T040941Z-codex-pr23-curator-d602a8",
+    "timestamp": "2026-12-12T04:09:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex-pr23-curator",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "details": "Encode the distinction documented by the existing evidence and graph limitations. See PR 23 issue 74. Preserve edge evidence, experimental scope and the owning record identifier."
+    }
+  ]
+}

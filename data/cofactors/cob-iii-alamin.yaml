@@ -58,6 +58,13 @@
       "action": "EDIT",
       "summary": "Add evidence-backed microbial enzyme-cofactor causal graph",
       "history_file": "history/records/cob-iii-alamin/2026-12-11T071906Z-codex-causal-curator-bafd83.yaml"
+    },
+    {
+      "timestamp": "2026-12-12T04:07:34Z",
+      "curator": "codex-pr23-curator",
+      "action": "EDIT",
+      "summary": "Distinguish the graph participant from the owning chemical reference",
+      "history_file": "history/records/cob-iii-alamin/2026-12-12T040734Z-codex-pr23-curator-5843d7.yaml"
     }
   ],
   "causal_graphs": [
@@ -74,9 +81,10 @@
       "nodes": [
         {
           "id": "cobiii",
-          "label": "Co(III) cobalamin reference core in hydroxocobalamin",
+          "label": "Hydroxocobalamin supplied to the PduS assay",
           "kind": "COFACTOR",
-          "chemical_id": "CHEBI:28911"
+          "reference_chemical_id": "CHEBI:28911",
+          "chemical_id": "CHEBI:27786"
         },
         {
           "id": "cobii",
