@@ -29,6 +29,8 @@ just new-history --record data/cofactors/example.yaml --input workspace/example.
 
 The first command validates a dry run. Apply records an append-only canonical history sidecar and a matching inline event in one validated transaction; existing history is preserved. The default action is `EDIT`; use `--action CREATE` for a new record. Git identity is checked, writes use the repository lock, and transaction journals are retained under `workspace/write-journals/` for recovery.
 
+For AI-authored changes, supply `--actor-type ai_agent`, `--model` and `--agent-tool` to record the authoring model and harness.
+
 ## Governance and release state
 
 This bootstrap uses a published immutable claw onboarding-branch commit. It is not a completed fleet release. The claw registration PR and the shared-pin rollout require separate user merge decisions after the active fleet release lane permits a consumer change. The claw dependency in `pyproject.toml` and `uv.lock` deliberately uses the same pin as `scripts/.vendored_canon_ref`; update those together on future re-pins.

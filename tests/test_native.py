@@ -290,6 +290,26 @@ def test_history_writer_dry_run_apply_and_append_only(repo, record, graph):
     assert len(list((repo / "history").rglob("*.yaml"))) == 2
 
 
+@pytest.mark.parametrize(("model", "tool"), [(None, "Codex"), ("fixture-model", None)])
+def test_new_ai_history_requires_model_and_harness(repo, record, model, tool):
+    import json
+    record.pop("curation_history")
+    source = repo / "input.yaml"
+    source.write_text(json.dumps(record))
+    args = Namespace(record="data/cofactors/fixture.yaml", input=str(source), actor="fixture agent",
+                     actor_type="ai_agent", summary="Create fixture", details="Fixture only",
+                     action="CREATE", model=model, agent_tool=tool, apply=True)
+    with pytest.raises(ValueError, match="both --model and --agent-tool"):
+        new_history(repo, args)
+    assert not (repo / args.record).exists()
+    assert not list((repo / "history").rglob("*.yaml"))
+    args.model, args.agent_tool = "fixture-model", "Codex"
+    result = new_history(repo, args)
+    history = next(Path(path) for path in result["created"] if "history" in Path(path).parts)
+    actor, = load(history.read_text())["session"]["actors"]
+    assert (actor["type"], actor["model"], actor["agent_tool"]) == ("ai_agent", "fixture-model", "Codex")
+
+
 def test_history_writer_invalid_input_changes_nothing(repo, record):
     import json
     record.pop("curation_history")
