@@ -62,6 +62,13 @@ def exercise(page, url, source, keys):
     panel.locator("summary").focus()
     page.keyboard.press("Enter")
     assert panel.evaluate("element => element.open")
+    legend = page.locator(".content-legend")
+    legend.locator("summary").focus()
+    page.keyboard.press("Enter")
+    assert legend.evaluate("element => element.open")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    for summary in (panel.locator("summary"), legend.locator("summary")):
+        assert summary.bounding_box()["height"] >= 44
     initial = rows.evaluate_all("""rows => rows.map(row => ({
       id: row.querySelector('small').textContent, vector: row.dataset.contentVector,
       cells: [...row.querySelectorAll('[data-feature]')].map(cell => [cell.dataset.feature,cell.dataset.state]),
@@ -97,6 +104,13 @@ def exercise(page, url, source, keys):
     assert "context=pilot" in page.url and page.url.endswith("#catalogue-title")
     page.reload()
     verify(combined)
+    assert panel.evaluate("element => element.open")
+    categories = rows.evaluate_all("""rows => Object.fromEntries(rows.map(row =>
+      [row.querySelector('small').textContent, row.dataset.categories.split('|')]))""")
+    category = categories[combined[0]][0]
+    page.locator("#category").select_option(category)
+    verify([rid for rid in combined if category in categories[rid]])
+    page.locator("#category").select_option("")
     picked = combined[0]
     page.locator("#query").fill(picked)
     verify([picked])
@@ -110,17 +124,59 @@ def exercise(page, url, source, keys):
     verify(expected)
     assert page.locator("#query").evaluate("el => el === document.activeElement")
     assert "context=pilot" in page.url and "content-" not in page.url
-    # The record-linked flag is justified by the actual linked articles in both templates.
-    for state, has_links in (("present", True), ("missing", False)):
-        selections[keys.index("linked-records")].select_option(state)
-        page.locator("[data-record]:visible th a").first.click()
-        found = page.locator('section[aria-labelledby="relationships"] article a[href]').count()
-        assert bool(found) == has_links
-        page.go_back()
+    for key in keys:
+        control = selections[keys.index(key)]
+        for state in ("present", "missing"):
+            control.select_option(state)
+            page.locator("[data-record]:visible th a").first.click()
+            if key == "publications":
+                links = page.locator('section[aria-labelledby="identity-evidence"] a[href]')
+                present = any(identified_article(href) for href in links.evaluate_all(
+                    "links => links.map(a => a.href)"))
+            elif key == "gaps":
+                present = bool(page.locator('section[aria-labelledby="gaps"] li strong').count())
+            else:
+                present = bool(page.locator('section[aria-labelledby="relationships"] article a[href]').count())
+            assert present == (state == "present"), key
+            page.go_back()
+        control.select_option("")
     page.goto(url + f"?content-{keys[0]}=unassessed")
     verify([])
     assert page.locator("[data-content-filter]").first.input_value() == "unassessed"
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
+def exercise_degraded(browser, url, rows, keys):
+    first = next(iter(rows))
+    for failure in ("missing asset", "incompatible component", "history unavailable"):
+        page = browser.new_page()
+        if failure == "missing asset":
+            page.route("**/record-facets.js", lambda route: route.abort())
+        elif failure == "incompatible component":
+            page.route("**/record-facets.js", lambda route: route.fulfill(
+                content_type="application/javascript",
+                body="window.MechContentFacets={create(){throw Error('version mismatch')}};"))
+        else:
+            page.add_init_script("history.replaceState = () => { throw new DOMException('unavailable', 'SecurityError'); };")
+        page.goto(url + "?content-" + keys[0] + "=unassessed")
+        assert page.locator("#controls").is_visible()
+        disabled = failure != "history unavailable"
+        assert page.locator("#content-unavailable").is_visible() == disabled
+        assert page.locator(".content-panel").is_visible() != disabled
+        if disabled:
+            assert page.locator("[data-record]:visible").count() == len(rows)
+        else:
+            assert page.locator("[data-record]:visible").count() == 0
+            page.locator("[data-content-filter]").first.select_option("")
+        page.locator("#query").fill(first)
+        assert page.locator("[data-record]:visible small").all_text_contents() == [first]
+        page.locator("#query").fill("no-matching-record-fixture")
+        assert page.locator("#no-results").is_visible()
+        page.get_by_role("button", name="Reset filters").click()
+        assert page.locator("[data-record]:visible").count() == len(rows)
+        if disabled:
+            assert "content-" not in page.url
+        page.close()
 
 
 def browser_check(directory, rows, keys):
@@ -151,6 +207,7 @@ def browser_check(directory, rows, keys):
                 assert offline.locator("[data-record] th a[href]").count() == len(rows)
                 assert not offline.locator("#controls").is_visible()
                 offline.close()
+                exercise_degraded(browser, url, rows, keys)
                 browser.close()
         finally:
             server.shutdown()

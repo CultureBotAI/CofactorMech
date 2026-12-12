@@ -15,7 +15,7 @@ from urllib.parse import unquote, urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from cofactormech.claw_facets.facets import Facets, verify
+from cofactormech.claw_facets.facets import STATES, Facets, verify
 from cofactormech.content_facets import PROFILE, record_vector
 from cofactormech.site_diagram import diagram_layout
 from cofactormech.validate import load, validate_repository
@@ -213,6 +213,7 @@ def build(root: Path) -> Path:
                             stage / "sources" / (record["slug"] + ".yaml"))
         (stage / "index.html").write_text(env.get_template("catalogue.html").render(
             **common, profile=PROFILE, facets=facets,
+            state_labels={name: label for name, _, label in STATES.values()},
             content_counts=facets.counts(r["content_vector"] for r in records),
             records=records, categories=dict(sorted(categories.items())),
             prefix="", catalogue=True))

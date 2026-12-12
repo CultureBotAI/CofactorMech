@@ -32,6 +32,7 @@ def publication_reference(reference: str) -> bool:
 
 
 def record_vector(record):
+    """Assess complete records after repository validation; invalid source data is a build error."""
     marked = {
         "linked-records": bool(record.get("related_records")),
         "publications": any(publication_reference(item["reference"]) for item in record.get("evidence", [])),

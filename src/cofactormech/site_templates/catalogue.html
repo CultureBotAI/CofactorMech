@@ -30,7 +30,7 @@
   <p id="result-count" role="status" aria-live="polite">Showing {{ count }} of {{ count }} records.</p>
   <p id="no-results" hidden>No matching records. Change your search or reset the filters.</p>
   <details class="content-legend"><summary>Record content legend</summary>{{ facets.legend()|safe }}</details>
-  <script id="content-profile" type="application/json">{{ profile|tojson }}</script>
+  <script id="content-profile" type="application/json" data-state-labels='{{ state_labels|tojson }}'>{{ profile|tojson }}</script>
   <div class="table-scroll" role="region" aria-label="Cofactor catalogue table" tabindex="0">
     <table><caption>Complete CofactorMech catalogue</caption><thead><tr><th scope="col">Name and record</th><th scope="col">Chemical identifier</th><th scope="col">Categories</th><th scope="col">Relationships and gaps</th></tr></thead>
       <tbody id="records">{% for record in records %}
