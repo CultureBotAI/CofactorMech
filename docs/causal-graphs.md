@@ -6,8 +6,12 @@ graphs together with the append-only curation event. The field is optional for
 legacy records; its presence is not a certification of scientific completeness.
 
 Each graph declares an organism, experimental context and limitations. Exactly
-one `COFACTOR` node anchors it to the record's exact ChEBI identifier. Other
-nodes represent chemicals, proteins or processes. Local IDs identify nodes and
+one `COFACTOR` node anchors it to the record's ChEBI identifier. Use
+`chemical_id` for the participant in the stated experiment or author model.
+When the owning record denotes a different form or a broader class, put its
+identifier in `reference_chemical_id`. Include a distinct participant
+`chemical_id` only when supported. Describe the relationship and any limits
+in the graph. Other nodes represent chemicals, proteins or processes. Local IDs identify nodes and
 edges within that graph; they are not cross-corpus identifiers. Protein labels
 are restricted to the graph's organism and experimental preparation.
 

@@ -173,7 +173,10 @@ classes:
         range: CausalNodeKind
         required: true
       chemical_id:
-        description: Exact ChEBI species when established; required for the record's cofactor anchor.
+        description: ChEBI identity of the participant at the chemical specificity supported by the graph.
+        pattern: '^CHEBI:[0-9]+(?![\s\S])'
+      reference_chemical_id:
+        description: Owning record's ChEBI identifier when the participant is a distinct form or a more specific member. Only valid on the cofactor anchor.
         pattern: '^CHEBI:[0-9]+(?![\s\S])'
   CofactorCausalEdge:
     attributes:

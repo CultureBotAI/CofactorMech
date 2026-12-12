@@ -121,11 +121,19 @@ def validate_causal_graphs(record: dict) -> None:
         if len(nodes) != len(graph["nodes"]):
             raise ValueError("duplicate causal node ID")
         anchors = [n for n in nodes.values() if n["kind"] == "COFACTOR"]
-        if len(anchors) != 1 or anchors[0].get("chemical_id") != record["chemical_id"]:
-            raise ValueError("causal graph needs exactly one cofactor anchor matching the record")
+        if len(anchors) != 1:
+            raise ValueError("causal graph needs exactly one cofactor anchor")
+        anchor = anchors[0]
+        if anchor.get("reference_chemical_id", anchor.get("chemical_id")) != record["chemical_id"]:
+            raise ValueError("cofactor anchor must identify the owning record's chemical")
         for node in nodes.values():
             if node.get("chemical_id") and node["kind"] not in chemical_kinds:
                 raise ValueError("only chemical causal nodes may have chemical_id")
+            if "reference_chemical_id" in node:
+                if node["kind"] != "COFACTOR":
+                    raise ValueError("only the cofactor anchor may identify a record reference")
+                if node["reference_chemical_id"] == node.get("chemical_id"):
+                    raise ValueError("use chemical_id alone when the participant matches the record reference")
         edge_ids, triples = set(), set()
         successors = {node: set() for node in nodes}
         for edge in graph["edges"]:

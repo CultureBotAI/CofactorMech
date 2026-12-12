@@ -75,6 +75,31 @@ def test_valid_causal_graph(record, graph):
     validate_record(record)
 
 
+@pytest.mark.parametrize("participant", [None, "CHEBI:999"])
+def test_anchor_can_distinguish_record_reference_from_participant(record, graph, participant):
+    anchor = graph["nodes"][0]
+    anchor["reference_chemical_id"] = anchor.pop("chemical_id")
+    if participant is not None:
+        anchor["chemical_id"] = participant
+    validate_record(record)
+
+
+@pytest.mark.parametrize("invalid", ["other_record", "redundant", "non_anchor", "line_feed"])
+def test_anchor_reference_is_specific_to_owning_record(record, graph, invalid):
+    anchor, process = graph["nodes"]
+    anchor["reference_chemical_id"] = anchor.pop("chemical_id")
+    if invalid == "other_record":
+        anchor["reference_chemical_id"] = "CHEBI:999"
+    elif invalid == "redundant":
+        anchor["chemical_id"] = record["chemical_id"]
+    elif invalid == "non_anchor":
+        process["reference_chemical_id"] = record["chemical_id"]
+    else:
+        anchor["reference_chemical_id"] += "\n"
+    with pytest.raises((ValidationError, ValueError)):
+        validate_record(record)
+
+
 @pytest.mark.parametrize("location", ["graph", "node", "edge", "chemical_id"])
 def test_causal_graph_identifiers_reject_trailing_line_feed(record, graph, location):
     product = graph["nodes"][1]
