@@ -8,14 +8,14 @@ schema_version: '1.0.0'
 tasks:
   - task_id: cofactor-causal-graphs
     summary: Native evidence-backed microbial causal graphs
-    status: open
+    status: resolved
     issue_url: https://github.com/CultureBotAI/CofactorMech/issues/21
-    disposition: Implementing native schema, semantic validation, history-writer coverage and catalogue rendering for the user-authorized causal-graph curation branch.
+    disposition: PR 23 implements native graph validation, history-writer support and catalogue rendering. Scoped graph evidence covers 116 records. The scientific closeout documents six gaps.
   - task_id: history-recipe-argument-boundaries
     summary: Preserve quoted arguments through just new-history
-    status: open
+    status: resolved
     issue_url: https://github.com/CultureBotAI/CofactorMech/issues/22
-    disposition: Replace shell interpolation with positional forwarding; verify literal summaries and details in a subprocess regression and fresh-process mutation check.
+    disposition: PR 23 forwards positional arguments through the history recipe. A subprocess regression checks exact argument boundaries and fails against the original recipe.
 ```
 <!-- mech-infra-tasks:end -->
 

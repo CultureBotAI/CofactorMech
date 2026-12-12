@@ -55,6 +55,12 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
             for node in graph["nodes"]:
                 anchor = f"record-graph-{graph_num}-node-{node['id']}"
                 assert f'href="#{anchor}"' in detail and f'id="{anchor}"' in detail
+                definition = detail.split(f'<li id="{anchor}">', 1)[1].split("</li>", 1)[0]
+                for field, caption in (("chemical_id", "Participant"), ("reference_chemical_id", "Record reference")):
+                    if field in node:
+                        assert f"{caption} <code>{node[field]}</code>" in definition
+                    else:
+                        assert f"{caption} <code>" not in definition
             for edge_num, edge in enumerate(graph["edges"], 1):
                 assert f'href="#record-graph-{graph_num}-edge-{edge_num}"' in detail
                 assert f'id="record-graph-{graph_num}-edge-{edge_num}"' in detail
