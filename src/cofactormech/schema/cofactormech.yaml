@@ -135,7 +135,8 @@ classes:
     attributes:
       id:
         required: true
-        pattern: '^[a-z][a-z0-9-]*$'
+        # (?![\s\S]) requires the true end even when the value ends in a line feed.
+        pattern: '^[a-z][a-z0-9-]*(?![\s\S])'
       title:
         required: true
       organism:
@@ -165,7 +166,7 @@ classes:
     attributes:
       id:
         required: true
-        pattern: '^[a-z][a-z0-9-]*$'
+        pattern: '^[a-z][a-z0-9-]*(?![\s\S])'
       label:
         required: true
       kind:
@@ -173,12 +174,12 @@ classes:
         required: true
       chemical_id:
         description: Exact ChEBI species when established; required for the record's cofactor anchor.
-        pattern: '^CHEBI:[0-9]+$'
+        pattern: '^CHEBI:[0-9]+(?![\s\S])'
   CofactorCausalEdge:
     attributes:
       id:
         required: true
-        pattern: '^[a-z][a-z0-9-]*$'
+        pattern: '^[a-z][a-z0-9-]*(?![\s\S])'
       subject:
         description: Local node ID; the causal direction runs from subject to object.
         required: true

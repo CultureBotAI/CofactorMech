@@ -6,6 +6,7 @@ from copy import deepcopy
 from pathlib import Path
 
 import pytest
+from jsonschema import ValidationError
 from kg_microbe_history.scaffold import build_record
 
 from cofactormech.cli import new_history
@@ -72,6 +73,25 @@ def graph(record):
 
 def test_valid_causal_graph(record, graph):
     validate_record(record)
+
+
+@pytest.mark.parametrize("location", ["graph", "node", "edge", "chemical_id"])
+def test_causal_graph_identifiers_reject_trailing_line_feed(record, graph, location):
+    product = graph["nodes"][1]
+    product.update(id="fixture-product", kind="CHEMICAL", chemical_id="CHEBI:2")
+    edge = graph["edges"][0]
+    edge.update(relation="CONVERTED_TO", object=product["id"])
+    validate_record(record)
+
+    target = {"graph": graph, "node": product, "edge": edge, "chemical_id": product}[location]
+    slot = "chemical_id" if location == "chemical_id" else "id"
+    target[slot] += "\n"
+    if location == "node":
+        edge["object"] = product["id"]
+    with pytest.raises(ValidationError) as error:
+        validate_record(record)
+    assert error.value.validator == "pattern"
+    assert error.value.instance == target[slot]
 
 
 @pytest.mark.parametrize("location", ["graph", "node", "edge", "evidence"])
