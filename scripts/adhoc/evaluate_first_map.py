@@ -20,6 +20,20 @@ QUALIFICATION = (
     "Cofactor roles are organism- and enzyme-context annotations and do not establish "
     "bioavailability or a universal requirement."
 )
+SEED_QUALIFICATION = (
+    "Cofactor roles are chemical-context annotations; ingredient links describe chemical "
+    "supply and do not establish uptake, bioavailability or a requirement for every organism."
+)
+
+
+def independent_description(record):
+    """Remove exact catalogue templates. An empty result retains the label only."""
+    intro = f"{record['name']} {IDENTITY_PHRASE} {record['chemical_id']}."
+    text = record["description"].removeprefix(intro)
+    for sentence in (QUALIFICATION, SEED_QUALIFICATION):
+        text = text.replace(sentence, "")
+    return text.strip()
+
 
 
 def read_inputs():
@@ -80,6 +94,18 @@ def evaluate():
         ),
         "records_using_qualification": sum(
             QUALIFICATION in r["description"] for r in text_candidates
+        ),
+        "records_using_seed_qualification": sum(
+            SEED_QUALIFICATION in r["description"] for r in text_candidates
+        ),
+        "records_with_independent_description": sum(
+            bool(independent_description(r)) for r in text_candidates
+        ),
+        "label_only_ids": sorted(
+            r["id"] for r in text_candidates if not independent_description(r)
+        ),
+        "negated_covalently_ids": sorted(
+            r["id"] for r in records if "non-covalently" in r["description"].lower()
         ),
         "literal_queries": query_results,
         "distinct_chemical_ids": len(chemical_ids),

@@ -11,23 +11,21 @@ import os
 import runpy
 from pathlib import Path
 
-from evaluate_first_map import IDENTITY_PHRASE, QUALIFICATION, REVISION, TERMS, read_inputs
+from evaluate_first_map import REVISION, TERMS, independent_description, read_inputs
 
 PIPELINE_SHA256 = "9ef7708303150938c8f2c2a81885d9184ed0a7af0a78d9acc88c01224339b5fe"
+CANARY_ID = "CofactorMech:biotin"
 
 
 def documents(records, cleaned):
     for r in records:
         slug = r["id"].removeprefix("CofactorMech:")
-        description = r["description"]
-        if cleaned:
-            intro = f"{r['name']} {IDENTITY_PHRASE} {r['chemical_id']}."
-            description = description.removeprefix(intro).replace(QUALIFICATION, "").strip()
+        description = independent_description(r) if cleaned else r["description"]
         text = (r["name"] + "\n" + description).strip()
         yield {
             "identifier": r["id"], "label": r["name"], "category": "|".join(r["categories"]),
             "source_path": f"data/cofactors/{slug}.yaml", "page": f"records/{slug}/",
-            "adapter_version": "cofactor-first-map-clean-v1" if cleaned else "cofactor-first-map-raw-v1",
+            "adapter_version": "cofactor-first-map-clean-v2" if cleaned else "cofactor-first-map-raw-v1",
             "text": text, "text_sha256": hashlib.sha256(text.encode()).hexdigest(),
         }
 
@@ -73,10 +71,13 @@ def retrieve(args):
                 result.append(pipeline["unpack_vector"](blob, profile["dimension"]))
             return result, digest.hexdigest()
 
+    canary_index = next(i for i, row in enumerate(raw) if row["identifier"] == CANARY_ID)
+    canary_rows = {"raw": [raw[canary_index]], "clean": [clean[canary_index]]}
     if args.mode == "full":
-        # Reopen the same real canary vector, including its digest and normalization.
-        read_vectors(raw[:1])
-    inputs = {"raw": raw[:1]} if args.mode == "canary" else {"raw": raw, "clean": clean}
+        # Reopen both persisted representations, including their digests and normalization.
+        for sample in canary_rows.values():
+            read_vectors(sample)
+    inputs = canary_rows if args.mode == "canary" else {"raw": raw, "clean": clean}
     receipt = {"revision": REVISION, "pipeline_sha256": PIPELINE_SHA256, "profile": profile,
                "sets": {}}
     matrices = {}
@@ -112,10 +113,10 @@ def retrieve(args):
             "common_top5_slots": sum(len(set(a) & set(b)) for a, b in pairs),
             "total_top5_slots": len(pairs) * 5,
         }
-        # The first record in stable ID order is the original canary.
+        # The canary exercises a name-only cleaned representation.
         receipt["canary_neighbours"] = {
-            "record": keys[0], "raw_top5": selected["raw"][0],
-            "clean_top5": selected["clean"][0],
+            "record": CANARY_ID, "raw_top5": selected["raw"][canary_index],
+            "clean_top5": selected["clean"][canary_index],
         }
     pipeline["atomic_json"](args.output / f"{args.mode}-receipt.json", receipt)
     return receipt
