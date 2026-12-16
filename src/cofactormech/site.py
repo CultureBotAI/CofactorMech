@@ -102,7 +102,8 @@ def check_site(output: Path) -> dict:
     """Check actual generated pages, local URLs/fragments and bound file bytes."""
     manifest = json.loads((output / "site-manifest.json").read_text())
     pages = sorted(output.rglob("*.html"))
-    if manifest["record_count"] < 1 or len(pages) != manifest["record_count"] + 1:
+    if (manifest["record_count"] < 1 or output / "tree.html" not in pages
+            or len(pages) != manifest["record_count"] + 2):
         raise ValueError("site must contain the complete, nonempty catalogue and details")
     parsed = {}
     for path in pages:
@@ -217,6 +218,14 @@ def build(root: Path) -> Path:
             content_counts=facets.counts(r["content_vector"] for r in records),
             records=records, categories=dict(sorted(categories.items())),
             prefix="", catalogue=True))
+        tree_rows = [
+            {"id": r["id"], "label": r["name"], "group": "Cofactors",
+             "categories": [label(c) for c in r["categories"]],
+             "url": f"records/{r['slug']}/index.html"}
+            for r in records
+        ]
+        (stage / "tree.html").write_text(env.get_template("tree.html").render(
+            **common, tree_rows=tree_rows, prefix="", catalogue=False))
         manifest = {"project": PROJECT, "revision": revision, "record_count": count,
                     "categories": dict(sorted(categories.items())),
                     "corpus_sha256": corpus_stamp, "source_files_sha256": corpus_hashes,
