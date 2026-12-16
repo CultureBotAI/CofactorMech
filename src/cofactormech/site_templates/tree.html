@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Cofactor tree · {{ project }}{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="assets/mech-tree.css">{% endblock %}
+{% block content %}
+<h1>Cofactor tree</h1>
+<p>Browse {{ count }} cofactors by their recorded categories. A record can belong to several categories.</p>
+<div id="mech-tree"></div>
+<noscript><p><a href="index.html">Browse all cofactors in the catalogue</a>.</p></noscript>
+<script id="tree-records" type="application/json">{{ tree_rows|tojson }}</script>
+<script src="assets/mech-tree.js"></script>
+<script src="assets/portable-adapter.js"></script>
+<script>
+  const records = JSON.parse(document.getElementById("tree-records").textContent);
+  const adapter = createPortableTree({title: "Cofactor records", records});
+  adapter.relationshipsNote = "This tree shows catalogue classifications. Open the cofactor record for its annotations and linked entries.";
+  MechTree.mount(document.getElementById("mech-tree"), adapter);
+  document.querySelector(".skip").addEventListener("click", event => {
+    event.preventDefault();
+    document.getElementById("main").focus();
+  });
+</script>
+<p><small><a href="assets/mech-tree-LICENSE.txt">Shared tree viewer licence</a></small></p>
+{% endblock %}

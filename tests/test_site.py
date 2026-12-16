@@ -119,6 +119,27 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
     assert bytes_tree(output) == first
 
 
+def test_tree_covers_each_native_record_and_its_categories(built):
+    root, output = built
+    tree = (output / "tree.html").read_text()
+    payload = re.search(r'<script id="tree-records" type="application/json">(.*?)</script>', tree, re.S)
+    assert payload and 'href="tree.html"' in (output / "index.html").read_text()
+    expected = {}
+    for source in (root / "data/cofactors").glob("*.yaml"):
+        record = json.loads(source.read_text())
+        expected[record["id"]] = (
+            record["name"], "Cofactors",
+            {c.replace("_", " ").capitalize() for c in record["categories"]},
+            f"records/{source.stem}/index.html",
+        )
+    rows = json.loads(payload[1])
+    assert len(rows) == len(expected)
+    assert {row["id"] for row in rows} == expected.keys()
+    for row in rows:
+        assert (row["label"], row["group"], set(row["categories"]), row["url"]) == expected[row["id"]]
+        assert (output / row["url"]).is_file()
+
+
 def test_dirty_corpus_cannot_claim_committed_source(built):
     root, _ = built
     source = next((root / "data/cofactors").glob("*.yaml"))
@@ -187,13 +208,15 @@ def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_pat
     page = '<html lang="en"><head>{}</head><body><main><h1>Example</h1>{}</main></body></html>'
     index = tmp_path / "index.html"
     index.write_text(page.format("<title>Catalogue</title>", ""))
+    tree = tmp_path / "tree.html"
+    tree.write_text(page.format("<title>Cofactor tree</title>", ""))
     record = tmp_path / "record.html"
     record.write_text(page.format(head, "<svg><title>Diagram</title></svg>"))
     manifest = {"record_count": 1, "files_sha256": {
         path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (record, index)}}
     (tmp_path / "site-manifest.json").write_text(json.dumps(manifest))
     if valid:
-        assert check_site(tmp_path)["pages"] == 2
+        assert check_site(tmp_path)["pages"] == 3
     else:
         with pytest.raises(ValueError, match="incomplete page landmarks"):
             check_site(tmp_path)
