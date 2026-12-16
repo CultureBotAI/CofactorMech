@@ -135,5 +135,5 @@ or cancelling an in-flight deployment requires the operator's explicit decision.
 The site build generates `tree.html` from the catalogue's record IDs, labels and
 assigned categories. A cofactor appears in every category assigned to it.
 The detail link opens its existing record. The stylesheet, JavaScript and portable
-adapter are copied from [ProteinTraitsMech at the pinned revision](https://github.com/CultureBotAI/proteintraitsmech/tree/837b033a5b4e941263944fc7a6e529e8969546ca/.claude/skills/mech-tree/assets)
+adapter are copied from [ProteinTraitsMech at the pinned revision](https://github.com/CultureBotAI/proteintraitsmech/tree/9352c9602571c3e74a8eecfc0b5a45dbd8f11bc5/.claude/skills/mech-tree/assets)
 and retain the BSD licence distributed in `assets/mech-tree-LICENSE.txt`.
