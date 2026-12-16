@@ -1,0 +1,179 @@
+{
+  "canary_neighbours": {
+    "clean_top5": [
+      "CofactorMech:coenzyme-a",
+      "CofactorMech:coenzyme-m",
+      "CofactorMech:pyridoxal-phosphate",
+      "CofactorMech:tetrahydrofolate",
+      "CofactorMech:zinc"
+    ],
+    "raw_top5": [
+      "CofactorMech:coenzyme-a",
+      "CofactorMech:zinc",
+      "CofactorMech:coenzyme-m",
+      "CofactorMech:pyridoxal-phosphate",
+      "CofactorMech:copper"
+    ],
+    "record": "CofactorMech:biotin"
+  },
+  "neighbour_comparison": {
+    "common_top5_slots": 467,
+    "same_first_neighbour": 90,
+    "total_top5_slots": 610
+  },
+  "pipeline_sha256": "9ef7708303150938c8f2c2a81885d9184ed0a7af0a78d9acc88c01224339b5fe",
+  "profile": {
+    "dimension": 1024,
+    "dtype": "float32-le",
+    "format_version": 1,
+    "inference_device": "cpu",
+    "library_versions": {
+      "numpy": "1.26.4",
+      "sentence-transformers": "5.6.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.11.0",
+      "transformers": "5.13.0"
+    },
+    "max_seq_length": 512,
+    "model": "BAAI/bge-large-en-v1.5",
+    "normalized": true,
+    "pooling": "sentence-transformers-model",
+    "query_instruction": null,
+    "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+    "truncation": "tail",
+    "weight_dtype": "torch.float32"
+  },
+  "query_top5": {
+    "clean": {
+      "covalently": {
+        "ids": [
+          "CofactorMech:nad",
+          "CofactorMech:cobalt",
+          "CofactorMech:cobalt-iii",
+          "CofactorMech:zinc",
+          "CofactorMech:nickel"
+        ],
+        "literal_matches_in_catalogue": 9,
+        "literal_matches_in_top5": 0
+      },
+      "oxidized": {
+        "ids": [
+          "CofactorMech:fad",
+          "CofactorMech:nad",
+          "CofactorMech:manganese",
+          "CofactorMech:cob-iii-alamin",
+          "CofactorMech:copper"
+        ],
+        "literal_matches_in_catalogue": 6,
+        "literal_matches_in_top5": 1
+      },
+      "reduced": {
+        "ids": [
+          "CofactorMech:nad",
+          "CofactorMech:fad",
+          "CofactorMech:coenzyme-a",
+          "CofactorMech:biotin",
+          "CofactorMech:coenzyme-m"
+        ],
+        "literal_matches_in_catalogue": 12,
+        "literal_matches_in_top5": 0
+      },
+      "stereoisomer": {
+        "ids": [
+          "CofactorMech:bacteriochlorophyll-b",
+          "CofactorMech:heme-d-cis-diol",
+          "CofactorMech:heme-d-gamma-spirolactone",
+          "CofactorMech:nad",
+          "CofactorMech:coenzyme-m"
+        ],
+        "literal_matches_in_catalogue": 2,
+        "literal_matches_in_top5": 1
+      }
+    },
+    "raw": {
+      "covalently": {
+        "ids": [
+          "CofactorMech:cobalt-iii",
+          "CofactorMech:pyruvoyl-cofactor",
+          "CofactorMech:dipyrromethane-cofactor",
+          "CofactorMech:magnesium",
+          "CofactorMech:sodium"
+        ],
+        "literal_matches_in_catalogue": 9,
+        "literal_matches_in_top5": 2
+      },
+      "oxidized": {
+        "ids": [
+          "CofactorMech:cob-iii-alamin",
+          "CofactorMech:nadph",
+          "CofactorMech:fadh2",
+          "CofactorMech:ferriheme-a",
+          "CofactorMech:heme-d-gamma-spirolactone"
+        ],
+        "literal_matches_in_catalogue": 6,
+        "literal_matches_in_top5": 1
+      },
+      "reduced": {
+        "ids": [
+          "CofactorMech:fadh2",
+          "CofactorMech:r-dihydrolipoamide",
+          "CofactorMech:nadph",
+          "CofactorMech:pyrroloquinoline-quinol",
+          "CofactorMech:tetrahydrofolate"
+        ],
+        "literal_matches_in_catalogue": 12,
+        "literal_matches_in_top5": 5
+      },
+      "stereoisomer": {
+        "ids": [
+          "CofactorMech:bacteriochlorophyll-b",
+          "CofactorMech:heme-d-cis-diol",
+          "CofactorMech:heme-d-gamma-spirolactone",
+          "CofactorMech:r-lipoic-acid",
+          "CofactorMech:factor-iiim-cobamide"
+        ],
+        "literal_matches_in_catalogue": 2,
+        "literal_matches_in_top5": 1
+      }
+    }
+  },
+  "revision": "73e633bd2986ccc0cb46804cb11a8e74d60fc20d",
+  "sets": {
+    "clean": {
+      "adapter_version": "cofactor-first-map-clean-v2",
+      "categories": {
+        "COENZYME": 25,
+        "COENZYME|PROSTHETIC_GROUP": 4,
+        "METAL_ION": 16,
+        "PROSTHETIC_GROUP": 76,
+        "PROSTHETIC_GROUP|COENZYME": 1
+      },
+      "corpus_sha256": "26b15422bb4755146b9f071d8428f79610339578054511b1007517663b484bbc",
+      "count": 122,
+      "encoded": 97,
+      "input_sha256": "261bad1163ab91bffe00a0804d9f75d8b354f8e594efc4c5fadb4359f1973be0",
+      "ordered_vector_sha256": "c1d165544b50b1fbe87a5c95602231edd573999b9e3d381b2031840741c2e25e",
+      "profile_id": "14323cfef428dc3055287193f8a3a2e0f30348850dfb1e00db9baca29577a8e6",
+      "records_sha256": "42ece03fc3bca27639353a211e2af44d3b185094ec0029f2b7c3f84d53f6947c",
+      "reused": 25
+    },
+    "raw": {
+      "adapter_version": "cofactor-first-map-raw-v1",
+      "categories": {
+        "COENZYME": 25,
+        "COENZYME|PROSTHETIC_GROUP": 4,
+        "METAL_ION": 16,
+        "PROSTHETIC_GROUP": 76,
+        "PROSTHETIC_GROUP|COENZYME": 1
+      },
+      "corpus_sha256": "9c7e74416ff67c2c6551c5c16124a3253661feed9e25deebaddaf696a6165e2c",
+      "count": 122,
+      "encoded": 121,
+      "input_sha256": "9fa7c3b77ed5a80890326834c26c4ef0b982dfbb2ac1ba3342245059819f7718",
+      "ordered_vector_sha256": "af5206e16099920c939e8d489e6657490f56d42c4bddbf325534db5fc1d25b71",
+      "profile_id": "14323cfef428dc3055287193f8a3a2e0f30348850dfb1e00db9baca29577a8e6",
+      "records_sha256": "c597eb6cc614620c424deb9a847c2437e446754be4f19c73a356d533d3d25471",
+      "reused": 1
+    }
+  }
+}
