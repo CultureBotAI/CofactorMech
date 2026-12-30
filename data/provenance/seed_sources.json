@@ -103285,6 +103285,398 @@
         "publication_locator": "Results, Figures 3B and 6, and Discussion, Figure 7C and the following paragraph.",
         "curator_summary": "In assays with purified Moorella thermoacetica enzymes, CobT made the 5-hydroxybenzimidazole riboside phosphate regiospecifically. BzaC preferentially methylated its riboside over the corresponding 6-hydroxy regioisomer. The authors distinguish C5- and C6-methoxy cobamides and identify the C5 species as the native product based on earlier work."
       }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:35104",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/35104/",
+      "retrieved_at": "2026-12-30T05:51:44Z",
+      "source_sha256": "a8c29e791c7ef429275fadc4a7ba00058170496f5e36114433db2dc89c3176bf",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI API identity and selected chemical and role fields. Role definitions omitted. Classification includes inherited roles.",
+      "data": {
+        "chebi_accession": "CHEBI:35104",
+        "name": "strontium(2+)",
+        "ascii_name": "strontium(2+)",
+        "modified_on": "2019-07-25T15:05:49Z",
+        "chemical_data": {
+          "formula": "Sr",
+          "charge": 2,
+          "mass": "87.620",
+          "monoisotopic_mass": "87.90451"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "id": 23357
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "PWYYWQHXAPXYMF-UHFFFAOYSA-N",
+          "smiles": "[Sr+2]"
+        }
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36383",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/36383/",
+      "retrieved_at": "2026-12-30T05:53:13Z",
+      "source_sha256": "08dc3f0699b3cdf81a3a3ed128dd61b93010226dbf2a3226e90e693e3dc199e9",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI API identity and selected chemical and role fields. Role definitions omitted. Classification includes inherited roles.",
+      "data": {
+        "chebi_accession": "CHEBI:36383",
+        "name": "strontium dichloride",
+        "ascii_name": "strontium dichloride",
+        "modified_on": "2024-06-06T11:20:03Z",
+        "chemical_data": {
+          "formula": "2Cl.Sr",
+          "charge": 0,
+          "mass": "158.526",
+          "monoisotopic_mass": "157.84332"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:228364",
+            "name": "NMR chemical shift reference compound",
+            "id": 228364
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "AHBGXTDRMVNFER-UHFFFAOYSA-L",
+          "smiles": "[Cl-].[Cl-].[Sr+2]"
+        }
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36385",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/36385/",
+      "retrieved_at": "2026-12-30T05:53:14Z",
+      "source_sha256": "52e2a3ce859eccc2e494189a700494accea8c55bde5ab2a5d496a2e8839742d0",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI API identity and selected chemical and role fields. Role definitions omitted. Classification includes inherited roles.",
+      "data": {
+        "chebi_accession": "CHEBI:36385",
+        "name": "strontium dichloride hexahydrate",
+        "ascii_name": "strontium dichloride hexahydrate",
+        "modified_on": "2009-10-20T14:35:30Z",
+        "chemical_data": {
+          "formula": "Cl2Sr.6H2O",
+          "charge": 0,
+          "mass": "266.616",
+          "monoisotopic_mass": "265.90671"
+        },
+        "roles_classification": [],
+        "default_structure": {
+          "standard_inchi_key": "AMGRXJSJSONEEG-UHFFFAOYSA-L"
+        },
+        "ontology_relations": {
+          "outgoing_relations": [
+            {
+              "init_id": 36385,
+              "init_name": "strontium dichloride hexahydrate",
+              "relation_type": "has part",
+              "final_id": 36383,
+              "final_name": "strontium dichloride"
+            },
+            {
+              "init_id": 36385,
+              "init_name": "strontium dichloride hexahydrate",
+              "relation_type": "is a",
+              "final_id": 36384,
+              "final_name": "strontium salt"
+            },
+            {
+              "init_id": 36385,
+              "init_name": "strontium dichloride hexahydrate",
+              "relation_type": "is a",
+              "final_id": 35505,
+              "final_name": "hydrate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/14990562/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A14990562+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-30T05:51:50Z",
+      "source_sha256": "d079e04d3f12c9eebd076fe0920a2ebbc1efb322209be474371e4349ade07ce6",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by.",
+      "projection_note": "Europe PMC MED record. Bibliographic fields and a short verbatim excerpt from /resultList/result/0/abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "14990562",
+              "doi": "10.1074/jbc.m401677200",
+              "title": "Biosynthetic Ca2+/Sr2+ exchange in the photosystem II oxygen-evolving enzyme of Thermosynechococcus elongatus.",
+              "authorString": "Boussac A, Rappaport F, Carrier P, Verbavatz JM, Gobin R, Kirilovsky D, Rutherford AW, Sugiura M.",
+              "pubYear": "2004",
+              "license": "cc by",
+              "abstract_excerpt": "1 strontium/4 manganese",
+              "abstract_locator": "Abstract, sentences 3\u20136, metal content and oxygen evolution",
+              "abstract_finding": "Photosystem II purified after biosynthetic replacement of calcium by strontium in Thermosynechococcus elongatus retained oxygen evolution. The complex contained one Sr per four Mn. Its redox cycle turned over more slowly and oxygen evolution was lower under continuous saturating light than in calcium-containing enzyme."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/23426624/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A23426624+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-30T05:53:12Z",
+      "source_sha256": "eafa39cc4b986cecb7eb0cb7aaf95736896da0295baaf5c779e238e90c8148cd",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED record. Bibliographic fields and a short verbatim excerpt from /resultList/result/0/abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "23426624",
+              "pmcid": "PMC3593836",
+              "doi": "10.1073/pnas.1219922110",
+              "title": "Structure of Sr-substituted photosystem II at 2.1 A resolution and its implications in the mechanism of water oxidation.",
+              "authorString": "Koua FH, Umena Y, Kawakami K, Shen JR.",
+              "pubYear": "2013",
+              "abstract_excerpt": "Sr(2+)-substituted PSII from Thermosynechococcus vulcanus",
+              "abstract_locator": "Abstract, sentences 2\u20134, comparison of the metal sites",
+              "abstract_finding": "A 2.1 \u00c5 crystal structure of substituted Thermosynechococcus vulcanus photosystem II placed Sr in the oxygen-evolving cluster, displaced outward relative to the position of Ca in the native structure."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:64668",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/64668/",
+      "retrieved_at": "2026-12-30T05:51:45Z",
+      "source_sha256": "1706d6b9c24c006b4f691a712e27c9b38759382e21a0ebc22594c3a481f1ad5a",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI API identity and selected chemical and role fields. Role definitions omitted. Classification includes inherited roles.",
+      "data": {
+        "chebi_accession": "CHEBI:64668",
+        "name": "geranylgeranyl-chlorophyll <em>a</em>",
+        "ascii_name": "geranylgeranyl-chlorophyll a",
+        "modified_on": "2016-02-09T11:16:42Z",
+        "chemical_data": {
+          "formula": "C55H66MgN4O5",
+          "charge": 0,
+          "mass": "887.461",
+          "monoisotopic_mass": "886.48836"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "id": 23357
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "DLGTYWBJNMHIPY-JYVCQAQSSA-M"
+        },
+        "ontology_relations": {
+          "outgoing_relations": [
+            {
+              "init_id": 64668,
+              "init_name": "geranylgeranyl-chlorophyll <em>a</em>",
+              "relation_type": "has functional parent",
+              "final_id": 16900,
+              "final_name": "chlorophyllide <em>a</em>"
+            },
+            {
+              "init_id": 64668,
+              "init_name": "geranylgeranyl-chlorophyll <em>a</em>",
+              "relation_type": "has functional parent",
+              "final_id": 46762,
+              "final_name": "(<i>E</i>,<i>E</i>,<i>E</i>)-geranylgeraniol"
+            },
+            {
+              "init_id": 64668,
+              "init_name": "geranylgeranyl-chlorophyll <em>a</em>",
+              "relation_type": "is a",
+              "final_id": 28966,
+              "final_name": "chlorophyll"
+            },
+            {
+              "init_id": 64668,
+              "init_name": "geranylgeranyl-chlorophyll <em>a</em>",
+              "relation_type": "is a",
+              "final_id": 33308,
+              "final_name": "carboxylic ester"
+            }
+          ]
+        },
+        "database_accessions": {
+          "MANUAL_X_REF": [
+            {
+              "source_name": "MetaCyc",
+              "accession_number": "CPD-7005"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/15694347/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A15694347+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-30T05:51:51Z",
+      "source_sha256": "3574413435b2d19e45ea29656383660d5ab0c391407cda7f9394119fe101e2de",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED record. Bibliographic fields and a short verbatim excerpt from /resultList/result/0/abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "15694347",
+              "doi": "10.1016/j.bbabio.2004.11.001",
+              "title": "Inactivation of the geranylgeranyl reductase (ChlP) gene in the cyanobacterium Synechocystis sp. PCC 6803.",
+              "authorString": "Shpilyov AV, Zinchenko VV, Shestakov SV, Grimm B, Lokstein H.",
+              "pubYear": "2005",
+              "abstract_excerpt": "accumulates exclusively geranylgeranylated chlorophyll a instead of its phytylated analogue",
+              "abstract_locator": "Abstract, sentences 2\u20136 and final sentence, pigment identity and photosystem function",
+              "abstract_finding": "In Synechocystis sp. PCC 6803 lacking ChlP, geranylgeranylated chlorophyll a replaced the phytylated pigment in photosynthetic pigment\u2013protein complexes. Fluorescence at 77 K and electron transport showed functional photosystems I and II. Photosystems were unstable without added glucose, and the mutant failed to grow photoautotrophically."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/23039123/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A23039123+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-30T05:51:55Z",
+      "source_sha256": "f75de31b7a202a2a278fa4cea1b2066c7ca9c2fe313c4a2a9f79fac668d03188",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED record. Bibliographic fields and a short verbatim excerpt from /resultList/result/0/abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "23039123",
+              "doi": "10.1111/tpj.12044",
+              "title": "Chlorophyll a phytylation is required for the stability of photosystems I and II in the cyanobacterium Synechocystis sp. PCC 6803.",
+              "authorString": "Shpilyov AV, Zinchenko VV, Grimm B, Lokstein H.",
+              "pubYear": "2013",
+              "abstract_excerpt": "\u0394chlP exhibited rapid degradation of photosystems I and II",
+              "abstract_locator": "Abstract, third and final four sentences, mutant comparisons and strong irradiation",
+              "abstract_finding": "In Synechocystis sp. PCC 6803 the strain lacking geranylgeranyl reductase rapidly lost both photosystems in high light. Comparison with separate tocopherol- and phylloquinone-deficient strains implicated chlorophyll tail phytylation in photosystem stability."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:142093",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/142093/",
+      "retrieved_at": "2026-12-30T05:51:46Z",
+      "source_sha256": "c2566280cfd5adc2c026d102221599deab2fc14b82d08fbe567df1800b707ada",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI API identity and selected chemical and role fields. Role definitions omitted. Classification includes inherited roles.",
+      "data": {
+        "chebi_accession": "CHEBI:142093",
+        "name": "(<i>R</i>)-<em>S</em>-adenosyl-<small>L</small>-methionine zwitterion",
+        "ascii_name": "(R)-S-adenosyl-L-methionine zwitterion",
+        "modified_on": "2019-04-03T12:51:03Z",
+        "chemical_data": {
+          "formula": "C15H23N6O5S",
+          "charge": 1,
+          "mass": "399.453",
+          "monoisotopic_mass": "399.14452"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "id": 23357
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "MEFKEPWMEQBLKI-TYYLHDHTSA-O"
+        },
+        "ontology_relations": {
+          "outgoing_relations": [
+            {
+              "init_id": 142093,
+              "init_name": "(<i>R</i>)-<em>S</em>-adenosyl-<small>L</small>-methionine zwitterion",
+              "relation_type": "is a",
+              "final_id": 59789,
+              "final_name": "<em>S</em>-adenosyl-<small>L</small>-methionine zwitterion"
+            },
+            {
+              "init_id": 142093,
+              "init_name": "(<i>R</i>)-<em>S</em>-adenosyl-<small>L</small>-methionine zwitterion",
+              "relation_type": "is tautomer of",
+              "final_id": 33440,
+              "final_name": "(<i>R</i>)-<em>S</em>-adenosyl-<small>L</small>-methionine"
+            }
+          ]
+        },
+        "names": {
+          "SYNONYM": [
+            {
+              "ascii_name": "(R,S)-AdoMet",
+              "source": "SUBMITTER"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17264075/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A17264075+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-30T05:51:57Z",
+      "source_sha256": "6ccdbe7256a0c33ae76b0b890b336901da179bd467e91920062173bae7ef02f1",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by.",
+      "projection_note": "Europe PMC MED record. Bibliographic fields and a short verbatim excerpt from /resultList/result/0/abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "17264075",
+              "doi": "10.1074/jbc.m610029200",
+              "title": "Recognition of age-damaged (R,S)-adenosyl-L-methionine by two methyltransferases in the yeast Saccharomyces cerevisiae.",
+              "authorString": "Vinci CR, Clarke SG.",
+              "pubYear": "2007",
+              "license": "cc by",
+              "abstract_excerpt": "recognizing (R,S)-AdoMet and using it to methylate homocysteine to form methionine",
+              "abstract_locator": "Abstract, sentences 1\u20133 and 5\u20138, donor stereochemistry and methyltransferase assays",
+              "abstract_finding": "Sulfonium inversion yields (R,S)-AdoMet from (S,S)-AdoMet. Saccharomyces cerevisiae Sam4 used both diastereomers to methylate homocysteine with higher activity for (R,S). Mht1 showed activity only with (R,S) among the two forms tested. The reaction produced methionine."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20421295/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20421295+AND+SRC%3AMED&resultType=core&format=json",
+      "retrieved_at": "2026-12-30T05:52:00Z",
+      "source_sha256": "37e60ba8191f001ddf5ef3fa2c86d9fea3034e9d562e641c101a57d48698cfff",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by.",
+      "projection_note": "Europe PMC MED record. Bibliographic fields and a short verbatim excerpt from /resultList/result/0/abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "20421295",
+              "pmcid": "PMC2898356",
+              "doi": "10.1074/jbc.m110.113076",
+              "title": "Homocysteine methyltransferases Mht1 and Sam4 prevent the accumulation of age-damaged (R,S)-AdoMet in the yeast Saccharomyces cerevisiae.",
+              "authorString": "Vinci CR, Clarke SG.",
+              "pubYear": "2010",
+              "license": "cc by",
+              "abstract_excerpt": "deletion of both genes results in significant (R,S)-AdoMet accumulation",
+              "abstract_locator": "Abstract, sentence beginning \u201cIn this work\u201d, stationary-phase comparison",
+              "abstract_finding": "In stationary-phase Saccharomyces cerevisiae either Mht1 or Sam4 limited accumulation of the R,S diastereomer. Cells lacking both activities accumulated it, supporting a cellular clearance role."
+            }
+          ]
+        }
+      }
     }
   ],
   "inventory": {

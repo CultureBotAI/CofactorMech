@@ -1,0 +1,186 @@
+{
+  "id": "CofactorMech:strontium",
+  "name": "strontium(2+)",
+  "chemical_id": "CHEBI:35104",
+  "categories": [
+    "METAL_ION"
+  ],
+  "description": "In Thermosynechococcus elongatus, Sr2+ can replace Ca2+ during assembly of the oxygen-evolving complex of photosystem II. The isolated complex still evolves oxygen, at a lower rate under continuous saturating light. This experimental substitution does not establish a native strontium requirement. The cofactor is the divalent ion, distinct from either chloride salt that can supply it.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:35104",
+      "title": "ChEBI CHEBI:35104 (strontium(2+))",
+      "claim": "ChEBI identifies monatomic Sr with charge +2.",
+      "locator": "JSON Pointer /chemical_data",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:35104",
+      "title": "ChEBI CHEBI:35104 (strontium(2+))",
+      "claim": "ChEBI lists the role “cofactor” (CHEBI:23357) for CHEBI:35104.",
+      "locator": "JSON Pointer /roles_classification/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/14990562/",
+      "title": "Biosynthetic Ca2+/Sr2+ exchange in the photosystem II oxygen-evolving enzyme of Thermosynechococcus elongatus.",
+      "claim": "Boussac and colleagues measured the metal content and oxygen evolution of photosystem II isolated from T. elongatus after biosynthetic substitution. Oxygen evolution was slower than in the calcium control under continuous saturating light. The abstract reports “1 strontium/4 manganese”.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/23426624/",
+      "title": "Structure of Sr-substituted photosystem II at 2.1 A resolution and its implications in the mechanism of water oxidation.",
+      "claim": "In a separate cyanobacterium, Koua and colleagues located Sr in the oxygen-evolving cluster by crystallography at 2.1 Å. Its position was displaced relative to native Ca. The abstract reports “Sr(2+)-substituted PSII from Thermosynechococcus vulcanus”.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:36383",
+      "relation": "SUPPLIED_BY",
+      "basis": "This salt supplies Sr2+ by composition. The source establishes neither bioavailability nor use of this particular ingredient in the photosystem experiments.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Srcl2.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Srcl2.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Srcl2.yaml",
+          "title": "MediaIngredientMech ingredient SrCl2",
+          "claim": "The ingredient maps exactly to strontium dichloride (CHEBI:36383).",
+          "locator": "JSON Pointer /ontology_mapping",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36383",
+          "title": "ChEBI CHEBI:36383 (strontium dichloride)",
+          "claim": "The ChEBI structure “[Cl-].[Cl-].[Sr+2]” specifies a divalent strontium ion and two chlorides.",
+          "locator": "JSON Pointer /default_structure/smiles",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    },
+    {
+      "corpus": "mediaingredientmech",
+      "identifier": "CHEBI:36385",
+      "relation": "SUPPLIED_BY",
+      "basis": "This salt supplies Sr2+ by composition. The source establishes neither bioavailability nor use of this particular ingredient in the photosystem experiments.",
+      "source_version": "0529fc6bc065bfa04aba0aed234f6b0cfad6a142",
+      "source_path": "data/ingredients/mapped/Srcl2_X_6_H2o.yaml",
+      "source_url": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Srcl2_X_6_H2o.yaml",
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/MediaIngredientMech/blob/0529fc6bc065bfa04aba0aed234f6b0cfad6a142/data/ingredients/mapped/Srcl2_X_6_H2o.yaml",
+          "title": "MediaIngredientMech ingredient SrCl2 x 6 H2O",
+          "claim": "The ingredient maps exactly to strontium dichloride hexahydrate (CHEBI:36385).",
+          "locator": "JSON Pointer /ontology_mapping",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36385",
+          "title": "ChEBI CHEBI:36385 (strontium dichloride hexahydrate)",
+          "claim": "ChEBI identifies strontium dichloride (CHEBI:36383) as a component of the hexahydrate.",
+          "locator": "JSON Pointer /ontology_relations/outgoing_relations/0",
+          "source_license": "CC-BY-4.0"
+        },
+        {
+          "reference": "https://www.ebi.ac.uk/chebi/CHEBI:36383",
+          "title": "ChEBI CHEBI:36383 (strontium dichloride)",
+          "claim": "The ChEBI structure “[Cl-].[Cl-].[Sr+2]” specifies a divalent strontium ion and two chlorides.",
+          "locator": "JSON Pointer /default_structure/smiles",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The strontium class in the ProteinTraitsMech cofactor requirement directory at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f defines a requirement in general. A protein that specifically needs Sr2+ remains to be verified. Calcium replacement in photosystem II cannot establish that requirement."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "The 39 pathway files represented in the source projections at 9584009d49579267233124f4a1057b9425a007d9 do not document an Sr2+ endpoint for photosystem II. A calcium-dependent step would need separate evidence for strontium substitution."
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "strontium-photosystem-ii",
+      "title": "Oxygen evolution after calcium replacement in photosystem II",
+      "organism": "Thermosynechococcus elongatus",
+      "context": "Purified photosystem II from cells in which Sr2+ replaced Ca2+ during biosynthesis. Metal analysis and oxygen polarography compared the substituted enzyme with the calcium form.",
+      "limitations": [
+        "The primary abstract reports metal stoichiometry for the isolated complex. It does not identify an individual protein ligand.",
+        "Oxygen evolution was diminished under continuous saturating light. The result is specific to experimental metal exchange.",
+        "The independent crystal structure concerns Thermosynechococcus vulcanus. Its atomic coordinates are outside the scope of this graph."
+      ],
+      "nodes": [
+        {
+          "id": "sr",
+          "label": "Strontium ion",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:35104"
+        },
+        {
+          "id": "psii",
+          "label": "Sr-containing photosystem II complex",
+          "kind": "PROTEIN"
+        },
+        {
+          "id": "oxygen",
+          "label": "Light-driven oxygen evolution",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "sr-association",
+          "subject": "sr",
+          "relation": "BINDS",
+          "object": "psii",
+          "statement": "Sr2+ associates with the isolated photosystem II complex after biosynthetic replacement of calcium.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/14990562/",
+              "title": "Biosynthetic Ca2+/Sr2+ exchange in the photosystem II oxygen-evolving enzyme of Thermosynechococcus elongatus.",
+              "claim": "The abstract reports one Sr per four Mn in the isolated enzyme and an altered manganese EPR spectrum.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+            }
+          ]
+        },
+        {
+          "id": "oxygen-evolution",
+          "subject": "psii",
+          "relation": "CATALYZES",
+          "object": "oxygen",
+          "statement": "The substituted enzyme catalyzes oxygen evolution at a lower rate than the calcium form under continuous saturating light.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/14990562/",
+              "title": "Biosynthetic Ca2+/Sr2+ exchange in the photosystem II oxygen-evolving enzyme of Thermosynechococcus elongatus.",
+              "claim": "The abstract describes oxygen polarography and slower turnover of the redox cycle in the strontium form.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-30T05:55:41Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "PROPOSED — Add strontium substitution in cyanobacterial photosystem II",
+      "history_file": "history/records/strontium/2026-12-30T055541Z-codex-7889b2.yaml"
+    }
+  ]
+}

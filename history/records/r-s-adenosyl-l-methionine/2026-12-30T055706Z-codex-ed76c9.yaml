@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/r-s-adenosyl-l-methionine.yaml",
+    "slug": "r-s-adenosyl-l-methionine"
+  },
+  "session": {
+    "id": "2026-12-30T055706Z-codex-ed76c9",
+    "timestamp": "2026-12-30T05:57:06Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "PROPOSED — Add the (R,S)-AdoMet methyl donor in yeast salvage",
+      "details": "Verified the ChEBI stereoisomer and synonym and the two Vinci and Clarke abstracts. Separated donor specificity in homocysteine methylation from the cellular clearance phenotype."
+    }
+  ]
+}

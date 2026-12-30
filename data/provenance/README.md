@@ -1,8 +1,40 @@
 # Provenance and curation accounting
 
-## Current corpus summary (2026-12-11)
+## Discovery proposals (2026-12-30)
 
-The repository currently contains **122 curated cofactor entities** covering
+Three proposals bring the corpus to 125 records. Each carries `PROPOSED` in
+its inline CREATE summary and matching history sidecar. Earlier exclusions
+below document the original search decisions. The proposals address narrower
+questions about protein function in the following experiments.
+
+- [Strontium(2+)](../cofactors/strontium.yaml) replaced calcium in
+  [oxygen-evolving photosystem II](https://pubmed.ncbi.nlm.nih.gov/14990562/).
+  The [structure in a second species](https://pubmed.ncbi.nlm.nih.gov/23426624/)
+  supports metal placement. The two chloride ingredients supply the ion by
+  composition only. Their provisional links bring the total to 41 links across
+  40 paths, leaving 122 of 162 ingredient candidates deferred.
+- [Geranylgeranyl-chlorophyll a](../cofactors/geranylgeranyl-chlorophyll-a.yaml)
+  served as a pigment in [functional mutant photosystems](https://pubmed.ncbi.nlm.nih.gov/15694347/).
+  The complexes [degraded rapidly in high light](https://pubmed.ncbi.nlm.nih.gov/23039123/).
+  The proposal covers this mutant context only.
+- [The R,S form of AdoMet](../cofactors/r-s-adenosyl-l-methionine.yaml)
+  [donated methyl groups in yeast enzyme assays](https://pubmed.ncbi.nlm.nih.gov/17264075/).
+  [Stationary-phase measurements](https://pubmed.ncbi.nlm.nih.gov/20421295/)
+  support a role in clearance. The parent SAM record leaves sulfur
+  stereochemistry open.
+
+The 11 new projections cover five ChEBI entries and six primary study
+abstracts. Each publication projection retains a short attributed excerpt
+from the Europe PMC MED abstract, a locator and a curator summary. Full texts
+were outside this assessment. The cross-corpus search covered the 162 pinned
+ingredient candidates, 39 retained pathway projections and 287 pinned
+cofactor concept filenames. The [strontium concept](https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/strontium-2-chebi35104.yaml)
+defines a general requirement. A native protein requirement for strontium
+remains open.
+
+## Corpus summary (2026-12-11)
+
+The repository then contained **122 curated cofactor entities** covering
 microbiology and non-plant eukaryotic model organisms (14 initial seed records
 from 2026-11-08, 101 microbiology-domain additions on 2026-12-10, 3 eukaryotic
 model-organism/cross-domain additions on 2026-12-10, and 4 microbiology-domain
@@ -13,7 +45,7 @@ upstream corpora there are **39** MediaIngredientMech supplier/precursor links
 (across 38 unique candidate paths, with 124 of the 162 current-role candidates
 explicitly deferred), **52** PathwayMech links (across 37 unique pathway files),
 and **154** ProteinTraitsMech links (89 conceptual `COFACTOR_REQ` links and 65
-named EC exemplar links). `seed_sources.json` retains **696** source projections
+named EC exemplar links). `seed_sources.json` retained **696** source projections
 with the SHA-256 digests of their original responses or files. The 33
 publication entries (31 primary studies and 2 MEDLINE-indexed reviews) include
 bibliographic facts and curator summaries with source-specific rights
@@ -76,13 +108,14 @@ These terms were inspected on 2026-11-08 before reuse. Our derived records,
 candidate accounting and selected factual projections use CC-BY-4.0; see
 [LICENSE-DATA](../../LICENSE-DATA). Source prose was paraphrased; the few retained
 short definitions are identified as excerpts. No upstream corpus is republished
-wholesale. MetaCyc identifiers/ordering are attributed via the cited PathwayMech
-records; no MetaCyc database or literature text is redistributed.
+wholesale. MetaCyc identifiers and ordering are attributed via the cited
+PathwayMech records and ChEBI cross-references. Publication excerpts retain
+their original rights.
 
 ## Evidence scope
 
 `seed_sources.json` originally retained 232 selected source projections in the
-2026-11-08 seed and now retains **696** projections with original source
+2026-11-08 seed and now retains **707** projections with original source
 byte SHA-256, source URL, licence and either exact commit/path or retrieval time.
 For live databases, ChEBI `modified_on` and UniProt `entryAudit` preserve their
 reported versions. A projection omits fields; its original-source digest does
