@@ -1,0 +1,144 @@
+{
+  "id": "CofactorMech:r-s-adenosyl-l-methionine",
+  "name": "(R)-S-adenosyl-L-methionine zwitterion",
+  "chemical_id": "CHEBI:142093",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "In Saccharomyces cerevisiae, the methyltransferases Mht1 and Sam4 can use (R,S)-AdoMet as a methyl donor to convert homocysteine to methionine. This diastereomer arises through inversion at the sulfonium center of (S,S)-AdoMet. This coenzyme assignment is limited to methyl donation during salvage. The broader S-adenosyl-L-methionine record does not specify the configuration at sulfur.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:142093",
+      "title": "ChEBI CHEBI:142093 ((R)-S-adenosyl-L-methionine zwitterion)",
+      "claim": "ChEBI lists “(R,S)-AdoMet” as a synonym for the R-configured S-adenosyl-L-methionine zwitterion.",
+      "locator": "JSON Pointer /names/SYNONYM/0/ascii_name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:142093",
+      "title": "ChEBI CHEBI:142093 ((R)-S-adenosyl-L-methionine zwitterion)",
+      "claim": "ChEBI places the R-configured species under the broader S-adenosyl-L-methionine zwitterion (CHEBI:59789).",
+      "locator": "JSON Pointer /ontology_relations/outgoing_relations/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:59789",
+      "title": "ChEBI CHEBI:59789 (S-adenosyl-L-methionine zwitterion)",
+      "claim": "The parent covers separate R- and S-configured zwitterions. The distinction concerns stereochemistry at sulfur.",
+      "locator": "JSON Pointer /ontology_relations/incoming_relations",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:142093",
+      "title": "ChEBI CHEBI:142093 ((R)-S-adenosyl-L-methionine zwitterion)",
+      "claim": "ChEBI lists the role “cofactor” (CHEBI:23357) for CHEBI:142093.",
+      "locator": "JSON Pointer /roles_classification/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17264075/",
+      "title": "Recognition of age-damaged (R,S)-adenosyl-L-methionine by two methyltransferases in the yeast Saccharomyces cerevisiae.",
+      "claim": "Vinci and Clarke found two yeast enzymes capable of “recognizing (R,S)-AdoMet and using it to methylate homocysteine to form methionine”. Sam4 favored the R,S form but also used the S,S form. Mht1 showed detectable activity only with R,S in that comparison.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/20421295/",
+      "title": "Homocysteine methyltransferases Mht1 and Sam4 prevent the accumulation of age-damaged (R,S)-AdoMet in the yeast Saccharomyces cerevisiae.",
+      "claim": "In stationary-phase yeast, either Mht1 or Sam4 limited accumulation of the R,S form. The authors report that “deletion of both genes results in significant (R,S)-AdoMet accumulation”.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "The 162 ingredient candidates at 0529fc6bc065bfa04aba0aed234f6b0cfad6a142 do not identify a verified supplier of (R,S)-AdoMet. A methionine source alone cannot establish supply of this diastereomer."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The 287 cofactor concept filenames at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f include a generic S-adenosyl-L-methionine zwitterion entry but no specific CHEBI:142093 entry. Neither enzyme has been linked here to a pinned trait documenting its donor selectivity."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "The 39 retained pathway projections at 9584009d49579267233124f4a1057b9425a007d9 include the broader CHEBI:59789. That identifier leaves the donor configuration unresolved, so the yeast salvage reaction still needs a stereospecific pathway match."
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "yeast-rs-adomet-salvage",
+      "title": "Methyl transfer from (R,S)-AdoMet in yeast",
+      "organism": "Saccharomyces cerevisiae",
+      "context": "Vinci and Clarke compared the two AdoMet diastereomers as methyl donors for the yeast homocysteine methyltransferases Mht1 and Sam4. The graph covers only the reaction with the R,S donor.",
+      "limitations": [
+        "The primary abstract distinguishes the configuration at sulfur. The ChEBI zwitterion is the reference form because the assay does not resolve the protonation state of the bound donor.",
+        "Among the two forms tested, Sam4 used both with higher activity for R,S. Mht1 showed activity only with R,S. Other methyltransferases may differ.",
+        "The stationary-phase deletion study supports cellular clearance. It does not quantify the rate of methyl transfer through each enzyme in vivo."
+      ],
+      "nodes": [
+        {
+          "id": "rs-donor",
+          "label": "(R,S)-AdoMet methyl donor",
+          "kind": "COFACTOR",
+          "reference_chemical_id": "CHEBI:142093"
+        },
+        {
+          "id": "methylation",
+          "label": "Mht1- or Sam4-catalyzed methylation of homocysteine",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "methionine",
+          "label": "Methionine",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "donation",
+          "subject": "rs-donor",
+          "relation": "ENABLES",
+          "object": "methylation",
+          "statement": "Mht1 and Sam4 each use (R,S)-AdoMet as the methyl donor when homocysteine is the acceptor.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/17264075/",
+              "title": "Recognition of age-damaged (R,S)-adenosyl-L-methionine by two methyltransferases in the yeast Saccharomyces cerevisiae.",
+              "claim": "The abstract identifies the two yeast enzymes and reports their activities with the R,S and S,S donors.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+            }
+          ]
+        },
+        {
+          "id": "formation",
+          "subject": "methylation",
+          "relation": "PRODUCES",
+          "object": "methionine",
+          "statement": "Methylation of homocysteine with the R,S donor yields methionine.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/17264075/",
+              "title": "Recognition of age-damaged (R,S)-adenosyl-L-methionine by two methyltransferases in the yeast Saccharomyces cerevisiae.",
+              "claim": "The abstract names methionine as the product of homocysteine methylation with (R,S)-AdoMet.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-30T05:57:06Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "PROPOSED — Add the (R,S)-AdoMet methyl donor in yeast salvage",
+      "history_file": "history/records/r-s-adenosyl-l-methionine/2026-12-30T055706Z-codex-ed76c9.yaml"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "CofactorMech:geranylgeranyl-chlorophyll-a",
+  "name": "geranylgeranyl-chlorophyll a",
+  "chemical_id": "CHEBI:64668",
+  "categories": [
+    "PROSTHETIC_GROUP"
+  ],
+  "description": "Geranylgeranyl-chlorophyll a is the geranylgeraniol ester of chlorophyllide a. In the Synechocystis sp. PCC 6803 ΔchlP mutant, it replaces phytylated chlorophyll a as a photosystem pigment. Both photosystems retain measurable function, but they degrade rapidly in high light and the mutant cannot grow photoautotrophically. This proposal concerns the pigment in the mutant complexes. It makes no claim that wild-type cells require this ester as a mature pigment.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:64668",
+      "title": "ChEBI CHEBI:64668 (geranylgeranyl-chlorophyll a)",
+      "claim": "ChEBI classifies the pigment as a carboxylic ester with chlorophyllide a and geranylgeraniol as functional parents.",
+      "locator": "JSON Pointer /ontology_relations/outgoing_relations",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:64668",
+      "title": "ChEBI CHEBI:64668 (geranylgeranyl-chlorophyll a)",
+      "claim": "ChEBI lists the role “cofactor” (CHEBI:23357) for CHEBI:64668.",
+      "locator": "JSON Pointer /roles_classification/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:91131",
+      "title": "ChEBI CHEBI:91131 (geranylgeranyl bacteriochlorophyllide a)",
+      "claim": "The similarly named geranylgeranyl bacteriochlorophyll derives from bacteriochlorophyllide a, distinguishing it from the chlorophyllide a ester.",
+      "locator": "JSON Pointer /ontology_relations/outgoing_relations/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/15694347/",
+      "title": "Inactivation of the geranylgeranyl reductase (ChlP) gene in the cyanobacterium Synechocystis sp. PCC 6803.",
+      "claim": "Shpilyov and colleagues report that the mutant “accumulates exclusively geranylgeranylated chlorophyll a instead of its phytylated analogue”. Fluorescence and electron transport indicated two functional photosystems, although the strain could not grow photoautotrophically.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/23039123/",
+      "title": "Chlorophyll a phytylation is required for the stability of photosystems I and II in the cyanobacterium Synechocystis sp. PCC 6803.",
+      "claim": "The follow-up compared the ChlP-deficient strain with strains deficient in tocopherols or phylloquinone. Under high light, “ΔchlP exhibited rapid degradation of photosystems I and II”.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    }
+  ],
+  "related_records": [],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "The 162 ingredient candidates at 0529fc6bc065bfa04aba0aed234f6b0cfad6a142 provide no verified source of the intact geranylgeranyl ester. A source of magnesium alone would not establish supply of the pigment."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The 287 cofactor concept filenames at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f include no entry for CHEBI:64668. The mutant phenotype does not establish a specific requirement for this ester in any individual photosystem subunit."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "The 39 retained pathway projections at 9584009d49579267233124f4a1057b9425a007d9 lack an exact endpoint for this ester under its ChEBI identifier or the MetaCyc accession CPD-7005 listed by ChEBI. An edge for ordinary chlorophyll a cannot establish use of the geranylgeranyl form."
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "geranylgeranyl-chlorophyll-photosystems",
+      "title": "Photosystem function with the geranylgeranyl pigment",
+      "organism": "Synechocystis sp. PCC 6803, ΔchlP mutant",
+      "context": "Shpilyov and colleagues assessed the mutant pigment complement, fluorescence at 77 K and electron transport. The interpretation applies to photosynthetic complexes in the absence of geranylgeranyl reductase.",
+      "limitations": [
+        "The abstract reports pigment identity and functional measurements at the level of the photosystems. It does not assign individual binding sites, electron transfer steps or tail stereochemistry.",
+        "The mutation also altered other pigments. The evidence does not isolate tail chemistry as the sole cause of photosystem instability.",
+        "Both photosystems degraded rapidly under high light in the follow-up study. Detectable activity did not sustain photoautotrophic growth."
+      ],
+      "nodes": [
+        {
+          "id": "pigment",
+          "label": "Geranylgeranyl-chlorophyll a",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:64668"
+        },
+        {
+          "id": "transport",
+          "label": "Photosynthetic electron transport in the mutant",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "pigment-function",
+          "subject": "pigment",
+          "relation": "ENABLES",
+          "object": "transport",
+          "statement": "The authors interpret the mutant complexes as functional photosystems assembled with geranylgeranylated chlorophyll a. In this context the pigment contributes to photosynthetic electron transport.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/15694347/",
+              "title": "Inactivation of the geranylgeranyl reductase (ChlP) gene in the cyanobacterium Synechocystis sp. PCC 6803.",
+              "claim": "The abstract reports replacement of the phytylated pigment, fluorescence and electron transport measurements, and assembly of pigment–protein complexes with the geranylgeranyl ester.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-30T05:56:26Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "PROPOSED — Add geranylgeranyl-chlorophyll a in ChlP-deficient Synechocystis",
+      "history_file": "history/records/geranylgeranyl-chlorophyll-a/2026-12-30T055626Z-codex-cb70e2.yaml"
+    }
+  ]
+}

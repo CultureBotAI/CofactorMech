@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/strontium.yaml",
+    "slug": "strontium"
+  },
+  "session": {
+    "id": "2026-12-30T055541Z-codex-7889b2",
+    "timestamp": "2026-12-30T05:55:41Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "PROPOSED — Add strontium substitution in cyanobacterial photosystem II",
+      "details": "Checked ChEBI ion and salt structures, both pinned ingredient files, and the Boussac and Koua abstracts. Limited supply links to chemical composition and the mechanism to experimental calcium replacement in T. elongatus."
+    }
+  ]
+}
