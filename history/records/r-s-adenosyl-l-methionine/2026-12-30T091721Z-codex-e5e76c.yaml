@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/r-s-adenosyl-l-methionine.yaml",
+    "slug": "r-s-adenosyl-l-methionine"
+  },
+  "session": {
+    "id": "2026-12-30T091721Z-codex-e5e76c",
+    "timestamp": "2026-12-30T09:17:21Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "Limit the AdoMet protonation statement to the inspected abstract",
+      "details": "Rechecked the saved abstract for PMID 17264075 against its recorded SHA-256. It distinguishes donor stereochemistry and reports methyltransferase activity. It does not report the protonation state of the enzyme-bound donor. Retained CHEBI:142093 as the reference form."
+    }
+  ]
+}

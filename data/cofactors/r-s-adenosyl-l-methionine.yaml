@@ -72,7 +72,7 @@
       "organism": "Saccharomyces cerevisiae",
       "context": "Vinci and Clarke compared the two AdoMet diastereomers as methyl donors for the yeast homocysteine methyltransferases Mht1 and Sam4. The graph covers only the reaction with the R,S donor.",
       "limitations": [
-        "The primary abstract distinguishes the configuration at sulfur. The ChEBI zwitterion is the reference form because the assay does not resolve the protonation state of the bound donor.",
+        "The primary abstract distinguishes the configuration at sulfur. CHEBI:142093 is the reference form. The inspected abstract does not report the protonation state of the enzyme-bound donor.",
         "Among the two forms tested, Sam4 used both with higher activity for R,S. Mht1 showed activity only with R,S. Other methyltransferases may differ.",
         "The stationary-phase deletion study supports cellular clearance. It does not quantify the rate of methyl transfer through each enzyme in vivo."
       ],
@@ -139,6 +139,13 @@
       "action": "CREATE",
       "summary": "PROPOSED — Add the (R,S)-AdoMet methyl donor in yeast salvage",
       "history_file": "history/records/r-s-adenosyl-l-methionine/2026-12-30T055706Z-codex-ed76c9.yaml"
+    },
+    {
+      "timestamp": "2026-12-30T09:17:21Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "Limit the AdoMet protonation statement to the inspected abstract",
+      "history_file": "history/records/r-s-adenosyl-l-methionine/2026-12-30T091721Z-codex-e5e76c.yaml"
     }
   ]
 }
