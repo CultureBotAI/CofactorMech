@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/1-4-benzoquinone.yaml",
+    "slug": "1-4-benzoquinone"
+  },
+  "session": {
+    "id": "2026-12-31T044922Z-codex-3caae6",
+    "timestamp": "2026-12-31T04:49:22Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "PROPOSED — Add 1,4-benzoquinone as a recyclable electron acceptor",
+      "details": "Verified the ChEBI redox pair. Checked Sukyai and Lee abstracts. Distinguished the coupled regeneration system from the substrate of purified Trametes versicolor reductase."
+    }
+  ]
+}

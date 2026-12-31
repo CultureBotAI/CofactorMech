@@ -1,0 +1,186 @@
+{
+  "id": "CofactorMech:6-decylubiquinone",
+  "name": "6-decylubiquinone",
+  "chemical_id": "CHEBI:52020",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "6-Decylubiquinone serves as an alternative electron acceptor for Escherichia coli complex I (NDH-1) in kinetic assays. In a separate study, added decylubiquinone stimulated deamino-NADH oxidation and proton translocation in wild-type membrane vesicles. The proposed coenzyme role covers the added quinone in these experiments.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:52020",
+      "title": "ChEBI CHEBI:52020 (6-decylubiquinone)",
+      "claim": "ChEBI assigns the role “cofactor” (CHEBI:23357) to CHEBI:52020.",
+      "locator": "JSON Pointer /roles_classification/0",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:52020",
+      "title": "ChEBI CHEBI:52020 (6-decylubiquinone)",
+      "claim": "ChEBI lists “Decylubiquinone” as a synonym of 6-decylubiquinone.",
+      "locator": "JSON Pointer /names/SYNONYM/4/ascii_name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11997136/",
+      "title": "Interaction of purified NDH-1 from Escherichia coli with ubiquinone analogues.",
+      "claim": "David and colleagues compared three acceptors in membranes and with purified NDH-1. They report that “Both ubiquinone-2 and decylubiquinone are good acceptors for this enzyme”.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/21387012/",
+      "title": "Mutagenesis of the L, M, and N subunits of Complex I from Escherichia coli indicates a common role in function.",
+      "claim": "Michel and colleagues report that in wild-type vesicles, 50 µM “decylubiquinone stimulated both deamino-NADH oxidase activity and proton translocation”. The same addition inhibited both activities in vesicles with the reported lysine substitutions at L236, M241 or N224.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_52020",
+      "relation": "REQUIRED_BY",
+      "basis": "Concept coverage only. The ProteinTraitsMech class defines a requirement for 6-decylubiquinone by exact ChEBI identity. A requirement in a particular protein would need independent evidence.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/6-decylubiquinone-chebi52020.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6-decylubiquinone-chebi52020.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6-decylubiquinone-chebi52020.yaml",
+          "title": "ProteinTraitsMech cofactor requirement class for 6-decylubiquinone",
+          "claim": "The class “requires 6-decylubiquinone” cross-references CHEBI:52020. It names no specific enzyme.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "The 162 ingredient candidates at 0529fc6bc065bfa04aba0aed234f6b0cfad6a142 provide no verified source of 6-decylubiquinone."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The 6-decylubiquinone-chebi52020.yaml class at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f defines a requirement for 6-decylubiquinone. The enzyme accepted multiple quinones. Its specific dependence on this analogue remains unverified."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "The 39 retained pathway projections at 9584009d49579267233124f4a1057b9425a007d9 contain no exact CHEBI:52020 endpoint. A quinone or hydroquinone class alone cannot establish use of this compound."
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "decylubiquinone-ndh-one",
+      "title": "Decylubiquinone as an electron acceptor in complex I assays",
+      "organism": "Escherichia coli",
+      "context": "Kinetic comparison of three ubiquinone analogues with NDH-1 in membranes and after purification. The separate vesicle experiment measured the response to added decylubiquinone in wild-type preparations.",
+      "limitations": [
+        "Acceptance of this analogue in vitro leaves the identity of the physiological acceptor open.",
+        "The vesicle responses apply to wild-type preparations. Michel and colleagues also reported inhibition in specific variants.",
+        "The Michel abstract does not report a binding site or a proton-to-electron ratio."
+      ],
+      "nodes": [
+        {
+          "id": "quinone",
+          "label": "6-Decylubiquinone",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:52020"
+        },
+        {
+          "id": "transfer",
+          "label": "Electron transfer to decylubiquinone by NDH-1",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "oxidation",
+          "label": "Deamino-NADH oxidase activity in wild-type vesicles",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "transport",
+          "label": "Proton translocation in wild-type vesicles",
+          "kind": "PROCESS"
+        }
+      ],
+      "edges": [
+        {
+          "id": "acceptor",
+          "subject": "quinone",
+          "relation": "ENABLES",
+          "object": "transfer",
+          "statement": "NDH-1 uses decylubiquinone as an electron acceptor in the kinetic assays.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/11997136/",
+              "title": "Interaction of purified NDH-1 from Escherichia coli with ubiquinone analogues.",
+              "claim": "David and colleagues tested decylubiquinone alongside ubiquinone-1 and ubiquinone-2 with membrane and purified enzyme.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+            }
+          ]
+        },
+        {
+          "id": "oxidase-response",
+          "subject": "quinone",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "Added decylubiquinone stimulates deamino-NADH oxidase activity in wild-type vesicles.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/21387012/",
+              "title": "Mutagenesis of the L, M, and N subunits of Complex I from Escherichia coli indicates a common role in function.",
+              "claim": "Michel and colleagues observed stimulation of this activity with 50 µM decylubiquinone.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+            }
+          ]
+        },
+        {
+          "id": "transport-response",
+          "subject": "quinone",
+          "relation": "ENABLES",
+          "object": "transport",
+          "statement": "Added decylubiquinone stimulates proton translocation in wild-type vesicles.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/21387012/",
+              "title": "Mutagenesis of the L, M, and N subunits of Complex I from Escherichia coli indicates a common role in function.",
+              "claim": "Michel and colleagues measured a positive response of proton translocation in wild-type vesicles at 50 µM.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-31T04:49:06Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "PROPOSED — Add 6-decylubiquinone in Escherichia coli complex I assays",
+      "history_file": "history/records/6-decylubiquinone/2026-12-31T044906Z-codex-300577.yaml"
+    },
+    {
+      "timestamp": "2026-12-31T04:49:57Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "PROPOSED — Limit the vesicle comparison to the Michel abstract",
+      "history_file": "history/records/6-decylubiquinone/2026-12-31T044957Z-codex-20b0fd.yaml"
+    },
+    {
+      "timestamp": "2026-12-31T04:53:22Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "PROPOSED — Link the 6-decylubiquinone requirement class",
+      "history_file": "history/records/6-decylubiquinone/2026-12-31T045322Z-codex-a6aedb.yaml"
+    }
+  ]
+}

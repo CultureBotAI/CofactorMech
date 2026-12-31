@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/6-decylubiquinone.yaml",
+    "slug": "6-decylubiquinone"
+  },
+  "session": {
+    "id": "2026-12-31T044906Z-codex-300577",
+    "timestamp": "2026-12-31T04:49:06Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "PROPOSED — Add 6-decylubiquinone in Escherichia coli complex I assays",
+      "details": "Verified ChEBI identity and cofactor role. Checked the David and Michel abstracts and separated acceptor kinetics from wild-type vesicle responses. No native requirement inferred."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/6-decylubiquinone.yaml",
+    "slug": "6-decylubiquinone"
+  },
+  "session": {
+    "id": "2026-12-31T044957Z-codex-20b0fd",
+    "timestamp": "2026-12-31T04:49:57Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "PROPOSED — Limit the vesicle comparison to the Michel abstract",
+      "details": "Checked the saved abstract again. Named the positions in the inhibitory comparison and limited the reporting caveat to the abstract."
+    }
+  ]
+}

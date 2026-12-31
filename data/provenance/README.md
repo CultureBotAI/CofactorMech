@@ -1,5 +1,37 @@
 # Provenance and curation accounting
 
+## Discovery proposals (2026-12-31)
+
+Three proposed electron carriers bring the corpus to 128 records. The
+coenzyme assignments describe experimental redox roles. The data leave
+native requirements open.
+
+- [6-Decylubiquinone](../cofactors/6-decylubiquinone.yaml) accepted electrons
+  from [Escherichia coli NDH-1](https://pubmed.ncbi.nlm.nih.gov/11997136/).
+  A [separate vesicle study](https://pubmed.ncbi.nlm.nih.gov/21387012/)
+  found stimulation in wild-type preparations and inhibition in specific
+  variants. This proposal covers the analogue added in those assays.
+- [1,4-Benzoquinone](../cofactors/1-4-benzoquinone.yaml) served as the
+  [recyclable acceptor for pyranose 2-oxidase](https://pubmed.ncbi.nlm.nih.gov/18495282/).
+  The graph follows a separate experiment in which a
+  [Trametes versicolor reductase](https://pubmed.ncbi.nlm.nih.gov/17846587/)
+  used the quinone as a substrate and preferred FAD as its cofactor.
+- [Hydroquinone](../cofactors/hydroquinone.yaml) is the reduced carrier.
+  [Pleurotus eryngii cultures](https://pubmed.ncbi.nlm.nih.gov/9056249/)
+  showed laccase-mediated oxidation during quinone cycling. A separate
+  [recombinant laccase assay](https://pubmed.ncbi.nlm.nih.gov/26867601/)
+  used ABTS as mediator.
+
+The twelve new projections cover three ChEBI compounds, six primary
+abstracts and three ProteinTraitsMech classes. Each article entry identifies its original result index in the
+saved Europe PMC API response and retains a short attributed excerpt.
+The search covered 162 ingredient candidates, 39 retained pathway projections
+and the three corresponding ProteinTraitsMech requirement classes at the
+pinned revisions. Each `proteintraitsmech` identifier points to the
+[ProteinTraitsMech requirement classes](https://github.com/CultureBotAI/proteintraitsmech/tree/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi).
+The three links verify the chemical identity of the concepts. The assays
+leave protein-specific requirements open in all three records.
+
 ## Discovery proposals (2026-12-30)
 
 Three proposals bring the corpus to 125 records. Each carries `PROPOSED` in
@@ -115,7 +147,7 @@ their original rights.
 ## Evidence scope
 
 `seed_sources.json` originally retained 232 selected source projections in the
-2026-11-08 seed and now retains **707** projections with original source
+2026-11-08 seed and now retains **719** projections with original source
 byte SHA-256, source URL, licence and either exact commit/path or retrieval time.
 For live databases, ChEBI `modified_on` and UniProt `entryAudit` preserve their
 reported versions. A projection omits fields; its original-source digest does
