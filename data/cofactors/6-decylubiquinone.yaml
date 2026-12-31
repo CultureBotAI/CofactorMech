@@ -31,7 +31,7 @@
     {
       "reference": "https://pubmed.ncbi.nlm.nih.gov/21387012/",
       "title": "Mutagenesis of the L, M, and N subunits of Complex I from Escherichia coli indicates a common role in function.",
-      "claim": "Michel and colleagues report that in wild-type vesicles, 50 µM “decylubiquinone stimulated both deamino-NADH oxidase activity and proton translocation”. The same addition inhibited both activities in vesicles with the reported lysine substitutions at L236, M241 or N224.",
+      "claim": "Michel and colleagues report in the abstract that 50 µM “decylubiquinone stimulated both deamino-NADH oxidase activity and proton translocation” in wild-type vesicles. In the three lysine variants, oxidase activity decreased and decylubiquinone failed to stimulate proton translocation.",
       "locator": "JSON Pointer /resultList/result/0",
       "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
     }
@@ -79,7 +79,7 @@
       "context": "Kinetic comparison of three ubiquinone analogues with NDH-1 in membranes and after purification. The separate vesicle experiment measured the response to added decylubiquinone in wild-type preparations.",
       "limitations": [
         "Acceptance of this analogue in vitro leaves the identity of the physiological acceptor open.",
-        "The vesicle responses apply to wild-type preparations. Michel and colleagues also reported inhibition in specific variants.",
+        "The vesicle responses in this graph apply to wild-type preparations. The three lysine variants showed lower oxidase activity and no detectable stimulation of proton translocation. Michel and colleagues caution that low enzyme activity can limit detection of the transport response.",
         "The Michel abstract does not report a binding site or a proton-to-electron ratio."
       ],
       "nodes": [
@@ -151,7 +151,7 @@
             {
               "reference": "https://pubmed.ncbi.nlm.nih.gov/21387012/",
               "title": "Mutagenesis of the L, M, and N subunits of Complex I from Escherichia coli indicates a common role in function.",
-              "claim": "Michel and colleagues measured a positive response of proton translocation in wild-type vesicles at 50 µM.",
+              "claim": "Decylubiquinone stimulated proton translocation in wild-type vesicles. The abstract and Results give 50 µM, while the Figure 6 caption gives 100 µM.",
               "locator": "JSON Pointer /resultList/result/0",
               "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by."
             }
@@ -181,6 +181,13 @@
       "action": "EDIT",
       "summary": "PROPOSED — Link the 6-decylubiquinone requirement class",
       "history_file": "history/records/6-decylubiquinone/2026-12-31T045322Z-codex-a6aedb.yaml"
+    },
+    {
+      "timestamp": "2026-12-31T05:27:22Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "PROPOSED — Distinguish oxidase and proton transport results for 6-decylubiquinone",
+      "history_file": "history/records/6-decylubiquinone/2026-12-31T052722Z-codex-7245cd.yaml"
     }
   ]
 }

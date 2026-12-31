@@ -103764,7 +103764,7 @@
       "retrieved_at": "2026-12-31T04:44:35Z",
       "source_sha256": "0dec8fed8667e13da8ad537c30741d6fc03bc4206b915bc2ba15d87c00a0dff1",
       "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by.",
-      "projection_note": "Europe PMC MED result selected from /resultList/result/5. Only this result is retained, at index 0. The excerpt is verbatim from abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/5 and retained at index 0. The excerpt is verbatim from abstractText. The curator summary distinguishes the abstract from the published Results. The source digest covers the MED response. The full_text_check identifies the pages and separate PDF digest used for verification.",
       "data": {
         "resultList": {
           "result": [
@@ -103779,7 +103779,13 @@
               "license": "cc by",
               "abstract_excerpt": "decylubiquinone stimulated both deamino-NADH oxidase activity and proton translocation",
               "abstract_locator": "Abstract, Methodology/principal findings, last two sentences",
-              "abstract_finding": "Michel and colleagues observed increased deamino-NADH oxidase activity and proton translocation in wild-type Escherichia coli membrane vesicles with 50 \u00b5M exogenous decylubiquinone. The response reversed in vesicles with the specified lysine substitutions in complex I."
+              "abstract_finding": "The abstract reports that 50 \u00b5M decylubiquinone stimulated deamino-NADH oxidase activity and proton translocation in wild-type Escherichia coli vesicles. The Results distinguish the two responses in the three lysine variants. Oxidase activity decreased at 50 \u00b5M (Table 2), and decylubiquinone failed to stimulate proton translocation. For wild-type proton translocation, the abstract and Results give 50 \u00b5M, while the Figure 6 caption gives 100 \u00b5M.",
+              "full_text_check": {
+                "publication_url": "https://doi.org/10.1371/journal.pone.0017420",
+                "pdf_sha256": "3bf477f19423b59fc825e9235c0684ab80777ea11d989c88e91c9d8184720018",
+                "publication_locator": "Results, pp. 4\u20136, including Table 2 on p. 5 and the Figure 6 caption on p. 6. Discussion, p. 7.",
+                "curator_summary": "The authors caution that low enzyme activity can make stimulation of proton translocation difficult to detect."
+              }
             }
           ]
         }

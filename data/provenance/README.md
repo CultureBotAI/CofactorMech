@@ -8,9 +8,14 @@ native requirements open.
 
 - [6-Decylubiquinone](../cofactors/6-decylubiquinone.yaml) accepted electrons
   from [Escherichia coli NDH-1](https://pubmed.ncbi.nlm.nih.gov/11997136/).
-  A [separate vesicle study](https://pubmed.ncbi.nlm.nih.gov/21387012/)
-  found stimulation in wild-type preparations and inhibition in specific
-  variants. This proposal covers the analogue added in those assays.
+  In a [separate vesicle study](https://doi.org/10.1371/journal.pone.0017420),
+  50 µM decylubiquinone increased oxidase activity in wild-type vesicles
+  and decreased it in three lysine variants (Table 2). Decylubiquinone
+  stimulated proton translocation in wild-type vesicles and failed to
+  stimulate it in the variants. Low enzyme activity may limit detection.
+  For the wild-type proton assay, the abstract and Results give 50 µM,
+  while the Figure 6 caption gives 100 µM. This proposal covers the
+  analogue added in those assays.
 - [1,4-Benzoquinone](../cofactors/1-4-benzoquinone.yaml) served as the
   [recyclable acceptor for pyranose 2-oxidase](https://pubmed.ncbi.nlm.nih.gov/18495282/).
   The graph follows a separate experiment in which a
