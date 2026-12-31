@@ -1,5 +1,26 @@
 {% extends "base.html" %}
 {% block title %}Cofactor catalogue | {{ project }}{% endblock %}
+{% block landing_metadata %}
+<link rel="canonical" href="https://culturebotai.github.io/CofactorMech/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://culturebotai.github.io/CofactorMech/">
+<meta property="og:title" content="Cofactor catalogue | CofactorMech">
+<meta property="og:description" content="Evidence-backed microbial cofactors, source records and scoped cross-corpus relationships.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Cofactor catalogue | CofactorMech",
+  "url": "https://culturebotai.github.io/CofactorMech/",
+  "description": "Evidence-backed microbial cofactors, source records and scoped cross-corpus relationships.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "CofactorMech",
+    "url": "https://culturebotai.github.io/CofactorMech/"
+  }
+}
+</script>
+{% endblock %}
 {% block content %}
 <section class="hero">
   <p class="eyebrow">Microbial chemistry · curated sources</p>
