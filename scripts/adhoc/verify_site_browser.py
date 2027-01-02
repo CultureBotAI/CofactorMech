@@ -136,7 +136,7 @@ def main():
             response = context.request.get(yaml_link.get_attribute("href") if yaml_link.get_attribute("href").startswith("http")
                                            else page.evaluate("document.querySelector('a[download], a[href*=\"/sources/\"]').href"))
             assert response.ok and response.body() == source.read_bytes()
-            evidence = page.get_by_role("link", name="Source reference", exact=True).first
+            evidence = page.get_by_role("link", name="Source reference for ").first
             expected = record["evidence"][0]["reference"]
             assert evidence.get_attribute("href") == expected
             result["representative_evidence_href"] = expected
@@ -159,7 +159,7 @@ def main():
             assert not page.locator("#controls").is_visible()
             page.locator(f'a[href="records/{source.stem}/index.html"]').click()
             assert record["id"] in page.locator("main").inner_text()
-            assert page.get_by_role("link", name="Source reference", exact=True).count() >= 1
+            assert page.get_by_role("link", name="Source reference for ").count() >= 1
             page.screenshot(path=str(args.evidence / "record-nojs-mobile.png"), full_page=True)
             nojs.close()
             browser.close()

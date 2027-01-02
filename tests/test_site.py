@@ -120,6 +120,17 @@ def test_complete_deterministic_catalogue_and_source_downloads(built):
     assert bytes_tree(output) == first
 
 
+def test_missing_address_has_a_way_back_from_any_depth(built):
+    _, output = built
+    error = output / "404.html"
+    html = error.read_text()
+    root = "https://culturebotai.github.io/CofactorMech/"
+    assert "<h1>Page not found</h1>" in html
+    assert f'href="{root}index.html">Browse the cofactor catalogue</a>' in html
+    assert f'href="{root}assets/site.css"' in html
+    assert f'href="{root}tree.html"' in html
+
+
 def test_tree_covers_each_native_record_and_its_categories(built):
     root, output = built
     tree = (output / "tree.html").read_text()
@@ -154,10 +165,11 @@ def test_nested_tree_uses_the_base_prefix_for_assets_catalogue_and_records():
     assert json.loads(payload[1])[0]["url"] == "../records/example/index.html"
 
 
-def test_site_checker_requires_the_tree_even_with_the_right_page_count(built, tmp_path):
+@pytest.mark.parametrize("filename", ["tree.html", "404.html"])
+def test_site_checker_requires_named_pages_even_with_the_right_page_count(built, tmp_path, filename):
     _, output = built
     site = shutil.copytree(output, tmp_path / "site")
-    (site / "tree.html").rename(site / "other.html")
+    (site / filename).rename(site / "other.html")
     with pytest.raises(ValueError, match="complete, nonempty catalogue"):
         check_site(site)
 
@@ -267,6 +279,8 @@ def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_pat
     page = '<html lang="en"><head>{}</head><body><main><h1>Example</h1>{}</main></body></html>'
     index = tmp_path / "index.html"
     index.write_text(page.format("<title>Catalogue</title>", ""))
+    error = tmp_path / "404.html"
+    error.write_text(page.format("<title>Page not found</title>", ""))
     tree = tmp_path / "tree.html"
     row = {"id": "CofactorMech:example", "label": "Example", "group": "Cofactors",
            "categories": ["Coenzyme"], "url": "records/example/index.html"}
@@ -280,10 +294,10 @@ def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_pat
     source.write_text(json.dumps({"id": row["id"], "name": "Example", "categories": ["COENZYME"]}))
     manifest = {"record_count": 1, "files_sha256": {
         path.relative_to(tmp_path).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
-        for path in (record, index, tree, source)}}
+        for path in (record, index, tree, error, source)}}
     (tmp_path / "site-manifest.json").write_text(json.dumps(manifest))
     if valid:
-        assert check_site(tmp_path)["pages"] == 3
+        assert check_site(tmp_path)["pages"] == 4
         tree.write_text(tree.read_text() + "\n")
         with pytest.raises(ValueError, match=r"build artifact changed: tree\.html"):
             check_site(tmp_path)
@@ -353,3 +367,28 @@ def test_local_icon_is_linked_from_catalogue_and_nested_records(built):
     for path in (output / "records").glob("*/index.html"):
         assert 'href="../../assets/icon.svg"' in path.read_text()
     assert (output / "assets/icon.svg").is_file()
+
+
+def test_catalogue_and_records_explain_links_without_project_jargon(built):
+    _, output = built
+    home = (output / "index.html").read_text()
+    assert "links to other Mech projects" in home
+    assert "cross-corpus" not in home
+    assert "File list and checksums" in home
+    detail = next((output / "records").glob("*/index.html")).read_text()
+    assert ">Links to other records</h2>" in detail
+    assert ">Record history</h2>" in detail
+
+
+def test_record_link_names_distinguish_sources_in_a_screen_reader(built):
+    _, output = built
+    for page in (output / "records").glob("*/index.html"):
+        targets = {}
+        for attrs, text in re.findall(
+            r'<a ([^>]+)>(Source reference|Linked source record|History source)</a>', page.read_text()
+        ):
+            name = re.search(r'aria-label="([^"]+)"', attrs)
+            assert name and name[1].startswith(text + " "), (page, text)
+            href = re.search(r'href="([^"]+)"', attrs)[1]
+            assert targets.setdefault(name[1], href) == href, (page, name[1])
+        assert targets

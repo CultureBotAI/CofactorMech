@@ -135,7 +135,7 @@ def check_site(output: Path) -> dict:
     manifest = json.loads((output / "site-manifest.json").read_text())
     pages = sorted(output.rglob("*.html"))
     if (manifest["record_count"] < 1 or output / "tree.html" not in pages
-            or len(pages) != manifest["record_count"] + 2):
+            or output / "404.html" not in pages or len(pages) != manifest["record_count"] + 3):
         raise ValueError("site must contain the complete, nonempty catalogue and details")
     parsed = {}
     for path in pages:
@@ -254,6 +254,9 @@ def build(root: Path) -> Path:
             prefix="", catalogue=True))
         (stage / "tree.html").write_text(env.get_template("tree.html").render(
             **common, records=records, prefix="", catalogue=False))
+        # GitHub serves this file at the requested URL, which can be at any depth.
+        (stage / "404.html").write_text(env.get_template("404.html").render(
+            **common, prefix=f"https://culturebotai.github.io/{PROJECT}/", catalogue=False))
         manifest = {"project": PROJECT, "revision": revision, "record_count": count,
                     "categories": dict(sorted(categories.items())),
                     "corpus_sha256": corpus_stamp, "source_files_sha256": corpus_hashes,
