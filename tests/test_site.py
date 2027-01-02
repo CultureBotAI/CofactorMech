@@ -4,6 +4,7 @@ import json
 import re
 import shutil
 import subprocess
+from collections import Counter
 from html import unescape
 from pathlib import Path
 
@@ -129,15 +130,61 @@ def test_tree_covers_each_native_record_and_its_categories(built):
         record = json.loads(source.read_text())
         expected[record["id"]] = (
             record["name"], "Cofactors",
-            {c.replace("_", " ").capitalize() for c in record["categories"]},
+            Counter(c.replace("_", " ").capitalize() for c in record["categories"]),
             f"records/{source.stem}/index.html",
         )
     rows = json.loads(payload[1])
     assert len(rows) == len(expected)
     assert {row["id"] for row in rows} == expected.keys()
     for row in rows:
-        assert (row["label"], row["group"], set(row["categories"]), row["url"]) == expected[row["id"]]
+        actual = (row["label"], row["group"], Counter(row["categories"]), row["url"])
+        assert actual == expected[row["id"]]
         assert (output / row["url"]).is_file()
+
+
+def test_site_checker_requires_the_tree_even_with_the_right_page_count(built, tmp_path):
+    _, output = built
+    site = shutil.copytree(output, tmp_path / "site")
+    (site / "tree.html").rename(site / "other.html")
+    with pytest.raises(ValueError, match="complete, nonempty catalogue"):
+        check_site(site)
+
+
+@pytest.mark.parametrize("fault", [
+    "missing data", "not a list", "missing row", "duplicate id", "unknown id",
+    "wrong page", "missing page", "lost category", "repeated category",
+])
+def test_site_checker_rejects_bad_tree_records_even_with_a_matching_hash(built, tmp_path, fault):
+    _, output = built
+    site = shutil.copytree(output, tmp_path / "site")
+    tree = site / "tree.html"
+    html = tree.read_text()
+    payload = re.search(r'<script id="tree-records" type="application/json">(.*?)</script>', html, re.S)
+    rows = json.loads(payload[1])
+    row = next(r for r in rows if len(r["categories"]) > 1)
+    other = next(r for r in rows if r is not row)
+    if fault == "not a list":
+        rows = row
+    elif fault == "missing row":
+        rows.remove(row)
+    elif fault != "missing data":
+        categories = row["categories"]
+        row.update({
+            "duplicate id": {"id": other["id"]},
+            "unknown id": {"id": "CofactorMech:unknown"},
+            "wrong page": {"url": other["url"]},
+            "missing page": {"url": "missing.html"},
+            "lost category": {"categories": categories[1:]},
+            "repeated category": {"categories": categories + categories[:1]},
+        }[fault])
+    updated = "" if fault == "missing data" else json.dumps(rows)
+    tree.write_text(html.replace(payload[1], updated))
+    manifest = site / "site-manifest.json"
+    data = json.loads(manifest.read_text())
+    data["files_sha256"]["tree.html"] = hashlib.sha256(tree.read_bytes()).hexdigest()
+    manifest.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="tree records"):
+        check_site(site)
 
 
 def test_dirty_corpus_cannot_claim_committed_source(built):
@@ -209,11 +256,19 @@ def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_pat
     index = tmp_path / "index.html"
     index.write_text(page.format("<title>Catalogue</title>", ""))
     tree = tmp_path / "tree.html"
-    tree.write_text(page.format("<title>Cofactor tree</title>", ""))
-    record = tmp_path / "record.html"
+    row = {"id": "CofactorMech:example", "label": "Example", "group": "Cofactors",
+           "categories": ["Coenzyme"], "url": "records/example/index.html"}
+    payload = f'<script id="tree-records" type="application/json">{json.dumps([row])}</script>'
+    tree.write_text(page.format("<title>Cofactor tree</title>", payload))
+    record = tmp_path / row["url"]
+    record.parent.mkdir(parents=True)
     record.write_text(page.format(head, "<svg><title>Diagram</title></svg>"))
+    source = tmp_path / "sources/example.yaml"
+    source.parent.mkdir()
+    source.write_text(json.dumps({"id": row["id"], "name": "Example", "categories": ["COENZYME"]}))
     manifest = {"record_count": 1, "files_sha256": {
-        path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (record, index, tree)}}
+        path.relative_to(tmp_path).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+        for path in (record, index, tree, source)}}
     (tmp_path / "site-manifest.json").write_text(json.dumps(manifest))
     if valid:
         assert check_site(tmp_path)["pages"] == 3

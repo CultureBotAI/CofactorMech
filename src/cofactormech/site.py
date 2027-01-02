@@ -49,6 +49,15 @@ def label(value: str) -> str:
     return value.replace("_", " ").capitalize()
 
 
+def tree_rows(records) -> list[dict]:
+    return [
+        {"id": r["id"], "label": r["name"], "group": "Cofactors",
+         "categories": [label(c) for c in r["categories"]],
+         "url": f"records/{r['slug']}/index.html"}
+        for r in records
+    ]
+
+
 def render_environment() -> Environment:
     env = Environment(loader=FileSystemLoader(PACKAGE / "site_templates"),
                       autoescape=select_autoescape(["html"]))
@@ -66,6 +75,8 @@ class PageParser(HTMLParser):
         self.language = None
         self.title = False
         self._head_elements = None
+        self.tree_records = None
+        self._tree_script = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -75,6 +86,9 @@ class PageParser(HTMLParser):
             self.ids.add(attrs["id"])
         if tag == "html":
             self.language = attrs.get("lang")
+        if tag == "script":
+            self._tree_script = (attrs.get("id") == "tree-records"
+                                 and attrs.get("type") == "application/json")
         self.main_count += tag == "main"
         self.h1_count += tag == "h1"
         if tag == "head":
@@ -88,6 +102,8 @@ class PageParser(HTMLParser):
                 self.links.append(attrs[attr])
 
     def handle_endtag(self, tag):
+        if tag == "script":
+            self._tree_script = False
         if tag == "head":
             self._head_elements = None
         elif self._head_elements and self._head_elements[-1] == tag:
@@ -96,6 +112,21 @@ class PageParser(HTMLParser):
     def handle_data(self, data):
         if self._head_elements == ["title"] and data.strip():
             self.title = True
+        if self._tree_script:
+            self.tree_records = json.loads(data)
+
+
+def check_tree(output: Path, rows, count: int) -> None:
+    """Each published source must have one matching row and its own detail page."""
+    sources = (dict(load(path.read_text()), slug=path.stem)
+               for path in (output / "sources").glob("*.yaml"))
+    expected = {row["id"]: row for row in tree_rows(sources)}
+    if not isinstance(rows, list) or len(rows) != count or len(expected) != count:
+        raise ValueError("tree records must cover the complete catalogue")
+    for row in rows:
+        if (not isinstance(row, dict) or not isinstance(row.get("id"), str)
+                or row != expected.pop(row["id"], None) or not (output / row["url"]).is_file()):
+            raise ValueError(f"tree records disagree with the published sources: {row!r}")
 
 
 def check_site(output: Path) -> dict:
@@ -132,6 +163,8 @@ def check_site(output: Path) -> dict:
         path = output / relative
         if path.is_symlink() or not path.is_file() or digest(path.read_bytes()) != expected:
             raise ValueError(f"build artifact changed: {relative}")
+    tree = parsed[(output / "tree.html").resolve()]
+    check_tree(output, tree.tree_records, manifest["record_count"])
     return {"records": manifest["record_count"], "pages": len(pages),
             "local_links_and_fragments": "valid", "bound_file_hashes": "valid"}
 
@@ -218,14 +251,8 @@ def build(root: Path) -> Path:
             content_counts=facets.counts(r["content_vector"] for r in records),
             records=records, categories=dict(sorted(categories.items())),
             prefix="", catalogue=True))
-        tree_rows = [
-            {"id": r["id"], "label": r["name"], "group": "Cofactors",
-             "categories": [label(c) for c in r["categories"]],
-             "url": f"records/{r['slug']}/index.html"}
-            for r in records
-        ]
         (stage / "tree.html").write_text(env.get_template("tree.html").render(
-            **common, tree_rows=tree_rows, prefix="", catalogue=False))
+            **common, tree_rows=tree_rows(records), prefix="", catalogue=False))
         manifest = {"project": PROJECT, "revision": revision, "record_count": count,
                     "categories": dict(sorted(categories.items())),
                     "corpus_sha256": corpus_stamp, "source_files_sha256": corpus_hashes,
