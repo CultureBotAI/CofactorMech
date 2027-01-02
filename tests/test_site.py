@@ -213,10 +213,13 @@ def test_site_checker_requires_a_document_title_beside_the_diagram_title(tmp_pat
     record = tmp_path / "record.html"
     record.write_text(page.format(head, "<svg><title>Diagram</title></svg>"))
     manifest = {"record_count": 1, "files_sha256": {
-        path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (record, index)}}
+        path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in (record, index, tree)}}
     (tmp_path / "site-manifest.json").write_text(json.dumps(manifest))
     if valid:
         assert check_site(tmp_path)["pages"] == 3
+        tree.write_text(tree.read_text() + "\n")
+        with pytest.raises(ValueError, match=r"build artifact changed: tree\.html"):
+            check_site(tmp_path)
     else:
         with pytest.raises(ValueError, match="incomplete page landmarks"):
             check_site(tmp_path)
