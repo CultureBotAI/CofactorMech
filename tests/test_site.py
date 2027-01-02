@@ -378,3 +378,17 @@ def test_catalogue_and_records_explain_links_without_project_jargon(built):
     detail = next((output / "records").glob("*/index.html")).read_text()
     assert ">Links to other records</h2>" in detail
     assert ">Record history</h2>" in detail
+
+
+def test_record_link_names_distinguish_sources_in_a_screen_reader(built):
+    _, output = built
+    for page in (output / "records").glob("*/index.html"):
+        targets = {}
+        for attrs, text in re.findall(
+            r'<a ([^>]+)>(Source reference|Linked source record|History source)</a>', page.read_text()
+        ):
+            name = re.search(r'aria-label="([^"]+)"', attrs)
+            assert name and name[1].startswith(text + " "), (page, text)
+            href = re.search(r'href="([^"]+)"', attrs)[1]
+            assert targets.setdefault(name[1], href) == href, (page, name[1])
+        assert targets
