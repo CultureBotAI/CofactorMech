@@ -367,3 +367,14 @@ def test_local_icon_is_linked_from_catalogue_and_nested_records(built):
     for path in (output / "records").glob("*/index.html"):
         assert 'href="../../assets/icon.svg"' in path.read_text()
     assert (output / "assets/icon.svg").is_file()
+
+
+def test_catalogue_and_records_explain_links_without_project_jargon(built):
+    _, output = built
+    home = (output / "index.html").read_text()
+    assert "links to other Mech projects" in home
+    assert "cross-corpus" not in home
+    assert "File list and checksums" in home
+    detail = next((output / "records").glob("*/index.html")).read_text()
+    assert ">Links to other records</h2>" in detail
+    assert ">Record history</h2>" in detail
