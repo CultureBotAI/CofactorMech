@@ -1,0 +1,164 @@
+{
+  "id": "CofactorMech:1-4-benzoquinone",
+  "name": "1,4-benzoquinone",
+  "chemical_id": "CHEBI:16509",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "1,4-Benzoquinone is the oxidized acceptor in an experimental redox cycle. Pyranose 2-oxidase uses it as an alternative to oxygen, and laccase reoxidizes hydroquinone to regenerate the acceptor. Separately, purified Trametes versicolor NADH:quinone reductase reduces 1,4-benzoquinone to hydroquinone. In that reaction the quinone is a substrate and FAD is the preferred cofactor.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16509",
+      "title": "ChEBI CHEBI:16509 (1,4-benzoquinone)",
+      "claim": "ChEBI assigns the role “cofactor” (CHEBI:23357) to CHEBI:16509.",
+      "locator": "JSON Pointer /roles_classification/1",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16509",
+      "title": "ChEBI CHEBI:16509 (1,4-benzoquinone)",
+      "claim": "ChEBI lists “p-Benzoquinone” as a synonym of the 1,4 isomer.",
+      "locator": "JSON Pointer /names/SYNONYM/9/ascii_name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17594",
+      "title": "ChEBI CHEBI:17594 (hydroquinone)",
+      "claim": "ChEBI identifies hydroquinone, the reduction product, as “1,4-Benzenediol”.",
+      "locator": "JSON Pointer /names/SYNONYM/0/ascii_name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18495282/",
+      "title": "Comparing soluble and co-immobilized catalysts for 2-ketoaldose production by pyranose 2-oxidase and auxiliary enzymes.",
+      "claim": "Sukyai and colleagues report a higher turnover number for pyranose 2-oxidase with 1,4-benzoquinone than with oxygen. They used “laccase for the continuous reoxidation of hydroquinone”.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17846587/",
+      "title": "Purification and characterization of an intracellular NADH: quinone reductase from Trametes versicolor.",
+      "claim": "Lee and colleagues report for the Trametes versicolor enzyme that “Purified quinone reductase could reduce 1,4-benzoquinone to hydroquinone”. They identify FAD as the preferred cofactor and NADH as the preferred donor.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_16509",
+      "relation": "REQUIRED_BY",
+      "basis": "Concept coverage only. The ProteinTraitsMech class defines a requirement for 1,4-benzoquinone by exact ChEBI identity. A requirement in a particular protein would need independent evidence.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/1-4-benzoquinone-chebi16509.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/1-4-benzoquinone-chebi16509.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/1-4-benzoquinone-chebi16509.yaml",
+          "title": "ProteinTraitsMech cofactor requirement class for 1,4-benzoquinone",
+          "claim": "The class “requires 1,4-benzoquinone” cross-references CHEBI:16509. It names no specific enzyme.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "The 162 ingredient candidates at 0529fc6bc065bfa04aba0aed234f6b0cfad6a142 provide no verified source of 1,4-benzoquinone."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The 1-4-benzoquinone-chebi16509.yaml class at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f defines a requirement for 1,4-benzoquinone. The reductase also accepted menadione. A specific requirement for the unsubstituted quinone remains open."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "The 39 retained pathway projections at 9584009d49579267233124f4a1057b9425a007d9 contain no exact CHEBI:16509 endpoint. A quinone or hydroquinone class alone cannot establish use of this compound."
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "benzoquinone-reduction",
+      "title": "Formation of hydroquinone by fungal NADH:quinone reductase",
+      "organism": "Trametes versicolor",
+      "context": "Lee and colleagues compared quinone substrates of the purified intracellular enzyme. They report a preference for NADH over NADPH as electron donor.",
+      "limitations": [
+        "This graph covers the reductive half of the redox pair. The purified reductase study identifies FAD as its preferred cofactor.",
+        "The coenzyme classification refers to recycling of the acceptor in the separate coupled system. Its abstract does not identify the source organisms of those enzymes."
+      ],
+      "nodes": [
+        {
+          "id": "acceptor",
+          "label": "1,4-Benzoquinone",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:16509"
+        },
+        {
+          "id": "reduction",
+          "label": "Reduction by purified NADH:quinone reductase",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "product",
+          "label": "Hydroquinone",
+          "kind": "CHEMICAL",
+          "chemical_id": "CHEBI:17594"
+        }
+      ],
+      "edges": [
+        {
+          "id": "electron-acceptance",
+          "subject": "acceptor",
+          "relation": "ENABLES",
+          "object": "reduction",
+          "statement": "1,4-Benzoquinone serves as a reducible substrate of the purified fungal enzyme.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/17846587/",
+              "title": "Purification and characterization of an intracellular NADH: quinone reductase from Trametes versicolor.",
+              "claim": "The substrate comparison found activity with 1,4-benzoquinone, lower than with menadione.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+            }
+          ]
+        },
+        {
+          "id": "reduced-product",
+          "subject": "reduction",
+          "relation": "PRODUCES",
+          "object": "product",
+          "statement": "The enzyme reduces 1,4-benzoquinone to hydroquinone.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/17846587/",
+              "title": "Purification and characterization of an intracellular NADH: quinone reductase from Trametes versicolor.",
+              "claim": "Lee and colleagues identify hydroquinone as the product in the final sentence of the abstract.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-31T04:49:22Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "PROPOSED — Add 1,4-benzoquinone as a recyclable electron acceptor",
+      "history_file": "history/records/1-4-benzoquinone/2026-12-31T044922Z-codex-3caae6.yaml"
+    },
+    {
+      "timestamp": "2026-12-31T04:53:11Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "PROPOSED — Link the 1,4-benzoquinone requirement class",
+      "history_file": "history/records/1-4-benzoquinone/2026-12-31T045311Z-codex-3dc44c.yaml"
+    }
+  ]
+}

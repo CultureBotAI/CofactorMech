@@ -1,0 +1,171 @@
+{
+  "id": "CofactorMech:hydroquinone",
+  "name": "hydroquinone",
+  "chemical_id": "CHEBI:17594",
+  "categories": [
+    "COENZYME"
+  ],
+  "description": "Hydroquinone is the reduced form of the 1,4-benzoquinone carrier in a quinone redox cycle studied in Pleurotus eryngii cultures. Extracellular laccase oxidizes the reduced carrier. In a separate coupled enzyme system, laccase continuously reoxidizes hydroquinone to regenerate the electron acceptor for pyranose 2-oxidase.",
+  "evidence": [
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17594",
+      "title": "ChEBI CHEBI:17594 (hydroquinone)",
+      "claim": "ChEBI assigns the role “cofactor” (CHEBI:23357) to CHEBI:17594.",
+      "locator": "JSON Pointer /roles_classification/2",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17594",
+      "title": "ChEBI CHEBI:17594 (hydroquinone)",
+      "claim": "ChEBI identifies hydroquinone as “1,4-Benzenediol”.",
+      "locator": "JSON Pointer /names/SYNONYM/0/ascii_name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16509",
+      "title": "ChEBI CHEBI:16509 (1,4-benzoquinone)",
+      "claim": "ChEBI identifies the p-benzoquinone reported in the recombinant laccase experiment as the 1,4 isomer.",
+      "locator": "JSON Pointer /names/SYNONYM/9/ascii_name",
+      "source_license": "CC-BY-4.0"
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9056249/",
+      "title": "Quinone redox cycling in the ligninolytic fungus Pleurotus eryngii leading to extracellular production of superoxide anion radical.",
+      "claim": "Guillén and colleagues included 1,4-benzoquinone in a Pleurotus eryngii redox cycle with cell-bound reduction and “extracellular laccase-mediated oxidation of hydroquinones into semiquinones”. They distinguish the reduced form BQH2 in their superoxide measurements.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18495282/",
+      "title": "Comparing soluble and co-immobilized catalysts for 2-ketoaldose production by pyranose 2-oxidase and auxiliary enzymes.",
+      "claim": "Sukyai and colleagues used laccase to reoxidize hydroquinone continuously in a system where pyranose 2-oxidase used 1,4-benzoquinone as an alternative electron acceptor.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/26867601/",
+      "title": "Heterologous expression and characterisation of a laccase from Colletotrichum lagenarium and decolourisation of different synthetic dyes.",
+      "claim": "Wang and colleagues report that with ABTS as mediator “the laccase could oxidise hydroquinone to p-benzoquinone”. They used Colletotrichum lagenarium laccase expressed in Pichia pastoris.",
+      "locator": "JSON Pointer /resultList/result/0",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+    }
+  ],
+  "related_records": [
+    {
+      "corpus": "proteintraitsmech",
+      "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_17594",
+      "relation": "REQUIRED_BY",
+      "basis": "Concept coverage only. The ProteinTraitsMech class defines a requirement for hydroquinone by exact ChEBI identity. A requirement in a particular protein would need independent evidence.",
+      "source_version": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/hydroquinone-chebi17594.yaml",
+      "source_url": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/hydroquinone-chebi17594.yaml",
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/hydroquinone-chebi17594.yaml",
+          "title": "ProteinTraitsMech cofactor requirement class for hydroquinone",
+          "claim": "The class “requires hydroquinone” cross-references CHEBI:17594. It names no specific enzyme.",
+          "locator": "JSON Pointer /xrefs",
+          "source_license": "CC-BY-4.0"
+        }
+      ]
+    }
+  ],
+  "research_gaps": [
+    {
+      "corpus": "mediaingredientmech",
+      "reason": "The 162 ingredient candidates at 0529fc6bc065bfa04aba0aed234f6b0cfad6a142 provide no verified source of hydroquinone."
+    },
+    {
+      "corpus": "proteintraitsmech",
+      "reason": "The hydroquinone-chebi17594.yaml class at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f defines a requirement for hydroquinone. The cited experiments establish oxidation of this carrier. An enzyme specifically requiring hydroquinone remains to be verified."
+    },
+    {
+      "corpus": "pathwaymech",
+      "reason": "The 39 retained pathway projections at 9584009d49579267233124f4a1057b9425a007d9 contain no exact CHEBI:17594 endpoint. A quinone or hydroquinone class alone cannot establish use of this compound."
+    }
+  ],
+  "causal_graphs": [
+    {
+      "id": "hydroquinone-oxidation",
+      "title": "Laccase oxidation of hydroquinone during fungal quinone cycling",
+      "organism": "Pleurotus eryngii",
+      "context": "Cultures with laccase activity received several quinones. This graph follows only the reduced form of unsubstituted 1,4-benzoquinone, designated BQH2 by Guillén and colleagues.",
+      "limitations": [
+        "The proposed coenzyme role refers to a recycled electron carrier. Hydroquinone is the substrate in the laccase step.",
+        "For BQH2, the authors detected superoxide during oxidation only after adding agents that promote semiquinone autoxidation.",
+        "The experiment with recombinant Colletotrichum lagenarium laccase and ABTS is separate. Its reported p-benzoquinone product is outside this graph."
+      ],
+      "nodes": [
+        {
+          "id": "reduced-carrier",
+          "label": "Hydroquinone",
+          "kind": "COFACTOR",
+          "chemical_id": "CHEBI:17594"
+        },
+        {
+          "id": "oxidation",
+          "label": "Extracellular oxidation by laccase",
+          "kind": "PROCESS"
+        },
+        {
+          "id": "radical",
+          "label": "Semiquinone intermediate",
+          "kind": "CHEMICAL"
+        }
+      ],
+      "edges": [
+        {
+          "id": "donor",
+          "subject": "reduced-carrier",
+          "relation": "ENABLES",
+          "object": "oxidation",
+          "statement": "Hydroquinone serves as the reduced substrate for extracellular laccase oxidation during quinone cycling.",
+          "evidence_type": "DIRECT_EXPERIMENT",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9056249/",
+              "title": "Quinone redox cycling in the ligninolytic fungus Pleurotus eryngii leading to extracellular production of superoxide anion radical.",
+              "claim": "The study includes 1,4-benzoquinone in the culture experiments and discusses oxidation of its reduced form BQH2 with laccase.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+            }
+          ]
+        },
+        {
+          "id": "intermediate",
+          "subject": "oxidation",
+          "relation": "PRODUCES",
+          "object": "radical",
+          "statement": "Guillén and colleagues interpret laccase oxidation of hydroquinones as a source of semiquinone intermediates in the cycle.",
+          "evidence_type": "AUTHOR_INTERPRETATION",
+          "evidence": [
+            {
+              "reference": "https://pubmed.ncbi.nlm.nih.gov/9056249/",
+              "title": "Quinone redox cycling in the ligninolytic fungus Pleurotus eryngii leading to extracellular production of superoxide anion radical.",
+              "claim": "The authors describe this intermediate in their account of the cycle. They discuss the BQH2 result separately in the final two sentences.",
+              "locator": "JSON Pointer /resultList/result/0",
+              "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "curation_history": [
+    {
+      "timestamp": "2026-12-31T04:49:28Z",
+      "curator": "codex",
+      "action": "CREATE",
+      "summary": "PROPOSED — Add hydroquinone as a reduced carrier in quinone cycling",
+      "history_file": "history/records/hydroquinone/2026-12-31T044928Z-codex-b551c4.yaml"
+    },
+    {
+      "timestamp": "2026-12-31T04:53:16Z",
+      "curator": "codex",
+      "action": "EDIT",
+      "summary": "PROPOSED — Link the hydroquinone requirement class",
+      "history_file": "history/records/hydroquinone/2026-12-31T045316Z-codex-a48d08.yaml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/hydroquinone.yaml",
+    "slug": "hydroquinone"
+  },
+  "session": {
+    "id": "2026-12-31T044928Z-codex-b551c4",
+    "timestamp": "2026-12-31T04:49:28Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "CREATE",
+      "outcome": "changed",
+      "summary": "PROPOSED — Add hydroquinone as a reduced carrier in quinone cycling",
+      "details": "Checked ChEBI and the Guillén, Sukyai and Wang abstracts. Limited the graph to Pleurotus eryngii and distinguished the two other laccase experiments."
+    }
+  ]
+}

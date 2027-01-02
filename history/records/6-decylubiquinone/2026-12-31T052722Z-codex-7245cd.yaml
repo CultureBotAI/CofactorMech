@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/6-decylubiquinone.yaml",
+    "slug": "6-decylubiquinone"
+  },
+  "session": {
+    "id": "2026-12-31T052722Z-codex-7245cd",
+    "timestamp": "2026-12-31T05:27:22Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "PROPOSED — Distinguish oxidase and proton transport results for 6-decylubiquinone",
+      "details": "Checked the Michel abstract against Table 2, Results, Figure 6 and Discussion. The three lysine variants showed reduced oxidase activity and no stimulation of proton translocation. The abstract and Results give 50 µM for the wild-type transport assay, while the caption gives 100 µM."
+    }
+  ]
+}

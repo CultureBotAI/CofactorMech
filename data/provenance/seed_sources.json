@@ -103677,6 +103677,483 @@
           ]
         }
       }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:52020",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/52020/",
+      "retrieved_at": "2026-12-31T04:44:15Z",
+      "source_sha256": "4fa63a2846d78877d9a8a8d9dcf730661499c98852b421bd1d5140cf90873363",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI compound API. Selected identity, structure, synonyms and role fields in source order.",
+      "data": {
+        "chebi_accession": "CHEBI:52020",
+        "name": "6-decylubiquinone",
+        "ascii_name": "6-decylubiquinone",
+        "modified_on": "2025-07-08T13:22:22Z",
+        "chemical_data": {
+          "formula": "C19H30O4",
+          "charge": 0,
+          "mass": "322.445",
+          "monoisotopic_mass": "322.21441"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "id": 23357
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "VMEGFMNVSYVVOM-UHFFFAOYSA-N",
+          "smiles": "CCCCCCCCCCC1=C(C)C(=O)C(OC)=C(OC)C1=O"
+        },
+        "names": {
+          "SYNONYM": [
+            {
+              "ascii_name": "2,3-Dimethoxy-5-methyl-6-decyl-1,4-benzoquinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "2,3-Dmdb",
+              "source": "ChemIDplus"
+            },
+            {
+              "ascii_name": "6-Decylubiquinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "Decyl-ubiquinone",
+              "source": "ChemIDplus"
+            },
+            {
+              "ascii_name": "Decylubiquinone",
+              "source": "KEGG COMPOUND"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/11997136/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22decylubiquinone%22+AND+%28%22Yarrowia%22+OR+%22Escherichia+coli%22+OR+%22Paracoccus%22%29%29+OR+%28TITLE%3A%28%22complex+I%22+AND+Yarrowia%29+AND+%22decylubiquinone%22+AND+OPEN_ACCESS%3Ay%29&resultType=core&format=json&pageSize=15",
+      "retrieved_at": "2026-12-31T04:44:35Z",
+      "source_sha256": "0dec8fed8667e13da8ad537c30741d6fc03bc4206b915bc2ba15d87c00a0dff1",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/8. Only this result is retained, at index 0. The excerpt is verbatim from abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "11997136",
+              "doi": "10.1016/s0005-2728(01)00248-1",
+              "title": "Interaction of purified NDH-1 from Escherichia coli with ubiquinone analogues.",
+              "authorString": "David P, Baumann M, Wikstr\u00f6m M, Finel M.",
+              "pubYear": "2002",
+              "abstract_excerpt": "Both ubiquinone-2 and decylubiquinone are good acceptors for this enzyme",
+              "abstract_locator": "Abstract, last three sentences, kinetics with three acceptors",
+              "abstract_finding": "David and colleagues compared ubiquinone analogues with Escherichia coli NDH-1 in membranes and after purification. Decylubiquinone and ubiquinone-2 were effective electron acceptors. The enzyme showed lower affinity for ubiquinone-1."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/21387012/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%22decylubiquinone%22+AND+%28%22Yarrowia%22+OR+%22Escherichia+coli%22+OR+%22Paracoccus%22%29%29+OR+%28TITLE%3A%28%22complex+I%22+AND+Yarrowia%29+AND+%22decylubiquinone%22+AND+OPEN_ACCESS%3Ay%29&resultType=core&format=json&pageSize=15",
+      "retrieved_at": "2026-12-31T04:44:35Z",
+      "source_sha256": "0dec8fed8667e13da8ad537c30741d6fc03bc4206b915bc2ba15d87c00a0dff1",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary. Europe PMC lists the article licence as cc by.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/5 and retained at index 0. The excerpt is verbatim from abstractText. The curator summary distinguishes the abstract from the published Results. The source digest covers the MED response. The full_text_check identifies the pages and separate PDF digest used for verification.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "21387012",
+              "pmcid": "PMC3046159",
+              "doi": "10.1371/journal.pone.0017420",
+              "title": "Mutagenesis of the L, M, and N subunits of Complex I from Escherichia coli indicates a common role in function.",
+              "authorString": "Michel J, DeLeon-Rangel J, Zhu S, Van Ree K, Vik SB.",
+              "pubYear": "2011",
+              "license": "cc by",
+              "abstract_excerpt": "decylubiquinone stimulated both deamino-NADH oxidase activity and proton translocation",
+              "abstract_locator": "Abstract, Methodology/principal findings, last two sentences",
+              "abstract_finding": "The abstract reports that 50 \u00b5M decylubiquinone stimulated deamino-NADH oxidase activity and proton translocation in wild-type Escherichia coli vesicles. The Results distinguish the two responses in the three lysine variants. Oxidase activity decreased at 50 \u00b5M (Table 2), and decylubiquinone failed to stimulate proton translocation. For wild-type proton translocation, the abstract and Results give 50 \u00b5M, while the Figure 6 caption gives 100 \u00b5M.",
+              "full_text_check": {
+                "publication_url": "https://doi.org/10.1371/journal.pone.0017420",
+                "pdf_sha256": "3bf477f19423b59fc825e9235c0684ab80777ea11d989c88e91c9d8184720018",
+                "publication_locator": "Results, pp. 4\u20136, including Table 2 on p. 5 and the Figure 6 caption on p. 6. Discussion, p. 7.",
+                "curator_summary": "The authors caution that low enzyme activity can make stimulation of proton translocation difficult to detect."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:16509",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/16509/",
+      "retrieved_at": "2026-12-31T04:44:14Z",
+      "source_sha256": "922f9f4b5cf65f4f131e1f9b029d8c5f2d43ec17c0908eee7e94c9b9334c7c79",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI compound API. Selected identity, structure, synonyms and role fields in source order.",
+      "data": {
+        "chebi_accession": "CHEBI:16509",
+        "name": "1,4-benzoquinone",
+        "ascii_name": "1,4-benzoquinone",
+        "modified_on": "2016-06-03T12:34:55Z",
+        "chemical_data": {
+          "formula": "C6H4O2",
+          "charge": 0,
+          "mass": "108.096",
+          "monoisotopic_mass": "108.02113"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:76967",
+            "name": "human xenobiotic metabolite",
+            "id": 76967
+          },
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "id": 23357
+          },
+          {
+            "chebi_accession": "CHEBI:75771",
+            "name": "mouse metabolite",
+            "id": 75771
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "AZQWKYJCGOJGHM-UHFFFAOYSA-N",
+          "smiles": "O=C1C=CC(=O)C=C1"
+        },
+        "names": {
+          "SYNONYM": [
+            {
+              "ascii_name": "1,4-Benzochinon",
+              "source": "ChEBI"
+            },
+            {
+              "ascii_name": "1,4-benzoquinone",
+              "source": "NIST Chemistry WebBook"
+            },
+            {
+              "ascii_name": "1,4-Benzoquinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "2,5-Cyclohexadiene-1,4-dione",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "benzo-1,4-quinone",
+              "source": "NIST Chemistry WebBook"
+            },
+            {
+              "ascii_name": "benzoquinone",
+              "source": "ChemIDplus"
+            },
+            {
+              "ascii_name": "para-benzoquinone",
+              "source": "HMDB"
+            },
+            {
+              "ascii_name": "p-Chinon",
+              "source": "NIST Chemistry WebBook"
+            },
+            {
+              "ascii_name": "p-quinone",
+              "source": "HMDB"
+            },
+            {
+              "ascii_name": "p-Benzoquinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "Quinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "Quinone",
+              "source": "KEGG COMPOUND"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://www.ebi.ac.uk/chebi/CHEBI:17594",
+      "source_url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/17594/",
+      "retrieved_at": "2026-12-31T04:46:12Z",
+      "source_sha256": "2d0072e720f1f16c2498067f06464436a07fe58e2bf417c205f555805c3083ad",
+      "source_license": "CC-BY-4.0",
+      "projection_note": "ChEBI compound API. Selected identity, structure, synonyms and role fields in source order.",
+      "data": {
+        "chebi_accession": "CHEBI:17594",
+        "name": "hydroquinone",
+        "ascii_name": "hydroquinone",
+        "modified_on": "2019-10-15T14:46:10Z",
+        "chemical_data": {
+          "formula": "C6H6O2",
+          "charge": 0,
+          "mass": "110.112",
+          "monoisotopic_mass": "110.03678"
+        },
+        "roles_classification": [
+          {
+            "chebi_accession": "CHEBI:22586",
+            "name": "antioxidant",
+            "id": 22586
+          },
+          {
+            "chebi_accession": "CHEBI:75771",
+            "name": "mouse metabolite",
+            "id": 75771
+          },
+          {
+            "chebi_accession": "CHEBI:23357",
+            "name": "cofactor",
+            "id": 23357
+          },
+          {
+            "chebi_accession": "CHEBI:85046",
+            "name": "skin lightening agent",
+            "id": 85046
+          },
+          {
+            "chebi_accession": "CHEBI:76971",
+            "name": "Escherichia coli metabolite",
+            "id": 76971
+          },
+          {
+            "chebi_accession": "CHEBI:50903",
+            "name": "carcinogenic agent",
+            "id": 50903
+          },
+          {
+            "chebi_accession": "CHEBI:76967",
+            "name": "human xenobiotic metabolite",
+            "id": 76967
+          }
+        ],
+        "default_structure": {
+          "standard_inchi_key": "QIGBRXMKCJKVMJ-UHFFFAOYSA-N",
+          "smiles": "Oc1ccc(O)cc1"
+        },
+        "names": {
+          "SYNONYM": [
+            {
+              "ascii_name": "1,4-Benzenediol",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "1,4-Dihydroxybenzene",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "4-Hydroxyphenol",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "Benzene-1,4-diol",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "CHEBI:17594",
+              "source": "ChEMBL"
+            },
+            {
+              "ascii_name": "CHEMBL537",
+              "source": "ChEMBL"
+            },
+            {
+              "ascii_name": "Eldoquin",
+              "source": "ChemIDplus"
+            },
+            {
+              "ascii_name": "p-hydroxyphenol",
+              "source": "NIST Chemistry WebBook"
+            },
+            {
+              "ascii_name": "Hydroquinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "NCI-C55834",
+              "source": "ChEMBL"
+            },
+            {
+              "ascii_name": "NSC-9247",
+              "source": "ChEMBL"
+            },
+            {
+              "ascii_name": "p-Benzenediol",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "p-Hydroquinone",
+              "source": "KEGG COMPOUND"
+            },
+            {
+              "ascii_name": "Quinol",
+              "source": "KEGG COMPOUND"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/17846587/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28hydroquinone+AND+%28mediator+OR+shuttle+OR+%22electron+donor%22%29+AND+%28laccase+OR+oxidase+OR+%22enzyme%22+OR+dehydrogenase+OR+reductase+OR+fungi%29+AND+%28bacteria+OR+fungus+OR+fungal+OR+yeast+OR+Escherichia+OR+trametes+OR+FAD%29%29&resultType=core&format=json&pageSize=15",
+      "retrieved_at": "2026-12-31T04:46:16Z",
+      "source_sha256": "25f9096a058e03d579c437f37ff502d3e4cdffd0e6c23570a07f586b155f74b1",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/7. Only this result is retained, at index 0. The excerpt is verbatim from abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "17846587",
+              "title": "Purification and characterization of an intracellular NADH: quinone reductase from Trametes versicolor.",
+              "authorString": "Lee SS, Moon DS, Choi HT, Song HG.",
+              "pubYear": "2007",
+              "abstract_excerpt": "Purified quinone reductase could reduce 1,4-benzoquinone to hydroquinone",
+              "abstract_locator": "Abstract, first sentence, cofactor and substrate comparison, and final sentence",
+              "abstract_finding": "Lee and colleagues purified an intracellular NADH:quinone reductase from Trametes versicolor. The enzyme preferred FAD as cofactor and NADH as donor. It reduced 1,4-benzoquinone to hydroquinone. Menadione gave greater activity."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/18495282/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22hydroquinone%22+AND+%28%22p-benzoquinone%22+OR+%221%2C4-benzoquinone%22+OR+%22benzoquinone%22%29%29+AND+%28mediator+OR+cycling+OR+regeneration+OR+recycl%2A+OR+shuttle+OR+%22redox+cycle%22%29+AND+%28laccase+OR+oxidase+OR+reductase+OR+dehydrogenase+OR+fungi+OR+enzyme%29%29&resultType=core&format=json&pageSize=15",
+      "retrieved_at": "2026-12-31T04:46:13Z",
+      "source_sha256": "7e9444c3e077c7e7776a25fec0e1e4130499b2825f6eeffd6aab923b9909f015",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/6. Only this result is retained, at index 0. The excerpt is verbatim from abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "18495282",
+              "doi": "10.1016/j.jbiotec.2008.04.002",
+              "title": "Comparing soluble and co-immobilized catalysts for 2-ketoaldose production by pyranose 2-oxidase and auxiliary enzymes.",
+              "authorString": "Sukyai P, Rezi\u0107 T, Lorenz C, Mueangtoom K, Lorenz W, Haltrich D, Ludwig R.",
+              "pubYear": "2008",
+              "abstract_excerpt": "laccase for the continuous reoxidation of hydroquinone",
+              "abstract_locator": "Abstract, sentences 1\u20132 and 5\u20136, acceptor comparison and regeneration",
+              "abstract_finding": "Sukyai and colleagues coupled pyranose 2-oxidase to laccase in a system also containing catalase. The oxidase used 1,4-benzoquinone as an alternative electron acceptor with higher turnover numbers than with oxygen. Laccase reoxidized hydroquinone to regenerate the acceptor. The abstract does not name the enzyme sources."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/9056249/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22hydroquinone%22+AND+%28%22p-benzoquinone%22+OR+%221%2C4-benzoquinone%22+OR+%22benzoquinone%22%29%29+AND+%28mediator+OR+cycling+OR+regeneration+OR+recycl%2A+OR+shuttle+OR+%22redox+cycle%22%29+AND+%28laccase+OR+oxidase+OR+reductase+OR+dehydrogenase+OR+fungi+OR+enzyme%29%29&resultType=core&format=json&pageSize=15",
+      "retrieved_at": "2026-12-31T04:46:13Z",
+      "source_sha256": "7e9444c3e077c7e7776a25fec0e1e4130499b2825f6eeffd6aab923b9909f015",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/14. Only this result is retained, at index 0. The excerpt is verbatim from abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "9056249",
+              "doi": "10.1006/abbi.1996.9834",
+              "title": "Quinone redox cycling in the ligninolytic fungus Pleurotus eryngii leading to extracellular production of superoxide anion radical.",
+              "authorString": "Guill\u00e9n F, Mart\u00ednez MJ, Mu\u00f1oz C, Mart\u00ednez AT.",
+              "pubYear": "1997",
+              "abstract_excerpt": "extracellular laccase-mediated oxidation of hydroquinones into semiquinones",
+              "abstract_locator": "Abstract, quinone list, culture redox cycle and final two sentences on BQH2",
+              "abstract_finding": "Guill\u00e9n and colleagues included 1,4-benzoquinone in a Pleurotus eryngii culture study. They reported cell-bound quinone reduction followed by extracellular laccase oxidation of the reduced forms. For BQH2 they detected superoxide during oxidation only with agents promoting semiquinone autoxidation."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/26867601/",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22hydroquinone%22+AND+%28%22p-benzoquinone%22+OR+%221%2C4-benzoquinone%22+OR+%22benzoquinone%22%29%29+AND+%28mediator+OR+cycling+OR+regeneration+OR+recycl%2A+OR+shuttle+OR+%22redox+cycle%22%29+AND+%28laccase+OR+oxidase+OR+reductase+OR+dehydrogenase+OR+fungi+OR+enzyme%29%29&resultType=core&format=json&pageSize=15",
+      "retrieved_at": "2026-12-31T04:46:13Z",
+      "source_sha256": "7e9444c3e077c7e7776a25fec0e1e4130499b2825f6eeffd6aab923b9909f015",
+      "source_license": "Original publication rights apply. Brief attributed abstract excerpt and curator summary.",
+      "projection_note": "Europe PMC MED result selected from /resultList/result/3. Only this result is retained, at index 0. The excerpt is verbatim from abstractText. The locator and finding are curator supplied. Only the abstract was assessed.",
+      "data": {
+        "resultList": {
+          "result": [
+            {
+              "source": "MED",
+              "id": "26867601",
+              "doi": "10.1007/s11274-015-1999-7",
+              "title": "Heterologous expression and characterisation of a laccase from Colletotrichum lagenarium and decolourisation of different synthetic dyes.",
+              "authorString": "Wang B, Yan Y, Tian Y, Zhao W, Li Z, Gao J, Peng R, Yao Q.",
+              "pubYear": "2016",
+              "abstract_excerpt": "the laccase could oxidise hydroquinone to p-benzoquinone",
+              "abstract_locator": "Abstract, first and penultimate sentences, recombinant enzyme and mediator",
+              "abstract_finding": "Wang and colleagues tested Colletotrichum lagenarium laccase expressed in Pichia pastoris. With ABTS as mediator the enzyme oxidized hydroquinone to p-benzoquinone."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/1-4-benzoquinone-chebi16509.yaml",
+      "source_sha256": "988df4678358e842e5f473ccc2e9f56a0ffefcdb7c14c42284df0250ccb9b604",
+      "projection_note": "Selected ProteinTraitsMech class fields. The cross-reference identifies a requirement concept only.",
+      "source_license": "CC-BY-4.0",
+      "data": {
+        "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_16509",
+        "label": "requires 1,4-benzoquinone",
+        "term_kind": "CLASS",
+        "trait_category": "FUNC_COFACTOR_REQUIREMENT",
+        "xrefs": [
+          "CHEBI:16509"
+        ]
+      },
+      "source_commit": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/1-4-benzoquinone-chebi16509.yaml"
+    },
+    {
+      "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/hydroquinone-chebi17594.yaml",
+      "source_sha256": "5886fce3e021a1dc3f15f901f1e74ee58896b4978ccb4881a1bbe9e6ed2985bd",
+      "projection_note": "Selected ProteinTraitsMech class fields. The cross-reference identifies a requirement concept only.",
+      "source_license": "CC-BY-4.0",
+      "data": {
+        "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_17594",
+        "label": "requires hydroquinone",
+        "term_kind": "CLASS",
+        "trait_category": "FUNC_COFACTOR_REQUIREMENT",
+        "xrefs": [
+          "CHEBI:17594"
+        ]
+      },
+      "source_commit": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/hydroquinone-chebi17594.yaml"
+    },
+    {
+      "reference": "https://github.com/CultureBotAI/proteintraitsmech/blob/8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f/data/traits/function/cofactor_requirement/chebi/6-decylubiquinone-chebi52020.yaml",
+      "source_sha256": "a2b3df31031eb0601c686d3512a58138ee9145d48c2fa4c85a010afe5b911acc",
+      "projection_note": "Selected ProteinTraitsMech class fields. The cross-reference identifies a requirement concept only.",
+      "source_license": "CC-BY-4.0",
+      "data": {
+        "identifier": "proteintraitsmech:COFACTOR_REQ_CHEBI_52020",
+        "label": "requires 6-decylubiquinone",
+        "term_kind": "CLASS",
+        "trait_category": "FUNC_COFACTOR_REQUIREMENT",
+        "xrefs": [
+          "CHEBI:52020"
+        ]
+      },
+      "source_commit": "8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f",
+      "source_path": "data/traits/function/cofactor_requirement/chebi/6-decylubiquinone-chebi52020.yaml"
     }
   ],
   "inventory": {

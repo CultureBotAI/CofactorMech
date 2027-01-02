@@ -1,0 +1,28 @@
+{
+  "history_version": 1,
+  "target": {
+    "kind": "record",
+    "path": "data/cofactors/1-4-benzoquinone.yaml",
+    "slug": "1-4-benzoquinone"
+  },
+  "session": {
+    "id": "2026-12-31T045311Z-codex-3dc44c",
+    "timestamp": "2026-12-31T04:53:11Z",
+    "actors": [
+      {
+        "type": "ai_agent",
+        "name": "codex",
+        "model": "GPT-6",
+        "agent_tool": "Codex"
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "EDIT",
+      "outcome": "changed",
+      "summary": "PROPOSED — Link the 1,4-benzoquinone requirement class",
+      "details": "Checked the ProteinTraitsMech file at 8d08b33cfbee1e9d1c2fdb2211b82b49dd0c8b1f and its exact CHEBI:16509 cross-reference. The class identifies a concept only. Kept the separate protein-level research gap."
+    }
+  ]
+}
