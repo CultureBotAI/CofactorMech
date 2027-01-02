@@ -142,6 +142,18 @@ def test_tree_covers_each_native_record_and_its_categories(built):
         assert (output / row["url"]).is_file()
 
 
+def test_nested_tree_uses_the_base_prefix_for_assets_catalogue_and_records():
+    record = {"id": "CofactorMech:example", "name": "Example", "slug": "example",
+              "categories": ["COENZYME"]}
+    html = render_environment().get_template("tree.html").render(
+        project="CofactorMech", prefix="../", records=[record], count=1)
+    for asset in ("mech-tree.css", "mech-tree.js", "portable-adapter.js", "mech-tree-LICENSE.txt"):
+        assert f'"../assets/{asset}"' in html
+    assert '<noscript><p><a href="../index.html">' in html
+    payload = re.search(r'<script id="tree-records" type="application/json">(.*?)</script>', html, re.S)
+    assert json.loads(payload[1])[0]["url"] == "../records/example/index.html"
+
+
 def test_site_checker_requires_the_tree_even_with_the_right_page_count(built, tmp_path):
     _, output = built
     site = shutil.copytree(output, tmp_path / "site")

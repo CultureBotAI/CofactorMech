@@ -49,11 +49,11 @@ def label(value: str) -> str:
     return value.replace("_", " ").capitalize()
 
 
-def tree_rows(records) -> list[dict]:
+def tree_rows(records, prefix: str = "") -> list[dict]:
     return [
         {"id": r["id"], "label": r["name"], "group": "Cofactors",
          "categories": [label(c) for c in r["categories"]],
-         "url": f"records/{r['slug']}/index.html"}
+         "url": f"{prefix}records/{r['slug']}/index.html"}
         for r in records
     ]
 
@@ -61,7 +61,8 @@ def tree_rows(records) -> list[dict]:
 def render_environment() -> Environment:
     env = Environment(loader=FileSystemLoader(PACKAGE / "site_templates"),
                       autoescape=select_autoescape(["html"]))
-    env.filters.update(label=label, safe_url=safe_url, diagram_layout=diagram_layout)
+    env.filters.update(label=label, safe_url=safe_url, diagram_layout=diagram_layout,
+                       tree_rows=tree_rows)
     return env
 
 
@@ -252,7 +253,7 @@ def build(root: Path) -> Path:
             records=records, categories=dict(sorted(categories.items())),
             prefix="", catalogue=True))
         (stage / "tree.html").write_text(env.get_template("tree.html").render(
-            **common, tree_rows=tree_rows(records), prefix="", catalogue=False))
+            **common, records=records, prefix="", catalogue=False))
         manifest = {"project": PROJECT, "revision": revision, "record_count": count,
                     "categories": dict(sorted(categories.items())),
                     "corpus_sha256": corpus_stamp, "source_files_sha256": corpus_hashes,
